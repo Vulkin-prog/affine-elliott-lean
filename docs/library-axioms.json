@@ -1127,6 +1127,42 @@
     "file": "AffineElliott/NarrowPrimes.lean",
     "kind": "theorem"
   },
+  "AffineElliott.Comparable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NilSources.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Comparable.ceil": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NilSources.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Comparable.large": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NilSources.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Comparable.scale": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NilSources.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.CompleteDisk": {
     "axioms": [
       "Classical.choice",
@@ -11355,6 +11391,33 @@
     "file": "AffineElliott/HaarTail.lean",
     "kind": "theorem"
   },
+  "AffineElliott.arrayAverage": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NilInverse.lean",
+    "kind": "def"
+  },
+  "AffineElliott.arrayNorm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NilInverse.lean",
+    "kind": "def"
+  },
+  "AffineElliott.array_gowers": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalArray.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.array_mellin": {
     "axioms": [
       "Classical.choice",
@@ -11470,6 +11533,15 @@
       "propext"
     ],
     "file": "AffineElliott/Harmonic.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.average_estimate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NilInverse.lean",
     "kind": "theorem"
   },
   "AffineElliott.average_mul": {
@@ -13931,6 +14003,15 @@
     "file": "AffineElliott/PureBlocks.lean",
     "kind": "theorem"
   },
+  "AffineElliott.cover_native": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NilSources.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.cover_tendsto": {
     "axioms": [
       "Classical.choice",
@@ -14514,6 +14595,15 @@
       "propext"
     ],
     "file": "AffineElliott/ProductCriterion.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.decay_peak": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NilSources.lean",
     "kind": "theorem"
   },
   "AffineElliott.decode": {
@@ -17476,6 +17566,15 @@
     "file": "AffineElliott/GowersInverse.lean",
     "kind": "theorem"
   },
+  "AffineElliott.gowers_nil": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NilInverse.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.gridAvg": {
     "axioms": [
       "Classical.choice",
@@ -19637,6 +19736,15 @@
     "file": "AffineElliott/MaximalBlocks.lean",
     "kind": "theorem"
   },
+  "AffineElliott.local_array": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalArray.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.local_capture": {
     "axioms": [
       "Classical.choice",
@@ -21622,6 +21730,15 @@
     "file": "AffineElliott/NativeBlocks.lean",
     "kind": "theorem"
   },
+  "AffineElliott.native_translate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NilInverse.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.natural_scale": {
     "axioms": [
       "Classical.choice",
@@ -21872,6 +21989,96 @@
       "propext"
     ],
     "file": "AffineElliott/Neighbors.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.nilAverage": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NilMaximum.lean",
+    "kind": "def"
+  },
+  "AffineElliott.nilMax": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NilMaximum.lean",
+    "kind": "def"
+  },
+  "AffineElliott.nilValue": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NilMaximum.lean",
+    "kind": "def"
+  },
+  "AffineElliott.nilValues": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NilMaximum.lean",
+    "kind": "def"
+  },
+  "AffineElliott.nil_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NilMaximum.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.nil_correlate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NilInverse.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.nil_majorant": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NilMaximum.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.nil_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NilMaximum.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.nil_orthogonality": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NilMaximum.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.nil_test": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NilMaximum.lean",
     "kind": "theorem"
   },
   "AffineElliott.no_coarse_separated": {
@@ -25591,6 +25798,15 @@
     "file": "AffineElliott/RealMaximal.lean",
     "kind": "theorem"
   },
+  "AffineElliott.real_starts": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NilMaximum.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.real_sum_expect": {
     "axioms": [
       "Classical.choice",
@@ -29021,6 +29237,15 @@
       "propext"
     ],
     "file": "AffineElliott/Splice.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.sources_decay": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NilSources.lean",
     "kind": "theorem"
   },
   "AffineElliott.spaced": {

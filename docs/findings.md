@@ -793,3 +793,11 @@ For a period $q$ on the patch index, [PatchResidue](../AffineElliott/PatchResidu
 [BoxCancellation](../AffineElliott/BoxCancellation.lean) translates the base of a supported cube in every coordinate by short multiples of the test period. The other cube coordinates stay fixed. If all grid sums are small then every such weighted lattice mean is small. [BaseWeight](../AffineElliott/BaseWeight.lean) keeps the original periodic weight at the initial vertex, including its zeros.
 
 [MixedVertices](../AffineElliott/MixedVertices.lean) replaces the other vertices while leaving the initial one intact. Their arithmetic factors can be inserted successively by the [patch comparison](../AffineElliott/SilentAverage.lean). The remaining real phases are admissible lattice tests. Thus [BoxUniformity](../AffineElliott/BoxUniformity.lean) forces every cube moment to tend to zero if box detection fails. [BoxDetection](../AffineElliott/BoxDetection.lean) combines the contradiction with the simultaneous character and height bounds.
+
+### Local uniformity of the complex array
+
+[NilSources](../AffineElliott/NilSources.lean) extends the descent to every finite collection of frozen observables satisfying the native complexity bounds. The orbit still varies. At a prescribed accuracy, finitely many observables on finitely many geometries approximate every test, uniformly in the integer argument. Conjugating the test before approximation gives the orientation in the printed sum.
+
+[NilMaximum](../AffineElliott/NilMaximum.lean) bounds the actual supremum over polynomial nilsequences and subintervals, allowing both choices to vary separately for each start. [NilInverse](../AffineElliott/NilInverse.lean) translates and conjugates a witness from the inverse theorem and obtains an averaged estimate for the integer cube seminorm. [LocalArray](../AffineElliott/LocalArray.lean) combines the two conclusions. The base $Y$ may vary between two fixed positive multiples of $X$. This includes the requested $Y=bX$ by `Comparable.scale`.
+
+The proof uses the [alternative terminal estimate](../AffineElliott/MellinTransfer.lean). It leaves the stronger quantitative Lemma 10.2 as a separate question.

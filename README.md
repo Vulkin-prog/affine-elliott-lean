@@ -41,6 +41,8 @@ All four statements use the namespace `AffineElliott`. The [definitions](AffineE
 
 **Theorem 9.1.** [ClassInverse](AffineElliott/ClassInverse.lean) proves simultaneous inversion and [ParallelClasses](AffineElliott/ParallelClasses.lean) gives heights and all-order replacement for any admissible fits. [MultiObservation](AffineElliott/MultiObservation.lean) proves joint rough-part and Liouville cancellation. These results apply on compact convex bodies with nonempty interior. [MultiFormula](AffineElliott/MultiFormula.lean) proves the full Haar formula by [comparing two lattice scales](docs/findings.md#comparing-two-lattice-scales). [BoxDetection](AffineElliott/BoxDetection.lean) gives a single constant controlling the modulus, correlation and fit costs and permits [a cubical box](docs/findings.md#detection-on-a-box).
 
+**Theorem 10.1.** [LocalArray](AffineElliott/LocalArray.lean) proves [both local estimates](docs/findings.md#local-uniformity-of-the-complex-array), including the supremum over all tests in the given complexity class and all subintervals of a block. The scale ratio can vary in a compact subset of the positive half-line.
+
 **Theorem 4.1.** The [full formula](AffineElliott/AsymptoticFormula.lean) and [missing-candidate case](AffineElliott/GeneralFits.lean) hold for arbitrary multiplicative sites. The [proof](docs/findings.md#the-full-asymptotic-formula) allows a larger distance bound and handles real endpoints. The arithmetic integral is expressed through the equivalent limit of complete residue averages.
 
 * [Model](AffineElliott/Model.lean) defines the smooth and rough parts with their full valuations, the test family and the target `SimultaneousInverse`.

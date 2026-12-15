@@ -44,6 +44,7 @@ import AffineElliott.ParallelClasses
 import AffineElliott.MultiObservation
 import AffineElliott.MultiFormula
 import AffineElliott.BoxDetection
+import AffineElliott.LocalArray
 import New.Main
 
 /-! Compose the two checked proofs outside the default dependency graph. -/
@@ -1151,3 +1152,20 @@ theorem multi_inverse_unconditional
 end AffineElliott
 end
 #print axioms AffineElliott.multi_inverse_unconditional
+
+section
+-- local_array_unconditional
+namespace AffineElliott
+open Real
+variable {X Y : ℕ → ℝ} {s : ℕ → Chowla.Signal} {H : ℕ → ℕ}
+
+theorem local_array_unconditional
+    (hs : ArrayControl X s) (hy : Comparable X Y)
+    (hh : Tendsto H atTop atTop) (hle : ∀ᶠ i in atTop, (H i:ℝ) ≤ Y i) :
+    (∀ j : ℕ, 1 ≤ j → ∀ q : ℝ, 0 ≤ q →
+      Tendsto (fun i => nilAverage (s i) j q (Y i) (H i)) atTop (𝓝 0)) ∧
+    (∀ d : ℕ, 2 ≤ d → Tendsto (fun i => arrayAverage (s i) d (Y i) (H i)) atTop (𝓝 0)) :=
+  local_array nonvanishing hs hy hh hle
+end AffineElliott
+end
+#print axioms AffineElliott.local_array_unconditional
