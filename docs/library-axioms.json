@@ -1537,6 +1537,15 @@
     "file": "AffineElliott/Observation.lean",
     "kind": "theorem"
   },
+  "AffineElliott.Observation.disk": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalObservations.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.Observation.expand": {
     "axioms": [
       "Classical.choice",
@@ -1573,6 +1582,15 @@
     "file": "AffineElliott/Observation.lean",
     "kind": "theorem"
   },
+  "AffineElliott.Observation.scale": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalObservations.lean",
+    "kind": "def"
+  },
   "AffineElliott.Observation.site": {
     "axioms": [
       "Classical.choice",
@@ -1589,6 +1607,24 @@
       "propext"
     ],
     "file": "AffineElliott/Observation.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Observation.switch": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalObservations.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Observation.switch_scale": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalObservations.lean",
     "kind": "theorem"
   },
   "AffineElliott.Observation.value": {
@@ -2431,6 +2467,24 @@
       "propext"
     ],
     "file": "AffineElliott/LocalElliott.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.SwitchRule": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CenteredRows.lean",
+    "kind": "def"
+  },
+  "AffineElliott.SwitchRule.separated": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CenteredRows.lean",
     "kind": "theorem"
   },
   "AffineElliott.TwistSavings": {
@@ -3841,6 +3895,15 @@
     ],
     "file": "AffineElliott/UnitChord.lean",
     "kind": "theorem"
+  },
+  "AffineElliott.chosen": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CenteredRows.lean",
+    "kind": "def"
   },
   "AffineElliott.classMask": {
     "axioms": [
@@ -6430,6 +6493,33 @@
     "file": "AffineElliott/TruncatedPhase.lean",
     "kind": "theorem"
   },
+  "AffineElliott.floorRatio": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CenteredRows.lean",
+    "kind": "def"
+  },
+  "AffineElliott.floorRatio_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CenteredRows.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.floorRatio_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CenteredRows.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.formGap": {
     "axioms": [
       "Classical.choice",
@@ -7613,6 +7703,33 @@
     "file": "AffineElliott/IndependentJoint.lean",
     "kind": "theorem"
   },
+  "AffineElliott.joint_pointwise": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CenteredRows.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.joint_scalar": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CenteredRows.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.joint_scaled_switch": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CenteredRows.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.joint_single_bound": {
     "axioms": [
       "Classical.choice",
@@ -8608,6 +8725,15 @@
     "file": "AffineElliott/LocalElliott.lean",
     "kind": "theorem"
   },
+  "AffineElliott.local_observations": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalObservations.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.local_of_separated": {
     "axioms": [
       "Classical.choice",
@@ -9301,6 +9427,24 @@
     ],
     "file": "AffineElliott/UnitMask.lean",
     "kind": "def"
+  },
+  "AffineElliott.maskSign": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CenteredRows.lean",
+    "kind": "def"
+  },
+  "AffineElliott.maskSign_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CenteredRows.lean",
+    "kind": "theorem"
   },
   "AffineElliott.mask_bound": {
     "axioms": [
@@ -10287,6 +10431,15 @@
     "file": "AffineElliott/SignEvents.lean",
     "kind": "theorem"
   },
+  "AffineElliott.observationError": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalObservations.lean",
+    "kind": "def"
+  },
   "AffineElliott.observation_error": {
     "axioms": [
       "Classical.choice",
@@ -10294,6 +10447,15 @@
       "propext"
     ],
     "file": "AffineElliott/ListMarginal.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.observation_joint": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalObservations.lean",
     "kind": "theorem"
   },
   "AffineElliott.observation_limit": {
@@ -10314,6 +10476,15 @@
     "file": "AffineElliott/Separate.lean",
     "kind": "theorem"
   },
+  "AffineElliott.observation_switch_rule": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalObservations.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.observation_test": {
     "axioms": [
       "Classical.choice",
@@ -10330,6 +10501,15 @@
       "propext"
     ],
     "file": "AffineElliott/Separate.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.observations_separated": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalObservations.lean",
     "kind": "theorem"
   },
   "AffineElliott.observe": {
@@ -13684,6 +13864,15 @@
     "file": "AffineElliott/LogDivisors.lean",
     "kind": "theorem"
   },
+  "AffineElliott.rowDifference": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CenteredRows.lean",
+    "kind": "def"
+  },
   "AffineElliott.rowPair": {
     "axioms": [
       "Classical.choice",
@@ -15464,6 +15653,15 @@
     "file": "AffineElliott/SpreadForms.lean",
     "kind": "theorem"
   },
+  "AffineElliott.spread_difference": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CenteredRows.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.spread_forms": {
     "axioms": [
       "Classical.choice",
@@ -16027,6 +16225,15 @@
       "propext"
     ],
     "file": "AffineElliott/GridChoice.lean",
+    "kind": "def"
+  },
+  "AffineElliott.switched": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CenteredRows.lean",
     "kind": "def"
   },
   "AffineElliott.systemLaw": {

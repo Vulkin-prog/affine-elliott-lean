@@ -33,3 +33,4 @@ public import AffineElliott.LocalLimit
 public import AffineElliott.LocalUniformity
 public import AffineElliott.LocalTests
 public import AffineElliott.LocalElliott
+public import AffineElliott.LocalObservations
