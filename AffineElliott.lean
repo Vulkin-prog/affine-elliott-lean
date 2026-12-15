@@ -60,3 +60,4 @@ public import AffineElliott.SlowSubtraction
 public import AffineElliott.OneSite
 public import AffineElliott.PairRows
 public import AffineElliott.PairMoments
+public import AffineElliott.FastCapture

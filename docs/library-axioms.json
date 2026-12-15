@@ -974,6 +974,15 @@
     "file": "AffineElliott/Model.lean",
     "kind": "def"
   },
+  "AffineElliott.Close.bar": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairAlignment.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.Close.enlarge": {
     "axioms": [
       "Classical.choice",
@@ -981,6 +990,15 @@
       "propext"
     ],
     "file": "AffineElliott/PhaseReduction.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Close.standard": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairAlignment.lean",
     "kind": "theorem"
   },
   "AffineElliott.CoarseFit": {
@@ -4133,6 +4151,42 @@
     "file": "AffineElliott/GridDetection.lean",
     "kind": "def"
   },
+  "AffineElliott.Paired.Captured": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairCapture.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Paired.Preliminary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairAlignment.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Paired.Preliminary.enlarge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairAlignment.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Paired.align": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairAlignment.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.Paired.at_arg": {
     "axioms": [
       "Classical.choice",
@@ -4176,6 +4230,15 @@
       "propext"
     ],
     "file": "AffineElliott/PairRows.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Paired.capture": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairCapture.lean",
     "kind": "theorem"
   },
   "AffineElliott.Paired.center": {
@@ -4367,6 +4430,15 @@
     "file": "AffineElliott/PairForms.lean",
     "kind": "def"
   },
+  "AffineElliott.Paired.scales": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairCapture.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.Paired.shift": {
     "axioms": [
       "Classical.choice",
@@ -4412,6 +4484,15 @@
     ],
     "file": "AffineElliott/PairRows.lean",
     "kind": "def"
+  },
+  "AffineElliott.Paired.uniform_pairs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FastCapture.lean",
+    "kind": "theorem"
   },
   "AffineElliott.Paired.weight": {
     "axioms": [
@@ -11133,6 +11214,15 @@
       "propext"
     ],
     "file": "AffineElliott/Far.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.fast_capture": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FastCapture.lean",
     "kind": "theorem"
   },
   "AffineElliott.fast_noise": {
