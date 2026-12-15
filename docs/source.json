@@ -1,0 +1,25 @@
+{
+  "id": 25210647,
+  "title": "An inverse theorem for affine correlations of multiplicative functions",
+  "author": "Pouly, Brice",
+  "doi": "10.5281/zenodo.25210647",
+  "conceptdoi": "10.5281/zenodo.25210646",
+  "publication_date": "2026-12-14",
+  "license": "cc-by-4.0",
+  "files": [
+    {
+      "filename": "elliott_sources.zip",
+      "url": "https://zenodo.org/api/records/25210647/files/elliott_sources.zip/content",
+      "size": 83525,
+      "checksum": "md5:07c393a14c7d1a141a8486ea63c6d2d1",
+      "sha256": "467fb1c784f1fb226e573292bf9bfc2e6b34a9da08989bef487d19401e93a885"
+    },
+    {
+      "filename": "elliott.pdf",
+      "url": "https://zenodo.org/api/records/25210647/files/elliott.pdf/content",
+      "size": 712576,
+      "checksum": "md5:bd6da488a6389a006c471c13b41c0e2a",
+      "sha256": "c4daba71aab895d4d61d12b4acc6df9ca257dde4e7925463f518796b5bda559f"
+    }
+  ]
+}
