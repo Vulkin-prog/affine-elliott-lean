@@ -1735,6 +1735,15 @@
     "file": "AffineElliott/Missing.lean",
     "kind": "theorem"
   },
+  "AffineElliott.HeightObstruction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Sharpness.lean",
+    "kind": "def"
+  },
   "AffineElliott.InScale": {
     "axioms": [
       "Classical.choice",
@@ -3676,6 +3685,15 @@
     "file": "AffineElliott/Height.lean",
     "kind": "theorem"
   },
+  "AffineElliott.amplify_distance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SmallGap.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.amplitude_eventually": {
     "axioms": [
       "Classical.choice",
@@ -3746,6 +3764,15 @@
       "propext"
     ],
     "file": "AffineElliott/Halasz.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.arch_nat_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SmallGap.lean",
     "kind": "theorem"
   },
   "AffineElliott.arch_neg": {
@@ -6234,6 +6261,15 @@
     "file": "AffineElliott/CriticalBlocks.lean",
     "kind": "theorem"
   },
+  "AffineElliott.cover_dyad": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PureBlocks.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.cover_tendsto": {
     "axioms": [
       "Classical.choice",
@@ -8583,6 +8619,15 @@
     "file": "AffineElliott/Outer.lean",
     "kind": "theorem"
   },
+  "AffineElliott.fixed_gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SmallGap.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.fixed_mean_inverse": {
     "axioms": [
       "Classical.choice",
@@ -9174,6 +9219,15 @@
       "propext"
     ],
     "file": "AffineElliott/GlobalGowers.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.global_sharp": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Sharpness.lean",
     "kind": "theorem"
   },
   "AffineElliott.good_distance": {
@@ -10477,6 +10531,15 @@
     "file": "AffineElliott/RoughCount.lean",
     "kind": "theorem"
   },
+  "AffineElliott.large_from_ball": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PureBlocks.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.large_harmonic": {
     "axioms": [
       "Classical.choice",
@@ -11121,6 +11184,24 @@
     "file": "AffineElliott/LocalOscillation.lean",
     "kind": "def"
   },
+  "AffineElliott.localHeight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SharpHeights.lean",
+    "kind": "def"
+  },
+  "AffineElliott.localHeight_box": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SharpHeights.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.localSmall_constant": {
     "axioms": [
       "Classical.choice",
@@ -11346,6 +11427,15 @@
     "file": "AffineElliott/LocalHeights.lean",
     "kind": "theorem"
   },
+  "AffineElliott.local_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PureBlocks.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.local_missing": {
     "axioms": [
       "Classical.choice",
@@ -11407,6 +11497,15 @@
       "propext"
     ],
     "file": "AffineElliott/LocalReplacement.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.local_sharp": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Sharpness.lean",
     "kind": "theorem"
   },
   "AffineElliott.local_standard_capture": {
@@ -16073,6 +16172,51 @@
     "file": "AffineElliott/PublicData.lean",
     "kind": "theorem"
   },
+  "AffineElliott.pureRow": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PureBlocks.lean",
+    "kind": "def"
+  },
+  "AffineElliott.pureSites": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PureBlocks.lean",
+    "kind": "def"
+  },
+  "AffineElliott.pure_admissible": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PureBlocks.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.pure_block": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PureBlocks.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.pure_phase": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PureBlocks.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.quarterTurn": {
     "axioms": [
       "Classical.choice",
@@ -18392,6 +18536,15 @@
     "file": "AffineElliott/PrimeSelections.lean",
     "kind": "theorem"
   },
+  "AffineElliott.self_distance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SmallGap.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.separate_observations": {
     "axioms": [
       "Classical.choice",
@@ -18428,6 +18581,51 @@
     "file": "AffineElliott/LocalTests.lean",
     "kind": "theorem"
   },
+  "AffineElliott.sharpTwists": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SharpHeights.lean",
+    "kind": "def"
+  },
+  "AffineElliott.sharpWeight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SharpHeights.lean",
+    "kind": "def"
+  },
+  "AffineElliott.sharpWeight_ne": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SharpHeights.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.sharp_frequency": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SharpHeights.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.sharp_moments": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SharpHeights.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.sharp_prime_prefix": {
     "axioms": [
       "Classical.choice",
@@ -18435,6 +18633,24 @@
       "propext"
     ],
     "file": "AffineElliott/PrimePole.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.sharp_separation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SharpHeights.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.sharp_size": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SharpHeights.lean",
     "kind": "theorem"
   },
   "AffineElliott.shiftEntry": {
@@ -19439,6 +19655,15 @@
       "propext"
     ],
     "file": "AffineElliott/LargeLabels.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.small_slope": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Sharpness.lean",
     "kind": "theorem"
   },
   "AffineElliott.smooth": {
@@ -21311,6 +21536,15 @@
     "file": "AffineElliott/LocalElliott.lean",
     "kind": "theorem"
   },
+  "AffineElliott.twist_nat_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SmallGap.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.twist_norm": {
     "axioms": [
       "Classical.choice",
@@ -21651,6 +21885,15 @@
       "propext"
     ],
     "file": "AffineElliott/SignTwist.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.unit_power_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SmallGap.lean",
     "kind": "theorem"
   },
   "AffineElliott.unitsOnly": {

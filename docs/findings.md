@@ -603,3 +603,12 @@ In this real estimate the heights can be arbitrary. Choosing $N$ after the data 
 The [shortest exceptional block](../AffineElliott/CriticalBlocks.lean) gives a convenient order of quantifiers. If the sum of the maximal errors exceeds $4\delta X$, choose the least length $m\ge H$ at which some admissible block has error greater than $\delta$. Shorter lengths contribute at most $2\delta X$ to the sum. The frequency $b_m$ must tend to infinity along such counterexamples, by the result for individual blocks at bounded frequency. The high-frequency bound at minimum length $m$ then rules out the remaining mass. This reduction does not need monotonicity of the frequency.
 
 [ProfileTransfer](../AffineElliott/ProfileTransfer.lean) selects the increasing cutoffs only after proving the fixed-period assertion. It uses the bound on the difference of two moments by $2^s$ times the seminorm of the signal difference. All the metric changes are made before taking the local supremum. The additional proof checks both profile statements with the nonvanishing premise discharged.
+
+### Sharpness on every block
+
+[SharpHeights](../AffineElliott/SharpHeights.lean) gets all the moments directly from the coefficient of degree $k-1$ in the Lagrange interpolation formula. This also gives the empty product $c_1=1$ for one form. With a fixed small $\eta>0$ chosen before the distance threshold, the examples in [Sharpness](../AffineElliott/Sharpness.lean) have the following explicit bounds.
+
+* At height scale $X^{k-1}$, the unweighted sum on the closed dyad has modulus at least $X/4$.
+* At height scale $X^{k-1}(X/H)^s$, the normalized frequency is exactly $\eta$. On **every** length-$H$ block one can remove a polynomial of degree at most $s-1$ so that all values lie within $1/2$ of a common unit. Thus the twisted sum has modulus at least $H/2$, the Gowers norm is at least $1/6$ and the maximal sum is at least $X/12$. [PureBlocks](../AffineElliott/PureBlocks.lean) includes the endpoints and length one.
+
+[SmallGap](../AffineElliott/SmallGap.lean) treats the case $k=1$, $H\asymp X$ by amplification. For a prescribed gap $\rho>0$, choose an integer $m$ with $m\rho>400$. Taking powers multiplies the squared distance by at most $m^2$, including at nonunits. Separation at the enlarged height now applies. As a result **every** coordinate excludes heights up to half of its absolute height, even for arbitrary characters of modulus at most $X^k$ globally and $X^{k+s}$ locally. The additional build discharges the zero hypothesis in both sharpness statements.

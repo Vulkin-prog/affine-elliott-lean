@@ -283,6 +283,8 @@ def main():
         declarations.append('AffineElliott.polynomial_inverse_unconditional')
         declarations.append('AffineElliott.profile_supplied_unconditional')
         declarations.append('AffineElliott.profile_limit_unconditional')
+        declarations.append('AffineElliott.global_sharp_unconditional')
+        declarations.append('AffineElliott.local_sharp_unconditional')
     used = {}
     for decl in declarations:
         match = re.search("'"+re.escape(decl)+"' depends on axioms: "+r"\[([^\]]+)\]",output)

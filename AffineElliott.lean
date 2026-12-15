@@ -46,3 +46,4 @@ public import AffineElliott.CubeFactor
 public import AffineElliott.HaarTail
 public import AffineElliott.RealMaximal
 public import AffineElliott.GowersProfile
+public import AffineElliott.Sharpness

@@ -30,6 +30,7 @@ import AffineElliott.GlobalGowers
 import AffineElliott.GowersInverse
 import AffineElliott.PolynomialInverse
 import AffineElliott.GowersProfile
+import AffineElliott.Sharpness
 import New.Main
 
 /-! Compose the two checked proofs outside the default dependency graph. -/
@@ -791,3 +792,44 @@ theorem profile_limit_unconditional
 end AffineElliott
 end
 #print axioms AffineElliott.profile_limit_unconditional
+
+section
+-- global_sharp_unconditional
+namespace AffineElliott
+open Real
+variable {k : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ}
+
+theorem global_sharp_unconditional
+    (ha : Forms a b) :
+    ∃ η : ℝ, 0 < η ∧ ∀ B : ℝ, ∀ᶠ X : ℝ in atTop,
+      let t := sharpTwists (beta a b) η (X^(k-1))
+      (∀ j, (pureSites X t j).admissible X 1) ∧
+      momentSize (beta a b) t X = η ∧ HeightObstruction X B k t ∧
+      X/4 ≤ ‖∑ n ∈ closedDyad X, pureRow a b X t n‖ :=
+  global_sharp nonvanishing ha
+end AffineElliott
+end
+#print axioms AffineElliott.global_sharp_unconditional
+
+section
+-- local_sharp_unconditional
+namespace AffineElliott
+open Real
+variable {k : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ}
+
+theorem local_sharp_unconditional
+    (ha : Forms a b) (d : ℕ) :
+    ∃ η : ℝ, 0 < η ∧ ∀ B : ℝ, ∀ᶠ X : ℝ in atTop,
+      ∀ H : ℕ, 0 < H → H ≤ dyadSize X →
+      let t := sharpTwists (beta a b) η (localHeight k (d+1) X H)
+      (∀ j, (pureSites X t j).admissible X 1) ∧
+      localFrequency (beta a b) t X H (d+1) = η ∧
+      HeightObstruction X B (k+d+1) t ∧
+      (∀ u, Ico u (u+H) ⊆ closedDyad X →
+        ∃ p : Polynomial ℝ, p.natDegree ≤ d ∧
+          (H:ℝ)/2 ≤ ‖∑ n ∈ Ico u (u+H), polyTwist (pureRow a b X t) p n‖) ∧
+      ∀ C : ℝ, 0 ≤ C → X/12 ≤ maxTotal X H C (blockGowers (d+1) (pureRow a b X t)) :=
+  local_sharp nonvanishing ha d
+end AffineElliott
+end
+#print axioms AffineElliott.local_sharp_unconditional
