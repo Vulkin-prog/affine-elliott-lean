@@ -442,3 +442,9 @@ $$
 \mu |S|\le 2(\lceil C\rceil+2)\sum_{t\in I}p(t).
 $$
 Indeed choose a longest witness and remove the entire band covering the points whose witnesses intersect it. Recur on disjoint remaining witnesses. [LocalLimit](../AffineElliott/LocalLimit.lean) uses this counting estimate directly with a threshold split. It handles empty families, arbitrary divergent minimum lengths and a fixed additive boundary cost. This dispenses with an appeal to an infinite discrete maximal theorem.
+
+[SeparatedMoments](../AffineElliott/SeparatedMoments.lean) and [LocalUniformity](../AffineElliott/LocalUniformity.lean) give a deterministic choice of shifts in the preceding estimate. For an initial separation $D$, take $h$ choices $0,\ldots,h-1$ with spacing $D$, then $Dh$, then $Dh^2$, increasing from the outermost pair inward. Two different digits preserve separation after expanding the pair. At each step the diagonal has weight exactly $1/h$. If every separated complex moment vanishes, the sum over starts of the real part of the paired box is at most
+$$
+(\delta+2s L^{2^s}/h)X
+$$
+for every fixed $h,\delta>0$ and large enough $X$. In fact the proof only uses moments of order $2^s$. Take $h$ large first. The width is then fixed independently of $X$. The covering inequality yields the entire maximal Gowers conclusion under separated moments. No density estimate for nearly degenerate integer cubes is needed.

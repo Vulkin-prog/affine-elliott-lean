@@ -30,3 +30,4 @@ public import AffineElliott.FourWindows
 public import AffineElliott.PrimeOrder
 public import AffineElliott.LocalGowers
 public import AffineElliott.LocalLimit
+public import AffineElliott.LocalUniformity

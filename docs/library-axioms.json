@@ -2221,6 +2221,42 @@
     "file": "AffineElliott/Extraction.lean",
     "kind": "def"
   },
+  "AffineElliott.SeparatedMoments": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SeparatedMoments.lean",
+    "kind": "def"
+  },
+  "AffineElliott.SeparatedMoments.digit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SeparatedMoments.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.SeparatedMoments.paired": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SeparatedMoments.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.SeparatedMoments.single": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SeparatedMoments.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.SeparatedPoints": {
     "axioms": [
       "Classical.choice",
@@ -2229,6 +2265,20 @@
     ],
     "file": "AffineElliott/SparseCells.lean",
     "kind": "def"
+  },
+  "AffineElliott.ShiftGap": {
+    "axioms": [],
+    "file": "AffineElliott/SeparatedMoments.lean",
+    "kind": "def"
+  },
+  "AffineElliott.ShiftGap.paired": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SeparatedMoments.lean",
+    "kind": "theorem"
   },
   "AffineElliott.ShortTest": {
     "axioms": [
@@ -3963,6 +4013,51 @@
     "file": "AffineElliott/PrimeSums.lean",
     "kind": "theorem"
   },
+  "AffineElliott.conjChoice": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SeparatedMoments.lean",
+    "kind": "def"
+  },
+  "AffineElliott.conjChoice_false": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SeparatedMoments.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.conjChoice_norm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SeparatedMoments.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.conjChoice_star": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SeparatedMoments.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.conjChoice_true": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SeparatedMoments.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.conv_at": {
     "axioms": [
       "Classical.choice",
@@ -4863,6 +4958,22 @@
     "file": "AffineElliott/FirstDigit.lean",
     "kind": "def"
   },
+  "AffineElliott.digitBox": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "AffineElliott/LocalUniformity.lean",
+    "kind": "def"
+  },
+  "AffineElliott.digitBox_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalUniformity.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.digitMean": {
     "axioms": [
       "Classical.choice",
@@ -4871,6 +4982,27 @@
     ],
     "file": "AffineElliott/FirstDigit.lean",
     "kind": "def"
+  },
+  "AffineElliott.digitStep": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "AffineElliott/SeparatedMoments.lean",
+    "kind": "def"
+  },
+  "AffineElliott.digitStep_gap": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "AffineElliott/SeparatedMoments.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.digitStep_lt": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "AffineElliott/SeparatedMoments.lean",
+    "kind": "theorem"
   },
   "AffineElliott.digit_error": {
     "axioms": [
@@ -10339,6 +10471,15 @@
     "file": "AffineElliott/GridCancellation.lean",
     "kind": "def"
   },
+  "AffineElliott.pair_expect_diagonal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalUniformity.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.pair_period": {
     "axioms": [
       "Classical.choice",
@@ -10382,6 +10523,15 @@
       "propext"
     ],
     "file": "AffineElliott/LocalGowers.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.pairedBox_small": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalUniformity.lean",
     "kind": "theorem"
   },
   "AffineElliott.pairedBox_zero": {
@@ -12545,6 +12695,15 @@
     "file": "AffineElliott/Recombine.lean",
     "kind": "theorem"
   },
+  "AffineElliott.real_sum_expect": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalUniformity.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.reciprocal_budget": {
     "axioms": [
       "Classical.choice",
@@ -13591,6 +13750,15 @@
     "file": "AffineElliott/Separation.lean",
     "kind": "theorem"
   },
+  "AffineElliott.separated_local_gowers": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalUniformity.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.sharp_prime_prefix": {
     "axioms": [
       "Classical.choice",
@@ -13652,6 +13820,15 @@
       "propext"
     ],
     "file": "AffineElliott/ShiftSquare.lean",
+    "kind": "def"
+  },
+  "AffineElliott.shiftWord": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SeparatedMoments.lean",
     "kind": "def"
   },
   "AffineElliott.shift_bound": {
