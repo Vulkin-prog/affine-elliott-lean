@@ -45,3 +45,10 @@ varying complex arrays. Chowla/Ladder/Array.lean is new. The two extra
 ErdosGRH modules are attributed by the same ErdosGRH/NOTICE.
 The compatibility port derives from the port in
 https://github.com/Vulkin-prog/quartic-liouville-below-half-lean/tree/97795c32c5525b6291f43518447c4075b584aca2/scripts/chowla
+
+Mellin estimates
+The array manifest also includes the adapted Mellin, periodic twist,
+ordered tuple and scale arguments from the same ordinary-chowla
+revision. New proofs include the weighted fourth moment, the sum
+over the grid, the full range of sharp prefixes and the application
+to arrays. The license for these files is Apache-2.0.

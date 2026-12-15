@@ -88,3 +88,21 @@ The [array](../Chowla/Levels/Marks.lean) is held fixed within a single applicati
 [ArrayScales](../AffineElliott/ArrayScales.lean) derives joint convergence of the scale and signal from the hypotheses of Proposition 2.1. At every fixed order $k$ the terminal argument can spend a factor $\exp((\log\log\log x)^k)$, which is smaller than each fixed positive power of $\log x$ eventually. [The scale filter](../Chowla/Ladder/Array.lean) records these inequalities simultaneously over bounded logarithmic ranges. [Apply](../Chowla/Ladder/Apply.lean) checks $|\log x-\log X|\le (J+10)\log\log X$ at the last depth $J$. This leaves room within the paper's range $O((\log\log X)^2)$.
 
 [BlockTransfer](../AffineElliott/BlockTransfer.lean) proves `blocks_of_marked`, the length argument for an arbitrary sequence of original lengths tending to infinity. The location may range over any fixed multiplicative neighborhood of the reference scale. The remaining hypotheses on the wave family are the finite nets, the approximation of prime-progression averages, and the final marked estimate `Chowla.Ladder.Marked`. The lift proves a reduction with these hypotheses. Establishing them for a suitable detecting family and the recovery argument of Section 11 are still needed for Proposition 2.1.
+
+## Sharp prime cutoff in the terminal Mellin estimate
+
+This is an alternative to the argument from (planch) through (gram) and the large-values set in §10, lines 220–309 of [blocks.tex](https://zenodo.org/records/25210647). The terminal application needs a family of subpower savings. It does not require the stated intermediate fixed power of $P$. In [array_mellin](../AffineElliott/MellinTransfer.lean) the logarithmic exponent of $Q$, the height exponent, the number of slots and the loss index $k$ are fixed. The family of intervals, their endpoints and the bounded periodic factors can all vary with the array. The frequency is shared.
+
+Let $e_{zp}=\exp(i(\tau+t_z)\log p)$, $|f_p|\le 1$ and $w_z=|b_z|^2$ where $b_z$ is the cofactor polynomial. With $T$ the prime band, [weighted_gram](../Chowla/Mellin/Double.lean) gives
+
+$$
+\left(\sum_z w_z\left|\sum_{p\in T} f_p e_{zp}\right|^2\right)^2
+\le |T|^2\sum_{z,r} w_z w_r
+\left|\sum_{p\in T} e_{zp}\overline{e_{rp}}\right|^2.
+$$
+
+Expand once in the two prime variables. Apply Cauchy–Schwarz there, then expand the resulting square in the two grid variables. The phases $\omega(p)\chi(p)$ disappear without a smooth majorant. Only the principal character of modulus one is needed in the prime kernel. After division by reciprocal mass the sharp estimate is at most $10^7Q((1+|t_z-t_r|)^{-1}+U^{-4})$, using the nonvanishing input. Squaring makes the tail summable on the grid. The [finite estimate](../Chowla/Mellin/GridEstimate.lean) combines this with $\sup|b_z|\le 8Y/U^4$ and $\sum_z |b_z|^2\le 10^9 m^2 Y U^2$ for $Y\le m\le2Y$. Here $U=\exp((\log R)^k)$ and $R=\log\log X$. The original finite Fejér localization of the intervals is retained.
+
+The [endpoint calculation](../Chowla/Mellin/Cofactor.lean) uses both sharp prefixes after removing the gcd and the entire ordered prime tuple. The product can have repeated prime factors. The lower endpoint is rounded *before* applying the prefix hypothesis. The new cofactor block $[Y/4,4Y]$ suffices because the localization is on $[X,3X]$. The [period reduction](../Chowla/PeriodicTwists/Bound.lean) costs at most $K^2$. The resulting bound $10^{20}XK^2/U$ gives $X/\mathrm{rate}(X,k)$ for $K\le\mathrm{rate}(X,k)$ upon increasing the loss index in $U$ from $k$ to $k+2$.
+
+This proves a terminal analytic estimate. The argument still needs a reduction from the full model family to this estimate and the recovery of shift moments.

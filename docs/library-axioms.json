@@ -269,6 +269,24 @@
     "file": "AffineElliott/Sampling.lean",
     "kind": "def"
   },
+  "AffineElliott.array_mellin": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MellinTransfer.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.array_mellin_margin": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MellinTransfer.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.array_zone": {
     "axioms": [
       "Classical.choice",
