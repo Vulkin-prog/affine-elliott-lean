@@ -10,6 +10,8 @@ Lean 4 formalization in progress for [Brice Pouly’s paper](https://doi.org/10.
 * [Prefix](AffineElliott/Prefix.lean) uses the terminal half of one large prefix. The scale is uniform in all variable functions.
 * [Elliott](AffineElliott/Elliott.lean) proves the implications for real cutoffs and for arbitrary windows of sufficiently large harmonic mass. The latter also allows the other functions and the periodic weight to vary with the window.
 
+**Proposition 2.2.** [Sampling](AffineElliott/Sampling.lean) proves the distinguished-site estimate for arbitrary integral shifts and positive slopes. The proof uses the prefix moments at one site and eventual exact dilations at each site. It uses a new four-letter comparison with no rounding of the disk. Proposition 2.1, the analytic input giving the moments, remains open here.
+
 **Lemma 3.1.** [PrimeSums](AffineElliott/PrimeSums.lean) proves the full prime estimate including the principal integral, saving a logarithm. [The optional proof](scripts/grh/PrimeSums.lean.in) removes the zero hypothesis for this lemma. See the [derivation and constants](docs/findings.md) and [credits](NOTICE).
 
 ## Check the project
