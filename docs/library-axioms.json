@@ -2744,6 +2744,15 @@
     "file": "AffineElliott/PhaseWindow.lean",
     "kind": "theorem"
   },
+  "AffineElliott.RestrictedVariation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ResidualPhase.lean",
+    "kind": "def"
+  },
   "AffineElliott.Returns": {
     "axioms": [
       "Classical.choice",
@@ -3172,6 +3181,24 @@
     "file": "AffineElliott/CubeCoordinates.lean",
     "kind": "theorem"
   },
+  "AffineElliott.UnitAmplitude.twist": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ResidualPhase.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.UnitLipschitz": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TameLog.lean",
+    "kind": "def"
+  },
   "AffineElliott.Weight": {
     "axioms": [
       "Classical.choice",
@@ -3360,6 +3387,33 @@
     ],
     "file": "AffineElliott/QueryList.lean",
     "kind": "def"
+  },
+  "AffineElliott.affinePoly": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ResidualPhase.lean",
+    "kind": "def"
+  },
+  "AffineElliott.affinePoly_degree": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ResidualPhase.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.affinePoly_eval": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ResidualPhase.lean",
+    "kind": "theorem"
   },
   "AffineElliott.all_conductors": {
     "axioms": [
@@ -4275,6 +4329,15 @@
     "file": "AffineElliott/BlockInverse.lean",
     "kind": "theorem"
   },
+  "AffineElliott.block_left": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RefinedBlocks.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.block_level_bound": {
     "axioms": [
       "Classical.choice",
@@ -4688,6 +4751,51 @@
       "propext"
     ],
     "file": "AffineElliott/RealWave.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.cellMean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RefinedBlocks.lean",
+    "kind": "def"
+  },
+  "AffineElliott.cellMean_disk": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RefinedBlocks.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.cellMean_dyad": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RefinedBlocks.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.cellMean_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RefinedBlocks.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.cellMean_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RefinedBlocks.lean",
     "kind": "theorem"
   },
   "AffineElliott.cellPoint": {
@@ -5494,6 +5602,15 @@
       "propext"
     ],
     "file": "AffineElliott/ListTruncation.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.comp_affine_degree": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ResidualPhase.lean",
     "kind": "theorem"
   },
   "AffineElliott.comparator_dist": {
@@ -7627,6 +7744,15 @@
       "propext"
     ],
     "file": "AffineElliott/EmpiricalTV.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.eventual_choice": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TameLog.lean",
     "kind": "theorem"
   },
   "AffineElliott.eventually_log_multiple": {
@@ -11040,6 +11166,33 @@
     "file": "AffineElliott/Harmonic.lean",
     "kind": "def"
   },
+  "AffineElliott.logMoment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TameLog.lean",
+    "kind": "def"
+  },
+  "AffineElliott.logMoment_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TameLog.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.logMoment_le_root": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RefinedBlocks.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.logMultiplier": {
     "axioms": [
       "Classical.choice",
@@ -11112,6 +11265,24 @@
     "file": "AffineElliott/TwoSlow.lean",
     "kind": "theorem"
   },
+  "AffineElliott.logRoot": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RefinedBlocks.lean",
+    "kind": "def"
+  },
+  "AffineElliott.logRoot_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RefinedBlocks.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.logSlope": {
     "axioms": [
       "Classical.choice",
@@ -11139,6 +11310,33 @@
     "file": "AffineElliott/Harmonic.lean",
     "kind": "def"
   },
+  "AffineElliott.logUnit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TameLog.lean",
+    "kind": "def"
+  },
+  "AffineElliott.logUnit_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TameLog.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.logUnit_cont": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TameLog.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.logWave_integer": {
     "axioms": [
       "Classical.choice",
@@ -11164,6 +11362,15 @@
       "propext"
     ],
     "file": "AffineElliott/PrimeMesh.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.log_adjustment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TameLog.lean",
     "kind": "theorem"
   },
   "AffineElliott.log_bound": {
@@ -11209,6 +11416,15 @@
       "propext"
     ],
     "file": "AffineElliott/Windows.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.log_grid": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TameLog.lean",
     "kind": "theorem"
   },
   "AffineElliott.log_high": {
@@ -11292,6 +11508,15 @@
     "file": "AffineElliott/FrequencyRanges.lean",
     "kind": "theorem"
   },
+  "AffineElliott.log_low_factor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TameLog.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.log_margin": {
     "axioms": [
       "Classical.choice",
@@ -11335,6 +11560,15 @@
       "propext"
     ],
     "file": "AffineElliott/SingleInverse.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.log_remainder": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TameLog.lean",
     "kind": "theorem"
   },
   "AffineElliott.log_short": {
@@ -14381,6 +14615,24 @@
     "file": "AffineElliott/PolynomialInverse.lean",
     "kind": "theorem"
   },
+  "AffineElliott.polynomial_primitive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ResidualPhase.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.polynomial_remainder": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ResidualPhase.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.polynomial_separation": {
     "axioms": [
       "Classical.choice",
@@ -15996,6 +16248,15 @@
     "file": "AffineElliott/CubeFactor.lean",
     "kind": "theorem"
   },
+  "AffineElliott.realCube_poly": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ResidualPhase.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.realTensor": {
     "axioms": [
       "Classical.choice",
@@ -16048,6 +16309,24 @@
       "propext"
     ],
     "file": "AffineElliott/CubeFactor.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.real_high_maximal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RealMaximal.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.real_local_decay": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RealMaximal.lean",
     "kind": "theorem"
   },
   "AffineElliott.real_sum_expect": {
@@ -16203,6 +16482,78 @@
     "file": "AffineElliott/ShiftSampling.lean",
     "kind": "theorem"
   },
+  "AffineElliott.refined": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RefinedSlopes.lean",
+    "kind": "def"
+  },
+  "AffineElliott.refined_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RefinedSlopes.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.refined_boxes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RefinedSlopes.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.refined_deriv": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RefinedSlopes.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.refined_log": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RefinedSlopes.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.refined_packing": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RefinedSlopes.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.refined_signal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RealMaximal.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.refined_slope_deriv": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RefinedSlopes.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.regular_const": {
     "axioms": [
       "Classical.choice",
@@ -16237,6 +16588,15 @@
       "propext"
     ],
     "file": "AffineElliott/CubeLimit.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.remove_polynomial": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ResidualPhase.lean",
     "kind": "theorem"
   },
   "AffineElliott.remove_powers": {
@@ -16299,6 +16659,33 @@
     ],
     "file": "AffineElliott/GridChoice.lean",
     "kind": "def"
+  },
+  "AffineElliott.rescalePoly": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TameLog.lean",
+    "kind": "def"
+  },
+  "AffineElliott.rescalePoly_degree": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TameLog.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.rescalePoly_eval": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TameLog.lean",
+    "kind": "theorem"
   },
   "AffineElliott.residual_drift": {
     "axioms": [
@@ -16510,6 +16897,15 @@
       "propext"
     ],
     "file": "AffineElliott/ResidueCells.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.residue_scale": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TameLog.lean",
     "kind": "theorem"
   },
   "AffineElliott.residue_subinterval": {
@@ -17292,6 +17688,51 @@
       "propext"
     ],
     "file": "AffineElliott/CubeLimit.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.sampledWave": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RefinedSlopes.lean",
+    "kind": "def"
+  },
+  "AffineElliott.sampledWave_disk": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RefinedSlopes.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.sampled_log_all": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RefinedBlocks.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.sampled_log_grid": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RefinedBlocks.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.sampled_log_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RefinedBlocks.lean",
     "kind": "theorem"
   },
   "AffineElliott.save_step": {
@@ -18947,6 +19388,15 @@
     "file": "AffineElliott/SpacedBoxes.lean",
     "kind": "theorem"
   },
+  "AffineElliott.spaced_signal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RealMaximal.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.spaced_width": {
     "axioms": [
       "Classical.choice",
@@ -20348,6 +20798,33 @@
     "file": "AffineElliott/PolyPhase.lean",
     "kind": "def"
   },
+  "AffineElliott.turnScale": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ResidualPhase.lean",
+    "kind": "def"
+  },
+  "AffineElliott.turnScale_degree": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ResidualPhase.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.turnScale_eval": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ResidualPhase.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.turn_add": {
     "axioms": [
       "Classical.choice",
@@ -20355,6 +20832,15 @@
       "propext"
     ],
     "file": "AffineElliott/PolyPhase.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.turn_continuous": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ResidualPhase.lean",
     "kind": "theorem"
   },
   "AffineElliott.turn_diff": {
@@ -20699,6 +21185,33 @@
     "file": "AffineElliott/CubeCoordinates.lean",
     "kind": "def"
   },
+  "AffineElliott.unitPhase": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ResidualPhase.lean",
+    "kind": "def"
+  },
+  "AffineElliott.unitPhase_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ResidualPhase.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.unitPhase_cont": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ResidualPhase.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.unitProbe": {
     "axioms": [
       "Classical.choice",
@@ -20706,6 +21219,15 @@
       "propext"
     ],
     "file": "AffineElliott/CylinderTests.lean",
+    "kind": "def"
+  },
+  "AffineElliott.unitTwist": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TameLog.lean",
     "kind": "def"
   },
   "AffineElliott.unitVolume": {
@@ -20859,6 +21381,15 @@
       "propext"
     ],
     "file": "AffineElliott/LabelVariation.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.variation_of_derivative": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ResidualPhase.lean",
     "kind": "theorem"
   },
   "AffineElliott.varying": {

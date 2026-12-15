@@ -587,3 +587,11 @@ $$
  -\left|\prod_j a_j\right|^D\|U_0\|_{U^s(\mathbb Z/(M(W!)^{J+3}))}^D \longrightarrow 0
 $$
 in the second, where $a_j$ denotes the individual band mean and $U_0$ the capped row. The latter holds for arbitrary divergent $W,J$ with every conductor at most $W\le z$. It does not require nonvanishing. This qualitative replacement suffices for the profile limit. The proof does not recover the separate $O_{s,k}(1/W)$ estimate in the manuscript.
+
+### Real maximal decay from fine integer grids
+
+[TameLog](../AffineElliott/TameLog.lean) proves the bounded-frequency factorization on individual blocks. A bound $L$ on the derivative of order $d+1$ on $[a,a+m]$ gives a polynomial of degree at most $d$ whose subtraction leaves Lipschitz constant at most $Lm^d$. Integrate a polynomial for the derivative and choose the integration constant to cancel the residual at $a$, then apply the mean-value estimate. On rescaling the interval the factor $Lm^{d+1}$ is bounded by a fixed multiple of $b_m$. The polynomial disappears on integer cubes and, by arbitrarily fine sampling, on real cubes.
+
+[RealMaximal](../AffineElliott/RealMaximal.lean) gives the high-frequency maximal estimate on the exact intervals $J^*$ by an alternative to the continuous tiling argument. For fixed $X$ and heights, take an auxiliary integer $N$ so large that all finitely many blocks are well approximated by the grid $n/N$. The derivatives of the rescaled phase acquire the exact factors $N^{-j}$. The separated-point interpolation argument uses points $x_i/N$, keeping its constants independent of $N$. This lets us use the discrete paired-box bound on the grid. For every original integer average the resulting nonnegative majorant over the $N$ grid points in its unit cell. Its sum over any block is exactly the grid sum divided by $N$. On the full dyad the final cell can extend past the grid dyad and adds at most one. The finite covering inequality on the original integers now applies unchanged.
+
+In this real estimate the heights can be arbitrary. Choosing $N$ after the data makes $B_*\le XN$ possible in the discrete estimate on the fine grid. The original integer estimate still uses the polynomial height box.
