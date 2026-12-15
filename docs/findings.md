@@ -697,3 +697,7 @@ In [SlowSubtraction](../AffineElliott/SlowSubtraction.lean) a large test against
 ### The first replacement holds for any selected subfamily
 
 [PartialSwitch](../AffineElliott/PartialSwitch.lean) proves the global Gowers estimate simultaneously for any subset of the sites. Only that subset needs the growth condition and the candidate bounds. The other cutoffs may diverge at unrelated rates. In particular a translated copy of a slow site does not require another inverse theorem. [PartialPhase](../AffineElliott/PartialPhase.lean) keeps each such site unchanged and uses its exact dilation law. [PartialGeneral](../AffineElliott/PartialGeneral.lean) averages the resulting estimates with the same valuation cap at every site.
+
+### The second replacement as a comparison principle
+
+[FreeMultiplier](../AffineElliott/FreeMultiplier.lean) transfers a comparison of two products through an additional bounded multiplier that obeys the fixed-prime rule. Its proof tests only the three differences $FF-GG$, $FG-GG$ and $GF-GG$ on the doubled system, with conjugation on the second copy. [FreeBand](../AffineElliott/FreeBand.lean) applies this to the model. Each fast site can have its own splitting point below $\exp((\log X)^{1/6})$. One freezes the multiplicative function above that point and uses the exact identities for its kernel and its scalar. This comparison alone needs no bound on the distance to the candidate.
