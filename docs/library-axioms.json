@@ -1996,6 +1996,15 @@
     "file": "AffineElliott/PhaseReduction.lean",
     "kind": "theorem"
   },
+  "AffineElliott.Returns": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ReturnProduct.lean",
+    "kind": "def"
+  },
   "AffineElliott.SampleCosts": {
     "axioms": [
       "Classical.choice",
@@ -2309,6 +2318,15 @@
       "propext"
     ],
     "file": "AffineElliott/Halasz.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.arch_neg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PacketLaw.lean",
     "kind": "theorem"
   },
   "AffineElliott.arch_phase": {
@@ -2890,6 +2908,15 @@
       "propext"
     ],
     "file": "AffineElliott/Cells.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.cell_near": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NeighborWave.lean",
     "kind": "theorem"
   },
   "AffineElliott.cell_nonstationary": {
@@ -4224,6 +4251,15 @@
     "file": "AffineElliott/UnitChord.lean",
     "kind": "theorem"
   },
+  "AffineElliott.dirichlet_boxes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SimultaneousApprox.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.discarded": {
     "axioms": [
       "Classical.choice",
@@ -4521,6 +4557,15 @@
     "file": "AffineElliott/Repel.lean",
     "kind": "theorem"
   },
+  "AffineElliott.dyadic_wave_small": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WaveMarginal.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.elliott_log": {
     "axioms": [
       "Classical.choice",
@@ -4600,6 +4645,15 @@
       "propext"
     ],
     "file": "AffineElliott/ExceptionalPrimes.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.exp_return": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SimultaneousApprox.lean",
     "kind": "theorem"
   },
   "AffineElliott.expand_means": {
@@ -6056,6 +6110,15 @@
     "file": "AffineElliott/LargeModel.lean",
     "kind": "theorem"
   },
+  "AffineElliott.large_prime_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ReturnProduct.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.large_realization": {
     "axioms": [
       "Classical.choice",
@@ -6358,6 +6421,24 @@
     "file": "AffineElliott/SignTwist.lean",
     "kind": "theorem"
   },
+  "AffineElliott.localCost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalLoss.lean",
+    "kind": "def"
+  },
+  "AffineElliott.localCost_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalLoss.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.localValue": {
     "axioms": [
       "Classical.choice",
@@ -6520,6 +6601,15 @@
     "file": "AffineElliott/AsymptoticFormula.lean",
     "kind": "theorem"
   },
+  "AffineElliott.logPower_small": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TwoSlow.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.logSlope": {
     "axioms": [
       "Classical.choice",
@@ -6635,6 +6725,15 @@
       "propext"
     ],
     "file": "AffineElliott/PrimeIntegral.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.log_le_return": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ReturnScale.lean",
     "kind": "theorem"
   },
   "AffineElliott.log_low": {
@@ -6917,6 +7016,24 @@
     "file": "AffineElliott/GeometricBudget.lean",
     "kind": "theorem"
   },
+  "AffineElliott.many_returns": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ReturnScale.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.marginal_small": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WaveMarginal.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.marked": {
     "axioms": [
       "Classical.choice",
@@ -7077,6 +7194,15 @@
       "propext"
     ],
     "file": "AffineElliott/FitMass.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.mesh_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ReturnScale.lean",
     "kind": "theorem"
   },
   "AffineElliott.middlePart": {
@@ -7731,6 +7857,33 @@
     "file": "AffineElliott/MomentGrid.lean",
     "kind": "theorem"
   },
+  "AffineElliott.neighborMean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NeighborWave.lean",
+    "kind": "def"
+  },
+  "AffineElliott.neighbor_formula": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NeighborWave.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.neighbor_joint": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NeighborWave.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.no_fit_array": {
     "axioms": [
       "Classical.choice",
@@ -7929,6 +8082,24 @@
     "file": "AffineElliott/OneArray.lean",
     "kind": "theorem"
   },
+  "AffineElliott.one_based": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PacketLaw.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.one_form": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WaveMarginal.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.one_letter_mass": {
     "axioms": [
       "Classical.choice",
@@ -7945,6 +8116,42 @@
       "propext"
     ],
     "file": "AffineElliott/OneSlow.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.one_sub_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ReturnProduct.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.opposite": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NeighborWave.lean",
+    "kind": "def"
+  },
+  "AffineElliott.opposite_abs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NeighborWave.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.opposite_returns": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NeighborWave.lean",
     "kind": "theorem"
   },
   "AffineElliott.otherPrimes": {
@@ -8010,6 +8217,15 @@
     "file": "AffineElliott/MeanCompare.lean",
     "kind": "theorem"
   },
+  "AffineElliott.outer_product_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ReturnProduct.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.overlap": {
     "axioms": [
       "Classical.choice",
@@ -8055,6 +8271,15 @@
     "file": "AffineElliott/PrimePacket.lean",
     "kind": "theorem"
   },
+  "AffineElliott.packet_residue": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PacketLaw.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.packingCost": {
     "axioms": [
       "Classical.choice",
@@ -8063,6 +8288,51 @@
     ],
     "file": "AffineElliott/SlopePacking.lean",
     "kind": "def"
+  },
+  "AffineElliott.pairError": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TwoSlow.lean",
+    "kind": "def"
+  },
+  "AffineElliott.pairError_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ProductFailure.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.pairFloor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TwoSlow.lean",
+    "kind": "def"
+  },
+  "AffineElliott.pairFloor_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ProductFailure.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.pairFloor_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TwoSlow.lean",
+    "kind": "theorem"
   },
   "AffineElliott.pairWeight": {
     "axioms": [
@@ -8313,6 +8583,24 @@
     "file": "AffineElliott/Corrections.lean",
     "kind": "def"
   },
+  "AffineElliott.phaseBin": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SimultaneousApprox.lean",
+    "kind": "def"
+  },
+  "AffineElliott.phaseBin_dist": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SimultaneousApprox.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.phaseMain": {
     "axioms": [
       "Classical.choice",
@@ -8439,6 +8727,15 @@
     "file": "AffineElliott/PrimePole.lean",
     "kind": "theorem"
   },
+  "AffineElliott.polylog_below": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RoughWaves.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.polylog_budget": {
     "axioms": [
       "Classical.choice",
@@ -8446,6 +8743,15 @@
       "propext"
     ],
     "file": "AffineElliott/DriftScales.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.polylog_failure": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TwoSlow.lean",
     "kind": "theorem"
   },
   "AffineElliott.polylog_small": {
@@ -8500,6 +8806,15 @@
       "propext"
     ],
     "file": "AffineElliott/LargeModel.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.pow_loss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalLoss.lean",
     "kind": "theorem"
   },
   "AffineElliott.powerPhase": {
@@ -8700,6 +9015,15 @@
     "file": "AffineElliott/Dyadic.lean",
     "kind": "theorem"
   },
+  "AffineElliott.prefix_wave_small": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WaveMarginal.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.prefix_zero": {
     "axioms": [
       "Classical.choice",
@@ -8781,6 +9105,24 @@
     "file": "AffineElliott/Outer.lean",
     "kind": "theorem"
   },
+  "AffineElliott.prime_average_loss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalLoss.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.prime_card": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ReturnScale.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.prime_cells": {
     "axioms": [
       "Classical.choice",
@@ -8833,6 +9175,15 @@
       "propext"
     ],
     "file": "AffineElliott/PrimeInterval.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.prime_mean_loss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalLoss.lean",
     "kind": "theorem"
   },
   "AffineElliott.prime_moment": {
@@ -8896,6 +9247,15 @@
       "propext"
     ],
     "file": "AffineElliott/RankinWeight.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.prime_wave_loss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalLoss.lean",
     "kind": "theorem"
   },
   "AffineElliott.primes": {
@@ -9013,6 +9373,15 @@
       "propext"
     ],
     "file": "AffineElliott/PeriodicForms.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.product_failure": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ProductFailure.lean",
     "kind": "theorem"
   },
   "AffineElliott.product_periodic": {
@@ -9661,6 +10030,60 @@
     "file": "AffineElliott/SampleEstimate.lean",
     "kind": "theorem"
   },
+  "AffineElliott.returnCut": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ReturnScale.lean",
+    "kind": "def"
+  },
+  "AffineElliott.returnCut_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TwoSlow.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.returnError": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ReturnScale.lean",
+    "kind": "def"
+  },
+  "AffineElliott.returnMesh": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ReturnScale.lean",
+    "kind": "def"
+  },
+  "AffineElliott.return_budget": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ReturnScale.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.return_grows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ReturnScale.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.rightCut": {
     "axioms": [
       "Classical.choice",
@@ -9769,6 +10192,33 @@
     "file": "AffineElliott/RoughCount.lean",
     "kind": "def"
   },
+  "AffineElliott.roughWave": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PacketLaw.lean",
+    "kind": "def"
+  },
+  "AffineElliott.roughWave_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PacketLaw.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.roughWave_factor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PacketLaw.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.rough_band": {
     "axioms": [
       "Classical.choice",
@@ -9866,6 +10316,24 @@
       "propext"
     ],
     "file": "AffineElliott/Splice.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.rough_wave_formula": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RoughWaves.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.rough_wave_joint": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RoughWaves.lean",
     "kind": "theorem"
   },
   "AffineElliott.rough_window": {
@@ -10506,6 +10974,15 @@
     "file": "AffineElliott/PrimeSigns.lean",
     "kind": "theorem"
   },
+  "AffineElliott.simultaneous_failure": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TwoSlow.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.simultaneous_inverse": {
     "axioms": [
       "Classical.choice",
@@ -10513,6 +10990,15 @@
       "propext"
     ],
     "file": "AffineElliott/Inverse.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.simultaneous_return": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SimultaneousApprox.lean",
     "kind": "theorem"
   },
   "AffineElliott.single_inverse": {
@@ -10852,6 +11338,42 @@
     ],
     "file": "AffineElliott/RankinWeight.lean",
     "kind": "def"
+  },
+  "AffineElliott.smoothPacket": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PacketLaw.lean",
+    "kind": "def"
+  },
+  "AffineElliott.smoothPacket_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PacketLaw.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.smoothPacket_match": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PacketLaw.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.smoothPacket_phase": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PacketLaw.lean",
+    "kind": "theorem"
   },
   "AffineElliott.smoothTest": {
     "axioms": [
@@ -11391,6 +11913,52 @@
     "file": "AffineElliott/Telescope.lean",
     "kind": "def"
   },
+  "AffineElliott.stepShift": {
+    "axioms": [],
+    "file": "AffineElliott/NeighborWave.lean",
+    "kind": "def"
+  },
+  "AffineElliott.stepSlope": {
+    "axioms": [],
+    "file": "AffineElliott/NeighborWave.lean",
+    "kind": "def"
+  },
+  "AffineElliott.step_forms": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NeighborWave.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.step_integral": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NeighborWave.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.step_interval": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ProductFailure.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.step_phase_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NeighborWave.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.strong_bound": {
     "axioms": [
       "Classical.choice",
@@ -11543,6 +12111,15 @@
     ],
     "file": "AffineElliott/CharCut.lean",
     "kind": "theorem"
+  },
+  "AffineElliott.survival": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ReturnProduct.lean",
+    "kind": "def"
   },
   "AffineElliott.switchPower": {
     "axioms": [
@@ -11799,6 +12376,15 @@
     "file": "AffineElliott/FastParity.lean",
     "kind": "def"
   },
+  "AffineElliott.trivial_average": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PacketLaw.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.trivial_fits": {
     "axioms": [
       "Classical.choice",
@@ -11941,6 +12527,15 @@
       "propext"
     ],
     "file": "AffineElliott/IndependentCycles.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.two_slow": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TwoSlow.lean",
     "kind": "theorem"
   },
   "AffineElliott.unitChord": {
@@ -12087,6 +12682,15 @@
     "file": "AffineElliott/FirstDigit.lean",
     "kind": "theorem"
   },
+  "AffineElliott.valuation_loss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalLoss.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.valuation_phase": {
     "axioms": [
       "Classical.choice",
@@ -12193,6 +12797,69 @@
       "propext"
     ],
     "file": "AffineElliott/Nonstationary.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.waveProduct": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PacketLaw.lean",
+    "kind": "def"
+  },
+  "AffineElliott.waveProduct_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PacketLaw.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.waveProduct_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ReturnProduct.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.waveProduct_near": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ReturnProduct.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.waveProduct_residue": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PacketLaw.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.waveTest": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WaveMarginal.lean",
+    "kind": "def"
+  },
+  "AffineElliott.waveTest_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WaveMarginal.lean",
     "kind": "theorem"
   },
   "AffineElliott.wave_approx": {
