@@ -1,4 +1,13 @@
 {
+  "AffineElliott.AdmissibleBlock": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MaximalBlocks.lean",
+    "kind": "def"
+  },
   "AffineElliott.Aligned": {
     "axioms": [
       "Classical.choice",
@@ -186,6 +195,15 @@
       "propext"
     ],
     "file": "AffineElliott/BlockTransfer.lean",
+    "kind": "def"
+  },
+  "AffineElliott.BlockNear": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MaximalBlocks.lean",
     "kind": "def"
   },
   "AffineElliott.Breaks": {
@@ -1315,6 +1333,33 @@
     ],
     "file": "AffineElliott/AllConductors.lean",
     "kind": "def"
+  },
+  "AffineElliott.LocalSmall": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalLimit.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LocalSmall.add": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalLimit.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LocalSmall.limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalLimit.lean",
+    "kind": "theorem"
   },
   "AffineElliott.LogDecay": {
     "axioms": [
@@ -2680,6 +2725,24 @@
     "file": "AffineElliott/CylinderTests.lean",
     "kind": "def"
   },
+  "AffineElliott.bandFactor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MaximalBlocks.lean",
+    "kind": "def"
+  },
+  "AffineElliott.bandFactor_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MaximalBlocks.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.bandPrimitive": {
     "axioms": [
       "Classical.choice",
@@ -2787,6 +2850,33 @@
     ],
     "file": "AffineElliott/BlockCycle.lean",
     "kind": "def"
+  },
+  "AffineElliott.blockBand": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MaximalBlocks.lean",
+    "kind": "def"
+  },
+  "AffineElliott.blockBand_card": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MaximalBlocks.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.blockBand_contains": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MaximalBlocks.lean",
+    "kind": "theorem"
   },
   "AffineElliott.blockDensity": {
     "axioms": [
@@ -3639,6 +3729,15 @@
     "file": "AffineElliott/ListJoint.lean",
     "kind": "def"
   },
+  "AffineElliott.closedDyad_card": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalLimit.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.closedDyad_full": {
     "axioms": [
       "Classical.choice",
@@ -3646,6 +3745,15 @@
       "propext"
     ],
     "file": "AffineElliott/ListJoint.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.closedDyad_inScale": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalLimit.lean",
     "kind": "theorem"
   },
   "AffineElliott.coeff_mass": {
@@ -7949,6 +8057,69 @@
     "file": "AffineElliott/LocalLoss.lean",
     "kind": "theorem"
   },
+  "AffineElliott.localSmall_of_majorants": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalLimit.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.localSup": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MaximalBlocks.lean",
+    "kind": "def"
+  },
+  "AffineElliott.localSup_ge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MaximalBlocks.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.localSup_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MaximalBlocks.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.localSup_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MaximalBlocks.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.localSup_sum_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MaximalBlocks.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.localSup_witness": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MaximalBlocks.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.localValue": {
     "axioms": [
       "Classical.choice",
@@ -7983,6 +8154,24 @@
       "propext"
     ],
     "file": "AffineElliott/LocalConductor.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.localValues": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MaximalBlocks.lean",
+    "kind": "def"
+  },
+  "AffineElliott.localValues_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MaximalBlocks.lean",
     "kind": "theorem"
   },
   "AffineElliott.local_conductor": {
@@ -8769,6 +8958,24 @@
     "file": "AffineElliott/MassInsert.lean",
     "kind": "theorem"
   },
+  "AffineElliott.maxTotal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalLimit.lean",
+    "kind": "def"
+  },
+  "AffineElliott.maxTotal_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalLimit.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.maximal_variation": {
     "axioms": [
       "Classical.choice",
@@ -9374,6 +9581,15 @@
       "propext"
     ],
     "file": "AffineElliott/ArrayScales.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.nearby_weak_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MaximalBlocks.lean",
     "kind": "theorem"
   },
   "AffineElliott.negligible": {
@@ -16431,6 +16647,15 @@
       "propext"
     ],
     "file": "AffineElliott/GeneralSite.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.zero_mem_localValues": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MaximalBlocks.lean",
     "kind": "theorem"
   }
 }

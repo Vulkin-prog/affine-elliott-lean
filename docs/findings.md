@@ -436,3 +436,9 @@ $$
 \ \le\ \sum_{x\in J}\Re P_s(f,x)+2R L^{2^s}.
 $$
 Zero extend in the cyclic group of order $3m$. Only two strips of width at most $R$ at the right ends of the interval and its complement can contribute an error. The same nonnegative function majorizes all the interval tests after averaging. This avoids the mixed-cube partition and the counting of lists of blocks in the proof of Theorem 6.2. The embedding and exact integer-to-cyclic comparison use the OpenAI progressions library.
+
+[MaximalBlocks](../AffineElliott/MaximalBlocks.lean) proves the following finite covering inequality. If each $x$ in a finite set $S$ is within $C|J|$ of some interval $J\subset I$ where a nonnegative function $p$ averages at least $\mu$, then
+$$
+\mu |S|\le 2(\lceil C\rceil+2)\sum_{t\in I}p(t).
+$$
+Indeed choose a longest witness and remove the entire band covering the points whose witnesses intersect it. Recur on disjoint remaining witnesses. [LocalLimit](../AffineElliott/LocalLimit.lean) uses this counting estimate directly with a threshold split. It handles empty families, arbitrary divergent minimum lengths and a fixed additive boundary cost. This dispenses with an appeal to an infinite discrete maximal theorem.
