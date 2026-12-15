@@ -741,3 +741,7 @@ Once $p$ lies below each splitting point, the marked function and model at $pL$ 
 ### A weighted bound on a single affine patch
 
 [LatticeControl](../AffineElliott/LatticeControl.lean) proves a uniform generalized von Neumann estimate for a compact lattice test with moving coefficients. The distinguished factor is read at $(pL(n)-r)/h$ on a patch. Given any additive error, the other term is a fixed constant times the ordinary dyadic norm of order $J+2$, where $J$ counts the other factors. They need only be individually nonparallel to the distinguished direction. They can coincide with each other. The proof chooses a field of size comparable to the scale and checks the support and the step denominators before applying the [short translation argument](../AffineElliott/ShortShifts.lean).
+
+### Exact patch partition and transfer
+
+[PatchCells](../AffineElliott/PatchCells.lean) uses $h=\lfloor 3pn/(4X)\rfloor$ and $r=pn\bmod h$. On a fixed positive range of $n/X$ a large fixed prime $p$ ensures $h\ge 2$, so $m=(pn-r)/h$ belongs to the original closed dyadic interval for $X\ge 4$. This gives finitely many pieces with no discarded grid points, and no transfer of the scale in the scalar. [PatchTest](../AffineElliott/PatchTest.lean) treats the two real faces as null sets and the residue condition by enlarging the period. [QuietLine](../AffineElliott/QuietLine.lean) sums the bounds over the pieces to transfer all-order uniformity to any number of independent coordinates.
