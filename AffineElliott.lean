@@ -79,3 +79,4 @@ public import AffineElliott.ClassSwitch
 public import AffineElliott.ClassInverse
 public import AffineElliott.MultiObservation
 public import AffineElliott.CompareProduct
+public import AffineElliott.JointFormula
