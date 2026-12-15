@@ -377,3 +377,11 @@ $$
 1-480\frac{\log y}{\log X}-18X^{-4/5}.
 $$
 It therefore tends to one for every $\log y=o(\log X)$, including the example of §6. The argument also gives unique reconstruction from both labels when they exceed $X^{9/10}$. For the probability estimate alone, an upper bound on the size of the image suffices, so the reconstruction step can be omitted.
+
+## Ordered prime factors and the limit measure
+
+[PrimeLists](../AffineElliott/PrimeLists.lean) defines the prime factors with full multiplicity, decreasing rearrangement and zero padding as elements of real $\ell^1(\mathbb N)$. The exact distance on removing all prime factors at most $y$ is $\log S_y(n)/\log X$. The exact distance for changing the normalization to the intrinsic one is $|1-\log n/\log X|$ for $n>1$.
+
+[MassInsert](../AffineElliott/MassInsert.lean) proves a contraction for the merge of a new mass with a sequence. At each coordinate a comparison sends the larger entry to the output and carries the smaller one. The discrepancy of the two outputs and the two carries is at most the input discrepancy. Summing telescopes. [RankedLists](../AffineElliott/RankedLists.lean) identifies this operation with sorted insertion for nonnegative lists.
+
+[PDLaw](../AffineElliott/PDLaw.lean) constructs the probability measure on $\ell^1$ from the infinite product of uniform measures. [PDPartition](../AffineElliott/PDPartition.lean) identifies the finite terms as the decreasing rearrangements of $U_i\prod_{j<i}(1-U_j)$. These [converge in norm](../AffineElliott/Stick.lean) for every sequence of breaks. Independence of the first break from the shifted sequence gives the distributional recursion. The expected missing mass equals half itself, so the limit has norm one almost surely. These statements require no input theorem on prime-factor statistics.
