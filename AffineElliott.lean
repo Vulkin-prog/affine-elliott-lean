@@ -83,3 +83,4 @@ public import AffineElliott.JointFormula
 public import AffineElliott.MultiFormula
 public import AffineElliott.BoxDetection
 public import AffineElliott.LocalArray
+public import AffineElliott.Recovery

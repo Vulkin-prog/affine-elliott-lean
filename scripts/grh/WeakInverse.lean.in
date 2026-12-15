@@ -45,6 +45,8 @@ import AffineElliott.MultiObservation
 import AffineElliott.MultiFormula
 import AffineElliott.BoxDetection
 import AffineElliott.LocalArray
+import AffineElliott.ExteriorMeans
+import AffineElliott.Recovery
 import New.Main
 
 /-! Compose the two checked proofs outside the default dependency graph. -/
@@ -1169,3 +1171,35 @@ theorem local_array_unconditional
 end AffineElliott
 end
 #print axioms AffineElliott.local_array_unconditional
+
+section
+-- exterior_means_unconditional
+namespace AffineElliott
+open Real MeasureTheory LimitLaw
+variable {Ω : Type*} [MeasurableSpace Ω] {μ : Measure Ω} {T : Slice Ω}
+    {X : ℕ → ℝ} {s : ℕ → Chowla.Signal} {d : ℕ → ℕ → ℂ} [IsFiniteMeasure μ]
+
+theorem exterior_means_unconditional
+    (hs : ArrayControl X s) (hd : ∀ i n, 0 < n → ‖d i n‖ = 1)
+    (h : IsLimit μ T X s d) : Exterior μ T 0 :=
+  exterior_means nonvanishing hs hd h
+end AffineElliott
+end
+#print axioms AffineElliott.exterior_means_unconditional
+
+section
+-- recovery_unconditional
+namespace AffineElliott
+open Real MeasureTheory LimitLaw
+variable {Ω : Type*} [MeasurableSpace Ω] {μ : Measure Ω} {T : Slice Ω}
+    {X : ℕ → ℝ} {s : ℕ → Chowla.Signal} {d : ℕ → ℕ → ℂ} {Y : Type*} [MeasurableSpace Y]
+
+theorem recovery_unconditional
+    [IsFiniteMeasure μ]
+    (hs : ArrayControl X s) (hd : ∀ i n, 0 < n → ‖d i n‖ = 1)
+    (h : IsLimit μ T X s d) (S : Y → Y) (D : ℕ → Ω → Y) (φ : ℕ → ℂ) :
+    Recover μ S D φ (μ[T.letter 0 | field T {0}ᶜ]) :=
+  recovery nonvanishing hs hd h S D φ
+end AffineElliott
+end
+#print axioms AffineElliott.recovery_unconditional

@@ -43,6 +43,8 @@ All four statements use the namespace `AffineElliott`. The [definitions](AffineE
 
 **Theorem 10.1.** [LocalArray](AffineElliott/LocalArray.lean) proves [both local estimates](docs/findings.md#local-uniformity-of-the-complex-array), including the supremum over all tests in the given complexity class and all subintervals of a block. The scale ratio can vary in a compact subset of the positive half-line.
 
+**Lemmas 11.1 and 11.2.** [ExteriorMeans](AffineElliott/ExteriorMeans.lean) and [Recovery](AffineElliott/Recovery.lean) prove the two assertions on compact slices of any subsequential limit in §11. [Reordering the proof](docs/findings.md#the-complex-limit-law-after-proposition-21) shows that all the exterior means vanish. One sliding word suffices at every scale.
+
 **Theorem 4.1.** The [full formula](AffineElliott/AsymptoticFormula.lean) and [missing-candidate case](AffineElliott/GeneralFits.lean) hold for arbitrary multiplicative sites. The [proof](docs/findings.md#the-full-asymptotic-formula) allows a larger distance bound and handles real endpoints. The arithmetic integral is expressed through the equivalent limit of complete residue averages.
 
 * [Model](AffineElliott/Model.lean) defines the smooth and rough parts with their full valuations, the test family and the target `SimultaneousInverse`.

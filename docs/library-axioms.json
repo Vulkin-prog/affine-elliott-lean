@@ -8136,6 +8136,743 @@
     "file": "AffineElliott/Sites.lean",
     "kind": "abbrev"
   },
+  "AffineElliott.LimitLaw.Cell": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LawFields.lean",
+    "kind": "inductive"
+  },
+  "AffineElliott.LimitLaw.Cell.full": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LawFields.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.Cell.inter": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LawFields.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.Cell.measurable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LawFields.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.Cell.visible": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LawFields.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.Centered": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ArrayLaw.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LimitLaw.Centered.distinct": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ConditionalProducts.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.Centered.exterior": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ExteriorMeans.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.Centered.integral": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ConditionalProducts.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.Centered.mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ConditionalProducts.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.Centered.pull": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ConditionalProducts.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.Centered.with_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ConditionalProducts.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.Exterior": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ExteriorMeans.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LimitLaw.IsLimit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ArrayLaw.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LimitLaw.Recover": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Recovery.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LimitLaw.Slice": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LawFields.lean",
+    "kind": "structure"
+  },
+  "AffineElliott.LimitLaw.Slides": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Recovery.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LimitLaw.Tests": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LawFields.lean",
+    "kind": "abbrev"
+  },
+  "AffineElliott.LimitLaw.Vanishes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ExteriorTests.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LimitLaw.Vanishes.linear": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ExteriorTests.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.Vanishes.restrict": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ExteriorTests.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.Vanishes.times": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ExteriorTests.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.Vanishes.times_part": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ExteriorTests.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.Vanishes.zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ExteriorTests.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.approx_cut": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Threshold.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.base": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LawFields.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LimitLaw.base_inter": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LawFields.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.base_to_field": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ExteriorTests.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.base_univ": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LawFields.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.base_vanishes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ArrayLaw.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.cells_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LawFields.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.centered": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ArrayLaw.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.conditional_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LawFields.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.coord_int": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ExteriorTests.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.cut": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LawFields.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LimitLaw.cut_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Threshold.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.distinguished": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RationalSampling.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.entry": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RationalSampling.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LimitLaw.entry_norm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RationalSampling.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Recovery.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LimitLaw.exterior_means": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ExteriorMeans.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.factor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ExteriorMeans.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LimitLaw.factor_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ExteriorMeans.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.field": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LawFields.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LimitLaw.field_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LawFields.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.field_minimal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LawFields.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.field_mono": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LawFields.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.harmonic_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LogSampling.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.harmonic_decay": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LogSampling.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.log_sample": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LogSampling.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.mask": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ArrayLaw.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LimitLaw.mask_period": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ArrayLaw.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.measurable_base": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LawFields.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.measurable_cut": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LawFields.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.measurable_part": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LawFields.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.measurable_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ExteriorTests.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.measurable_turn": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ExteriorTests.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.monomial": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RationalSampling.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LimitLaw.norm_turn": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RationalSampling.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.part": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LawFields.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LimitLaw.part_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LawFields.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.polynomial_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Threshold.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.prod_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ExteriorTests.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.prod_cons": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ExteriorTests.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.prod_int": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ExteriorTests.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ExteriorTests.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LimitLaw.ramp": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Threshold.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LimitLaw.recovery": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Recovery.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.sample": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RationalSampling.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LimitLaw.sample_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RationalSampling.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.separated": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RationalSampling.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.short_sample": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LogSampling.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.translate_num": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RationalSampling.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.turn": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RationalSampling.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LimitLaw.turn_dilations": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RationalSampling.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.turn_int": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ConditionalProducts.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.turn_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RationalSampling.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.uniform_sums": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LogSampling.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.visible_letter": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LawFields.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.visible_res": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LawFields.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.visible_time": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LawFields.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.zero_recovery": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Recovery.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.ListApprox": {
     "axioms": [
       "Classical.choice",
