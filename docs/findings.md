@@ -486,3 +486,14 @@ For positive $n$, the frozen site has value $f^\#(n)$. After model replacement, 
 ### Preliminary local height bound
 
 [LocalCapture](../AffineElliott/LocalCapture.lean) proves the first stage of Theorem 7.2. For fixed data and positive lower threshold, there is a common $B$ such that every large local Gowers signal at $X,H\ge B$ gives primitive characters of conductor at most $B$, squared distances at most $B$ and heights at most $X^B$. Suppose this fails along a sequence of increasing $B$. For each fixed system of separated translates, Theorem 1.1 on the expanded forms forces its moment to vanish. Indeed the polynomial bound for that fixed system eventually fits inside the growing box. The local cancellation principle then contradicts the initial lower bound. This argument does not yet give the sharp joint height scale.
+
+### Large primes and a capped period
+
+[PrimeBand](../AffineElliott/PrimeBand.lean) estimates the full prime-power model by its capped part through $W$ and a product of single divisibility tests above $W$. Only the multiples of $p^2$ can incur a digit error. The [Chinese remainder calculation](../AffineElliott/BandCycle.lean) averages these tests independently of the low period $M(W!)^{J+3}$.
+
+For $W<p\le z$, put $u_{jp}=f_j(p)\overline{H_j(p)}$. At a prime with distinct roots the shared digit mean is $1+\sum_j(u_{jp}-1)/p$. [DigitSeparation](../AffineElliott/DigitSeparation.lean) compares this with $\prod_j(1+(u_{jp}-1)/p)$ at cost at most $4k^2/p^2$. Allowing vanishing $u_{jp}$ causes no difficulty. Take $W$ above the conductors, the period, the slopes and all absolute nonzero determinants. If $F$ denotes the form-size bound from [L1Joint](../AffineElliott/L1Joint.lean), [ArithmeticBand](../AffineElliott/ArithmeticBand.lean) proves
+$$
+\left|\int P-\operatorname{capMean}_{W,J}\prod_{j,W<p\le z}\left(1+\frac{u_{jp}-1}{p}\right)\right|
+\le\frac{2kF}{2^J}+\frac{2kF+4k^2}{W}.
+$$
+The integral denotes the complete-residue limit. This replaces the high-prime mean in the approximation by a product of **individual** means. It is especially useful when comparing two systems of translated forms sharing the same low primes.

@@ -36,3 +36,4 @@ public import AffineElliott.LocalElliott
 public import AffineElliott.LocalObservations
 public import AffineElliott.LocalReplacement
 public import AffineElliott.LocalCapture
+public import AffineElliott.ArithmeticBand
