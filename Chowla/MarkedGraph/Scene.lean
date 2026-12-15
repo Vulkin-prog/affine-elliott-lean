@@ -55,7 +55,7 @@ theorem graph (ha : 0 < a) (hb : 1000000 ≤ b) (hB : b ≤ B) (hC : 0 < C)
         ∃ E, Graph E (fun i : V => i.val) f D.U D.X D.h D.Q (1 / rate D.x (k+2)) := by
   obtain ⟨A,hA,huniform⟩ := uniform_nu d hd c
   have ht := tests_pow (2^(d+1)) A l (Nat.one_le_two_pow) hA (by omega)
-  have hb' : 2 ≤ b := by linarith only [hb]
+  have hb' : 4 ≤ b := by linarith only [hb]
   filter_upwards [window, scene_acts, scene_scale, scene_step, scene_nu ha hb hB hC j,
     log_rad_tendsto.eventually ht,
     scene_thresholds (show 0<b by linarith only [hb]) k l hk hl] with D hw act hs he hm ht hnum

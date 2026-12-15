@@ -96,3 +96,10 @@ the abelian case and retain the full central character in nonzero modes.
 The rational pullback half_pull in AffineElliott/EvenOrbits.lean adapts
 Geometry.word_affine in Chowla/Direct/NativeSource.lean, also by Vlado
 Vojdanovski from the same revision under Apache-2.0.
+
+Terminal dyads
+AffineElliott/TerminalMass.lean, CommonTerminal.lean and TerminalMaximum.lean
+adapt material from Chowla/Terminal/{Locations,Test,Proof}.lean and
+Chowla/MarkedArithmetic/Scene.lean by Vlado Vojdanovski (ordinary-chowla
+revision above, Apache-2.0). They track all fixed rate indices, varying
+geometries and a supremum over the complete family of tests.

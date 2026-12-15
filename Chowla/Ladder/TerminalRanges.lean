@@ -1,3 +1,4 @@
+/- Modified for complex arrays and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
 module
 
 public import Chowla.Ladder.Placement
@@ -76,8 +77,10 @@ theorem window (e : Space X J) (h : Nearby X x)
   · linarith [mul_le_mul_of_nonneg_left h.hi ha.le]
   · linarith [mul_le_mul_of_nonneg_left h.hi d.A_pos.le]
   · linarith [mul_le_mul_of_nonneg_left h.lo d.B_pos.le]
-  · linarith [e.log_length hp hu hh hh',mul_le_mul_of_nonneg_left h.lo
-      (by positivity : 0 ≤ (J:ℝ)+4)]
+  · apply le_trans (b:=2*((J:ℝ)+4)*R x)
+    · linarith [e.log_length hp hu hh hh',mul_le_mul_of_nonneg_left h.lo
+        (by positivity : 0 ≤ (J:ℝ)+4)]
+    exact mul_le_mul_of_nonneg_left (le_self_pow₀ (by linarith [e.large] : 1 ≤ R x) (by decide : 2 ≠ 0)) (by positivity)
   · intro p hp
     exact Law.mem_primes.mpr ⟨strip_dyadic _ _ _ hp,strip_prime _ _ _ hp⟩
   · exact le_trans (one_div_le_one_div_of_le (by positivity)

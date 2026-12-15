@@ -4,7 +4,7 @@ module
 public import Chowla.Ladder.Array
 public import Chowla.Law.Band
 
-/-! # Terminal input at fixed powers of the logarithm
+/-! # Terminal ranges including the squared logarithmic length exponent
 
 Only one dyadic interval of starts, a fixed number J of ordered
 prime factors and a saving of one factor of log log x are required.
@@ -24,11 +24,11 @@ structure TerminalWindow (x : ℝ) (P Q h : ℕ) (S : Finset ℕ)
   posP : 2 ≤ P
   posQ : 2 ≤ Q
   lowerP : a * R x ≤ Real.log P
-  upperP : Real.log P ≤ R x
+  upperP : Real.log P ≤ 2 * R x
   lowerQ : B₀ * R x ≤ Real.log Q
   upperQ : Real.log Q ≤ B * R x
   length : Q^20 ≤ h
-  upper : Real.log h ≤ C₁ * R x
+  upper : Real.log h ≤ C₁ * (R x)^2
   primes : S ⊆ Law.primes P
   massP : 1/(R x)^5 ≤ mass S
   massQ : 1/(R x)^5 ≤ mass (Law.primes Q)

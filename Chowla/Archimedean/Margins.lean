@@ -58,15 +58,22 @@ structure ArchSpace (x : ℝ) (j k : ℕ) (a B C : ℝ) : Prop where
   scale : 1 ≤ R x
   power : 20*(j:ℝ)*R x ≤ log x
   upper : 10*B*R x ≤ log x
-  length : C*R x ≤ log x
+  length : C*(R x)^2 ≤ log x
   period : rate x k < exp (a*R x)
   coeff : 3*((R x)^5*(2+2*((j:ℝ)+1)))^(j+1) ≤ rate x (k+2)
   saving : 10^20 * rate x k ^ 3 ≤ rate x (k+2)
 
+theorem length_room (C : ℝ) : ∀ᶠ x : ℝ in atTop, C * (R x)^2 ≤ log x := by
+  have h := (Real.tendsto_exp_div_pow_atTop 2).comp R_tendsto
+  filter_upwards [h.eventually_ge_atTop C,R_tendsto.eventually_gt_atTop 0,
+    eventually_gt_atTop (1:ℝ)] with x hu hr hx
+  change C ≤ exp (R x) / R x ^ 2 at hu
+  rwa [le_div_iff₀ (pow_pos hr 2),show exp (R x) = log x from exp_log (log_pos hx)] at hu
+
 theorem arch_space {a : ℝ} (ha : 0 < a) (B C : ℝ) (j k : ℕ) :
     ∀ᶠ x : ℝ in atTop, ArchSpace x j k a B C := by
   filter_upwards [eventually_ge_atTop (2:ℝ),R_tendsto.eventually_ge_atTop 1,
-    log_room (20*j),log_room (10*B),log_room C,rate_lt_exp k ha,
+    log_room (20*j),log_room (10*B),length_room C,rate_lt_exp k ha,
     moment_room j k,period_room k] with x h₀ h₁ h₂ h₃ h₄ h₅ h₆ h₇
   exact ⟨h₀,h₁,h₂,h₃,h₄,h₅,h₆,h₇⟩
 

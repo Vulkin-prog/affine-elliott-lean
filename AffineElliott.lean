@@ -85,3 +85,5 @@ public import AffineElliott.BoxDetection
 public import AffineElliott.LocalArray
 public import AffineElliott.Recovery
 public import AffineElliott.MarkedLaw
+public import AffineElliott.TerminalScale
+public import AffineElliott.TerminalDyad

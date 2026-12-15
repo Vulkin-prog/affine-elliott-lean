@@ -8127,6 +8127,285 @@
     "file": "AffineElliott/FixedPrimeInverse.lean",
     "kind": "def"
   },
+  "AffineElliott.LastBlock.Near": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TerminalScale.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.Near.control": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TerminalScale.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Near.large": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TerminalScale.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Near.logs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TerminalScale.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Near.primes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TerminalScale.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Near.savings": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TerminalScale.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Parameters": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TerminalRanges.lean",
+    "kind": "structure"
+  },
+  "AffineElliott.LastBlock.Varies": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CommonTerminal.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.admissible": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TerminalMaximum.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.choice_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TerminalMaximum.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.common_geometry": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CommonTerminal.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.descent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CommonTerminal.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.exclude_varying": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CommonTerminal.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.le_maximum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TerminalMaximum.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.many": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TerminalMass.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.maximal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TerminalDyad.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.maximal_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TerminalMaximum.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.maximum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TerminalMaximum.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.maximum_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TerminalMaximum.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.model_budget": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CommonTerminal.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.native_transfer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CommonTerminal.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.negligible_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TerminalMass.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.normalized": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TerminalDyad.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.one_test": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TerminalDyad.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.options": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TerminalMaximum.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.outer_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TerminalRanges.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.properties": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TerminalMaximum.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.sum_maximum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TerminalMaximum.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.terminal_dyad": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TerminalDyad.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.to_window": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TerminalRanges.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.varies_mono": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CommonTerminal.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.Letter": {
     "axioms": [
       "Classical.choice",

@@ -1,3 +1,4 @@
+/- Modified for complex arrays and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
 module
 
 public import Chowla.MarkedArithmetic.Bands
@@ -80,9 +81,9 @@ lemma of_window (w : D.Window a b B C) (hb : 1000000 ≤ b)
   have hlogQ : log D.Q ≤ exp (2*r) := by
     rw [← hnorm]
     exact w.upperQ.trans (mul_le_mul_of_nonneg_right hB hR0.le)
-  have hlogH : log D.h ≤ exp (2*r) := by
-    rw [← hnorm]
-    exact w.upper.trans (mul_le_mul_of_nonneg_right hC hR0.le)
+  have hlogH : log D.h ≤ exp (3*r) := by
+    rw [show 3*r = r + 2*r by ring,exp_add,← hnorm,← sq,show exp r = R₀ from exp_log hR0]
+    exact w.upper.trans (mul_le_mul_of_nonneg_right hC (sq_nonneg _))
   refine ⟨hr,hR,hj,?_,?_,?_,?_,hpq,hlen,?_,?_,?_⟩
   · refine ⟨fun p hp => (Law.mem_primes.mp (w.primes hp)).2,?_,w.massP,hP,le_rfl,hH⟩
     intro p hp
@@ -108,7 +109,7 @@ lemma of_window (w : D.Window a b B C) (hb : 1000000 ≤ b)
     change log 2+log D.Q ≤ exp (4*r)
     linarith only [he,hlogQ,log_le_sub_one_of_pos (by norm_num : (0:ℝ) < 2)]
   · rw [← log_le_iff_le_exp hh]
-    exact hlogH.trans (exp_le_exp.mpr (by change 2*r ≤ 4*r; linarith))
+    exact hlogH.trans (exp_le_exp.mpr (by change 3*r ≤ 4*r; linarith))
   · apply le_trans _ (Nat.le_ceil D.x)
     have hx := w.large
     rw [← log_le_log_iff (by positivity) (by linarith only [hx]),log_mul

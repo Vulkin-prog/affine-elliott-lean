@@ -117,7 +117,7 @@
       "status": "adapted"
     },
     "Chowla.Archimedean.Margins": {
-      "lean_sha256": "244cb9df52ac18ed5546504162c9075bf7d7f56ea15e8c2c604f863d68eab865",
+      "lean_sha256": "84449481621e8d69e361d5b100855c71047dcdd2736a06801a8c299a45fe7b7d",
       "original_sha256": "7a2c087575082b9eafe1bf68ff6b3466efa549cc3d2da223c0357285fb871f71",
       "status": "adapted"
     },
@@ -1662,7 +1662,7 @@
       "status": "adapted"
     },
     "Chowla.Ladder.Marked": {
-      "lean_sha256": "525ca005d231ca9b40fae5e1d2bceb269a31173e08cb59fdea07b5333eafa1fd",
+      "lean_sha256": "a83e3d797972573a198ca47d8dc405034a17643ae4ee652175e20481a3c535fe",
       "original_sha256": "45554ab7d53536557035a9ea0f4bc12fc64e7b8e9a805d7b81431f2eedd26c7a",
       "status": "adapted"
     },
@@ -1762,9 +1762,9 @@
       "status": "adapted"
     },
     "Chowla.Ladder.TerminalRanges": {
-      "lean_sha256": "f1f35c75afb49a2ff5003fdd7da8111db23888da6d53ca0a7d90c01a71a8845e",
+      "lean_sha256": "9a3788404ccd5faeef5a6d2cdf5e5050d0f88ed14ad40bc6b762503d931fb5a4",
       "original_sha256": "f1f35c75afb49a2ff5003fdd7da8111db23888da6d53ca0a7d90c01a71a8845e",
-      "status": "unchanged"
+      "status": "adapted"
     },
     "Chowla.Ladder.Theta": {
       "lean_sha256": "a9f7193f2f150d360bc6fd729bad1297acd5618a250af7cf5e2990f9f76ce5e5",
@@ -2617,9 +2617,9 @@
       "status": "unchanged"
     },
     "Chowla.MarkedArithmetic.SceneBounds": {
-      "lean_sha256": "65ee5f12618a2f433435ec587158af4e2700843ceb2ad337fb555a2b93f076e5",
+      "lean_sha256": "03c5b5923cbf6af802f4cab242dfbc5e5944e2f5cbcabd27058cc2f5b001af3d",
       "original_sha256": "65ee5f12618a2f433435ec587158af4e2700843ceb2ad337fb555a2b93f076e5",
-      "status": "unchanged"
+      "status": "adapted"
     },
     "Chowla.MarkedArithmetic.SceneRange": {
       "lean_sha256": "ee0aae0d89e1d937744ff6ae8647946b642288e8353c80e3d570b56e253e1685",
@@ -2757,9 +2757,9 @@
       "status": "compatibility"
     },
     "Chowla.MarkedGraph.PrimeRange": {
-      "lean_sha256": "f06a7c41f4efb87c6e327d9a7c5d3716c1483a047a965e13fae3a6056883909a",
+      "lean_sha256": "bcb11f17f7b5560cbfee3ec377df78c7eb19672989cbcfd6f1eb93df304478ac",
       "original_sha256": "d5093f2ca7cce0360cbc52d4e8944ab6b937c37d8f3bde44dc7b42ac9c9d7cfe",
-      "status": "compatibility"
+      "status": "adapted"
     },
     "Chowla.MarkedGraph.Rates": {
       "lean_sha256": "01f101a46a1779b44bf0466a7630b8129a81d92dff2efdd29e70ee3d36529f2d",
@@ -2767,12 +2767,12 @@
       "status": "compatibility"
     },
     "Chowla.MarkedGraph.Scales": {
-      "lean_sha256": "c3801a93770c2b1dcdd5a9c0076a46a614af823a9f20eaea20809c3284395627",
+      "lean_sha256": "d799debb3479a6c04a06f21ccbd1e6b1c6a76d2a0696ff0143a81128d338a299",
       "original_sha256": "6c62269d567d55aa4d9d2cffc675c27c4b4ceb972f0bc7332113ad4d3492fb74",
-      "status": "compatibility"
+      "status": "adapted"
     },
     "Chowla.MarkedGraph.Scene": {
-      "lean_sha256": "66fceabfa7e520cb76c59205e244925d0e0b9fd044c442092a5216b11e21942c",
+      "lean_sha256": "d025b4e1b31e6232f05877ff0c6a33333a1cc3096ba4215b4c304d5294d5a31e",
       "original_sha256": "ab73b065fbc28d2d314e6300826da783d80c4eb7ab334afd948b82a28e90a6c7",
       "status": "adapted"
     },

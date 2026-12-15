@@ -45,13 +45,13 @@ theorem scene_long :
 even when the upper exponent C depends on the number of slots. -/
 theorem height_power (K : ℕ) :
     ∀ᶠ D in scenes a b B C j, (D.h:ℝ)^K ≤ D.Y := by
-  have ht := (Real.tendsto_exp_div_pow_atTop 1).comp
+  have ht := (Real.tendsto_exp_div_pow_atTop 2).comp
     (rad_tendsto (a:=a) (b:=b) (B:=B) (C:=C) (j:=j))
   filter_upwards [window, ht.eventually_ge_atTop (100+((K:ℝ)+1)*C)] with D hw hl
   have w := hw.1
   have hR := w.scale
-  change 100+((K:ℝ)+1)*C ≤ exp (R D.x) / (R D.x)^1 at hl
-  rw [pow_one, le_div_iff₀ (zero_lt_one.trans_le hR),
+  change 100+((K:ℝ)+1)*C ≤ exp (R D.x) / (R D.x)^2 at hl
+  rw [le_div_iff₀ (pow_pos (zero_lt_one.trans_le hR) 2),
     show exp (R D.x) = log D.x from Real.exp_log (Real.log_pos w.large)] at hl
   have hh : 0 < (D.h:ℝ) := Nat.cast_pos.mpr w.h_pos
   apply (le_div_iff₀ (show 0 < 100*(D.h:ℝ) by positivity)).mpr
@@ -59,7 +59,7 @@ theorem height_power (K : ℕ) :
   apply (Real.log_le_log_iff (by positivity) (zero_lt_one.trans w.large)).mp
   rw [Real.log_mul (by positivity) (by positivity), Real.log_pow,
     Real.log_mul (by norm_num) hh.ne']
-  linarith only [hR,hl,Real.log_le_self (show 0 ≤ (100:ℝ) by norm_num),
+  linarith only [one_le_pow₀ hR (n:=2),hl,Real.log_le_self (show 0 ≤ (100:ℝ) by norm_num),
     mul_le_mul_of_nonneg_left w.upper (show 0 ≤ (K:ℝ)+1 by positivity)]
 
 theorem rate_lt_Q (hb : 0 < b) (l : ℕ) :

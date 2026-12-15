@@ -21,7 +21,7 @@ open Levels Ladder Law MarkedGraph Real
 variable {a b B C : ℝ} {j : ℕ} {D : Scene}
 
 
-theorem Scene.Window.PQ (w : D.Window a b B C) (hb : 2 ≤ b) :
+theorem Scene.Window.PQ (w : D.Window a b B C) (hb : 4 ≤ b) :
     2 * D.P ≤ D.Q := by
   have hp : 2 ≤ (D.P:ℝ) := by exact_mod_cast w.posP
   have hpp : 0 < (D.P:ℝ) := by linarith
@@ -48,7 +48,7 @@ theorem Scene.Window.card_bound (w : D.Window a b B C) :
   rw [div_le_div_iff₀ (by positivity) hq,one_mul] at hu
   exact hu
 
-theorem Scene.Window.graph_primes (w : D.Window a b B C) (hb : 2 ≤ b) :
+theorem Scene.Window.graph_primes (w : D.Window a b B C) (hb : 4 ≤ b) :
     MarkedGraph.Primes D.S D.U D.Q := by
   have hc : 0 < (D.U.card:ℝ) * (R D.x)^5 := w.Q_pos.trans_le w.card_bound
   have hr := zero_lt_one.trans_le w.scale
@@ -62,7 +62,7 @@ theorem Scene.Window.graph_primes (w : D.Window a b B C) (hb : 2 ≤ b) :
     exact ⟨by exact_mod_cast hl,by exact_mod_cast hu.le⟩
   · exact Finset.card_pos.mp (Nat.cast_pos.mp (pos_of_mul_pos_left hc (by positivity)))
 
-theorem Scene.Window.step_ge (w : D.Window a b B C) (hb : 2 ≤ b) :
+theorem Scene.Window.step_ge (w : D.Window a b B C) (hb : 4 ≤ b) :
     (D.P:ℝ) ≤ step D.h D.Q := by
   have hPQ := w.PQ hb
   have hPQ' : (D.P:ℝ) ≤ D.Q := by exact_mod_cast (show D.P ≤ D.Q by omega)
