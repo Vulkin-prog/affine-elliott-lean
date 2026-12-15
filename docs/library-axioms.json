@@ -1249,6 +1249,15 @@
     "file": "AffineElliott/FreeMultiplier.lean",
     "kind": "theorem"
   },
+  "AffineElliott.CubeSmall.interval": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeFormula.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.CubeSmall.of_bound": {
     "axioms": [
       "Classical.choice",
@@ -2570,6 +2579,15 @@
     "file": "AffineElliott/FreeSites.lean",
     "kind": "def"
   },
+  "AffineElliott.FreeRange.common": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CommonSplit.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.FreeRange.lower": {
     "axioms": [
       "Classical.choice",
@@ -2993,6 +3011,15 @@
     "file": "AffineElliott/GeneralModel.lean",
     "kind": "def"
   },
+  "AffineElliott.GeneralSite.middle_disk": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RebaseSite.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.GeneralSite.middle_exact": {
     "axioms": [
       "Classical.choice",
@@ -3073,6 +3100,78 @@
     ],
     "file": "AffineElliott/GeneralSite.lean",
     "kind": "def"
+  },
+  "AffineElliott.GeneralSite.rebase": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RebaseSite.lean",
+    "kind": "def"
+  },
+  "AffineElliott.GeneralSite.rebase_admissible": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RebaseSite.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.GeneralSite.rebase_amplitude": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RebaseSite.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.GeneralSite.rebase_approx": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RebaseSite.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.GeneralSite.rebase_middle": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RebaseSite.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.GeneralSite.rebase_part": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RebaseSite.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.GeneralSite.sampleMean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RebaseSite.lean",
+    "kind": "def"
+  },
+  "AffineElliott.GeneralSite.sampleMean_disk": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RebaseSite.lean",
+    "kind": "theorem"
   },
   "AffineElliott.GeneralSite.splice_average": {
     "axioms": [
@@ -9324,6 +9423,15 @@
     "file": "AffineElliott/Cofactors.lean",
     "kind": "theorem"
   },
+  "AffineElliott.commonSites": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CommonSplit.lean",
+    "kind": "def"
+  },
   "AffineElliott.commonSystem": {
     "axioms": [
       "Classical.choice",
@@ -9342,6 +9450,15 @@
     "file": "AffineElliott/CofactorWindow.lean",
     "kind": "def"
   },
+  "AffineElliott.common_admissible": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CommonSplit.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.common_close": {
     "axioms": [
       "Classical.choice",
@@ -9351,6 +9468,15 @@
     "file": "AffineElliott/CommonDenominator.lean",
     "kind": "theorem"
   },
+  "AffineElliott.common_factor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CommonSplit.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.common_law": {
     "axioms": [
       "Classical.choice",
@@ -9358,6 +9484,24 @@
       "propext"
     ],
     "file": "AffineElliott/CommonDenominator.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.common_model": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CommonSplit.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.common_replacement": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CommonSplit.lean",
     "kind": "theorem"
   },
   "AffineElliott.common_slopes": {
@@ -9376,6 +9520,15 @@
       "propext"
     ],
     "file": "AffineElliott/ListTruncation.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.common_uniform": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeFormula.lean",
     "kind": "theorem"
   },
   "AffineElliott.comp_affine_degree": {
@@ -12689,6 +12842,15 @@
     "file": "AffineElliott/FreeModel.lean",
     "kind": "def"
   },
+  "AffineElliott.freeFactor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CommonSplit.lean",
+    "kind": "def"
+  },
   "AffineElliott.freeModel": {
     "axioms": [
       "Classical.choice",
@@ -12697,6 +12859,15 @@
     ],
     "file": "AffineElliott/FreeModel.lean",
     "kind": "def"
+  },
+  "AffineElliott.free_cells": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeFormula.lean",
+    "kind": "theorem"
   },
   "AffineElliott.free_deficit": {
     "axioms": [
@@ -12723,6 +12894,15 @@
       "propext"
     ],
     "file": "AffineElliott/ReplaceTail.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.free_formula": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeFormula.lean",
     "kind": "theorem"
   },
   "AffineElliott.free_inverse": {
@@ -25686,6 +25866,15 @@
     ],
     "file": "AffineElliott/ResidueSamples.lean",
     "kind": "def"
+  },
+  "AffineElliott.system_box": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CommonSplit.lean",
+    "kind": "theorem"
   },
   "AffineElliott.tailHeights": {
     "axioms": [

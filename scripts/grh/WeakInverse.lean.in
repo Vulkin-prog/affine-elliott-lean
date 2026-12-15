@@ -36,6 +36,7 @@ import AffineElliott.Neighbors
 import AffineElliott.FastCapture
 import AffineElliott.FreeInverse
 import AffineElliott.FreeModel
+import AffineElliott.FreeFormula
 import New.Main
 
 /-! Compose the two checked proofs outside the default dependency graph. -/
@@ -978,3 +979,23 @@ theorem free_replacement_unconditional
 end AffineElliott
 end
 #print axioms AffineElliott.free_replacement_unconditional
+
+section
+-- free_formula_unconditional
+namespace AffineElliott
+open Real
+variable {k M : ℕ} {a : Fin (k+1) → ℕ} {b : Fin (k+1) → ℤ} {α K δ : ℝ}
+
+theorem free_formula_unconditional
+    (ha : Forms a b) (hM : 0 < M)
+    (hα : 0 < α) (hu : α ≤ 1) (hK : 1 ≤ K) (hδ : 0 < δ) :
+    ∃ R : ℝ, 1 ≤ R ∧ ∀ x : ℝ, ∀ s : Fin (k+1) → GeneralSite,
+      FreeRange s x α R → ∀ c, SystemFit (beta a b) s c x K → ∀ w, Weight M w →
+      ∀ u v : ℝ, x ≤ u → u ≤ v → v ≤ 2*x → ∀ I : Finset ℕ, IntervalPoints u v I →
+      ‖joint a b (fun j => (s j).value) w I / (x:ℂ) -
+        freeFactor a b M x α s c w *
+        ((∫ y in u..v, wave (logPhase a b (fun j => (c j).t)) y) / (x:ℂ))‖ ≤ δ :=
+  free_formula (fun _ => nonvanishing) ha hM hα hu hK hδ
+end AffineElliott
+end
+#print axioms AffineElliott.free_formula_unconditional

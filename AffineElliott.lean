@@ -67,3 +67,4 @@ public import AffineElliott.SlowWave
 public import AffineElliott.FreeNoise
 public import AffineElliott.FreeInverse
 public import AffineElliott.FreeModel
+public import AffineElliott.FreeFormula
