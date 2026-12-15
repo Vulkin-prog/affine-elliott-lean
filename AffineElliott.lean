@@ -80,3 +80,4 @@ public import AffineElliott.ClassInverse
 public import AffineElliott.MultiObservation
 public import AffineElliott.CompareProduct
 public import AffineElliott.JointFormula
+public import AffineElliott.MultiFormula
