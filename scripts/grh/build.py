@@ -264,6 +264,8 @@ def main():
         declarations.append('AffineElliott.liouville_strong_unconditional')
         declarations.append('AffineElliott.slow_progression_unconditional')
         declarations.append('AffineElliott.separate_observations_unconditional')
+        declarations.append('AffineElliott.poisson_dirichlet_residue_unconditional')
+        declarations.append('AffineElliott.poisson_dirichlet_unconditional')
     used = {}
     for decl in declarations:
         match = re.search("'"+re.escape(decl)+"' depends on axioms: "+r"\[([^\]]+)\]",output)

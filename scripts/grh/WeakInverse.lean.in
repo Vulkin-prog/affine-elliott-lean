@@ -16,6 +16,7 @@ import AffineElliott.LiouvilleDistance
 import AffineElliott.SignTwist
 import AffineElliott.SlowClasses
 import AffineElliott.Separate
+import AffineElliott.JointBillingsley
 import New.Main
 
 /-! Compose the two checked proofs outside the default dependency graph. -/
@@ -437,3 +438,32 @@ theorem separate_observations_unconditional
 end AffineElliott
 end
 #print axioms AffineElliott.separate_observations_unconditional
+
+section
+-- poisson_dirichlet_residue_unconditional
+namespace AffineElliott
+open Real
+variable {k : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ} {M r : ℕ} {I : ℝ → Finset ℕ}
+
+theorem poisson_dirichlet_residue_unconditional
+    (ha : Forms a b)
+    (hr : r < M) (hi : FullIntervals I) :
+    Tendsto (fun X => systemLaw a b (dyadClass (I X) M r)) atTop (𝓝 (jointPD k)) :=
+  poisson_dirichlet_residue nonvanishing ha hr hi
+end AffineElliott
+end
+#print axioms AffineElliott.poisson_dirichlet_residue_unconditional
+
+section
+-- poisson_dirichlet_unconditional
+namespace AffineElliott
+open Real
+variable {k : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ}
+
+theorem poisson_dirichlet_unconditional
+    (ha : Forms a b) :
+    Tendsto (fun X => systemLaw a b (closedDyad X)) atTop (𝓝 (jointPD k)) :=
+  poisson_dirichlet nonvanishing ha
+end AffineElliott
+end
+#print axioms AffineElliott.poisson_dirichlet_unconditional

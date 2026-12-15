@@ -17,6 +17,8 @@ All four statements use the namespace `AffineElliott`. The [definitions](AffineE
 
 **Two slow thresholds.** [TwoSlow](AffineElliott/TwoSlow.lean) proves the counterexample in §6. [ProductFailure](AffineElliott/ProductFailure.lean) extends failure to every fixed power of $\log N$. The marginal means tend to zero and the discrepancy stays bounded below in modulus. This [extension](docs/findings.md#two-slow-cutoffs-and-an-extended-counterexample) is unconditional.
 
+**Corollary 6.1.** [JointBillingsley](AffineElliott/JointBillingsley.lean) proves convergence in law of the entire ordered prime-factor lists with their Liouville signs, including every fixed residue class. The [one-integer proof](AffineElliott/Billingsley.lean) gives the explicit error $64K/\sqrt{1+\log X}$ for $K$-Lipschitz tests. The [construction of PD(1)](docs/findings.md#ordered-prime-factors-and-the-limit-measure) uses independent uniforms and convergence in real $\ell^1$.
+
 **Theorem 4.1.** The [full formula](AffineElliott/AsymptoticFormula.lean) and [missing-candidate case](AffineElliott/GeneralFits.lean) hold for arbitrary multiplicative sites. The [proof](docs/findings.md#the-full-asymptotic-formula) allows a larger distance bound and handles real endpoints. The arithmetic integral is expressed through the equivalent limit of complete residue averages.
 
 * [Model](AffineElliott/Model.lean) defines the smooth and rough parts with their full valuations, the test family and the target `SimultaneousInverse`.
