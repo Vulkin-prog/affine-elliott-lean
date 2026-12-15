@@ -70,3 +70,4 @@ public import AffineElliott.FreeModel
 public import AffineElliott.FreeFormula
 public import AffineElliott.FreeDetection
 public import AffineElliott.FreePolynomial
+public import AffineElliott.PatchInversion
