@@ -2788,6 +2788,87 @@
     "file": "AffineElliott/BlockCycle.lean",
     "kind": "def"
   },
+  "AffineElliott.blockDensity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalGowers.lean",
+    "kind": "def"
+  },
+  "AffineElliott.blockDensity_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalGowers.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.blockGowers": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalGowers.lean",
+    "kind": "def"
+  },
+  "AffineElliott.blockGowers_add": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalGowers.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.blockGowers_cyclic": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalGowers.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.blockGowers_le_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalGowers.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.blockGowers_le_two": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalGowers.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.blockGowers_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalGowers.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.blockGowers_pairedBox": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalGowers.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.blockLevel": {
     "axioms": [
       "Classical.choice",
@@ -2877,6 +2958,15 @@
     ],
     "file": "AffineElliott/Factors.lean",
     "kind": "theorem"
+  },
+  "AffineElliott.boxWidth": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalGowers.lean",
+    "kind": "def"
   },
   "AffineElliott.budgets_eventually": {
     "axioms": [
@@ -4179,6 +4269,24 @@
     "file": "AffineElliott/Cycle.lean",
     "kind": "theorem"
   },
+  "AffineElliott.cyclicBlock": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalGowers.lean",
+    "kind": "def"
+  },
+  "AffineElliott.cyclicBlock_cast": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalGowers.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.cylinder": {
     "axioms": [
       "Classical.choice",
@@ -5375,6 +5483,15 @@
     "file": "AffineElliott/Observation.lean",
     "kind": "theorem"
   },
+  "AffineElliott.expect_pair_swap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalGowers.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.extend_packet": {
     "axioms": [
       "Classical.choice",
@@ -6227,6 +6344,24 @@
       "propext"
     ],
     "file": "AffineElliott/PrimeLoss.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.gowersMoment_pairShift": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalGowers.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.gowersMoment_pairedBox": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalGowers.lean",
     "kind": "theorem"
   },
   "AffineElliott.grid_cancellation": {
@@ -9943,6 +10078,42 @@
     "file": "AffineElliott/TwoSlow.lean",
     "kind": "theorem"
   },
+  "AffineElliott.pairShift": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalGowers.lean",
+    "kind": "def"
+  },
+  "AffineElliott.pairShift_avg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalGowers.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.pairShift_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalGowers.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.pairShift_derivative": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalGowers.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.pairWeight": {
     "axioms": [
       "Classical.choice",
@@ -9959,6 +10130,51 @@
       "propext"
     ],
     "file": "AffineElliott/GridCancellation.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.pairedBox": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalGowers.lean",
+    "kind": "def"
+  },
+  "AffineElliott.pairedBox_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalGowers.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.pairedBox_lift": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalGowers.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.pairedBox_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalGowers.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.pairedBox_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalGowers.lean",
     "kind": "theorem"
   },
   "AffineElliott.parityPhase": {
@@ -14801,6 +15017,15 @@
     "file": "AffineElliott/Subtraction.lean",
     "kind": "theorem"
   },
+  "AffineElliott.sum_ZMod_cast": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalGowers.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.sum_cofactors": {
     "axioms": [
       "Classical.choice",
@@ -14808,6 +15033,15 @@
       "propext"
     ],
     "file": "AffineElliott/Cofactors.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.sum_except_right": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalGowers.lean",
     "kind": "theorem"
   },
   "AffineElliott.sum_factor_log": {

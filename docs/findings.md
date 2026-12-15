@@ -421,3 +421,18 @@ This proves continuity and then [the delay equation](../AffineElliott/Dickman.le
 [FourSigns](../AffineElliott/FourSigns.lean) specializes to $3n$ through $3n+3$ and gives $(\log 2)^3/16$ at the three square-root thresholds. [FourWindows](../AffineElliott/FourWindows.lean) includes the ordinary prefix and any moving harmonic window of divergent mass. The [transfer](../AffineElliott/DyadDensity.lean) is general for events with a limiting dyadic frequency.
 
 [TopOrder](../AffineElliott/TopOrder.lean) proves that every strict ordering of the leading masses has probability $1/k!$. Independent atomless coordinates make the tie sets null, and permutation symmetry gives the equal masses. A potential normalization issue is that ordering the intrinsic ratios need not order the unnormalized primes at any given finite sample. [CommonDenominator](../AffineElliott/CommonDenominator.lean) proves a uniform distance bound $(\log 2+\log C)/\log X$ for all large $X$, with $C$ the fixed form-size envelope. [PrimeOrder](../AffineElliott/PrimeOrder.lean) then proves the claimed result for the primes themselves, including in every fixed residue class. The same module gives the marginal Dickman distribution for the intrinsic logarithmic ratio.
+
+### Paired translates for local Gowers norms
+
+[LocalGowers](../AffineElliott/LocalGowers.lean) gives a shorter route to the maximal step in Theorem 6.2. It only uses the square-mean inequality and a cyclic embedding, with the integer cube count in the denominator. For finite nonempty $B$, take arbitrary nonnegative shifts $v_j(i)$ for $i\in B$. Define $P_0(f,x)=f(x)$ and
+$$
+P_{j+1}(f,x)=\mathbb E_{i,l\in B} P_j\big(f(\cdot+v_j(i))\overline{f(\cdot+v_j(l))},x\big).
+$$
+The real part is nonnegative in every positive order. On a finite abelian group, $U^s(f)^{2^s}\le\mathbb E_x\Re P_s(f,x)$. In order one the right side is the mean square of a translated average. Taking multiplicative derivatives commutes with the paired translate operation, which gives the induction.
+
+For $J=[a,a+m)$, $|f|\le L$ and $R=\sum_{j<s}\max_i v_j(i)$, the resulting estimate is
+$$
+[3(s+1)]^{-(s+1)}m\|f\|_{U^s(J)}^{2^s}
+\ \le\ \sum_{x\in J}\Re P_s(f,x)+2R L^{2^s}.
+$$
+Zero extend in the cyclic group of order $3m$. Only two strips of width at most $R$ at the right ends of the interval and its complement can contribute an error. The same nonnegative function majorizes all the interval tests after averaging. This avoids the mixed-cube partition and the counting of lists of blocks in the proof of Theorem 6.2. The embedding and exact integer-to-cyclic comparison use the OpenAI progressions library.
