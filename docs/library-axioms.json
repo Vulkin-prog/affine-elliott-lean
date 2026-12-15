@@ -35,6 +35,15 @@
     "file": "AffineElliott/Agreement.lean",
     "kind": "theorem"
   },
+  "AffineElliott.Aligned.transport": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SlowSubtraction.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.Aligned.unique": {
     "axioms": [
       "Classical.choice",
@@ -1017,6 +1026,78 @@
       "propext"
     ],
     "file": "AffineElliott/CofactorDrift.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.CompactPrimes.adverse": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NarrowPrimes.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.CompactPrimes.lane": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NarrowPrimes.lean",
+    "kind": "def"
+  },
+  "AffineElliott.CompactPrimes.lane_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NarrowPrimes.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.CompactPrimes.lane_mem": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NarrowPrimes.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.CompactPrimes.one_lane": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NarrowPrimes.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.CompactPrimes.rise": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CompactSeparation.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.CompactPrimes.separate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CompactSeparation.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.CompactPrimes.supply": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NarrowPrimes.lean",
     "kind": "theorem"
   },
   "AffineElliott.CompleteDisk": {
@@ -4041,6 +4122,24 @@
       "propext"
     ],
     "file": "AffineElliott/Subtraction.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.PhaseSite.asModel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SlowSubtraction.lean",
+    "kind": "def"
+  },
+  "AffineElliott.PhaseSite.asModel_test": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SlowSubtraction.lean",
     "kind": "theorem"
   },
   "AffineElliott.PhaseSite.bound": {
@@ -7766,6 +7865,15 @@
       "propext"
     ],
     "file": "AffineElliott/ResidualPhase.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.compact_alignment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CompactSeparation.lean",
     "kind": "theorem"
   },
   "AffineElliott.comparator_dist": {
@@ -22452,6 +22560,15 @@
       "propext"
     ],
     "file": "AffineElliott/SlowAligned.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.slow_subtraction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SlowSubtraction.lean",
     "kind": "theorem"
   },
   "AffineElliott.slow_twist": {
