@@ -1,3 +1,4 @@
+/- Modified for complex arrays and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
 module
 
 public import Chowla.Gram.Weighted
@@ -7,6 +8,10 @@ import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity
 
 /-! # The selected prime bands for the weighted change of length -/
+
+-- A different signal can be used at each outer scale. A global instance
+-- would identify those choices and make uniformity impossible to state.
+set_option linter.concreteInstances false
 
 @[expose] public section
 noncomputable section
@@ -26,7 +31,7 @@ structure PolyNet (W : Waves) : Prop where
 
 /-- Selected bands for changing lengths from H to B*H through a
 common upper length (C*B)*H. -/
-structure Choice (W : Waves) (B H : ℕ) (X δ : ℝ) (L : ℕ) (κ : ℝ)
+structure Choice [σ₀ : Signal] (W : Waves) (B H : ℕ) (X δ : ℝ) (L : ℕ) (κ : ℝ)
     (C : ℕ) (P Q : Finset ℕ) : Prop where
   base : 2 ≤ C
   large : Real.log H ^ L ≤ (C:ℝ)

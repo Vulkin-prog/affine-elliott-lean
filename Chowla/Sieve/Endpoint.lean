@@ -1,3 +1,4 @@
+/- Modified for complex arrays and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
 module
 
 public import Chowla.Sieve.Unmarked
@@ -84,7 +85,7 @@ def WaveDetection (u : Cut) (j : ℕ) : Prop :=
       ∀ (C : Obs) (D : Finset (Fin P → ℝ)), UnitBound C → Slides P C D →
         ∃ (d : ℕ) (W : Fin (d+1) → Fin P → ℂ),
           (∀ i m, ‖W i m‖ ≤ 1) ∧
-          I u (2*P) (waveMax W (markMean P) (fun _ n => L n)) ≤ η * P^2 ∧
+          I u (2*P) (waveMax W (markMean P) u.y) ≤ η * P^2 ∧
           ∀ X n, δ < wordNorm j P C X n → κ * P ≤ waveMax W (fun _ _ => 1) C X n
 
 theorem detection_of_waves {u : Cut} (hs : 0 ∈ s) (hj : s.card ≤ j)
@@ -98,10 +99,10 @@ theorem detection_of_waves {u : Cut} (hs : 0 ∈ s) (hj : s.card ≤ j)
   obtain ⟨d, W, hW, hI, hlarge⟩ := hhigh C D hC hD
   exact ⟨d, W, hW, hI, unmarked_wave_bound hP hC hε hκ (hlow hC) W hlarge⟩
 
-theorem shifted_of_recovery_waves (hr : ∀ u : Cut, Recovery u)
-    (hw : ∀ (u : Cut) (j : ℕ), 2 ≤ j → WaveDetection u j) :
-    ShiftChowla :=
-  shifted_of_recovery_detection elementary_prime_count hr fun u s hs =>
-    detection_of_waves hs (le_max_left s.card 2) (hw u _ (le_max_right _ _))
+theorem shifted_of_recovery_waves (u : Cut) (hr : Recovery u)
+    (hw : ∀ j : ℕ, 2 ≤ j → WaveDetection u j) :
+    ∀ s : Finset ℕ, s.Nonempty → correlation u s = 0 :=
+  shifted_of_recovery_detection u elementary_prime_count hr fun s hs =>
+    detection_of_waves hs (le_max_left s.card 2) (hw _ (le_max_right _ _))
 
 end Chowla.Sieve

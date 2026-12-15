@@ -1,3 +1,4 @@
+/- Modified for complex arrays and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
 module
 
 public import Chowla.Law.Reduction
@@ -18,7 +19,7 @@ variable {u : Cut} {s : Finset ℕ} {P : ℕ} {f g C : Obs}
   {t η r ε K : ℝ} {D : Finset (Fin P → ℝ)}
 
 def correlation (u : Cut) (s : Finset ℕ) : ℝ :=
-  I u 1 (fun _ n => ∏ h ∈ s, L (n+h))
+  I u 1 (fun X n => ∏ h ∈ s, u.y X (n+h))
 
 theorem unmarked_small {J : Type*} [Fintype J] [Nonempty J]
     (hP : 0 < P) (hne : (primes P).Nonempty)
@@ -64,7 +65,7 @@ theorem bound_at_scale {J : Type*} [Fintype J] [Nonempty J]
     (hp : Erase.price (primes P).card D.card r ≤ η)
     (hp' : Erase.price (primes P).card ((2*P+2) * D.card^(2*s.sup id + 1)) r ≤ η)
     (W : J → Fin P → ℂ) (hW : ∀ i j, ‖W i j‖ ≤ 1)
-    (hw : I u (2*P) (waveMax W (markMean P) (fun _ n => L n)) ≤ η * P^2)
+    (hw : I u (2*P) (waveMax W (markMean P) u.y) ≤ η * P^2)
     (hK : 0 < K)
     (h : ∀ X n, |unmarked P s C X n| ≤ ε + K/P * waveMax W (fun _ _ => 1) C X n) :
     |correlation u s| ≤ 2*ε + (5*s.card + 18*K + 2)*η := by

@@ -131,6 +131,146 @@
       "original_sha256": "db5c7a5c47fb4701fc2f5d6e333b300f38c92915b8ede3692dbb4a883154f2c7",
       "status": "adapted"
     },
+    "Chowla.Ascent.AverageStep": {
+      "lean_sha256": "35a7b6f2ca7a714b30d509a5b2ffc848b1b6e7eb3911227f3704bffe5a09d58f",
+      "original_sha256": "35a7b6f2ca7a714b30d509a5b2ffc848b1b6e7eb3911227f3704bffe5a09d58f",
+      "status": "unchanged"
+    },
+    "Chowla.Ascent.Books": {
+      "lean_sha256": "4c124a8bcf64875bb90adc753b3f8e0bfe4f75477a0afdfabe09dd1aa72eff68",
+      "original_sha256": "4c124a8bcf64875bb90adc753b3f8e0bfe4f75477a0afdfabe09dd1aa72eff68",
+      "status": "unchanged"
+    },
+    "Chowla.Ascent.Compression": {
+      "lean_sha256": "eafec6e30f253c5eb45e49206d6665210b136e54c062101806be21d5480dc77a",
+      "original_sha256": "eafec6e30f253c5eb45e49206d6665210b136e54c062101806be21d5480dc77a",
+      "status": "unchanged"
+    },
+    "Chowla.Ascent.Dilate": {
+      "lean_sha256": "af03dd2adaf67bcbaa71f5753b58da35ce96020164b1f7d00e0bb2482dfff25d",
+      "original_sha256": "af03dd2adaf67bcbaa71f5753b58da35ce96020164b1f7d00e0bb2482dfff25d",
+      "status": "unchanged"
+    },
+    "Chowla.Ascent.Divide": {
+      "lean_sha256": "97a331eeb7526cf48275dc37b4d8697719cc0254663285bea31224c78eb06cd0",
+      "original_sha256": "97a331eeb7526cf48275dc37b4d8697719cc0254663285bea31224c78eb06cd0",
+      "status": "unchanged"
+    },
+    "Chowla.Ascent.Extend": {
+      "lean_sha256": "ba73b19ed0a4e2324086548b62884791a59ff8db19833c0424300c067c8b5c9b",
+      "original_sha256": "ba73b19ed0a4e2324086548b62884791a59ff8db19833c0424300c067c8b5c9b",
+      "status": "unchanged"
+    },
+    "Chowla.Ascent.Finish": {
+      "lean_sha256": "05dda0b2e20ccbf4ba3d1f8a1763406672b200a03c9f927e562297ea2a5206c8",
+      "original_sha256": "05dda0b2e20ccbf4ba3d1f8a1763406672b200a03c9f927e562297ea2a5206c8",
+      "status": "unchanged"
+    },
+    "Chowla.Ascent.FitLimit": {
+      "lean_sha256": "6e225ddbc91292eb9ed63022dd0780bbd3c08e9fd87bb80c6128ccc908d2b172",
+      "original_sha256": "6e225ddbc91292eb9ed63022dd0780bbd3c08e9fd87bb80c6128ccc908d2b172",
+      "status": "unchanged"
+    },
+    "Chowla.Ascent.FixedStep": {
+      "lean_sha256": "68df3cb7f9aede8ad50244655bbc929791f12e5607db4c4d5dc01648b223f72e",
+      "original_sha256": "68df3cb7f9aede8ad50244655bbc929791f12e5607db4c4d5dc01648b223f72e",
+      "status": "unchanged"
+    },
+    "Chowla.Ascent.Initial": {
+      "lean_sha256": "0a85bcbbc0e87aebf6650763a65a573ee37238e17d5981ae2b6457d015d48975",
+      "original_sha256": "0a85bcbbc0e87aebf6650763a65a573ee37238e17d5981ae2b6457d015d48975",
+      "status": "unchanged"
+    },
+    "Chowla.Ascent.Interface": {
+      "lean_sha256": "86b496eb200f83e3734ad502f192a3ab0712e761ebd0b1ce6416c840c54c3672",
+      "original_sha256": "86b496eb200f83e3734ad502f192a3ab0712e761ebd0b1ce6416c840c54c3672",
+      "status": "unchanged"
+    },
+    "Chowla.Ascent.Iterate": {
+      "lean_sha256": "18bf290da8b8a029ad76a1ba4670ebd1bd853e30c737a7fb7eba6118abfc3354",
+      "original_sha256": "18bf290da8b8a029ad76a1ba4670ebd1bd853e30c737a7fb7eba6118abfc3354",
+      "status": "unchanged"
+    },
+    "Chowla.Ascent.Output": {
+      "lean_sha256": "68151b965125de32e4bd5c3f8fcb3fc0998ac9c89b0f6cf30c6e1b4f4551c074",
+      "original_sha256": "68151b965125de32e4bd5c3f8fcb3fc0998ac9c89b0f6cf30c6e1b4f4551c074",
+      "status": "unchanged"
+    },
+    "Chowla.Ascent.Packet": {
+      "lean_sha256": "37c4f8aa957213f27555361a1cba60d927873f1ef1dd27c0b6cd3cbc00bf98fc",
+      "original_sha256": "37c4f8aa957213f27555361a1cba60d927873f1ef1dd27c0b6cd3cbc00bf98fc",
+      "status": "unchanged"
+    },
+    "Chowla.Ascent.Pull": {
+      "lean_sha256": "9c7a422b8781938e3221afc7852b92e9da077feafd5c6c473a02f563681966bc",
+      "original_sha256": "9c7a422b8781938e3221afc7852b92e9da077feafd5c6c473a02f563681966bc",
+      "status": "unchanged"
+    },
+    "Chowla.Ascent.RMS": {
+      "lean_sha256": "97b0327d5e942edfce154e5d4d17382da26e00a50f2ceee0b83c930d9d3a7a39",
+      "original_sha256": "97b0327d5e942edfce154e5d4d17382da26e00a50f2ceee0b83c930d9d3a7a39",
+      "status": "unchanged"
+    },
+    "Chowla.Ascent.Remove": {
+      "lean_sha256": "5dff1e8d5fba3e9e38cafbf9e47bbcc10b91c87cd66cdddca60ad87c5d319c7d",
+      "original_sha256": "5dff1e8d5fba3e9e38cafbf9e47bbcc10b91c87cd66cdddca60ad87c5d319c7d",
+      "status": "unchanged"
+    },
+    "Chowla.Ascent.Segment": {
+      "lean_sha256": "e3539f858674fff7b60311695a1e4c1c2dd3231e99e069ea6e2a8f5c1d4ee295",
+      "original_sha256": "e3539f858674fff7b60311695a1e4c1c2dd3231e99e069ea6e2a8f5c1d4ee295",
+      "status": "unchanged"
+    },
+    "Chowla.Ascent.State": {
+      "lean_sha256": "3f46c8486e467e4877157dd90aa274774bee5540964aca08367cc3ddb8ca1420",
+      "original_sha256": "3f46c8486e467e4877157dd90aa274774bee5540964aca08367cc3ddb8ca1420",
+      "status": "unchanged"
+    },
+    "Chowla.Ascent.TwoCuts": {
+      "lean_sha256": "3790445d0d2285313ca861b63161bfffe942afcd458bec6eb4f3dcbf140d0d7f",
+      "original_sha256": "3790445d0d2285313ca861b63161bfffe942afcd458bec6eb4f3dcbf140d0d7f",
+      "status": "unchanged"
+    },
+    "Chowla.Ascent.Word": {
+      "lean_sha256": "4eeccf9f6ab40408fd5d94ccfe98e6f63482223d691734a19e9531b108505f6b",
+      "original_sha256": "4eeccf9f6ab40408fd5d94ccfe98e6f63482223d691734a19e9531b108505f6b",
+      "status": "unchanged"
+    },
+    "Chowla.Bins.Atom": {
+      "lean_sha256": "3c74c77dad651980ce733d3a3698661b6278f159dcb08173ca6769a411165163",
+      "original_sha256": "3c74c77dad651980ce733d3a3698661b6278f159dcb08173ca6769a411165163",
+      "status": "unchanged"
+    },
+    "Chowla.Bins.Basic": {
+      "lean_sha256": "f73c4dbc7a76bb3aefc8d894613d197b98f62945a6099a93c19360de9f408905",
+      "original_sha256": "f73c4dbc7a76bb3aefc8d894613d197b98f62945a6099a93c19360de9f408905",
+      "status": "unchanged"
+    },
+    "Chowla.Bins.Dense": {
+      "lean_sha256": "df5d2f9ebebacb486968bee8b659f744eaadd28d07764654bf93c66df870e8b4",
+      "original_sha256": "df5d2f9ebebacb486968bee8b659f744eaadd28d07764654bf93c66df870e8b4",
+      "status": "unchanged"
+    },
+    "Chowla.Bins.Existence": {
+      "lean_sha256": "f625f36fe83f64f439813c094d6d3ff281a1158b69ecef387e0975e7905f8182",
+      "original_sha256": "f625f36fe83f64f439813c094d6d3ff281a1158b69ecef387e0975e7905f8182",
+      "status": "unchanged"
+    },
+    "Chowla.Bins.Geometry": {
+      "lean_sha256": "ff136863ad253c98a2b3550cd1e916516c47549f3b4cd56f7e57bb178c910b02",
+      "original_sha256": "ff136863ad253c98a2b3550cd1e916516c47549f3b4cd56f7e57bb178c910b02",
+      "status": "unchanged"
+    },
+    "Chowla.Bins.Last": {
+      "lean_sha256": "3cd0b31c8d2a98dfe3f53e90f99050f1131df2839af3101405d8908ab42200c8",
+      "original_sha256": "3cd0b31c8d2a98dfe3f53e90f99050f1131df2839af3101405d8908ab42200c8",
+      "status": "unchanged"
+    },
+    "Chowla.Bins.Supply": {
+      "lean_sha256": "fe65c448a8b63c6f4d6180113f8d4c223e4d8893560d7e10d4e34141a8f5b5ca",
+      "original_sha256": "fe65c448a8b63c6f4d6180113f8d4c223e4d8893560d7e10d4e34141a8f5b5ca",
+      "status": "unchanged"
+    },
     "Chowla.Bipartition.Budget": {
       "lean_sha256": "d74bae3284d93ca8dabe4336e3361ca4eae23c971ee00f2f3faa6724e45f4e2e",
       "original_sha256": "d74bae3284d93ca8dabe4336e3361ca4eae23c971ee00f2f3faa6724e45f4e2e",
@@ -501,6 +641,71 @@
       "original_sha256": "95c82d3e6305037df9532d348b5c2da7648052da6f0a7a6399fea60ec7aa9422",
       "status": "unchanged"
     },
+    "Chowla.Combine.Algebra": {
+      "lean_sha256": "e2d89bd22c0ecfc4e3379d295c2e27aeb7d31ed0894eae4f8515033526741b80",
+      "original_sha256": "e2d89bd22c0ecfc4e3379d295c2e27aeb7d31ed0894eae4f8515033526741b80",
+      "status": "unchanged"
+    },
+    "Chowla.Combine.Basic": {
+      "lean_sha256": "2f518c071b6cf22c4487e1d624cf23a0fdaef7b6958dd55cf37d172772580813",
+      "original_sha256": "2f518c071b6cf22c4487e1d624cf23a0fdaef7b6958dd55cf37d172772580813",
+      "status": "unchanged"
+    },
+    "Chowla.Combine.Blocks": {
+      "lean_sha256": "5e2b7f8a0d639ac316efb3d7eeefa3ee94b549b127a77754cda4d521fb96dc8a",
+      "original_sha256": "5e2b7f8a0d639ac316efb3d7eeefa3ee94b549b127a77754cda4d521fb96dc8a",
+      "status": "unchanged"
+    },
+    "Chowla.Combine.Clip": {
+      "lean_sha256": "9680a44715af518c2996b405181c7a77122f43357bd1354d947b33b592a4b8b1",
+      "original_sha256": "9680a44715af518c2996b405181c7a77122f43357bd1354d947b33b592a4b8b1",
+      "status": "unchanged"
+    },
+    "Chowla.Combine.Exposure": {
+      "lean_sha256": "72fa056e9f2244a1d6be7d5c6d48fa08a33e8cfae36177308a7c261b9a7f68b1",
+      "original_sha256": "72fa056e9f2244a1d6be7d5c6d48fa08a33e8cfae36177308a7c261b9a7f68b1",
+      "status": "unchanged"
+    },
+    "Chowla.Combine.Family": {
+      "lean_sha256": "7d076003d5e93ef6b15ab74ca4e8e581149f323d4c3917b4351ebbb7d7545ab7",
+      "original_sha256": "7d076003d5e93ef6b15ab74ca4e8e581149f323d4c3917b4351ebbb7d7545ab7",
+      "status": "unchanged"
+    },
+    "Chowla.Combine.Moments": {
+      "lean_sha256": "a60beb17ab31ff3fb8f822f464935701cc639b8cb677521f26037bdf9aa6f3fa",
+      "original_sha256": "a60beb17ab31ff3fb8f822f464935701cc639b8cb677521f26037bdf9aa6f3fa",
+      "status": "unchanged"
+    },
+    "Chowla.Combine.RecordSize": {
+      "lean_sha256": "5e437fe2151348c973885087a7f480aa0b3894b7086edac31ceed4b1f66411c2",
+      "original_sha256": "5e437fe2151348c973885087a7f480aa0b3894b7086edac31ceed4b1f66411c2",
+      "status": "unchanged"
+    },
+    "Chowla.Combine.Scale": {
+      "lean_sha256": "5a9a3d3b035d74851b91198cad394435603ab91c030461d13e0330cfa11b12fb",
+      "original_sha256": "5a9a3d3b035d74851b91198cad394435603ab91c030461d13e0330cfa11b12fb",
+      "status": "unchanged"
+    },
+    "Chowla.Combine.Score": {
+      "lean_sha256": "042000b2cc6b5f5d38515483aa6f8bfca20e3ffab4e468bff80bcb07254e136d",
+      "original_sha256": "042000b2cc6b5f5d38515483aa6f8bfca20e3ffab4e468bff80bcb07254e136d",
+      "status": "unchanged"
+    },
+    "Chowla.Combine.Supply": {
+      "lean_sha256": "8c49bdcdb56d63d3212e289c873d2f4e8bc7e62bcfd86ad105779fe32bcf12f0",
+      "original_sha256": "8c49bdcdb56d63d3212e289c873d2f4e8bc7e62bcfd86ad105779fe32bcf12f0",
+      "status": "unchanged"
+    },
+    "Chowla.Combine.Transfer": {
+      "lean_sha256": "ebc1c3ae70a79fbae2dd9822f7e662a4c470c204e431dac6e90904a41db2add5",
+      "original_sha256": "ebc1c3ae70a79fbae2dd9822f7e662a4c470c204e431dac6e90904a41db2add5",
+      "status": "unchanged"
+    },
+    "Chowla.Combine.Upper": {
+      "lean_sha256": "ce0993c308c0528e1c7d32d3021d9db7a401f93aeafda4152f7280a0becfe135",
+      "original_sha256": "ce0993c308c0528e1c7d32d3021d9db7a401f93aeafda4152f7280a0becfe135",
+      "status": "unchanged"
+    },
     "Chowla.Direct.Assemble": {
       "lean_sha256": "094dc3f38533b9f90737f8d7b556b5dc1e5865b617faa9d47064e8af3ca1efe3",
       "original_sha256": "094dc3f38533b9f90737f8d7b556b5dc1e5865b617faa9d47064e8af3ca1efe3",
@@ -721,19 +926,89 @@
       "original_sha256": "d3221349dd92e9829d41a637a2356f54b45ba6baa3ff7261ae31d720535747ff",
       "status": "unchanged"
     },
+    "Chowla.Entropy.Ascend": {
+      "lean_sha256": "4baa511fb8e5970b6846a3d6aee413dcb9d38be2c28c2dd1636b607578793505",
+      "original_sha256": "4baa511fb8e5970b6846a3d6aee413dcb9d38be2c28c2dd1636b607578793505",
+      "status": "unchanged"
+    },
+    "Chowla.Entropy.Average": {
+      "lean_sha256": "bf40a47cfdd55fefc9c40da6820c0ef3d79cb581759c010137e8374116cf36d5",
+      "original_sha256": "bf40a47cfdd55fefc9c40da6820c0ef3d79cb581759c010137e8374116cf36d5",
+      "status": "unchanged"
+    },
+    "Chowla.Entropy.BandMean": {
+      "lean_sha256": "6a5c2cca8fe324ea080a896f66d0a947aedbd97fe04b26d565fbe9e47c2b3b88",
+      "original_sha256": "6a5c2cca8fe324ea080a896f66d0a947aedbd97fe04b26d565fbe9e47c2b3b88",
+      "status": "unchanged"
+    },
+    "Chowla.Entropy.Bin": {
+      "lean_sha256": "6c4190ddf2d2b7ed70954acfe8bc069709cb2c874c0d4c428ea1fcd3bab0e382",
+      "original_sha256": "8df799ef14eb868f17781ba009355f2ee70635f7adc03f61a50fa772544dbde9",
+      "status": "compatibility"
+    },
+    "Chowla.Entropy.BinMean": {
+      "lean_sha256": "65b4759040b2409116433463fa02f8dd9e941a5020265b196dc7b63c6047146d",
+      "original_sha256": "2ab2ad57d8ab8e8afcf80c7b1ec087645c43d04ba70ab6e3492b9c22f370ffdb",
+      "status": "compatibility"
+    },
+    "Chowla.Entropy.Bins": {
+      "lean_sha256": "5987b2da2a50fd3e9f510f1e4171acf5927cf3184588276e112f2f3de4d8aead",
+      "original_sha256": "5987b2da2a50fd3e9f510f1e4171acf5927cf3184588276e112f2f3de4d8aead",
+      "status": "unchanged"
+    },
+    "Chowla.Entropy.Caps": {
+      "lean_sha256": "d57b8dcb014bf4a08d1a7909665ae6aafc88340db1f701e497ad6cdfa8f715d4",
+      "original_sha256": "d57b8dcb014bf4a08d1a7909665ae6aafc88340db1f701e497ad6cdfa8f715d4",
+      "status": "unchanged"
+    },
     "Chowla.Entropy.ComplexAverage": {
       "lean_sha256": "4fa8f76c09645a621c4a5f792239ce113eed180c144832306df8645dd289060e",
       "original_sha256": "23a830efd7c4d0fe31a95b3c38e710b8f7bd9acf05f541ac5e3086f6a0658459",
       "status": "compatibility"
+    },
+    "Chowla.Entropy.Cut": {
+      "lean_sha256": "d89ade3c4a51f646a761157140a716653376ea42706c5e5bcf80804f9ed6fa10",
+      "original_sha256": "d89ade3c4a51f646a761157140a716653376ea42706c5e5bcf80804f9ed6fa10",
+      "status": "unchanged"
+    },
+    "Chowla.Entropy.CutMoments": {
+      "lean_sha256": "26a55ebc0d99da4e4b82cc89deb1ca1560ce61e7c7c63e3dc5796b5eb15121b0",
+      "original_sha256": "26a55ebc0d99da4e4b82cc89deb1ca1560ce61e7c7c63e3dc5796b5eb15121b0",
+      "status": "unchanged"
     },
     "Chowla.Entropy.Deficit": {
       "lean_sha256": "e874944cf67f4cbded1983266498ac669511a4230e95c088e6b321f747ee84cb",
       "original_sha256": "e874944cf67f4cbded1983266498ac669511a4230e95c088e6b321f747ee84cb",
       "status": "unchanged"
     },
+    "Chowla.Entropy.Density": {
+      "lean_sha256": "db95a61d1543c3e2b73ab8c1594a73b573a66d5abc25c000dcdded0222afa70a",
+      "original_sha256": "4e78dcc2c43f319244ae6ad98a93d5e159629f88c16504360da31dab0cd46853",
+      "status": "compatibility"
+    },
+    "Chowla.Entropy.Dictionary": {
+      "lean_sha256": "dcf94cc631cbaddc4baa950fdbab259e8634dd0b9b0b91698ca5f8b05bf60c3b",
+      "original_sha256": "dcf94cc631cbaddc4baa950fdbab259e8634dd0b9b0b91698ca5f8b05bf60c3b",
+      "status": "unchanged"
+    },
     "Chowla.Entropy.Finite": {
       "lean_sha256": "4799368164a9c3979081c56fce919556032b32764f17b06f3a3192507dd4f055",
       "original_sha256": "4799368164a9c3979081c56fce919556032b32764f17b06f3a3192507dd4f055",
+      "status": "unchanged"
+    },
+    "Chowla.Entropy.Fixed": {
+      "lean_sha256": "a15230f9e05c2699d82b2f37e635914176301c95b8fe723aa9b5463cea4c044f",
+      "original_sha256": "a15230f9e05c2699d82b2f37e635914176301c95b8fe723aa9b5463cea4c044f",
+      "status": "unchanged"
+    },
+    "Chowla.Entropy.Haar": {
+      "lean_sha256": "52f9cccb8aed12753d80a696e9a29010d9ccb240dd729fe66bcc2794de9cae3d",
+      "original_sha256": "2f97da812ae1eec0cc7c74468966e26b0aaf60c571e066e0946c7822f661836f",
+      "status": "compatibility"
+    },
+    "Chowla.Entropy.Incidence": {
+      "lean_sha256": "0a4ed1123ecf65dc6c5b33cfb5f416265692ec3e3fe3143a6dadac788cc14de5",
+      "original_sha256": "0a4ed1123ecf65dc6c5b33cfb5f416265692ec3e3fe3143a6dadac788cc14de5",
       "status": "unchanged"
     },
     "Chowla.Entropy.Information": {
@@ -766,6 +1041,16 @@
       "original_sha256": "b6d234111d36ca3e645d63c5f1b3dd3dab653f54db4f9d6669bca53c9c5c5ebb",
       "status": "compatibility"
     },
+    "Chowla.Entropy.Paired": {
+      "lean_sha256": "1d885aa530b4466ffa071c4cf0c4934ba20adcf2081aba16567304365d605863",
+      "original_sha256": "1d885aa530b4466ffa071c4cf0c4934ba20adcf2081aba16567304365d605863",
+      "status": "unchanged"
+    },
+    "Chowla.Entropy.Period": {
+      "lean_sha256": "78df93133a7c156e616cbea04824deea880e0ef6801781adf87365783598e25a",
+      "original_sha256": "78df93133a7c156e616cbea04824deea880e0ef6801781adf87365783598e25a",
+      "status": "unchanged"
+    },
     "Chowla.Entropy.Pinsker": {
       "lean_sha256": "14a11ecc28bea4601bd6be1f472b77609506a9b25e0fc13b4fd5b6d2ea441f20",
       "original_sha256": "14a11ecc28bea4601bd6be1f472b77609506a9b25e0fc13b4fd5b6d2ea441f20",
@@ -775,6 +1060,11 @@
       "lean_sha256": "abb449e0d641c4d73ec729dfaf94729c71402e3fb4f0712aa5eecf45a3b7f5be",
       "original_sha256": "d0a7404b7ec4d06d91f5cf2a461460dcdfcedef96e42793e4e7fd70b27304261",
       "status": "compatibility"
+    },
+    "Chowla.Entropy.Residual": {
+      "lean_sha256": "f79784345556a15397225e4afca760faca8bba95406eae57d031416971d6c4f3",
+      "original_sha256": "f79784345556a15397225e4afca760faca8bba95406eae57d031416971d6c4f3",
+      "status": "unchanged"
     },
     "Chowla.Entropy.RowCompare": {
       "lean_sha256": "bdb89de5ee731d8c45e2e45f5c44862842d61536832cd78ae631b5737f71319b",
@@ -826,10 +1116,45 @@
       "original_sha256": "5d33af09a9cce98324fe520ce7251518661e1fb7022470704858993e223c0be1",
       "status": "compatibility"
     },
+    "Chowla.Entropy.Rows": {
+      "lean_sha256": "f1b7a1d8db34499a8d34a3b6532cf6d934e597a130a23cb28b43471fde8513d6",
+      "original_sha256": "f1b7a1d8db34499a8d34a3b6532cf6d934e597a130a23cb28b43471fde8513d6",
+      "status": "unchanged"
+    },
+    "Chowla.Entropy.Slot": {
+      "lean_sha256": "1726ce5a48b787db2269ea4eb0c4a24858a34dc372ed921aa7773f392a1f1fc9",
+      "original_sha256": "1726ce5a48b787db2269ea4eb0c4a24858a34dc372ed921aa7773f392a1f1fc9",
+      "status": "unchanged"
+    },
+    "Chowla.Entropy.Sparse": {
+      "lean_sha256": "1b347bfa47b6e529bd19edbccad60feafd0467076d86035b1a2a6938bcc06909",
+      "original_sha256": "1b347bfa47b6e529bd19edbccad60feafd0467076d86035b1a2a6938bcc06909",
+      "status": "unchanged"
+    },
+    "Chowla.Entropy.Stage": {
+      "lean_sha256": "e3d7da9d65ed4bc8013252a4d20fc9d5074318233bbed4d3369295a8d5dab48b",
+      "original_sha256": "e3d7da9d65ed4bc8013252a4d20fc9d5074318233bbed4d3369295a8d5dab48b",
+      "status": "unchanged"
+    },
+    "Chowla.Entropy.StageBins": {
+      "lean_sha256": "cacbe064f2fbff26e929622d6e37a7fedb331e87a94139ea087b37ba233dc037",
+      "original_sha256": "cacbe064f2fbff26e929622d6e37a7fedb331e87a94139ea087b37ba233dc037",
+      "status": "unchanged"
+    },
     "Chowla.Entropy.Uniformize": {
       "lean_sha256": "4f5bd1866e429de6e2a3f9e153f87d99b9e567cd42107e2c3a6c13eacb42dba7",
       "original_sha256": "46f7153a9f0059db1cda6f0e88f6dd549aee7ae2f6eee5787261b3d09bef5adf",
       "status": "compatibility"
+    },
+    "Chowla.Entropy.Variance": {
+      "lean_sha256": "f51dce00b19dc96ba7d8e3643653c11be20aedc7d73069420d2c621d2aa08e3e",
+      "original_sha256": "f51dce00b19dc96ba7d8e3643653c11be20aedc7d73069420d2c621d2aa08e3e",
+      "status": "unchanged"
+    },
+    "Chowla.Entropy.Weighted": {
+      "lean_sha256": "5a59ff758d6372b9de695fb28445ef2cc2eb5e6c86fccae45728f62413e22b15",
+      "original_sha256": "5a59ff758d6372b9de695fb28445ef2cc2eb5e6c86fccae45728f62413e22b15",
+      "status": "unchanged"
     },
     "Chowla.Erase.Approximation": {
       "lean_sha256": "2bd3d1de1134ad3fa9792e11fceecf10ff0a63978e72607f5928df53a41fc293",
@@ -1072,13 +1397,18 @@
       "status": "unchanged"
     },
     "Chowla.Gram.Choice": {
-      "lean_sha256": "bc946cb907c1c141e07dfeea49dd00fb891228912959a716671c518a7979f511",
+      "lean_sha256": "69e533ff6c82304c43e224a0b8e6b80206299bb59adec6ba9c698f99ff06f782",
       "original_sha256": "bc946cb907c1c141e07dfeea49dd00fb891228912959a716671c518a7979f511",
-      "status": "unchanged"
+      "status": "adapted"
     },
     "Chowla.Gram.Core": {
       "lean_sha256": "9f4dff03096101af7286a01b720d4dfed34b6d67e0269731330648ef3ac0b7d7",
       "original_sha256": "9f4dff03096101af7286a01b720d4dfed34b6d67e0269731330648ef3ac0b7d7",
+      "status": "unchanged"
+    },
+    "Chowla.Gram.Density": {
+      "lean_sha256": "9b6bfab57606295ab0d4cb48cec29747a01c286c2579f871d52b267746ca53cb",
+      "original_sha256": "9b6bfab57606295ab0d4cb48cec29747a01c286c2579f871d52b267746ca53cb",
       "status": "unchanged"
     },
     "Chowla.Gram.Envelope": {
@@ -1091,9 +1421,24 @@
       "original_sha256": "419025c81983c3e54a779ef2ebc3f6eeb979806e035c72a5c0e361950d384076",
       "status": "unchanged"
     },
+    "Chowla.Gram.Families": {
+      "lean_sha256": "5ccec05713ffc9f8497aa963814249492a260bf572f83903a6a3251d936d2a74",
+      "original_sha256": "5ccec05713ffc9f8497aa963814249492a260bf572f83903a6a3251d936d2a74",
+      "status": "unchanged"
+    },
     "Chowla.Gram.Four": {
       "lean_sha256": "950e85475dbbe1637c7157f21ec91c7866979432f5071fbe0aa58e0116b2c978",
       "original_sha256": "950e85475dbbe1637c7157f21ec91c7866979432f5071fbe0aa58e0116b2c978",
+      "status": "unchanged"
+    },
+    "Chowla.Gram.Grid": {
+      "lean_sha256": "d333ff7e5973b8f10c3ace0aa28613f0d869d017207cf6347880e8cc84381153",
+      "original_sha256": "d333ff7e5973b8f10c3ace0aa28613f0d869d017207cf6347880e8cc84381153",
+      "status": "unchanged"
+    },
+    "Chowla.Gram.Growth": {
+      "lean_sha256": "9c68c92438429ead9714ffe4a4bd9233eac5537ea14574a58d214a3da8f19649",
+      "original_sha256": "9c68c92438429ead9714ffe4a4bd9233eac5537ea14574a58d214a3da8f19649",
       "status": "unchanged"
     },
     "Chowla.Gram.Harmonic": {
@@ -1146,20 +1491,30 @@
       "original_sha256": "c9902baae61d76af072b70596f83d5ed4345f00db648d4ddcbe55375e76efc49",
       "status": "unchanged"
     },
+    "Chowla.Gram.Schedule": {
+      "lean_sha256": "9755c70496a0e2c0e4d800314c9e1aaf3d7f790aff90265b7111e3c609f4e247",
+      "original_sha256": "8c7fda6c730b3b602bd1005ae09f82954e600c133854839b65e39bae2659ea6a",
+      "status": "adapted"
+    },
     "Chowla.Gram.Sliding": {
       "lean_sha256": "fc70fc90e6f1134aa0fb85681533baf7e2a214e42d0477b75499ec498a9fc6e5",
       "original_sha256": "fc70fc90e6f1134aa0fb85681533baf7e2a214e42d0477b75499ec498a9fc6e5",
       "status": "unchanged"
     },
-    "Chowla.Gram.Weighted": {
-      "lean_sha256": "3eff1bb95550683bdda27ef5fd188079ef061c46a6651af2541367c26d44f28b",
-      "original_sha256": "3eff1bb95550683bdda27ef5fd188079ef061c46a6651af2541367c26d44f28b",
+    "Chowla.Gram.Slot": {
+      "lean_sha256": "c482b66e48f8ca7992328be68536a64d851db258fa7612c4ba1cb9c526a33f8f",
+      "original_sha256": "c482b66e48f8ca7992328be68536a64d851db258fa7612c4ba1cb9c526a33f8f",
       "status": "unchanged"
     },
+    "Chowla.Gram.Weighted": {
+      "lean_sha256": "70802285197bb2362ebdaf22fd366f25c75a54fec5113bf8dea6ba10efee6354",
+      "original_sha256": "3eff1bb95550683bdda27ef5fd188079ef061c46a6651af2541367c26d44f28b",
+      "status": "adapted"
+    },
     "Chowla.Gram.WeightedPair": {
-      "lean_sha256": "d00e5bde5e7cfd79e68baac24e5ad0aacb104d3f44e4dbdfc94b86e651d3ffe6",
+      "lean_sha256": "bbb7c2eb7086086193d6f770be367e4f98bd72015de2c6934e7abe19975fdc68",
       "original_sha256": "d00e5bde5e7cfd79e68baac24e5ad0aacb104d3f44e4dbdfc94b86e651d3ffe6",
-      "status": "unchanged"
+      "status": "adapted"
     },
     "Chowla.Gram.WeightedProduct": {
       "lean_sha256": "d6d9b3b4277ea3932d0961c684a532849e395e0f043da9839b9b6e7380cad032",
@@ -1431,25 +1786,30 @@
       "original_sha256": "2e7f8e92821aec6a0f839979736efae39ef708278f428bf1388bb6c1845b01d1",
       "status": "unchanged"
     },
+    "Chowla.Law.Basic": {
+      "lean_sha256": "045d7b202e168609943b428d1f0812a3307f0564928f4c29bc16854853ac0624",
+      "original_sha256": "da38fe2868c58972bc4b4ed03d987142150945ccf13ffb29f98890b99bf31074",
+      "status": "adapted"
+    },
     "Chowla.Law.Covariance": {
-      "lean_sha256": "4290044be26a7fc8eb40ee4cdb34e4e7a09f834882efcf4d5fb116a8d957c87e",
+      "lean_sha256": "3616435a4ab6edd115226e50bc3a2fcdc19a2ac00b097fdc84fb70bb223f1a3b",
       "original_sha256": "4290044be26a7fc8eb40ee4cdb34e4e7a09f834882efcf4d5fb116a8d957c87e",
-      "status": "unchanged"
+      "status": "adapted"
     },
     "Chowla.Law.Criterion": {
-      "lean_sha256": "ff246641fecc4f23026f0499f4c9e93b1825f45b139e212e6eea4818acaad7d2",
+      "lean_sha256": "4c3fcd75d76eb604573ccc5273c89e7d0bf9226554c922d147da9e0c824697e8",
       "original_sha256": "ff246641fecc4f23026f0499f4c9e93b1825f45b139e212e6eea4818acaad7d2",
-      "status": "unchanged"
+      "status": "adapted"
     },
     "Chowla.Law.Cylinders": {
-      "lean_sha256": "2fff6b19eb5254ff596c0d1b6cd9f0cfb972284ba835580fa8a1dbdedd1cc924",
+      "lean_sha256": "c32184a8cc78e3060ede40505b78f0f956bad76f100b85a49f9f32f08feb767b",
       "original_sha256": "2fff6b19eb5254ff596c0d1b6cd9f0cfb972284ba835580fa8a1dbdedd1cc924",
-      "status": "unchanged"
+      "status": "adapted"
     },
     "Chowla.Law.Deduction": {
-      "lean_sha256": "1a1fde2391d63ba9b8d90d7afb39b26d42cc9f701bd27824a9dd61af1a8b468f",
+      "lean_sha256": "68cda0096e120c6ba68d589b557345066570ac1b6753ce645d77bc7682d33f60",
       "original_sha256": "1a1fde2391d63ba9b8d90d7afb39b26d42cc9f701bd27824a9dd61af1a8b468f",
-      "status": "unchanged"
+      "status": "adapted"
     },
     "Chowla.Law.Fit": {
       "lean_sha256": "7e2f16aa7e8c6d69c0cc291dcc01e94a4abe07a7a8141586eb453827b124b67f",
@@ -1457,19 +1817,19 @@
       "status": "unchanged"
     },
     "Chowla.Law.Jensen": {
-      "lean_sha256": "f9a0a2b08337c8f8b88fa67677d83028a8e34bd09af4442b3e733645fa89c1bb",
+      "lean_sha256": "a0b28fbe06aeb0c719bfca41bc91a4dbefd327dc9c9fdf1be29651e45a166dde",
       "original_sha256": "f9a0a2b08337c8f8b88fa67677d83028a8e34bd09af4442b3e733645fa89c1bb",
-      "status": "unchanged"
+      "status": "adapted"
     },
     "Chowla.Law.Omit": {
-      "lean_sha256": "3d4a1bbe20085ca64cad310e1915c7f582f0a68222e1ba2dfc89941761d10bae",
+      "lean_sha256": "d202682b9e2b24921926847331093f7fbfa499ae933c15d21fb14b768659e9fa",
       "original_sha256": "3d4a1bbe20085ca64cad310e1915c7f582f0a68222e1ba2dfc89941761d10bae",
-      "status": "unchanged"
+      "status": "adapted"
     },
     "Chowla.Law.Products": {
-      "lean_sha256": "a83b49257605bdf514b366fbed96844e27b30e57d892d6bb981622fe34885eea",
+      "lean_sha256": "5b57086afc17afa4c4893144eef665e0785346fc947c56ac104c1ae657ae9f23",
       "original_sha256": "a83b49257605bdf514b366fbed96844e27b30e57d892d6bb981622fe34885eea",
-      "status": "unchanged"
+      "status": "adapted"
     },
     "Chowla.Law.Progression": {
       "lean_sha256": "21fddb9c5c058ff4a8e1cedcaa6c963b8f2c236b9aae03d319c34e1d15d8dafa",
@@ -1477,14 +1837,14 @@
       "status": "unchanged"
     },
     "Chowla.Law.Quadratic": {
-      "lean_sha256": "48a83610e4d8e59676842032c68aaa3611d4fc891e91ab42474634ac05541ad9",
+      "lean_sha256": "9b83ad50df058fa20fa82830fd1dbca176cbe4ff5da476fb318ac07469267732",
       "original_sha256": "48a83610e4d8e59676842032c68aaa3611d4fc891e91ab42474634ac05541ad9",
-      "status": "unchanged"
+      "status": "adapted"
     },
     "Chowla.Law.Reads": {
-      "lean_sha256": "9a7c8e87d4fffa9d652fc6034c775e43f8b8e675e3530e0d7d0a4ba69b8c71d3",
+      "lean_sha256": "faae570daf0669a259b5f5d5a23c0dbe4305e7c7ca5eab50317ed5338066c218",
       "original_sha256": "9a7c8e87d4fffa9d652fc6034c775e43f8b8e675e3530e0d7d0a4ba69b8c71d3",
-      "status": "unchanged"
+      "status": "adapted"
     },
     "Chowla.Law.RecoverMean": {
       "lean_sha256": "92babce5b240fbfca9bfeb45efb84d22f3c609be5e21b0ff76a8dda7fd764e50",
@@ -1492,14 +1852,19 @@
       "status": "unchanged"
     },
     "Chowla.Law.Reduction": {
-      "lean_sha256": "1de7acf6643ecf4c2b561dee3f26ec9e364cc9bb210c2be124150e45b036703e",
+      "lean_sha256": "1618aa00478b4be45c51088059f42d660bfc7e7e726e54bc749668bc525dabcc",
       "original_sha256": "1de7acf6643ecf4c2b561dee3f26ec9e364cc9bb210c2be124150e45b036703e",
-      "status": "unchanged"
+      "status": "adapted"
     },
     "Chowla.Law.Residual": {
-      "lean_sha256": "e6561f35da6343aee91c93dd6e1041f901f51a469b72dd5b36c668647c9bf8f3",
+      "lean_sha256": "cc555b175fd1cae0df1b0a8c2b89310de6859583419a8645bb4cc40fa027481b",
       "original_sha256": "e6561f35da6343aee91c93dd6e1041f901f51a469b72dd5b36c668647c9bf8f3",
-      "status": "unchanged"
+      "status": "adapted"
+    },
+    "Chowla.Law.Rounding": {
+      "lean_sha256": "74b438ad31ceedc88531dfcc54390aa065d8ca7e9be59f189e8c151a401436d1",
+      "original_sha256": null,
+      "status": "new"
     },
     "Chowla.Law.Select": {
       "lean_sha256": "0c58a9e6194c5d52a424a976ec6123a8d593d146cbee98f9321a9d4effe77e6f",
@@ -1510,6 +1875,11 @@
       "lean_sha256": "455b4939d76cadfd0def49d2eb22e855a727766fa5629aeb35a024554d60fc56",
       "original_sha256": "455b4939d76cadfd0def49d2eb22e855a727766fa5629aeb35a024554d60fc56",
       "status": "unchanged"
+    },
+    "Chowla.Law.Tail": {
+      "lean_sha256": "4af908e81e947b22b18e75f4173471617961d022364aa5cfc8f14201cfdc107c",
+      "original_sha256": null,
+      "status": "new"
     },
     "Chowla.Levels.Abel": {
       "lean_sha256": "df585630644f4ec9af47d28c23bd5bb09a5adf0c8b4160ce848684986cb65849",
@@ -2996,6 +3366,131 @@
       "original_sha256": "a6f295f1818c85b45757b181d54f0aeb735cb12e44afc39be63dcb3b69845b5d",
       "status": "unchanged"
     },
+    "Chowla.Prefix.Assembly": {
+      "lean_sha256": "b1b952e9c6222280b5b2ef2a244030cd1b4752401c7c2e9dcc722ba6c48f8f7d",
+      "original_sha256": "b1b952e9c6222280b5b2ef2a244030cd1b4752401c7c2e9dcc722ba6c48f8f7d",
+      "status": "unchanged"
+    },
+    "Chowla.Prefix.Average": {
+      "lean_sha256": "f446d04ac998c59459656817372c09e3a7546dcbaa2d84d34e03185236ae4b60",
+      "original_sha256": "f446d04ac998c59459656817372c09e3a7546dcbaa2d84d34e03185236ae4b60",
+      "status": "unchanged"
+    },
+    "Chowla.Prefix.Basic": {
+      "lean_sha256": "231c6041042696c29e751f5b2154e0870510112783e0e65d842607ac102d567b",
+      "original_sha256": "231c6041042696c29e751f5b2154e0870510112783e0e65d842607ac102d567b",
+      "status": "unchanged"
+    },
+    "Chowla.Prefix.Block": {
+      "lean_sha256": "12df5b647dcf7a1dd3ef875499b97759b1cbf9170d9c88bdd5e2a25cefd55201",
+      "original_sha256": "12df5b647dcf7a1dd3ef875499b97759b1cbf9170d9c88bdd5e2a25cefd55201",
+      "status": "unchanged"
+    },
+    "Chowla.Prefix.Bridge": {
+      "lean_sha256": "26c111eb976344dbcd25fe525703740fab746cb4bd09591801a3c327bee19b1a",
+      "original_sha256": "26c111eb976344dbcd25fe525703740fab746cb4bd09591801a3c327bee19b1a",
+      "status": "unchanged"
+    },
+    "Chowla.Prefix.Candidate": {
+      "lean_sha256": "c036457fe9589558baf476940f6b35a3482cf756443c6cbd2184b2581140a1ac",
+      "original_sha256": "c036457fe9589558baf476940f6b35a3482cf756443c6cbd2184b2581140a1ac",
+      "status": "unchanged"
+    },
+    "Chowla.Prefix.Construction": {
+      "lean_sha256": "55e84b2ec282a20d87b69526a825d2422f058164cda1284786a019d52dfa876a",
+      "original_sha256": "55e84b2ec282a20d87b69526a825d2422f058164cda1284786a019d52dfa876a",
+      "status": "unchanged"
+    },
+    "Chowla.Prefix.Costs": {
+      "lean_sha256": "fc442bc19615589d654ad91423fad96f6f75d4b88a59a2bc5cf8ee3b8b2b6864",
+      "original_sha256": "fc442bc19615589d654ad91423fad96f6f75d4b88a59a2bc5cf8ee3b8b2b6864",
+      "status": "unchanged"
+    },
+    "Chowla.Prefix.Dictionary": {
+      "lean_sha256": "b01b9d230592f99cd2b978cb15bd8a322be4b7d7b790f1b36e29bb0bf597b602",
+      "original_sha256": "b01b9d230592f99cd2b978cb15bd8a322be4b7d7b790f1b36e29bb0bf597b602",
+      "status": "unchanged"
+    },
+    "Chowla.Prefix.FinalRows": {
+      "lean_sha256": "3d4c730dab0da532ebc9a38640aef71499238140a4fa1a28fbd9784279d70358",
+      "original_sha256": "3d4c730dab0da532ebc9a38640aef71499238140a4fa1a28fbd9784279d70358",
+      "status": "unchanged"
+    },
+    "Chowla.Prefix.Ordinary": {
+      "lean_sha256": "bb9cdbcae2dd5f9c4372fc6412157afe0077a974c3325c735a5f0529addd3329",
+      "original_sha256": "bb9cdbcae2dd5f9c4372fc6412157afe0077a974c3325c735a5f0529addd3329",
+      "status": "unchanged"
+    },
+    "Chowla.Prefix.Pooling": {
+      "lean_sha256": "c35bbe543b9bad17494898505944f5779850bd648b961078e3011463a0296112",
+      "original_sha256": "c35bbe543b9bad17494898505944f5779850bd648b961078e3011463a0296112",
+      "status": "unchanged"
+    },
+    "Chowla.Prefix.Records": {
+      "lean_sha256": "f07fa1958489c1ec1ab0df6dde94244b29eb2f95581be19642b778ae58cbf127",
+      "original_sha256": "f07fa1958489c1ec1ab0df6dde94244b29eb2f95581be19642b778ae58cbf127",
+      "status": "unchanged"
+    },
+    "Chowla.Prefix.Recovery": {
+      "lean_sha256": "f032b2f1172b45236e7914b8da1cf928bd4f0f1e0e9e862055dac47c90ebf10b",
+      "original_sha256": "f032b2f1172b45236e7914b8da1cf928bd4f0f1e0e9e862055dac47c90ebf10b",
+      "status": "unchanged"
+    },
+    "Chowla.Prefix.Refinement": {
+      "lean_sha256": "81bae8f3e7bafb14c5c18bfad3d719a0522100e6a9563d79beaae89dd60df358",
+      "original_sha256": "81bae8f3e7bafb14c5c18bfad3d719a0522100e6a9563d79beaae89dd60df358",
+      "status": "unchanged"
+    },
+    "Chowla.Prefix.Sample": {
+      "lean_sha256": "b824e4aa18f37f8286cefeecc120650196939cbbc65e744daff18f94ae9b820f",
+      "original_sha256": "b824e4aa18f37f8286cefeecc120650196939cbbc65e744daff18f94ae9b820f",
+      "status": "unchanged"
+    },
+    "Chowla.Prefix.Scale": {
+      "lean_sha256": "354b6393cd70954efd48f9a67e6bd52f53589f9a3db1f89a250dea101aa516fc",
+      "original_sha256": "354b6393cd70954efd48f9a67e6bd52f53589f9a3db1f89a250dea101aa516fc",
+      "status": "unchanged"
+    },
+    "Chowla.Prefix.Schedule": {
+      "lean_sha256": "9374868f583ba1bae088a4e697b69d0c333c7d35d293774868df28866d3bc4b3",
+      "original_sha256": "9374868f583ba1bae088a4e697b69d0c333c7d35d293774868df28866d3bc4b3",
+      "status": "unchanged"
+    },
+    "Chowla.Prefix.Scheduled": {
+      "lean_sha256": "c31923febbcfbf254b70c738ceeb4b6ac45c98ad4926726c811c6748326a6c10",
+      "original_sha256": "c31923febbcfbf254b70c738ceeb4b6ac45c98ad4926726c811c6748326a6c10",
+      "status": "unchanged"
+    },
+    "Chowla.Prefix.Seed": {
+      "lean_sha256": "edbf32c892ca0f24907416c52d8cbfe5240cb8e91217beada81b810a081b49d3",
+      "original_sha256": "edbf32c892ca0f24907416c52d8cbfe5240cb8e91217beada81b810a081b49d3",
+      "status": "unchanged"
+    },
+    "Chowla.Prefix.Selection": {
+      "lean_sha256": "f698d2a4158814625f1ef48c0bf66bec92b265ebe91120fd62eadaa3375225e1",
+      "original_sha256": "f698d2a4158814625f1ef48c0bf66bec92b265ebe91120fd62eadaa3375225e1",
+      "status": "unchanged"
+    },
+    "Chowla.Prefix.Setting": {
+      "lean_sha256": "3ce388f2a642412933091355f17be44d0dc6fa88da4dd4fe040bef3c8055af81",
+      "original_sha256": "3ce388f2a642412933091355f17be44d0dc6fa88da4dd4fe040bef3c8055af81",
+      "status": "unchanged"
+    },
+    "Chowla.Prefix.Slice": {
+      "lean_sha256": "1f5486bb8808af0824070bb25564d6e7ba08842a011a1113f84e8671f01b4077",
+      "original_sha256": "1f5486bb8808af0824070bb25564d6e7ba08842a011a1113f84e8671f01b4077",
+      "status": "unchanged"
+    },
+    "Chowla.Prefix.Weights": {
+      "lean_sha256": "c70e438106dd44eda9b031e736f4adea430ec90d9b4f216b23ea226075d062c6",
+      "original_sha256": "c70e438106dd44eda9b031e736f4adea430ec90d9b4f216b23ea226075d062c6",
+      "status": "unchanged"
+    },
+    "Chowla.Prefix.Words": {
+      "lean_sha256": "51afde174647487c69e79ed9a8c506238e31550d3178cdae50e060060f53cd50",
+      "original_sha256": "51afde174647487c69e79ed9a8c506238e31550d3178cdae50e060060f53cd50",
+      "status": "unchanged"
+    },
     "Chowla.PrimeTwist.Bracket": {
       "lean_sha256": "3ca3a33b90f26518135281f152a453d7519354b90ab05775fd33e130929308c6",
       "original_sha256": "3ca3a33b90f26518135281f152a453d7519354b90ab05775fd33e130929308c6",
@@ -3406,6 +3901,36 @@
       "original_sha256": "c1aa1ac64acec7a1334679d35c95ba362fa630a31e55576cc58daf3038056871",
       "status": "unchanged"
     },
+    "Chowla.Projection.Cut": {
+      "lean_sha256": "6435b5f1f93032b672cf06242c0ffaa16f159728329fa270318145bd2ed685cc",
+      "original_sha256": null,
+      "status": "new"
+    },
+    "Chowla.Projection.Local": {
+      "lean_sha256": "761873bc426b9e3838ab8e5abfcd1fb96aed21425ee871ab446cbd9fca6bd18a",
+      "original_sha256": null,
+      "status": "new"
+    },
+    "Chowla.Projection.Point": {
+      "lean_sha256": "071c47afbc917e532d40db90259b94e74f1d1048a6e1d2e6654c7dac52833719",
+      "original_sha256": null,
+      "status": "new"
+    },
+    "Chowla.Projection.Prefix": {
+      "lean_sha256": "acdfef056fff7a264e5b2f7f0cc06d03fcf967194396059e1e21ebc3cc6bae48",
+      "original_sha256": null,
+      "status": "new"
+    },
+    "Chowla.Projection.Residue": {
+      "lean_sha256": "6a3143be8db8a2f47cfec67aa19407c09e966b25fc3236c7f9f0bed274ada58c",
+      "original_sha256": null,
+      "status": "new"
+    },
+    "Chowla.Projection.Stability": {
+      "lean_sha256": "26bf169491bee3b4a4f4a575b03824d16033c4dd76f5dd93545ed112c986b35d",
+      "original_sha256": null,
+      "status": "new"
+    },
     "Chowla.Raising.Adjoint": {
       "lean_sha256": "d56d8c25d6699e1f3de1eb28379adc1545fc9fefab4e2003048cd6fa730f4769",
       "original_sha256": "6b53785124ddf2c460ab773baa8f288ca82246074877067b2ac0d0a3527b9c6e",
@@ -3551,6 +4076,276 @@
       "original_sha256": "cf41c2352fb22ef02cce6f347380b55f764d4706d99495ac973dd20e4b3c1e9f",
       "status": "unchanged"
     },
+    "Chowla.Rows.Band": {
+      "lean_sha256": "b95b29967deec99b4f4c3f476b9800e0b4509724e0acab3e26b907427d4f29f7",
+      "original_sha256": "b95b29967deec99b4f4c3f476b9800e0b4509724e0acab3e26b907427d4f29f7",
+      "status": "unchanged"
+    },
+    "Chowla.Rows.Before": {
+      "lean_sha256": "18bca5e0dc8f03a53924f33b64a473328756b8d57c9d5f190640eb6013e600e6",
+      "original_sha256": "18bca5e0dc8f03a53924f33b64a473328756b8d57c9d5f190640eb6013e600e6",
+      "status": "unchanged"
+    },
+    "Chowla.Rows.Envelope": {
+      "lean_sha256": "902cc8edf4c01fbea3a7815cbe2d1ad86b5b6a40bd920a257c44a760af4c663d",
+      "original_sha256": "902cc8edf4c01fbea3a7815cbe2d1ad86b5b6a40bd920a257c44a760af4c663d",
+      "status": "unchanged"
+    },
+    "Chowla.Rows.Error": {
+      "lean_sha256": "1f92ebb683d3af19416d84f430f5011128cc2a348c4f9130e9565da06291841c",
+      "original_sha256": "1f92ebb683d3af19416d84f430f5011128cc2a348c4f9130e9565da06291841c",
+      "status": "unchanged"
+    },
+    "Chowla.Rows.Fits": {
+      "lean_sha256": "ef0163633c8eb201e098b67c219fd50bc8c6e96f4ada044d27e0082fccfa869c",
+      "original_sha256": "ef0163633c8eb201e098b67c219fd50bc8c6e96f4ada044d27e0082fccfa869c",
+      "status": "unchanged"
+    },
+    "Chowla.Rows.Flags": {
+      "lean_sha256": "318549c3aba3af78f0ff67cd933726857dc3603a430f0815bba58e7a2390fab0",
+      "original_sha256": "318549c3aba3af78f0ff67cd933726857dc3603a430f0815bba58e7a2390fab0",
+      "status": "unchanged"
+    },
+    "Chowla.Rows.Insert": {
+      "lean_sha256": "90205b0dfa7a6f4f7a6a5a1c08637b15f4921023a346b12a567bea1511601d0a",
+      "original_sha256": "90205b0dfa7a6f4f7a6a5a1c08637b15f4921023a346b12a567bea1511601d0a",
+      "status": "unchanged"
+    },
+    "Chowla.Rows.MeanError": {
+      "lean_sha256": "d0847d2af5c9dd026474bc9ecde08541fc6a3755ddcfade495be28a0c4b5bfcc",
+      "original_sha256": "d0847d2af5c9dd026474bc9ecde08541fc6a3755ddcfade495be28a0c4b5bfcc",
+      "status": "unchanged"
+    },
+    "Chowla.Rows.Moment": {
+      "lean_sha256": "66d0c8b951a7b583101fcf65d06c001dddbe4a29102bf13c0089017a8da80023",
+      "original_sha256": "66d0c8b951a7b583101fcf65d06c001dddbe4a29102bf13c0089017a8da80023",
+      "status": "unchanged"
+    },
+    "Chowla.Rows.Normalized": {
+      "lean_sha256": "0a745064267d09448617f65a2933f0cc0899397ec763cf8c248474511b673902",
+      "original_sha256": "0a745064267d09448617f65a2933f0cc0899397ec763cf8c248474511b673902",
+      "status": "unchanged"
+    },
+    "Chowla.Rows.Pooling": {
+      "lean_sha256": "38d60adab1dfc7aca77f9c3600bd75e40ff39dc1fcaf64434a6b80bdcaf9bd9d",
+      "original_sha256": "38d60adab1dfc7aca77f9c3600bd75e40ff39dc1fcaf64434a6b80bdcaf9bd9d",
+      "status": "unchanged"
+    },
+    "Chowla.Rows.Prices": {
+      "lean_sha256": "b1185cff8b8757fa89762e22ba127d4b09405e76ce604440e2ec578b6febb538",
+      "original_sha256": "b1185cff8b8757fa89762e22ba127d4b09405e76ce604440e2ec578b6febb538",
+      "status": "unchanged"
+    },
+    "Chowla.Rows.Product": {
+      "lean_sha256": "a9210880c34fa7464c75ea444e59318c29b72d0fae2a85a6a75f97cfdbea4cd3",
+      "original_sha256": "a9210880c34fa7464c75ea444e59318c29b72d0fae2a85a6a75f97cfdbea4cd3",
+      "status": "unchanged"
+    },
+    "Chowla.Rows.Pullback": {
+      "lean_sha256": "f4d22f8573974d0174c865b1431b8eb9396b0919c61992ab596bfeba54fde3fb",
+      "original_sha256": "f4d22f8573974d0174c865b1431b8eb9396b0919c61992ab596bfeba54fde3fb",
+      "status": "unchanged"
+    },
+    "Chowla.Rows.Quotient": {
+      "lean_sha256": "65f040f8084762a5a8db5100ffbc11be69e371c182710aeb5e18e2f97a873544",
+      "original_sha256": "65f040f8084762a5a8db5100ffbc11be69e371c182710aeb5e18e2f97a873544",
+      "status": "unchanged"
+    },
+    "Chowla.Rows.Record": {
+      "lean_sha256": "4b5cad4dfb8d86d7871e34a7c24e63e14fd360c19e90c3ee903a6ad50340fc69",
+      "original_sha256": "4b5cad4dfb8d86d7871e34a7c24e63e14fd360c19e90c3ee903a6ad50340fc69",
+      "status": "unchanged"
+    },
+    "Chowla.Rows.Separate": {
+      "lean_sha256": "54bb1037f1c3adb873ad194b208f6585eaabf1e04200ba71b3e1381acab4cb58",
+      "original_sha256": "54bb1037f1c3adb873ad194b208f6585eaabf1e04200ba71b3e1381acab4cb58",
+      "status": "unchanged"
+    },
+    "Chowla.Rows.Setting": {
+      "lean_sha256": "a33ec4a27e8ab8984a27c844fdd941b42541a2917f4a8c94aad745fbcde38041",
+      "original_sha256": "a33ec4a27e8ab8984a27c844fdd941b42541a2917f4a8c94aad745fbcde38041",
+      "status": "unchanged"
+    },
+    "Chowla.Rows.Single": {
+      "lean_sha256": "f9b082d53941a186d3a5adc64cfa1a0da110a71932bc06d92cfce2bc00a2f55a",
+      "original_sha256": "f9b082d53941a186d3a5adc64cfa1a0da110a71932bc06d92cfce2bc00a2f55a",
+      "status": "unchanged"
+    },
+    "Chowla.Rows.Sites": {
+      "lean_sha256": "7c1b69db9a9ac0de0077183251dec57b9fbce5dbe78ada4da9bd59a2dc67f1a5",
+      "original_sha256": "7c1b69db9a9ac0de0077183251dec57b9fbce5dbe78ada4da9bd59a2dc67f1a5",
+      "status": "unchanged"
+    },
+    "Chowla.Rows.Training": {
+      "lean_sha256": "b9917eb452f55a681dceea160a7c670a9218cdecad061b127f019a7fa3d2bdf5",
+      "original_sha256": "b9917eb452f55a681dceea160a7c670a9218cdecad061b127f019a7fa3d2bdf5",
+      "status": "unchanged"
+    },
+    "Chowla.Rows.Transfer": {
+      "lean_sha256": "1d4a5aa44c3fedf4daa77010b1c96f21e204fda42503eb0f8ae471ebadc3300b",
+      "original_sha256": "1d4a5aa44c3fedf4daa77010b1c96f21e204fda42503eb0f8ae471ebadc3300b",
+      "status": "unchanged"
+    },
+    "Chowla.Rows.Weights": {
+      "lean_sha256": "3f886bfb1864f27d5c8421b6b5ef635a962f5ac4ad69e37c5d630cae6dee0d42",
+      "original_sha256": "3f886bfb1864f27d5c8421b6b5ef635a962f5ac4ad69e37c5d630cae6dee0d42",
+      "status": "unchanged"
+    },
+    "Chowla.Sample.Budget": {
+      "lean_sha256": "b64b038f2a3fa9df3c82f565effdb8d980315a50c6edc3f7967759fec906b09f",
+      "original_sha256": "2c9c58226c678537338264b78f6bbf44308b1513c002877ddd3d696c1eb44bf6",
+      "status": "adapted"
+    },
+    "Chowla.Sample.Choice": {
+      "lean_sha256": "d043921bb87fa07e515149be3990041620b54f30c7828c3a5f0ea370c20f8c57",
+      "original_sha256": "d043921bb87fa07e515149be3990041620b54f30c7828c3a5f0ea370c20f8c57",
+      "status": "unchanged"
+    },
+    "Chowla.Sample.Closure": {
+      "lean_sha256": "9ec1dd3179004b9a2b7755313fb1e3a4952b72ecec080f782aa6994545520b88",
+      "original_sha256": "8a9b0f2aaea1f92cbe157dd612718d972b5db0f9cc652ac4e80aee9a03195742",
+      "status": "compatibility"
+    },
+    "Chowla.Sample.Construction": {
+      "lean_sha256": "d8c2f8c9e066c7074beeaf054a1a780e54ba7a038f431d049f75c25eda47c250",
+      "original_sha256": "d8c2f8c9e066c7074beeaf054a1a780e54ba7a038f431d049f75c25eda47c250",
+      "status": "unchanged"
+    },
+    "Chowla.Sample.Envelope": {
+      "lean_sha256": "765ab300a4110f85e8b32364432485bcd23cf9e9282f46e7233e1ec28833fc52",
+      "original_sha256": "cd3dce22e9e6ba3bfad23cdcfc71d9db334161be6c891b5ee68bfd0930ade711",
+      "status": "compatibility"
+    },
+    "Chowla.Sample.Error": {
+      "lean_sha256": "f5d3ef58ea8ad1dfaa104caa85c4e35b515fc0e81279cc7aa8e25cd37cc0ab03",
+      "original_sha256": "f5d3ef58ea8ad1dfaa104caa85c4e35b515fc0e81279cc7aa8e25cd37cc0ab03",
+      "status": "unchanged"
+    },
+    "Chowla.Sample.Fitting": {
+      "lean_sha256": "e86915d9308261e6d0e1d5fac21503f0683769ba28c23903ac6ba9a255e24e7a",
+      "original_sha256": "b3148254462b299109d30aa47311874033449fa1510f0ef13f79e1d56cfb1ba2",
+      "status": "compatibility"
+    },
+    "Chowla.Sample.Initial": {
+      "lean_sha256": "43f09964aa3438bdb854ea22d7bd3e999ed3acbe10ca597d0ba1b8b5ea9f53ee",
+      "original_sha256": "b47d25e6a731431efae770828f6beadb5caceafaf1d368a0e0779bcef1b93df6",
+      "status": "adapted"
+    },
+    "Chowla.Sample.Large": {
+      "lean_sha256": "f0e16ce14cd4cb6e171b93fddf68d6c44edfa6ee66c16c5ad15fddd62d216a68",
+      "original_sha256": "f0e16ce14cd4cb6e171b93fddf68d6c44edfa6ee66c16c5ad15fddd62d216a68",
+      "status": "unchanged"
+    },
+    "Chowla.Sample.LastVariance": {
+      "lean_sha256": "8bfaa61c42d9937fa69536b00199e7cb0bdb8c9f9620438d13170018fa323815",
+      "original_sha256": "afc2e83929bd3c3358e331a7d61ecc30254f64b024f6373ed5ab4b9212e2c1cd",
+      "status": "compatibility"
+    },
+    "Chowla.Sample.Limit": {
+      "lean_sha256": "72dffff840ff781ec32773b58e0a81daaf277fc18865f96c5da917a166f8a163",
+      "original_sha256": "72dffff840ff781ec32773b58e0a81daaf277fc18865f96c5da917a166f8a163",
+      "status": "unchanged"
+    },
+    "Chowla.Sample.Local": {
+      "lean_sha256": "bcd111a1e8347aa3fdb447ca2a4f941888822c8c02a7afcd034db14bcc665318",
+      "original_sha256": "c0b58f6d3de12fdb6b887470874733648bd8b9ad9edb7819ce8630ac6de3d289",
+      "status": "compatibility"
+    },
+    "Chowla.Sample.Loss": {
+      "lean_sha256": "277dbcdaa90d7e34cb283372b998488b6779186a71b99209e67881d5588bb26e",
+      "original_sha256": "8c4b9c937ce38e5a791c58a84013654388f8fee2940623136d55dd84abed4b79",
+      "status": "compatibility"
+    },
+    "Chowla.Sample.Mask": {
+      "lean_sha256": "d4e0204f1524f63b2070749dfb2510831773eac97186f4e34e32f6aa1213e8b0",
+      "original_sha256": "d4e0204f1524f63b2070749dfb2510831773eac97186f4e34e32f6aa1213e8b0",
+      "status": "unchanged"
+    },
+    "Chowla.Sample.Public": {
+      "lean_sha256": "79d679bb2bce30ae704c5ba7e9b877c76d29f23725d2d278b2feac85cc91acae",
+      "original_sha256": "ce149543c14ac8de4fa01ec8afea2dd5bf00ad206bc16fad140254c4456b9b40",
+      "status": "adapted"
+    },
+    "Chowla.Sample.Queries": {
+      "lean_sha256": "8982386e4b8fe39741217405cf961b3106de7268a7b3a1cc49bd57dfdbde61d2",
+      "original_sha256": "27a6c39fc6e641fe177e92dbb65a1f755a151708641571accfe168e6ff18960b",
+      "status": "compatibility"
+    },
+    "Chowla.Sample.Ranges": {
+      "lean_sha256": "f021fc2eeee52d74842d0dbeba9d2d9a31acb4829c7ae108f241af7f5ba0a7ba",
+      "original_sha256": "f021fc2eeee52d74842d0dbeba9d2d9a31acb4829c7ae108f241af7f5ba0a7ba",
+      "status": "unchanged"
+    },
+    "Chowla.Sample.Rates": {
+      "lean_sha256": "8b36eaa8080efd57fe92fe240fea9831f3b8853a9ff19d30a50f26d029a80b18",
+      "original_sha256": "e08d76a0e8de632e30de5c3345e953a3b71a5f6d80ab9b2f0962ad045fc67d08",
+      "status": "compatibility"
+    },
+    "Chowla.Sample.Record": {
+      "lean_sha256": "037bdd965bcd9833e4d3f35615c72833c2f3b74fbf370816203fdffbb5a6ee9e",
+      "original_sha256": "5a2ea93fc41df561e68ea0fd5d7d4e55907b894ec5c4dd96869b195da0ee672c",
+      "status": "adapted"
+    },
+    "Chowla.Sample.Scale": {
+      "lean_sha256": "9a607c0924df824750ae78e6a1426177a6b8c5052eaf1f0e134bfa2aa73eb92f",
+      "original_sha256": "9a607c0924df824750ae78e6a1426177a6b8c5052eaf1f0e134bfa2aa73eb92f",
+      "status": "unchanged"
+    },
+    "Chowla.Sample.Schedule": {
+      "lean_sha256": "7c8e667990a28183e2cad6c4cb05774ecd1256ee99603b6549dfbda69e2b5ad2",
+      "original_sha256": "7c8e667990a28183e2cad6c4cb05774ecd1256ee99603b6549dfbda69e2b5ad2",
+      "status": "unchanged"
+    },
+    "Chowla.Sample.Seed": {
+      "lean_sha256": "3c1dfb39e6da4086e0b3aa8641fad9b5edbcdbd9cf1254d3a15f64589f79aa1f",
+      "original_sha256": "3c1dfb39e6da4086e0b3aa8641fad9b5edbcdbd9cf1254d3a15f64589f79aa1f",
+      "status": "unchanged"
+    },
+    "Chowla.Sample.SeedScale": {
+      "lean_sha256": "01c4b2022383e47785d90e1cff05d299e14b78884481e0066c475e539b3001ad",
+      "original_sha256": "01c4b2022383e47785d90e1cff05d299e14b78884481e0066c475e539b3001ad",
+      "status": "unchanged"
+    },
+    "Chowla.Sample.Selection": {
+      "lean_sha256": "5f588873e57b463ea077cf0eb29ab9e69b141e326554a2a21a4a293975265870",
+      "original_sha256": "5f588873e57b463ea077cf0eb29ab9e69b141e326554a2a21a4a293975265870",
+      "status": "unchanged"
+    },
+    "Chowla.Sample.Start": {
+      "lean_sha256": "7377816f5bce66fb0c3e313ec313bee709032c6b229449f99b284afacddcf33c",
+      "original_sha256": "73c3f90aebcb997dd72d1cf221503708084d1b2e62de2ef8ecf15e0fc5913bac",
+      "status": "adapted"
+    },
+    "Chowla.Sample.Suffix": {
+      "lean_sha256": "3105e0226444932f00cb4075def7a7c56878a0b10ac35870dbb13c32098823c2",
+      "original_sha256": "0650cabe2fcd34c0d69e7b3f23b5d6140c98971131d73d79f26917fc50f60161",
+      "status": "compatibility"
+    },
+    "Chowla.Sample.Summation": {
+      "lean_sha256": "f908ebdd0c86d8a5b81330fa80ff29e38301d007150176b268bd09323f54d6cd",
+      "original_sha256": "fb9387d1b4445de46d5e526a4bc6eeb0e44e7fd4ac69047d4eb605defab455bd",
+      "status": "compatibility"
+    },
+    "Chowla.Sample.Terminal": {
+      "lean_sha256": "88b86ee40000dcc77bb57f08411b3159dcc122b95f82d4fb1aae29f99f1f0169",
+      "original_sha256": "863af62f82fd53956432e72e5b94ae582f1e03e96b82e39bf4ca4b1cc0811f6b",
+      "status": "compatibility"
+    },
+    "Chowla.Sample.Variance": {
+      "lean_sha256": "572e6c43054d495e89dd533294e214675ba175898b6bfbabaaf17abc482d2216",
+      "original_sha256": "572e6c43054d495e89dd533294e214675ba175898b6bfbabaaf17abc482d2216",
+      "status": "unchanged"
+    },
+    "Chowla.Sample.Weights": {
+      "lean_sha256": "3d4490d9f871dd2739a3fed0be7acab7df8ad2e652faf818dd7ab7872b6ac68b",
+      "original_sha256": "3d4490d9f871dd2739a3fed0be7acab7df8ad2e652faf818dd7ab7872b6ac68b",
+      "status": "unchanged"
+    },
+    "Chowla.Sample.Word": {
+      "lean_sha256": "ec6ff6fc4b60542bd51d7941d331c0b6d1998e52f3e2459cee71fd07f08763c4",
+      "original_sha256": "ec6ff6fc4b60542bd51d7941d331c0b6d1998e52f3e2459cee71fd07f08763c4",
+      "status": "unchanged"
+    },
     "Chowla.Sieve": {
       "lean_sha256": "68daeee702968815247acba4c959c7aa9f48ebe62f993e49aabe02e019a27211",
       "original_sha256": "68daeee702968815247acba4c959c7aa9f48ebe62f993e49aabe02e019a27211",
@@ -3617,9 +4412,9 @@
       "status": "unchanged"
     },
     "Chowla.Sieve.Endpoint": {
-      "lean_sha256": "3b564f8203aa75d97781d5447ebd420282ecc4a36a28146a23ca4adb6adc9215",
+      "lean_sha256": "b2839b372c590edee7d7ed51ce60249fd79d05befb5be3bbd14fb3975bd68d04",
       "original_sha256": "3b564f8203aa75d97781d5447ebd420282ecc4a36a28146a23ca4adb6adc9215",
-      "status": "unchanged"
+      "status": "adapted"
     },
     "Chowla.Sieve.Euler": {
       "lean_sha256": "3019dcb98df10df8149f5495d87972e063749c203f395b808bdcc9ffdb5d6842",
@@ -3707,9 +4502,9 @@
       "status": "unchanged"
     },
     "Chowla.Sieve.Selection": {
-      "lean_sha256": "215a946ffd8835e32f6ed668436cafc25b4cced640e2b6c2f75e5b7333b7fbd5",
+      "lean_sha256": "5e16c41d974e10dd029ddf5c7826868a894c9a55dd21b9ee0cdc8384af1bad9a",
       "original_sha256": "215a946ffd8835e32f6ed668436cafc25b4cced640e2b6c2f75e5b7333b7fbd5",
-      "status": "unchanged"
+      "status": "adapted"
     },
     "Chowla.Sieve.Sharpen": {
       "lean_sha256": "c2d71cbc6ba56952605c44a7f82540f3164397e788b7e113e83621db42b88329",
@@ -4336,6 +5131,36 @@
       "original_sha256": "dc441a8cb26cfc8c43fef254d8cbe31edd8fd65f30ee9210981a41ae60c75610",
       "status": "unchanged"
     },
+    "Chowla.Tuning.Correction": {
+      "lean_sha256": "62675201e19e2f0aae5f788f704cb75308e56006e959afbdb13ce5efb0a12d2e",
+      "original_sha256": null,
+      "status": "new"
+    },
+    "Chowla.Tuning.Isolate": {
+      "lean_sha256": "d6d639aa3cab412ccc80398a01898f9a86aee72fd6a820ca98e088509bb632a1",
+      "original_sha256": null,
+      "status": "new"
+    },
+    "Chowla.Tuning.Slow": {
+      "lean_sha256": "49988b90964f7c1e82c9929a9902c09724da89eda1f8ae5acc3e49c8cd23787f",
+      "original_sha256": null,
+      "status": "new"
+    },
+    "Chowla.Tuning.Spectrum": {
+      "lean_sha256": "553a5de6eefd6c40aeaab84f0b7379c72def7826e9a27bcef262be009eeaec72",
+      "original_sha256": null,
+      "status": "new"
+    },
+    "Chowla.Tuning.Uniform": {
+      "lean_sha256": "51ad50e0916f077428df7a6befaacd9a3682785280501ef4d2472450394dba23",
+      "original_sha256": null,
+      "status": "new"
+    },
+    "Chowla.Tuning.Variation": {
+      "lean_sha256": "76867dbbf8f040149d503666be68f52300987ef3febb3487dc6a79fe15e2b075",
+      "original_sha256": null,
+      "status": "new"
+    },
     "Chowla.Vertical.Abelian": {
       "lean_sha256": "9f3a796f7e81ab083600de1cc6a779e39abfc77a10861128c7aa990e95b6d061",
       "original_sha256": "752f382ae8b3ed5f19da0deea28d8c3956758f6eab47fcbd97915e8aef3d386b",
@@ -4461,30 +5286,65 @@
       "original_sha256": "0dcf9d540b77193ad59fb8bd6eee76ac53d09132cd2497ad934f7390c9c8a6ae",
       "status": "unchanged"
     },
+    "Chowla.Waves.Across": {
+      "lean_sha256": "76666106000b969c3feb36f47a35970f1611be87a01525e63ecf7ec818d0de7a",
+      "original_sha256": null,
+      "status": "new"
+    },
+    "Chowla.Waves.Auxiliary": {
+      "lean_sha256": "bc9aba2cf9eea0271266a9c2ce45b2509d77549688d3cef9f96126322216eb99",
+      "original_sha256": "a6559f5351f19936336695a51fc8842033b21bf818bb776f2ce70ccd3c4460c4",
+      "status": "adapted"
+    },
     "Chowla.Waves.Budget": {
       "lean_sha256": "bb36291bfdb0fcd2ebe666886e849a37be121fc57f8e7638becc6cc3dafddd4d",
       "original_sha256": "9f4f9eae825c5f502f2a682e677bd942d275a66319a7a86670d162f7927b471c",
       "status": "compatibility"
     },
+    "Chowla.Waves.Detection": {
+      "lean_sha256": "a7187569216e5e7bc5a8d339aae3efba54e04c9815ec5dfe177c589aafbac25a",
+      "original_sha256": "76cf26ad8ebefa4f511b9715a0d061bf6fca4ac4533cc388cadb8ab55f79b8cc",
+      "status": "adapted"
+    },
     "Chowla.Waves.Energy": {
-      "lean_sha256": "ae69f4301752575de329b34ca9ed7709c22c794c0c828c410f672f15d8184849",
+      "lean_sha256": "1a0c0ead7f785e5f88f89bb79ef7b8de952364d0a92a20d6aa5579995ca7f051",
       "original_sha256": "91cb0e027b054d4a1cb46d67c967cfd518c4c5b2fc6553a462c6bbe1acfee087",
-      "status": "compatibility"
+      "status": "adapted"
+    },
+    "Chowla.Waves.Exit": {
+      "lean_sha256": "28e0393203b50e17f08196c3effc378d60731d8f5f7668e754ab9eac1a5be327",
+      "original_sha256": "208831768ca7c6a35375d93d2016dce0851ed241b8ca1a6179c080874c8d553d",
+      "status": "adapted"
     },
     "Chowla.Waves.Moving": {
       "lean_sha256": "54befe80c8806a6d424c4579e63f3e70cbc2cc449ccaa2b82e8e38c1a04c4bc6",
       "original_sha256": "54befe80c8806a6d424c4579e63f3e70cbc2cc449ccaa2b82e8e38c1a04c4bc6",
       "status": "unchanged"
     },
+    "Chowla.Waves.Plain": {
+      "lean_sha256": "6c700eee8249cfc9cfa76c0855afd9fd2743351be99ac1afcff1213235e29637",
+      "original_sha256": "f06fbc707c1cb82302bf7a30b722486b655a781059188d24228e575a8743d60b",
+      "status": "adapted"
+    },
     "Chowla.Waves.Prefix": {
-      "lean_sha256": "47627c3746b4a344bd4de11eec353edcc73a9aeaacbc0e4e4c747a1ead2b17aa",
+      "lean_sha256": "ecd8e9b74f11d09fbfe1c4dc03afc90b4c57bd3307b5aa764d79e6711922b914",
       "original_sha256": "30d1b4a652d40e6d96212ecafd1befb4b176be8c78251d86357a1f0214397b6f",
-      "status": "compatibility"
+      "status": "adapted"
+    },
+    "Chowla.Waves.Scalar": {
+      "lean_sha256": "b0817f966db614a59f02d3dcc97c9c3bbff995369efff15f8e03ccd6682234f4",
+      "original_sha256": null,
+      "status": "new"
     },
     "Chowla.Waves.Scales": {
       "lean_sha256": "5d51205e7ebc9414d37c7d0fd57261d5fe2949c428358e8d017fec5ee4e53f9e",
       "original_sha256": "077121a0468e94f054610f210f5199c5368aeeaca3b097fd27dc50acf85b4284",
       "status": "compatibility"
+    },
+    "Chowla.Waves.Scores": {
+      "lean_sha256": "04524d473abc12ba616084e6e5e63551ee09e1dc826ab1df492fe183f1e818a7",
+      "original_sha256": null,
+      "status": "new"
     },
     "Chowla.Waves.Short": {
       "lean_sha256": "4f300f8debb55f491dc236faae4bb0c4e82f5d13b2532bb71f25f58754282a9c",
@@ -4495,6 +5355,11 @@
       "lean_sha256": "a9d25cfa6b78a1704eb2f6c13491fd4fb95cd88550c2bf74580ae3531868096c",
       "original_sha256": "4ca1b5d5ee74e002fa68a204ef0035ece48a7e102912e5097f5443ba0bc4453a",
       "status": "adapted"
+    },
+    "Chowla.Waves.Upper": {
+      "lean_sha256": "dd19282de413f53539b4e212bdf93b2bfcbfd1c9837a1004f67f5fe7c5b1e91e",
+      "original_sha256": null,
+      "status": "new"
     },
     "Chowla.Witness.Box": {
       "lean_sha256": "436fd852ce15cd05ad6765eb330b4d223fb66096dc8a51b52617964fb9e6d925",

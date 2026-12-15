@@ -1,3 +1,4 @@
+/- Modified for complex arrays and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
 module
 
 public import Chowla.Law.Products
@@ -169,25 +170,25 @@ of the number of waves. No positivity assumption on the weight is required. -/
 theorem Fit.wave_jensen (hf : Fit u b f (t^2)) (ht : 0 < t) (W : D → Fin H → ℂ)
     (hW : ∀ d i, ‖W d i‖ ≤ 1) (hV : Reads ∅ V) (hC : ∀ X n, |V X n| ≤ C)
     (hE : Exterior (((range H) ×ˢ (range H)).image (fun p => (p.1 : ℚ) - p.2)) f) :
-    I u b (waveMax W V f) ≤ I u b (waveMax W V (fun _ n => L n)) +
+    I u b (waveMax W V f) ≤ I u b (waveMax W V u.y) +
       H * (t^2 * (b * C^2) + t^2) / (2*t) := by
   let R : Fin H → Obs := fun i X n =>
-    (f X (n + i.val) - L (n + i.val)) * waveTest W V f i X n
+    (f X (n + i.val) - u.y X (n + i.val)) * waveTest W V f i X n
   have hR : ∀ i ∈ univ, Bdd (R i) := fun i _ =>
-    ((hf.bound.bdd.comp (· + i.val)).sub (bdd_L.comp (· + i.val))).mul (hV.bdd.waveTest W f i)
+    ((hf.bound.bdd.comp (· + i.val)).sub (u.bdd_y.comp (· + i.val))).mul (hV.bdd.waveTest W f i)
   have htest (i : Fin H) : I u b (R i) ≤ (t^2 * (b * C^2) + t^2) / (2*t) := by
     have h := hf.test i.val (exterior_waveTest W hV hE i)
       (fun X n => (abs_waveTest_le W hW V f i X n).trans (hC X _)) ht
-    have he : (fun X n => (L (n + i.val) - f X (n + i.val)) * waveTest W V f i X n) =
+    have he : (fun X n => (u.y X (n + i.val) - f X (n + i.val)) * waveTest W V f i X n) =
         (fun X n => (-1) * R i X n) := by
       funext X n
       simp only [R, neg_one_mul, ← neg_mul, neg_sub]
     rw [he, I_const_mul u b _ (hR i (mem_univ i)), neg_one_mul, abs_neg] at h
     exact (le_abs_self _).trans h
   rw [add_comm, ← sub_le_iff_le_add, ← I_sub u b (hV.bdd.waveMax hf.bound.bdd W)
-    (hV.bdd.waveMax bdd_L W)]
-  refine (I_mono u b ((hV.bdd.waveMax hf.bound.bdd W).sub (hV.bdd.waveMax bdd_L W))
-    (bdd_sum univ R hR) (waveMax_sub_le W V f (fun _ n => L n))).trans ?_
+    (hV.bdd.waveMax u.bdd_y W)]
+  refine (I_mono u b ((hV.bdd.waveMax hf.bound.bdd W).sub (hV.bdd.waveMax u.bdd_y W))
+    (bdd_sum univ R hR) (waveMax_sub_le W V f u.y)).trans ?_
   rw [I_sum u b univ R hR]
   refine (sum_le_card_nsmul univ (fun i => I u b (R i))
     ((t^2 * (b * C^2) + t^2) / (2*t)) (fun i _ => htest i)).trans ?_

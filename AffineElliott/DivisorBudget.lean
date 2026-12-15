@@ -47,7 +47,7 @@ theorem raw_to_budget {b : ℕ} {f : ℕ → ℝ} {L : ℝ}
     ∀ᶠ N : ℕ in atTop, ∑ n ∈ Ioc 0 (b*N), f n ≤ 2 * L * N := by
   apply Filter.mem_iff_ultrafilter.mpr
   intro U hU
-  let u : Cut := ⟨U,hU⟩
+  let u : Cut := ⟨U,hU,fun _ _ => 0,by simp,by simp⟩
   have hh := (tendsto_I u b hf).eventually (gt_mem_nhds (show I u b (fun _ n => f n) < 2*L by
     linarith [h u]))
   change ∀ᶠ N in (u.U:Filter ℕ), ∑ n ∈ Ioc 0 (b*N), f n ≤ 2 * L * N

@@ -85,10 +85,6 @@
       "lean_sha256": "67d5c269c47cebf9379460ac5c3e148d29e2fe825869f9854fc8f2411e0adef8",
       "original_sha256": "67d5c269c47cebf9379460ac5c3e148d29e2fe825869f9854fc8f2411e0adef8"
     },
-    "Chowla.Law.Basic": {
-      "lean_sha256": "da38fe2868c58972bc4b4ed03d987142150945ccf13ffb29f98890b99bf31074",
-      "original_sha256": "da38fe2868c58972bc4b4ed03d987142150945ccf13ffb29f98890b99bf31074"
-    },
     "Chowla.Law.Integral": {
       "lean_sha256": "010c1a4c0f2a5a03f8818969351742abea6faee33d05f3c197647eebab553118",
       "original_sha256": "010c1a4c0f2a5a03f8818969351742abea6faee33d05f3c197647eebab553118"

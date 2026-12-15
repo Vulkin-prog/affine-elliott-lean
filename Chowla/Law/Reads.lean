@@ -1,9 +1,11 @@
+/- Modified for complex arrays and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
 module
 
 public import Chowla.Basic
 public import Mathlib.Tactic.Ring
+public import Mathlib.Order.Filter.AtTopBot.Basic
 
-/-! # Finite observations of ordinary Liouville samples
+/-! # Finite observations of real arrays
 
 The two natural-number inputs are the scale and the sampled integer. A site of a
 sign query is its rational intercept divided by its positive integral slope.
@@ -12,17 +14,49 @@ sign query is its rational intercept divided by its positive integral slope.
 @[expose] public section
 
 namespace Chowla.Law
+open Filter
+
+/-- A finite-alphabet array with the fixed-dilation law of a real signal.
+Several queries of this kind are allowed in a single observation. -/
+structure Query (g : ℕ → ℕ → ℝ) : Prop where
+  finite : (Set.range (Function.uncurry g)).Finite
+  scale : ∀ d : ℕ, 0 < d → ∀ᶠ X in atTop, ∀ n, g X (d*n) = L d * g X n
+
+/-- Pullback at a multiple of d, with exact reading even at the finite
+initial stages where no dilation identity was required. -/
+theorem Query.pull {g : ℕ → ℕ → ℝ} (h : Query g) (d : ℕ) (hd : 0 < d) :
+    ∃ k, Query k ∧ ∀ X m, k X (d*m) = g X m := by
+  obtain ⟨N,hN⟩ := eventually_atTop.mp (h.scale d hd)
+  let k : ℕ → ℕ → ℝ := fun X n => if N ≤ X then g X n / L d else g X (n/d)
+  refine ⟨k, ⟨?_,?_⟩,?_⟩
+  · refine (h.finite.union (h.finite.image (fun x => x/L d))).subset ?_
+    rintro _ ⟨⟨X,n⟩,rfl⟩
+    change k X n ∈ _
+    unfold k
+    split
+    · exact .inr ⟨g X n, ⟨(X,n),rfl⟩,rfl⟩
+    · exact .inl ⟨(X,n/d),rfl⟩
+  · intro e he
+    filter_upwards [eventually_ge_atTop N,h.scale e he] with X hx hs n
+    simp only [k,ite_eq_left hx, hs n,mul_div_assoc]
+  · intro X m
+    have hL : L d ≠ 0 := Int.cast_ne_zero.mpr (ArithmeticFunction.liouville_ne_zero hd.ne')
+    unfold k
+    split
+    next h => rw [hN X h m, mul_div_cancel_left₀ _ hL]
+    exact congrArg (g X) (Nat.mul_div_cancel_left _ hd)
+
 
 /-- A real observation formed from finite residue and time tests, together with
-Liouville queries at sites from `J`. -/
+finite-alphabet queries at sites from `J`. -/
 inductive Reads (J : Finset ℚ) : (ℕ → ℕ → ℝ) → Prop where
   | const (a : ℝ) : Reads J (fun _ _ => a)
   | residue (q : ℕ) (hq : 0 < q) (F : ℕ → ℝ) :
       Reads J (fun _ n => F (n % q))
   | threshold (a b : ℕ) (c : ℤ) :
       Reads J (fun X n => if (a : ℤ) * n ≤ (b : ℤ) * X + c then 1 else 0)
-  | sign (a : ℕ) (c : ℤ) (ha : 0 < a) (hc : (c : ℚ) / a ∈ J) :
-      Reads J (fun _ n => L (((a : ℤ) * n + c).toNat))
+  | sign (y : ℕ → ℕ → ℝ) (hy : Query y) (a : ℕ) (c : ℤ) (ha : 0 < a) (hc : (c : ℚ) / a ∈ J) :
+      Reads J (fun X n => y X (((a : ℤ) * n + c).toNat))
   | map {f : ℕ → ℕ → ℝ} (hf : Reads J f) (F : ℝ → ℝ) :
       Reads J (fun X n => F (f X n))
   | map₂ {f g : ℕ → ℕ → ℝ} (hf : Reads J f) (hg : Reads J g) (F : ℝ → ℝ → ℝ) :
@@ -42,7 +76,7 @@ theorem mono (hf : Reads J f) (hJK : J ⊆ K) : Reads K f := by
   | const a => exact .const a
   | residue q hq F => exact .residue q hq F
   | threshold a b c => exact .threshold a b c
-  | sign a c ha hc => exact .sign a c ha (hJK hc)
+  | sign y hy a c ha hc => exact .sign y hy a c ha (hJK hc)
   | map _ F ih => exact ih.map F
   | map₂ _ _ F ih ig => exact ih.map₂ ig F
 
@@ -93,15 +127,10 @@ theorem finite_range (hf : Reads J f) :
     rintro _ ⟨⟨X, n⟩, rfl⟩
     change (if (a : ℤ) * n ≤ (b : ℤ) * X + c then (1 : ℝ) else 0) ∈ _
     split <;> simp
-  | sign a c ha hc =>
-    refine (Set.Finite.insert (0 : ℝ) (Set.Finite.insert 1 (Set.finite_singleton (-1)))).subset ?_
-    rintro _ ⟨⟨X, n⟩, rfl⟩
-    change L (((a : ℤ) * n + c).toNat) ∈ _
-    generalize ((a : ℤ) * n + c).toNat = m
-    by_cases hm : m = 0
-    · simp [hm, L]
-    · rcases neg_one_pow_eq_or ℤ (ArithmeticFunction.cardFactors m) with h | h <;>
-        simp [L, ArithmeticFunction.liouville_apply hm, h]
+  | sign y hy a c ha hc =>
+    refine hy.finite.subset ?_
+    rintro _ ⟨⟨X,n⟩,rfl⟩
+    exact ⟨(X,((a : ℤ) * n + c).toNat),rfl⟩
   | map _ F ih =>
     refine (ih.image F).subset ?_
     rintro _ ⟨x, rfl⟩
@@ -145,19 +174,6 @@ private theorem affine_threshold {u d n m : ℕ} (hd : 0 < d) (v : ℤ)
   rw [Int.natCast_mul, Int.natCast_mul]
   omega
 
-private theorem affine_sign {u d n m : ℕ} (hd : 0 < d) (v : ℤ)
-    (he : (d : ℤ) * m = (u : ℤ) * n + v) (a : ℕ) (c : ℤ) :
-    L (((↑(a * u : ℕ) : ℤ) * n + (a * v + d * c)).toNat) / L d =
-      L (((a : ℤ) * m + c).toNat) := by
-  have eq : (↑(a * u : ℕ) : ℤ) * n + (a * v + d * c) =
-      (d : ℤ) * (a * (m : ℤ) + c) := by
-    rw [Int.natCast_mul, mul_add (d : ℤ), mul_left_comm (d : ℤ) (a : ℤ) (m : ℤ), he]
-    ring
-  have hL : L d ≠ 0 := Int.cast_ne_zero.mpr (ArithmeticFunction.liouville_ne_zero hd.ne')
-  rw [eq, nat_mul_toNat, show ∀ m, L (d * m) = L d * L m from fun m => by
-    simp only [L, ArithmeticFunction.liouville_apply_mul, Int.cast_mul]]
-  exact mul_div_cancel_left₀ _ hL
-
 /-- On any set where `φ(n) = (u n + v) / d` exactly, the original observation
 can be read at `φ(n)` using only the transformed sites. The extension outside
 that set is unspecified. -/
@@ -176,7 +192,7 @@ theorem affineOn (hf : Reads J f) {u d : ℕ} (hu : 0 < u) (hd : 0 < d)
     refine ⟨_, .threshold (a*u) (d*b) (d*c-a*v), ?_⟩
     intro X n hn
     simp only [affine_threshold hd v (he n hn) a b X c]
-  | sign a c ha hc =>
+  | sign y hy a c ha hc =>
     have hm : (↑(a * v + d * c : ℤ) : ℚ) / (a * u : ℕ) ∈
         J.image (fun r => ((d : ℚ) * r + v) / u) := by
       refine Finset.mem_image.mpr ⟨(c : ℚ) / a, hc, ?_⟩
@@ -184,8 +200,14 @@ theorem affineOn (hf : Reads J f) {u d : ℕ} (hu : 0 < u) (hd : 0 < d)
       rw [Int.cast_add, Int.cast_mul, Int.cast_mul, Int.cast_natCast, Int.cast_natCast,
           Nat.cast_mul, div_mul_eq_div_div, add_div _ _ (a : ℚ), mul_div_cancel_left₀ _ ha',
           mul_div_assoc (d : ℚ), add_comm (v : ℚ)]
-    refine ⟨_, (Reads.sign (a*u) (a*v+d*c) (Nat.mul_pos ha hu) hm).map (· / L d), ?_⟩
-    exact fun _ n hn => affine_sign hd v (he n hn) a c
+    obtain ⟨k,hk,hkd⟩ := hy.pull d hd
+    refine ⟨_, Reads.sign k hk (a*u) (a*v+d*c) (Nat.mul_pos ha hu) hm, ?_⟩
+    intro X n hn
+    have eq : (↑(a * u : ℕ) : ℤ) * n + (a * v + d * c) =
+        (d : ℤ) * (a * (φ n : ℤ) + c) := by
+      rw [Int.natCast_mul, mul_add (d : ℤ), mul_left_comm (d : ℤ) (a : ℤ) (φ n : ℤ), he n hn]
+      ring
+    rw [eq, nat_mul_toNat,hkd]
   | map _ F ih =>
     obtain ⟨g, hg, eg⟩ := ih
     exact ⟨_, hg.map F, fun X n hn => congrArg F (eg X n hn)⟩

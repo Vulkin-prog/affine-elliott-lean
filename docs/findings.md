@@ -41,7 +41,7 @@ Here $D\le a\le b\le2D$. The set of integer points of $J$ must contain all inter
 2. [PrimePole](../AffineElliott/PrimePole.lean) keeps the residue in the translated Perron formula. Its primitive differs from the unit average of the primitive by at most one since the integrand has modulus one. Higher prime powers contribute at most $2\sqrt{x}\log x$. This gives the complex log-weighted prefix bound `sharp_prime_prefix`.
 3. [PrimeIntegral](../AffineElliott/PrimeIntegral.lean) and [PrimeCells](../AffineElliott/PrimeCells.lean) subtract the continuous mass in each cell before Abel summation. Freezing $1/\log v$ at the upper endpoint costs at most its drop across the cell. The errors telescope.
 4. [PrimeEnds](../AffineElliott/PrimeEnds.lean) and [PrimeInterval](../AffineElliott/PrimeInterval.lean) handle the two endpoint choices with an additive error at most two in the sum and $2/\log 2$ in the integral. [PrimeSums](../AffineElliott/PrimeSums.lean) gives `prime_sums` and packages its assertion as `PrimeSumsStatement`.
-5. The default proof uses the explicit half-plane hypothesis in `ErdosGRH.Bridge.Defs`. The [optional application](../scripts/grh/PrimeSums.lean.in) fills precisely that hypothesis with `New.grh`. Lean checked the resulting theorem `prime_sums_unconditional` with no hypothesis about zeros and [only the usual axioms](prime-unconditional.json). This additional verification concerns the prime estimate. Proposition 2.1 and Theorem 1.1 remain open here.
+5. The default proof uses the explicit half-plane hypothesis in `ErdosGRH.Bridge.Defs`. The [optional application](../scripts/grh/PrimeSums.lean.in) fills precisely that hypothesis with `New.grh`. Lean checked the resulting theorem `prime_sums_unconditional` with no hypothesis about zeros and [only the usual axioms](prime-unconditional.json). The optional verification below also applies it to Proposition 2.1. Theorem 1.1 remains open here.
 
 ## A different finite argument for Proposition 2.2
 
@@ -71,7 +71,7 @@ Taking expectations and using $\log R\le 2\rho\sum_p|f_p|$ gives an upper bound 
 * [Extraction](../AffineElliott/Extraction.lean) reindexes the rows by a bijection. The discarded terms are estimated by injection into an ordinary prefix at each site, then by a union bound in [SampleLoss](../AffineElliott/SampleLoss.lean). [SampleEstimate](../AffineElliott/SampleEstimate.lean) combines this with the prediction inequality.
 * Write $U=\exp((c-\gamma)(\log\log Q)^2)$ and $V=\exp((c+\gamma)(\log\log Q)^2)$ with the constant of the divisor supply. At target error $\eta$ take $\gamma=c/(8s+2)$, $\rho=\exp(-4\gamma(\log\log Q)^2)$, $\tau=\eta/(\rho^s V)$. Then $\rho^{2s}V\ge1$ and eventually $\rho V/U\le\eta^2$. The [normalization](../AffineElliott/SampleNormalize.lean) gives a bound $C_{s,h}\eta X$ with no dependence on $Q$ in $C_{s,h}$. Choose $Q$ first, then take $X$ to infinity. [ShiftSampling](../AffineElliott/ShiftSampling.lean) uses a single rotation of the periodic weight at each scale to control the modulus.
 
-This replaces the conditional entropy argument with a finite calculation on four complex signs. It also shows that one can use just the $u=0$ nonnegative-shift moments throughout Proposition 2.2. The proof of these input moments under the hypotheses of Proposition 2.1 is a separate obligation.
+This replaces the conditional entropy argument with a finite calculation on four complex signs. It also shows that one can use just the $u=0$ nonnegative-shift moments throughout Proposition 2.2. The input moments are proved below without calling the complex sampling conclusion recursively.
 
 ## Proposition 2.1 and Section 10
 
@@ -109,4 +109,31 @@ The [endpoint calculation](../Chowla/Mellin/Cofactor.lean) uses both sharp prefi
 
 [Terminal.Proof](../Chowla/Terminal/Proof.lean) completes the reduction to the preceding Mellin estimate. A scene records its own signal. The two prime multipliers in a paired term are retained through the change of variables. They disappear only when taking a norm, since their product has modulus one. All the comparisons and net sizes are uniform over the signal. The argument therefore applies to triangular arrays whose rows have no relation to one another.
 
-[Native](../Chowla/Ladder/Native.lean) chooses the detecting class from the interval inverse theorem, then fixes its complexity before asking for any tolerance in the maximal estimate. The two approximation estimates and the terminal bound apply to the same class. [NativeBlocks](../AffineElliott/NativeBlocks.lean) gives the resulting convergence for any admissible sequence of growing lengths on comparable dyadic intervals. Its only number-theoretic input beyond the array assumptions is Dirichlet nonvanishing to the right of the critical line. Recovery of shift moments is the remaining step of Proposition 2.1 at this stage.
+[Native](../Chowla/Ladder/Native.lean) chooses the detecting class from the interval inverse theorem, then fixes its complexity before asking for any tolerance in the maximal estimate. The two approximation estimates and the terminal bound apply to the same class. [NativeBlocks](../AffineElliott/NativeBlocks.lean) gives the resulting convergence for any admissible sequence of growing lengths on comparable dyadic intervals. Its only number-theoretic input beyond the array assumptions is Dirichlet nonvanishing to the right of the critical line. The next argument recovers the shift moments.
+
+## Recovery of complex moments
+
+[OneArray](../AffineElliott/OneArray.lean) proves Proposition 2.1, including both signs of each integral shift, the prescribed progression and the choice of conjugation independently at each shift. No fixedness of the rows, phases, or test constants across different arrays is needed beyond the uniform quantifiers of [ArrayControl](../AffineElliott/Outer.lean). Here is the alternative route through §11. It gives two additional useful lemmas.
+
+### A slow change of the prime phases
+
+Let $X_i\to\infty$ and prescribe arbitrary phases $\xi_i(p)$ on primes. [slow_solution](../Chowla/Tuning/Slow.lean) supplies unit functions $z_i(n)$ with $z_i(pn)=\xi_i(p)z_i(n)$, eventually for each fixed prime and all positive $n$. For fixed $j$ and $B>0$,
+
+$$
+\sup_{M\le BX_i}\frac1{X_i}\sum_{1\le n\le M}|z_i(n+j)-z_i(n)|\to 0 .
+$$
+
+The quantifier on $p$ matters. There is no claim of exact action simultaneously up to the full array cutoff in this construction.
+
+* For a fixed finite set of primes and precision, [uniform](../Chowla/Tuning/Uniform.lean) finds a bounded frequency $t$ for which $p^{it}$ approximates all targets. The bound is uniform in the target vector. To see this, [expand](../Chowla/Tuning/Spectrum.lean) the product of $(e^{it\log p}+\xi(p))^k$. The frequencies are distinct by unique factorization. One coefficient has modulus at least $2^{k|P|}/(k+1)^{|P|}$. [Successive half-period translations](../Chowla/Tuning/Isolate.lean) isolate that coefficient in a bounded interval. If some coordinate misses its target everywhere, the parallelogram identity bounds the product by $2^{k|P|}r^k$ for a fixed $r<1$. Choose $k$ large first.
+* [Correct](../Chowla/Tuning/Correction.lean) $n^{it}$ by multiplying it by the product of $(\xi_i(p)/p^{it})^{v_p(n)}$ on the selected primes. On average the accumulated error is bounded by the sum of the individual errors, since $\sum_{n\le M}v_p(n)=v_p(M!)\le M$. The shift error for bounded $t$ tends to zero. A diagonal choice of the finite set and precision gives the claimed simultaneous properties.
+
+### Real moments and a second use of sampling
+
+[Carrier](../AffineElliott/Carrier.lean) takes $\xi_i(p)=\lambda(p)/\omega_i(p)$. Then the real projections of $z_i r_i$ and $-iz_i r_i$ have the ordinary Liouville dilation law at every fixed integer eventually. The proof transports the maximal block estimate *before* applying the recovery argument. [Local](../Chowla/Projection/Local.lean) uses both the original row and its conjugate, freezes the slow multiplier at the beginning of a block and bounds the total variation error using the preceding limit at each fixed length. [Cut](../Chowla/Projection/Cut.lean) handles repeated integer cutoffs by selecting rows in the fibres and filling missing scales with zero.
+
+The real observable may take all values in $[-1,1]$. The amended [finite tests](../Chowla/Law/Rounding.lean) round with an odd map, preserving the sign action. The error of a product is bounded by the sum of the errors of its factors. In the sample dictionary a fixed finite range is allowed before sending the window size to infinity. [Scalar](../Chowla/Waves/Scalar.lean) gives the real correlation identity. For the periodic weights, [Residue](../Chowla/Projection/Residue.lean) uses translates separated by multiples of the period exceeding the diameter of the shifts. Distinct translates give disjoint products, hence orthogonality. This yields the [real prefix estimates](../AffineElliott/RealMoments.lean).
+
+Apply Proposition 2.2 to each real projection with [one extra site](../AffineElliott/Extend.lean) carrying $\overline{z_i(n+1)}$. That site is allowed to coincide with another auxiliary site. [Recombine](../AffineElliott/Recombine.lean) reconstructs $r_i(n)$ with an error bounded by $|z_i(n+1)-z_i(n)|$. Only the real prefix estimates enter this invocation of sampling. [Translation](../AffineElliott/Translate.lean) and [reindexing](../AffineElliott/MixedArrays.lean) then allow distinct integer shifts and even a separate admissible array at every site.
+
+The default theorem assumes Dirichlet nonvanishing. [The optional composition](../scripts/grh/OneArray.lean.in) specializes it using the independent Lean proof of that input. Its [axiom report](arrays-unconditional.json) concerns this composition. No assertion about Theorem 1.1 follows from Proposition 2.1 alone.

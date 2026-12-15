@@ -1,3 +1,4 @@
+/- Modified for complex arrays and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
 module
 
 public import Chowla.Basic
@@ -22,6 +23,11 @@ namespace Chowla.Law
 structure Cut where
   U : Ultrafilter ℕ
   large : (U : Filter ℕ) ≤ atTop
+  /-- Bounded real letter at the stage and integer site of the sample. -/
+  y : ℕ → ℕ → ℝ
+  unit : ∀ X n, |y X n| ≤ 1
+  /-- The identities are eventually exact at each fixed dilation. -/
+  scale : ∀ d : ℕ, 0 < d → ∀ᶠ X in atTop, ∀ n, y X (d*n) = L d * y X n
 
 abbrev Obs := ℕ → ℕ → ℝ
 
@@ -38,6 +44,10 @@ def I (u : Cut) (b : ℕ) (f : Obs) : ℝ :=
 variable {f g : Obs} {C : ℝ}
 
 theorem UnitBound.bdd (hf : UnitBound f) : Bdd f := ⟨1, hf⟩
+
+theorem Cut.unit_y (u : Cut) : UnitBound u.y := u.unit
+
+theorem Cut.bdd_y (u : Cut) : Bdd u.y := u.unit_y.bdd
 
 theorem bdd_const (c : ℝ) : Bdd fun _ _ => c := ⟨|c|, fun _ _ => le_rfl⟩
 

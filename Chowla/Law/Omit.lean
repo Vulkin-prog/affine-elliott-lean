@@ -1,3 +1,4 @@
+/- Modified for complex arrays and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
 module
 
 public import Chowla.Law.Swap
@@ -23,11 +24,11 @@ theorem loss_le_dist (u : Cut) (b : ℕ) (hf : UnitBound f) (hg : UnitBound g) :
   rw [← I_const_mul _ _ _ (hg.bdd.sub hf.bdd).abs]
   unfold loss sqerr
   have h := (bdd_const 4).mul (hg.bdd.sub hf.bdd).abs
-  rw [← I_add _ _ (bdd_L.sub hg.bdd).sq h]
-  apply I_mono _ _ (bdd_L.sub hf.bdd).sq ((bdd_L.sub hg.bdd).sq.add h)
+  rw [← I_add _ _ (u.bdd_y.sub hg.bdd).sq h]
+  apply I_mono _ _ (u.bdd_y.sub hf.bdd).sq ((u.bdd_y.sub hg.bdd).sq.add h)
   intro X n
-  have t : |2 * L n - f X n - g X n| ≤ 4 := by
-    obtain ⟨x,y⟩ := abs_le.mp (abs_L n)
+  have t : |2 * u.y X n - f X n - g X n| ≤ 4 := by
+    obtain ⟨x,y⟩ := abs_le.mp (u.unit X n)
     obtain ⟨a,c⟩ := abs_le.mp (hf X n)
     obtain ⟨p,q⟩ := abs_le.mp (hg X n)
     exact abs_le.mpr ⟨by linarith, by linarith⟩

@@ -178,11 +178,41 @@ def check_objects(work, which):
     return db
 
 
+def lean_data_path(work):
+    """Retain all Lean kernel objects. Skip optional interpreter data for math proofs."""
+    lib = (ROOT/'.lake/packages/mathlib/.lake/build/lib/lean').resolve()
+    verify((lib/'Mathlib').is_dir(),'Build the main library first')
+    out = work/'kernel-objects'
+    for f in (lib/'Mathlib').rglob('*'):
+        if not f.is_file():
+            continue
+        rel = f.relative_to(lib)
+        needed = f.name.endswith(('.olean','.olean.private','.olean.server'))
+        tactic = rel.parts[1] in ('Lean','Tactic','Util') and f.name.endswith(('.ir','.ir.sig'))
+        if not (needed or tactic):
+            continue
+        dst = out/rel
+        if dst.exists() or dst.is_symlink():
+            verify(dst.resolve()==f.resolve(),'Unexpected link in '+str(out))
+        else:
+            dst.parent.mkdir(parents=True,exist_ok=True)
+            dst.symlink_to(f)
+    for f in lib.glob('Mathlib.olean*'):
+        if f.name.endswith(('.olean','.olean.private','.olean.server')):
+            dst = out/f.name
+            if dst.exists() or dst.is_symlink():
+                verify(dst.resolve()==f.resolve(),'Unexpected Mathlib root')
+            else:
+                dst.symlink_to(f)
+    return out
+
+
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument('--work',type=Path,default=GRH)
     cli.add_argument('--src',type=Path,help='Optional binary-goldbach-chowla checkout')
     cli.add_argument('--jobs',type=int,default=2)
+    cli.add_argument('--arrays',action='store_true',help='Also discharge the hypothesis of Proposition 2.1')
     cli.add_argument('--prepare-only',action='store_true')
     args = cli.parse_args()
     verify(args.jobs>=1,'Need at least one worker')
@@ -197,11 +227,16 @@ def main():
     check_objects(work,'grh')
     env = os.environ.copy()
     env['LEAN_PATH'] = str(work/'build')+os.pathsep+env.get('LEAN_PATH','')
-    proof = work/'UnconditionalPrimes.lean'
-    proof.write_bytes((HERE/'PrimeSums.lean.in').read_bytes())
+    stem = 'OneArray' if args.arrays else 'PrimeSums'
+    if args.arrays:
+        env['LEAN_PATH'] = str(lean_data_path(work))+os.pathsep+env['LEAN_PATH']
+    proof = work/('Unconditional'+stem+'.lean')
+    proof.write_bytes((HERE/(stem+'.lean.in')).read_bytes())
     output = subprocess.check_output(['lean','-j1','--trust=0','--tstack=400000',str(proof)],
                                      env=env,cwd=ROOT,text=True)
     declarations = ['AffineElliott.nonvanishing','AffineElliott.prime_sums_unconditional']
+    if args.arrays:
+        declarations.append('AffineElliott.one_array_unconditional')
     used = {}
     for decl in declarations:
         match = re.search("'"+re.escape(decl)+"' depends on axioms: "+r"\[([^\]]+)\]",output)
@@ -215,7 +250,8 @@ def main():
         'manifest_sha256':digest((HERE/'grh.json').read_bytes()),
         'source_sha256':digest(proof.read_bytes()), 'axioms':used
     }
-    (work/'verified.json').write_text(json.dumps(report,indent=2)+'\n')
+    output_file = 'verified-arrays.json' if args.arrays else 'verified.json'
+    (work/output_file).write_text(json.dumps(report,indent=2)+'\n')
     print(output,end='')
 
 

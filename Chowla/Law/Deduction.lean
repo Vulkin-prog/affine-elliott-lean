@@ -1,3 +1,4 @@
+/- Modified for complex arrays and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
 module
 
 public import Chowla.Law.Criterion
@@ -54,15 +55,13 @@ theorem correlation_shift (u : Cut) (s : Finset ℕ) (a : ℕ) :
   unfold correlation
   have hi : Set.InjOn (fun i : ℕ => a+i) (s : Set ℕ) :=
     fun _ _ _ _ e => Nat.add_left_cancel e
-  rw [← I_shift u 1 (unit_L.prod_shifts s).bdd a]
+  rw [← I_shift u 1 (u.unit_y.prod_shifts s).bdd a]
   simp only [prod_image hi, Nat.add_assoc]
 
 /-- The two ordinary law estimates imply vanishing at every cutoff. -/
-theorem shifted_of_recovery_detection (hcount : PrimeCount)
-    (hr : ∀ u : Cut, Recovery u)
-    (hd : ∀ (u : Cut) (s : Finset ℕ), 0 ∈ s → Detection u s) :
-    ShiftChowla := by
-  intro s hs
+theorem shifted_of_recovery_detection (u : Cut) (hcount : PrimeCount)
+    (hr : Recovery u) (hd : ∀ s : Finset ℕ, 0 ∈ s → Detection u s)
+    (s : Finset ℕ) (hs : s.Nonempty) : correlation u s = 0 := by
   let a := s.min' hs
   let S := s.image (fun i => i - a)
   have hz : 0 ∈ S := mem_image.mpr ⟨a, min'_mem _ _, Nat.sub_self _⟩
@@ -75,16 +74,7 @@ theorem shifted_of_recovery_detection (hcount : PrimeCount)
       rwa [Nat.add_sub_of_le (show a ≤ k from min'_le s k hk)]
     exact fun hi => mem_image.mpr ⟨i-a, mem_image.mpr ⟨i,hi,rfl⟩,
       Nat.add_sub_of_le (show a ≤ i from min'_le s i hi)⟩
-  rw [tendsto_iff_ultrafilter]
-  intro U hU
-  let u : Cut := ⟨U,hU⟩
-  have h : correlation u s = 0 := by
-    rw [← he, correlation_shift]
-    exact correlation_eq_zero u S hcount (hr u) (hd u S hz)
-  have hi := tendsto_I u 1 (unit_L.prod_shifts s).bdd
-  unfold correlation at h
-  rw [h] at hi
-  unfold raw at hi
-  simpa only [mean, one_mul] using hi
+  rw [← he, correlation_shift]
+  exact correlation_eq_zero u S hcount hr (hd S hz)
 
 end Chowla.Law

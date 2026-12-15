@@ -1,3 +1,4 @@
+/- Modified for complex arrays and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
 module
 
 public import Chowla.Gram.WeightedProduct
@@ -7,6 +8,10 @@ import Mathlib.Tactic.Ring
 import Mathlib.Tactic.FieldSimp
 
 /-! # The old mark as a density in the harmonic pairing -/
+
+-- A different signal can be used at each outer scale. A global instance
+-- would identify those choices and make uniformity impossible to state.
+set_option linter.concreteInstances false
 
 @[expose] public section
 noncomputable section
@@ -53,22 +58,21 @@ def weightedMeasure (H n : ℕ) : ℝ := harmonicWeight n * markMean H 0 n
 lemma weighted_nonneg (H n : ℕ) : 0 ≤ weightedMeasure H n :=
   mul_nonneg (harmonic_nonneg _) (markMean_nonneg H 0 n)
 
-def signs : Word := fun n => (L n : ℂ)
+def signs [σ₀ : Signal] : Word := signalAt
 
 /-- The paired vector has uniformly bounded norm even for a very
 small reciprocal mass of the old band. -/
-lemma signs_energy (hX : 0 < X) (hH : (primes H).Nonempty) :
+lemma signs_energy [σ₀ : Signal] (hX : 0 < X) (hH : (primes H).Nonempty) :
     ∑ n ∈ window X, weightedMeasure H n * ‖signs n‖^2 ≤ 100 := by
   apply le_trans _ (le_trans (old_harmonic (window_bound hX) hH) (by norm_num))
   refine sum_le_sum fun n _ => ?_
   have hu : ‖signs n‖ ≤ 1 := by
-    rw [signs,Complex.norm_real,Real.norm_eq_abs]
-    exact Law.abs_L n
+    exact signalAt_bound n
   apply (mul_le_of_le_one_right (weighted_nonneg H n)
     (pow_le_one₀ (norm_nonneg _) hu)).trans
   rw [weightedMeasure,harmonicWeight,← div_eq_inv_mul]
 
-lemma weighted_pair (H : ℕ) (X : ℝ) (a : Word) :
+lemma weighted_pair [σ₀ : Signal] (H : ℕ) (X : ℝ) (a : Word) :
     pair (window X) (weightedMeasure H) signs a =
       pair (window X) harmonicWeight (Wave.weighted H) a := by
   refine sum_congr rfl fun n _ => ?_

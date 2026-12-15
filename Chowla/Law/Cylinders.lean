@@ -1,3 +1,4 @@
+/- Modified for complex arrays and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
 module
 
 public import Chowla.Law.Reads
@@ -22,10 +23,10 @@ theorem Reads.exterior (hf : Reads J f) (hd : Disjoint J E) :
 theorem Reads.base (hf : Reads ∅ f) : Exterior E f :=
   hf.exterior (by simp)
 
-theorem Reads.signNat (i : ℕ) (hi : (i : ℚ) ∈ J) :
-    Reads J (fun _ n => L (n+i)) := by
+theorem Reads.signNat (hy : Query f) (i : ℕ) (hi : (i : ℚ) ∈ J) :
+    Reads J (fun X n => f X (n+i)) := by
   simpa only [Nat.cast_one, one_mul, ← Int.natCast_add, Int.toNat_natCast] using
-    (Reads.sign (J := J) 1 i Nat.one_pos (by simpa using hi))
+    (Reads.sign (J := J) f hy 1 i Nat.one_pos (by simpa using hi))
 
 theorem Reads.restrict (hf : Reads J f) (a : ℕ) :
     Reads J (fun X n => if n ≤ a*X then f X n else 0) := by
@@ -58,13 +59,13 @@ theorem threshold (a b : ℕ) (c : ℤ) :
     Exterior E (fun X n => if (a : ℤ) * n ≤ (b : ℤ) * X + c then 1 else 0) :=
   (Reads.threshold a b c).base
 
-theorem sign (a : ℕ) (c : ℤ) (ha : 0 < a) (hc : (c : ℚ) / a ∉ E) :
-    Exterior E (fun _ n => L (((a : ℤ) * n + c).toNat)) :=
-  ⟨{(c : ℚ) / a}, Finset.disjoint_singleton_left.mpr hc, .sign a c ha (by simp)⟩
+theorem sign (hy : Query f) (a : ℕ) (c : ℤ) (ha : 0 < a) (hc : (c : ℚ) / a ∉ E) :
+    Exterior E (fun X n => f X (((a : ℤ) * n + c).toNat)) :=
+  ⟨{(c : ℚ) / a}, Finset.disjoint_singleton_left.mpr hc, .sign f hy a c ha (by simp)⟩
 
-theorem signNat (i : ℕ) (hi : (i : ℚ) ∉ E) :
-    Exterior E (fun _ n => L (n+i)) :=
-  ⟨{(i : ℚ)}, Finset.disjoint_singleton_left.mpr hi, Reads.signNat i (by simp)⟩
+theorem signNat (hy : Query f) (i : ℕ) (hi : (i : ℚ) ∉ E) :
+    Exterior E (fun X n => f X (n+i)) :=
+  ⟨{(i : ℚ)}, Finset.disjoint_singleton_left.mpr hi, Reads.signNat hy i (by simp)⟩
 
 theorem map (hf : Exterior E f) (F : ℝ → ℝ) :
     Exterior E (fun X n => F (f X n)) := by

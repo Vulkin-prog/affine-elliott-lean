@@ -1,6 +1,8 @@
+/- Modified for complex arrays and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
 module
 
 public import Chowla.Law.Fit
+public import Chowla.Law.Tail
 public import Chowla.Law.Actions
 import Mathlib.Tactic.Linarith
 
@@ -19,8 +21,8 @@ variable {u : Cut} {a d b B : ℕ} {f g : Obs} {δ : ℝ}
 
 private theorem loss_sub_eq (u : Cut) (b : ℕ) (hf : Bdd f) (hg : Bdd g) :
     loss u b f - loss u b g =
-      I u b (fun X n => (L n - f X n)^2 - (L n - g X n)^2) :=
-  (I_sub u b (bdd_L.sub hf).sq (bdd_L.sub hg).sq).symm
+      I u b (fun X n => (u.y X n - f X n)^2 - (u.y X n - g X n)^2) :=
+  (I_sub u b (u.bdd_y.sub hf).sq (u.bdd_y.sub hg).sq).symm
 
 /-- A shorter prefix inherits the same absolute loss tolerance. -/
 theorem Fit.restrict (hf : Fit u b f δ) (hab : a ≤ b) : Fit u a f δ := by
@@ -56,7 +58,7 @@ theorem Fit.dilate (hf : Fit u (d*b) f δ) (hd : 0 < d) :
     ((if d ∣ n then L d * g X (n/d) else 0) - (if d ∣ n then f X n else 0))
   have hk : Exterior {0} k :=
     hf.ext.add ((((Exterior.const (L d)).mul hg).divide hd).sub (hf.ext.restrictDvd hd))
-  let D : Obs := fun X n => (L n - f X n)^2 - (L n - k X n)^2
+  let D : Obs := fun X n => (u.y X n - f X n)^2 - (u.y X n - k X n)^2
   have e : loss u (d*b) f - loss u (d*b) k = loss u b F - loss u b g := by
     rw [loss_sub_eq u (d*b) hf.bound.bdd hk.bdd, loss_sub_eq u b hF.bdd hg.bdd]
     calc
@@ -66,12 +68,12 @@ theorem Fit.dilate (hf : Fit u (d*b) f δ) (hd : 0 < d) :
         by_cases hn : d ∣ n <;> simp [hn, D, k]
       _ = I u b (fun X n => D X (d*n)) := I_dilate u b D hd
       _ = _ := by
-        apply I_congr
-        intro X n _ _
+        apply I_eventually
+        filter_upwards [u.scale d hd] with X hX n
         have hk' : k X (d*n) = L d * g X n := by
           simp [k, Nat.mul_div_cancel_left _ hd]
         dsimp only [D, F]
-        rw [hk', L_mul, sq_move_L hd, ← mul_sub, mul_pow, L_sq hd, one_mul]
+        rw [hk', hX n, sq_move_L hd, ← mul_sub, mul_pow, L_sq hd, one_mul]
   change loss u b F ≤ loss u b g + δ
   linarith only [e, hf.near k hk]
 

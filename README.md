@@ -10,9 +10,11 @@ Lean 4 formalization in progress for [Brice Pouly’s paper](https://doi.org/10.
 * [Prefix](AffineElliott/Prefix.lean) uses the terminal half of one large prefix. The scale is uniform in all variable functions.
 * [Elliott](AffineElliott/Elliott.lean) proves the implications for real cutoffs and for arbitrary windows of sufficiently large harmonic mass. The latter also allows the other functions and the periodic weight to vary with the window.
 
+**Proposition 2.1.** [OneArray](AffineElliott/OneArray.lean) proves the full complex array statement with Dirichlet nonvanishing. [MixedArrays](AffineElliott/MixedArrays.lean) allows different rows at the different shifts, a moving lower endpoint and varying bounded periodic weights. The proof uses [a slowly varying multiplier](Chowla/Tuning/Slow.lean) to reduce to real moments. The [optional verification](scripts/grh/OneArray.lean.in) also discharges the zero hypothesis. See the [proof and its dependencies](docs/findings.md#recovery-of-complex-moments).
+
 **Section 10.** [NativeBlocks](AffineElliott/NativeBlocks.lean) constructs an inverse family and proves the maximal block estimate for complex arrays, assuming Dirichlet nonvanishing to the right of the critical line. The detecting family is independent of the sample length. This composition includes [the final marked estimate](Chowla/Terminal/Proof.lean), [the change of length](Chowla/Ladder/Terminal.lean), [the Mellin estimate](AffineElliott/MellinTransfer.lean) and [integer interval inverse witnesses](THIRD_PARTY/OAI/README.md). See the [argument and its scope](docs/findings.md#sharp-prime-cutoff-in-the-terminal-mellin-estimate).
 
-**Proposition 2.2.** [Sampling](AffineElliott/Sampling.lean) proves the distinguished-site estimate for arbitrary integral shifts and positive slopes. The proof uses the prefix moments at one site and eventual exact dilations at each site. It uses a new four-letter comparison with no rounding of the disk. Proposition 2.1, the analytic input giving the moments, remains open here.
+**Proposition 2.2.** [Sampling](AffineElliott/Sampling.lean) proves the distinguished-site estimate for arbitrary integral shifts and positive slopes. The proof uses the prefix moments at one site and eventual exact dilations at each site. It uses a new four-letter comparison with no rounding of the disk. Proposition 2.1 supplies these moments through `ArrayLimit.prefix`.
 
 **Lemma 3.1.** [PrimeSums](AffineElliott/PrimeSums.lean) proves the full prime estimate including the principal integral, saving a logarithm. [The optional proof](scripts/grh/PrimeSums.lean.in) removes the zero hypothesis for this lemma. See the [derivation and constants](docs/findings.md) and [credits](NOTICE).
 
@@ -39,6 +41,10 @@ The following additional build retrieves the pinned sources for the 802-module d
 ```sh
 lake env python3 scripts/grh/build.py --jobs 2
 cmp docs/prime-unconditional.json .lake/grh/verified.json
+lake env python3 scripts/grh/build.py --jobs 2 --arrays
+cmp docs/arrays-unconditional.json .lake/grh/verified-arrays.json
 ```
+
+For the last composition the driver links all Mathlib kernel data under a second search root. It omits optional compiled interpreter files for proof modules there to stay within the memory-mapping limit on Linux. It runs Lean at trust level zero, checks the axiom set of each named result and rejects stale dependency objects.
 
 Software under Apache-2.0. The original paper is CC BY 4.0. Formalization and accompanying research notes by OpenAI Codex (GPT-6) at the author’s request.

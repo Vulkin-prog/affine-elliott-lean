@@ -10,6 +10,10 @@ import Mathlib.Tactic.Ring
 
 /-! # Controlling the weighted pairing by the unweighted energy -/
 
+-- A different signal can be used at each outer scale. A global instance
+-- would identify those choices and make uniformity impossible to state.
+set_option linter.concreteInstances false
+
 @[expose] public section
 open Filter Finset
 open scoped Topology
@@ -67,7 +71,7 @@ theorem mark_mean_le (h : (primes H).Nonempty) (n : ℕ) :
 
 
 /-- The nonnegative weight has uniformly bounded first moment. -/
-theorem weighted_cs (hs : Window S 256) (ha : ∀ n, n ∉ S → a n = 0) (H : ℕ) :
+theorem weighted_cs [σ₀ : Signal] (hs : Window S 256) (ha : ∀ n, n ∉ S → a n = 0) (H : ℕ) :
     ‖ip (weighted H) a‖^2 ≤
       9 * ∑ n ∈ S, markMean H 0 n * ‖a n‖^2 / (n:ℝ) := by
   have he : ip (weighted H) a = ∑ n ∈ S, (weighted H) n * conj (a n) / (n:ℂ) :=
@@ -83,9 +87,9 @@ theorem weighted_cs (hs : Window S 256) (ha : ∀ n, n ∉ S → a n = 0) (H : �
     (mul_le_mul_of_nonneg_right (divisor_mass hs H) (sum_nonneg (fun n _ => hp n)))
   intro n _
   rw [norm_div,norm_mul,Complex.norm_natCast,Complex.norm_conj,weighted,
-    Complex.norm_real,Real.norm_eq_abs,abs_mul,abs_of_nonneg (hn n)]
+    norm_mul, Complex.norm_real,Real.norm_eq_abs,abs_of_nonneg (hn n)]
   have h := mul_le_mul_of_nonneg_right
-    (mul_le_mul_of_nonneg_left (abs_L n) (hn n)) (norm_nonneg (a n))
+    (mul_le_mul_of_nonneg_left (signalAt_bound n) (hn n)) (norm_nonneg (a n))
   refine (pow_le_pow_left₀ (by have := hn n; positivity)
     (div_le_div_of_nonneg_right h (Nat.cast_nonneg n)) 2).trans (le_of_eq ?_)
   ring
@@ -106,7 +110,7 @@ theorem energy_change (ha : ∀ n, n ∉ S → a n = 0) (H : ℕ) :
   ring
 
 
-theorem weighted_norm {δ : ℝ} (hd : 0 < δ)
+theorem weighted_norm [σ₀ : Signal] {δ : ℝ} (hd : 0 < δ)
     (hs : Supported a 256) (hp : (primes H).Nonempty)
     (hsmall : ‖ip (primeError H) (Gram.product a a)‖ ≤ (δ/200)^2) :
     (ip (weighted H) a).re ≤ 10 * size a + δ/24 := by

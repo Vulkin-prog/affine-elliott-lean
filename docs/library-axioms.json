@@ -8,6 +8,96 @@
     "file": "AffineElliott/Outer.lean",
     "kind": "def"
   },
+  "AffineElliott.ArrayLimit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Carrier.lean",
+    "kind": "def"
+  },
+  "AffineElliott.ArrayLimit.carrier": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Carrier.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.ArrayLimit.fixed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Carrier.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.ArrayLimit.large": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Carrier.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.ArrayLimit.mirror": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Carrier.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.ArrayLimit.mixed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/OneArray.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.ArrayLimit.prefix": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/OneArray.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.ArrayLimit.prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Carrier.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.ArrayLimit.shifted": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Recombine.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.ArrayLimit.translated": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Translate.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.BlockMean": {
     "axioms": [
       "Classical.choice",
@@ -16,6 +106,96 @@
     ],
     "file": "AffineElliott/BlockTransfer.lean",
     "kind": "def"
+  },
+  "AffineElliott.Carrier": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Carrier.lean",
+    "kind": "structure"
+  },
+  "AffineElliott.Carrier.dilates": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Carrier.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Carrier.error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Recombine.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Carrier.fixed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Carrier.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Carrier.projected_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RealMoments.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Carrier.projected_fixed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RealMoments.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Carrier.projected_moments": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RealMoments.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Carrier.read_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Carrier.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Carrier.rotate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Carrier.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Carrier.sampling_phase": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Extend.lean",
+    "kind": "theorem"
   },
   "AffineElliott.Close": {
     "axioms": [
@@ -61,6 +241,15 @@
     ],
     "file": "AffineElliott/ShiftSampling.lean",
     "kind": "def"
+  },
+  "AffineElliott.FixedDilations.conjugate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Extend.lean",
+    "kind": "theorem"
   },
   "AffineElliott.Forms": {
     "axioms": [
@@ -231,6 +420,15 @@
       "propext"
     ],
     "file": "AffineElliott/Harmonic.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.add_site": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Extend.lean",
     "kind": "theorem"
   },
   "AffineElliott.admissibleCount": {
@@ -1246,6 +1444,24 @@
     "file": "AffineElliott/MomentGrid.lean",
     "kind": "theorem"
   },
+  "AffineElliott.mixed_arrays": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MixedArrays.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.mixed_late": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MixedArrays.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.mixed_real_product": {
     "axioms": [
       "Classical.choice",
@@ -1390,6 +1606,15 @@
     "file": "AffineElliott/MomentGrid.lean",
     "kind": "theorem"
   },
+  "AffineElliott.negligible_restore": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MixedArrays.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.negligible_sum": {
     "axioms": [
       "Classical.choice",
@@ -1397,6 +1622,15 @@
       "propext"
     ],
     "file": "AffineElliott/MomentGrid.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.negligible_times_I": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Recombine.lean",
     "kind": "theorem"
   },
   "AffineElliott.negligible_zero": {
@@ -1433,6 +1667,15 @@
       "propext"
     ],
     "file": "AffineElliott/PrimeEnds.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.one_array": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/OneArray.lean",
     "kind": "theorem"
   },
   "AffineElliott.one_letter_mass": {
@@ -1487,6 +1730,15 @@
       "propext"
     ],
     "file": "AffineElliott/Cutoff.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.phase_unit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Carrier.lean",
     "kind": "theorem"
   },
   "AffineElliott.pick_grid": {
@@ -1840,6 +2092,24 @@
     "file": "AffineElliott/Progression.lean",
     "kind": "theorem"
   },
+  "AffineElliott.projected": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RealMoments.lean",
+    "kind": "def"
+  },
+  "AffineElliott.projected_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RealMoments.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.public_reference": {
     "axioms": [
       "Classical.choice",
@@ -1988,6 +2258,15 @@
     "file": "AffineElliott/InkRows.lean",
     "kind": "def"
   },
+  "AffineElliott.read_recombine": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Recombine.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.reciprocal_budget": {
     "axioms": [
       "Classical.choice",
@@ -2076,6 +2355,15 @@
       "propext"
     ],
     "file": "AffineElliott/Slices.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.residue_weight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/OneArray.lean",
     "kind": "theorem"
   },
   "AffineElliott.residue_weighted": {
@@ -2282,6 +2570,33 @@
       "propext"
     ],
     "file": "AffineElliott/AffineGrid.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.selectedRow": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/OneArray.lean",
+    "kind": "def"
+  },
+  "AffineElliott.selected_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/OneArray.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.selected_value": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/OneArray.lean",
     "kind": "theorem"
   },
   "AffineElliott.sharp_prime_prefix": {
@@ -2611,6 +2926,24 @@
       "propext"
     ],
     "file": "AffineElliott/Sites.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.translated_range": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Translate.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.translated_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Translate.lean",
     "kind": "theorem"
   },
   "AffineElliott.trial": {

@@ -1,3 +1,4 @@
+/- Modified for complex arrays and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
 module
 
 public import Chowla.Law.Progression
@@ -35,7 +36,7 @@ def Detection (u : Cut) (s : Finset ℕ) : Prop :=
       ∀ (C : Obs) (D : Finset (Fin P → ℝ)), UnitBound C → Slides P C D →
         ∃ (d : ℕ) (W : Fin (d+1) → Fin P → ℂ),
           (∀ i j, ‖W i j‖ ≤ 1) ∧
-          I u (2*P) (waveMax W (markMean P) (fun _ n => L n)) ≤ η * P^2 ∧
+          I u (2*P) (waveMax W (markMean P) u.y) ≤ η * P^2 ∧
           ∀ X n, |unmarked P s C X n| ≤ ε + K/P * waveMax W (fun _ _ => 1) C X n
 
 variable {u : Cut} {s : Finset ℕ} {P : ℕ} {f g C : Obs} {t η : ℝ}
@@ -90,7 +91,7 @@ theorem Fit.wave_prediction {D : Type*} [Fintype D] [Nonempty D]
     (hE : Exterior (diffs (range P)) f)
     (hC : UnitBound C) (hc : recoveryCost u P f C ≤ 4*η)
     (W : D → Fin P → ℂ) (hW : ∀ i j, ‖W i j‖ ≤ 1)
-    (hw : I u (2*P) (waveMax W (markMean P) (fun _ n => L n)) ≤ η * P^2) :
+    (hw : I u (2*P) (waveMax W (markMean P) u.y) ≤ η * P^2) :
     I u (2*P) (waveMax W (markMean P) C) ≤ 16*η*P^2 := by
   have hj := (hf.restrict (show 2*P ≤ 4*P by omega)).wave_jensen ht W hW
     (reads_markMean P) (markMean_bound P) hE

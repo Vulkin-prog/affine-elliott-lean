@@ -1,3 +1,4 @@
+/- Modified for complex arrays and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
 module
 
 public import Chowla.Law.Fit
@@ -39,7 +40,7 @@ theorem Fit.abs_resid_le (hf : Fit u b f δ) (hg : Exterior {0} g)
 /-- The prediction at site a may be tested against any observation omitting a. -/
 theorem Fit.test (hf : Fit u b f δ) (a : ℕ) (hg : Exterior {↑a} g)
     {C : ℝ} (hC : ∀ X n, |g X n| ≤ C) (ht : 0 < t) :
-    |I u b (fun X n => (L (n+a) - f X (n+a)) * g X n)| ≤
+    |I u b (fun X n => (u.y X (n+a) - f X (n+a)) * g X n)| ≤
     (t^2 * (b * C^2) + δ) / (2*t) := by
   let w : Obs := fun X n => if a ≤ n then g X (n-a) else 0
   have hw : Exterior {0} w := by simpa [w] using hg.shiftSub a
@@ -52,12 +53,12 @@ theorem Fit.test (hf : Fit u b f δ) (a : ℕ) (hg : Exterior {↑a} g)
     exact (abs_nonneg _).trans (hC X n)
   have h := hf.abs_resid_le hw hwC ht
   unfold resid at h
-  rw [← I_shift _ _ ((bdd_L.sub hf.ext.bdd).mul hw.bdd) a] at h
+  rw [← I_shift _ _ ((u.bdd_y.sub hf.ext.bdd).mul hw.bdd) a] at h
   simpa [w] using h
 
 theorem Fit.unit_test (hf : Fit u b f (t^2)) (a : ℕ) (hg : Exterior {↑a} g)
     (hC : UnitBound g) (ht : 0 < t) :
-    |I u b (fun X n => (L (n+a) - f X (n+a)) * g X n)| ≤
+    |I u b (fun X n => (u.y X (n+a) - f X (n+a)) * g X n)| ≤
     t * (b + 1) / 2 := by
   apply (hf.test a hg (C := 1) hC ht).trans
   exact le_of_eq (by field_simp)

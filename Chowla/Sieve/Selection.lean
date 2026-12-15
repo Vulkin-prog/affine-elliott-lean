@@ -1,3 +1,4 @@
+/- Modified for complex arrays and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
 module
 
 public import Chowla.Sieve.Endpoint
@@ -58,7 +59,7 @@ def MarkedTests (u : Cut) (Good : (ℤ → ℂ) → Prop) : Prop :=
   ∀ η : ℝ, 0 < η → ∀ᶠ P : ℕ in atTop,
     ∀ (d : ℕ) (U : Fin (d+1) → ℤ → ℂ), (∀ i, Good (U i)) →
       I u (2*P) (waveMax (fun i => sampleWave P (U i)) (markMean P)
-        (fun _ n => L n)) ≤ η * P^2
+        u.y) ≤ η * P^2
 
 /-- Select only witnesses at observed words. In particular, arbitrary
 extra members of the dictionary need no boundedness assumption. -/

@@ -1,3 +1,4 @@
+/- Modified for complex arrays and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
 module
 
 public import Chowla.Gram.WeightedPair
@@ -12,6 +13,10 @@ import Mathlib.Tactic.FieldSimp
 The reciprocal-mass condition includes the second moment of the old
 mark. All periods are held fixed before passing to large centers.
 -/
+
+-- A different signal can be used at each outer scale. A global instance
+-- would identify those choices and make uniformity impossible to state.
+set_option linter.concreteInstances false
 
 @[expose] public section
 noncomputable section
@@ -75,7 +80,7 @@ lemma eventually_room (s : Finset ι) (P : ι → Finset ℕ) (H : ℕ) :
       (((modulus (P i) * (modulus (P j) * oldPeriod H):ℕ):ℝ) * 32)] with X h
     exact (le_div_iff₀ (by norm_num : (0:ℝ)<32)).mpr h
 
-lemma weighted_control (hw : ∀ i ∈ s, 0 ≤ w i) (hp : Bands s P w)
+lemma weighted_control [σ₀ : Signal] (hw : ∀ i ∈ s, 0 ≤ w i) (hp : Bands s P w)
     (hc : Auxiliary s P H R) (hr : 1 ≤ R) (hl : 3*R^9 ≤ H) (hh : H ≤ h)
     (hn : LooseNet W (3*h) R ρ) (hH : (primes H).Nonempty)
     (hx : 64*(h:ℝ) ≤ X) (hroom : Room s P H X) :
@@ -110,14 +115,14 @@ theorem weightedFour (hw : ∀ i ∈ s, 0 ≤ w i) (he : 0 ≤ ε)
     (hc : WeightedWindows W H h k R ρ) (hH : (primes H).Nonempty)
     (hl : Auxiliary s P H R) (hl' : Auxiliary s Q H R)
     (hb : 4 * (100 * (768 + weightedPrice R ρ * ∑ i ∈ s, w i)) < (∑ i ∈ s, w i) * ε^2) :
-    ∀ᶠ X : ℝ in atTop, ∀ Y : ℝ, X ≤ Y → ∃ i ∈ s,
+    ∀ᶠ X : ℝ in atTop, ∀ Y : ℝ, X ≤ Y → ∀ [_σ : Signal], ∃ i ∈ s,
       Removes W (Wave.weighted H) (P i) X h ε ∧
       Removes W (Wave.weighted H) (Q i) X h ε ∧
       Removes W (Wave.weighted H) (P i) Y k ε ∧
       Removes W (Wave.weighted H) (Q i) Y k ε := by
   filter_upwards [eventually_room s P H, eventually_room s Q H,
     eventually_ge_atTop (64*(h:ℝ)), eventually_ge_atTop (64*(k:ℝ))] with X hpX hqX hh hk
-  intro Y hXY
+  intro Y hXY σ₀
   exact select_four hw he
     (weighted_control hw hp hl hc.scale hc.length hc.first hc.net hH hh hpX)
     (weighted_control hw hq hl' hc.scale hc.length hc.first hc.net hH hh hqX)

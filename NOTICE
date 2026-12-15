@@ -31,7 +31,8 @@ Divisor concentration
 Chowla/Basic.lean, Chowla/Law, Chowla/Swap and Chowla/Divisors
 are the 25 modules needed for Chowla.Divisors.Families from the same
 revision of Vlado Vojdanovski's ordinary-chowla, Apache License 2.0.
-See docs/divisor-source.json. In Divisors/Tags.lean a trailing blank
+See docs/divisor-source.json for 24 modules and docs/array-source.json
+for the adapted Chowla/Law/Basic.lean. In Divisors/Tags.lean a trailing blank
 was removed and a file header added. The proof is unchanged.
 
 Complex change of length
@@ -64,3 +65,12 @@ quartic-liouville-below-half-lean port credited above. Modifications
 of the Vojdanovski proof cover complex prime factors, the terminal
 pairing, the marked graph, the scale filter, the interface to the
 inverse family and the composition in Chowla/Ladder/Native.lean.
+
+Recovery of complex moments
+Chowla/Law, Chowla/Sample, Chowla/Rows, Chowla/Prefix, Chowla/Waves
+and their dependencies use the same ordinary-chowla revision and license.
+The modifications include a varying real-valued observable, rounding
+and a finite collection of exact dilation laws on each late row.
+Chowla/Waves/Scores.lean was adapted from Chowla/Waves/Prefix.lean.
+Chowla/Tuning and Chowla/Projection supply the phase correction and
+the return from the real observables to complex moments.

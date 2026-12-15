@@ -1,3 +1,4 @@
+/- Modified for complex arrays and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
 module
 
 public import Chowla.Law.Integral
@@ -36,12 +37,12 @@ theorem bdd_L : Bdd fun _ n => L n := unit_L.bdd
 def sqerr (u : Cut) (b : ℕ) (f g : Obs) : ℝ :=
   I u b (fun X n => (f X n - g X n)^2)
 
-def loss (u : Cut) (b : ℕ) (f : Obs) : ℝ := sqerr u b (fun _ n => L n) f
+def loss (u : Cut) (b : ℕ) (f : Obs) : ℝ := sqerr u b u.y f
 
 theorem sqerr_nonneg (hf : Bdd f) (hg : Bdd g) : 0 ≤ sqerr u b f g :=
   I_nonneg u b (hf.sub hg).sq fun _ _ => sq_nonneg _
 
-theorem loss_nonneg (hf : Bdd f) : 0 ≤ loss u b f := sqerr_nonneg u b bdd_L hf
+theorem loss_nonneg (hf : Bdd f) : 0 ≤ loss u b f := sqerr_nonneg u b u.bdd_y hf
 
 theorem sqerr_comm (f g : Obs) : sqerr u b f g = sqerr u b g f := by
   exact I_congr u b fun _ _ _ _ => sub_sq_comm _ _
@@ -66,10 +67,10 @@ theorem clip_dist {x : ℝ} (hx : |x| ≤ 1) (y : ℝ) : |x-clip y| ≤ |x-y| :=
 theorem unit_clip (f : Obs) : UnitBound fun X n => clip (f X n) := fun _ _ => abs_clip _
 
 theorem loss_clip (hf : Bdd f) : loss u b (fun X n => clip (f X n)) ≤ loss u b f := by
-  apply I_mono u b (bdd_L.sub (unit_clip f).bdd).sq (bdd_L.sub hf).sq
+  apply I_mono u b (u.bdd_y.sub (unit_clip f).bdd).sq (u.bdd_y.sub hf).sq
   intro X n
-  rw [← sq_abs, ← sq_abs (L n - f X n)]
-  exact pow_le_pow_left₀ (abs_nonneg _) (clip_dist (abs_L n) _) _
+  rw [← sq_abs, ← sq_abs (u.y X n - f X n)]
+  exact pow_le_pow_left₀ (abs_nonneg _) (clip_dist (u.unit X n) _) _
 
 theorem loss_midpoint (hf : Bdd f) (hg : Bdd g) :
     4 * loss u b (fun X n => (f X n + g X n) / 2) =
@@ -78,22 +79,22 @@ theorem loss_midpoint (hf : Bdd f) (hg : Bdd g) :
     simp only [div_eq_mul_inv]
     exact (hf.add hg).mul (bdd_const _)
   unfold loss sqerr
-  rw [← I_const_mul _ _ 4 (bdd_L.sub hh).sq, ← I_const_mul _ _ 2 (bdd_L.sub hf).sq,
-    ← I_const_mul _ _ 2 (bdd_L.sub hg).sq]
-  have ha := (bdd_const 2).mul (bdd_L.sub hf).sq
-  have hb := (bdd_const 2).mul (bdd_L.sub hg).sq
+  rw [← I_const_mul _ _ 4 (u.bdd_y.sub hh).sq, ← I_const_mul _ _ 2 (u.bdd_y.sub hf).sq,
+    ← I_const_mul _ _ 2 (u.bdd_y.sub hg).sq]
+  have ha := (bdd_const 2).mul (u.bdd_y.sub hf).sq
+  have hb := (bdd_const 2).mul (u.bdd_y.sub hg).sq
   rw [← I_add _ _ ha hb, ← I_sub _ _ (ha.add hb) (hf.sub hg).sq]
   exact I_congr _ _ fun _ _ _ _ => by ring
 
 def resid (u : Cut) (b : ℕ) (f g : Obs) : ℝ :=
-  I u b (fun X n => (L n - f X n) * g X n)
+  I u b (fun X n => (u.y X n - f X n) * g X n)
 
 theorem loss_variation (hf : Bdd f) (hg : Bdd g) (t : ℝ) :
     loss u b (fun X n => f X n + t * g X n) =
     loss u b f - (2*t) * resid u b f g + t^2 * I u b (fun X n => (g X n)^2) := by
   unfold loss sqerr resid
-  have ha := (bdd_L.sub hf).sq
-  have hb := (bdd_L.sub hf).mul hg
+  have ha := (u.bdd_y.sub hf).sq
+  have hb := (u.bdd_y.sub hf).mul hg
   rw [← I_const_mul _ _ _ hb, ← I_const_mul _ _ _ hg.sq,
     ← I_sub _ _ ha ((bdd_const _).mul hb),
     ← I_add _ _ (ha.sub ((bdd_const _).mul hb)) ((bdd_const _).mul hg.sq)]
