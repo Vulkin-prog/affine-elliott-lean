@@ -6,3 +6,4 @@ public import AffineElliott.Sampling
 public import AffineElliott.MellinTransfer
 public import AffineElliott.NativeBlocks
 public import AffineElliott.OneArray
+public import AffineElliott.WeakInverse

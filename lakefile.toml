@@ -21,3 +21,11 @@ globs = ["Chowla.+"]
 [[lean_lib]]
 name = "OAI"
 globs = ["OAI.+"]
+
+[[lean_lib]]
+name = "PrimeNumberTheoremAnd"
+globs = ["PrimeNumberTheoremAnd.+"]
+
+[[lean_lib]]
+name = "StrongPNT"
+globs = ["StrongPNT.+"]

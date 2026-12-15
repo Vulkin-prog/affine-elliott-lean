@@ -212,6 +212,7 @@ def main():
     cli.add_argument('--work',type=Path,default=GRH)
     cli.add_argument('--src',type=Path,help='Optional binary-goldbach-chowla checkout')
     cli.add_argument('--jobs',type=int,default=2)
+    cli.add_argument('--weak',action='store_true',help='Include the weak phase inverse theorem')
     cli.add_argument('--arrays',action='store_true',help='Also discharge the hypothesis of Proposition 2.1')
     cli.add_argument('--prepare-only',action='store_true')
     args = cli.parse_args()
@@ -227,7 +228,9 @@ def main():
     check_objects(work,'grh')
     env = os.environ.copy()
     env['LEAN_PATH'] = str(work/'build')+os.pathsep+env.get('LEAN_PATH','')
-    stem = 'OneArray' if args.arrays else 'PrimeSums'
+    if args.weak:
+        args.arrays = True
+    stem = 'WeakInverse' if args.weak else ('OneArray' if args.arrays else 'PrimeSums')
     if args.arrays:
         env['LEAN_PATH'] = str(lean_data_path(work))+os.pathsep+env['LEAN_PATH']
     proof = work/('Unconditional'+stem+'.lean')
@@ -237,6 +240,8 @@ def main():
     declarations = ['AffineElliott.nonvanishing','AffineElliott.prime_sums_unconditional']
     if args.arrays:
         declarations.append('AffineElliott.one_array_unconditional')
+    if args.weak:
+        declarations.append('AffineElliott.weak_phase_inverse_unconditional')
     used = {}
     for decl in declarations:
         match = re.search("'"+re.escape(decl)+"' depends on axioms: "+r"\[([^\]]+)\]",output)
@@ -251,6 +256,8 @@ def main():
         'source_sha256':digest(proof.read_bytes()), 'axioms':used
     }
     output_file = 'verified-arrays.json' if args.arrays else 'verified.json'
+    if args.weak:
+        output_file = 'verified-weak.json'
     (work/output_file).write_text(json.dumps(report,indent=2)+'\n')
     print(output,end='')
 

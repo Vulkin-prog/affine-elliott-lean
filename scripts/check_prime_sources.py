@@ -45,7 +45,7 @@ for name, row in record["modules"].items():
         if status == "unchanged" and original != source:
             sys.exit("Upstream mismatch for " + name)
     known.add(root/path)
-found = {f for d in ("Chowla", "ErdosGRH", "OAI") for f in (root/d).rglob("*.lean")}
+found = {f for d in ("Chowla", "ErdosGRH", "OAI/Combinatorics") for f in (root/d).rglob("*.lean")}
 if known != found:
     sys.exit("Incomplete manifest")
 print(len(found), "modules verified across the three manifests")

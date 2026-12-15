@@ -74,3 +74,14 @@ and a finite collection of exact dilation laws on each late row.
 Chowla/Waves/Scores.lean was adapted from Chowla/Waves/Prefix.lean.
 Chowla/Tuning and Chowla/Projection supply the phase correction and
 the return from the real observables to complex moments.
+
+Mean values and prime harmonic mass
+OAI/NumberTheory and the Erdos970 files in PrimeNumberTheoremAnd and
+StrongPNT are selected from the OpenAI math release under Apache-2.0,
+pinned at https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1
+The latter two groups are complete files from patches accompanying
+that release. The adapted module headers, exposure, options and Lean
+4.37.0-rc2 compatibility changes come through the port in
+https://github.com/Vulkin-prog/shifted-cofactor-cancellation-lean/tree/f891ac6f67b81e72327cc8dfdf5a9efa1ac7792c/scripts/two_point
+See THIRD_PARTY/OAI/README.md and halasz.json for provenance, authors,
+transformations and file digests. The prior credits are retained.

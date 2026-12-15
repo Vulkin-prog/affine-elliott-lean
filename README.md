@@ -12,6 +12,8 @@ Lean 4 formalization in progress for [Brice Pouly’s paper](https://doi.org/10.
 
 **Proposition 2.1.** [OneArray](AffineElliott/OneArray.lean) proves the full complex array statement with Dirichlet nonvanishing. [MixedArrays](AffineElliott/MixedArrays.lean) allows different rows at the different shifts, a moving lower endpoint and varying bounded periodic weights. The proof uses [a slowly varying multiplier](Chowla/Tuning/Slow.lean) to reduce to real moments. The [optional verification](scripts/grh/OneArray.lean.in) also discharges the zero hypothesis. See the [proof and its dependencies](docs/findings.md#recovery-of-complex-moments).
 
+**First inverse step.** [WeakInverse](AffineElliott/WeakInverse.lean) obtains simultaneous primitive fits for a large correlation of completely multiplicative phases with arbitrary cofactor tests. For every fixed $\varepsilon>0$, one fixed $A$ suffices for conductors at most $(\log X)^A$, heights at most $X^A$ and squared distances at most $\varepsilon\log\log X$. This leaves the bounded parameters, joint frequency relations and general multiplicative inputs of Theorem 1.1. See [the estimates](docs/findings.md#first-simultaneous-inverse-step) and [optional unconditional specialization](scripts/grh/WeakInverse.lean.in).
+
 **Section 10.** [NativeBlocks](AffineElliott/NativeBlocks.lean) constructs an inverse family and proves the maximal block estimate for complex arrays, assuming Dirichlet nonvanishing to the right of the critical line. The detecting family is independent of the sample length. This composition includes [the final marked estimate](Chowla/Terminal/Proof.lean), [the change of length](Chowla/Ladder/Terminal.lean), [the Mellin estimate](AffineElliott/MellinTransfer.lean) and [integer interval inverse witnesses](THIRD_PARTY/OAI/README.md). See the [argument and its scope](docs/findings.md#sharp-prime-cutoff-in-the-terminal-mellin-estimate).
 
 **Proposition 2.2.** [Sampling](AffineElliott/Sampling.lean) proves the distinguished-site estimate for arbitrary integral shifts and positive slopes. The proof uses the prefix moments at one site and eventual exact dilations at each site. It uses a new four-letter comparison with no rounding of the disk. Proposition 2.1 supplies these moments through `ArrayLimit.prefix`.
@@ -43,6 +45,8 @@ lake env python3 scripts/grh/build.py --jobs 2
 cmp docs/prime-unconditional.json .lake/grh/verified.json
 lake env python3 scripts/grh/build.py --jobs 2 --arrays
 cmp docs/arrays-unconditional.json .lake/grh/verified-arrays.json
+lake env python3 scripts/grh/build.py --jobs 2 --weak
+cmp docs/weak-unconditional.json .lake/grh/verified-weak.json
 ```
 
 For the last composition the driver links all Mathlib kernel data under a second search root. It omits optional compiled interpreter files for proof modules there to stay within the memory-mapping limit on Linux. It runs Lean at trust level zero, checks the axiom set of each named result and rejects stale dependency objects.

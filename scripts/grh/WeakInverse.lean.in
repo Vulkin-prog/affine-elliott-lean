@@ -1,0 +1,45 @@
+import AffineElliott.PrimeSums
+import AffineElliott.WeakInverse
+import New.Main
+
+/-! Compose the two checked proofs outside the default dependency graph. -/
+theorem AffineElliott.nonvanishing : ErdosGRH.DirichletLNonvanishingRightOfHalf :=
+  New.grh
+
+/-- The prime sum with the zero hypothesis discharged. -/
+theorem AffineElliott.prime_sums_unconditional : AffineElliott.PrimeSumsStatement :=
+  AffineElliott.prime_sums_input AffineElliott.nonvanishing
+
+#print axioms AffineElliott.nonvanishing
+#print axioms AffineElliott.prime_sums_unconditional
+
+open Finset Filter
+open scoped Classical Topology ComplexConjugate
+open Chowla (Signal)
+namespace AffineElliott
+
+variable {X : ℕ → ℝ} {s : ℕ → Signal} {M : ℕ} {u v : ℝ}
+
+/-- Proposition 2.1 with no zero hypothesis. -/
+theorem one_array_unconditional
+    (hs : ArrayControl X s) {m : ℕ} (hm : 0 < m) {h : Fin m → ℤ}
+    (hh : Function.Injective h) (C : Finset (Fin m))
+    (hM : 0 < M) (a : ℕ) (hu : 0 ≤ u) (hv : u < v) :
+    Tendsto (fun i => (∑ n ∈ Ioc ⌊u*X i⌋₊ ⌊v*X i⌋₊ with n % M = a,
+      ∏ j : Fin m, if j ∈ C then conj ((s i).value (translateN (h j) n))
+        else (s i).value (translateN (h j) n)) / (X i:ℂ)) atTop (𝓝 0) :=
+  one_array nonvanishing hs hm hh C hM a hu hv
+
+variable {k : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ} {α δ ε : ℝ}
+
+/-- Simultaneous first fits without any zero hypothesis. -/
+theorem weak_phase_inverse_unconditional
+    (ha : Forms a b) (hM : 0 < M) (hα : 0 < α) (hδ : 0 < δ) (hε : 0 < ε) :
+    ∃ A : ℝ, 1 ≤ A ∧ ∀ᶠ X : ℝ in atTop, ∀ s : PhaseInstance a b M α δ X,
+      ∀ j, HasFit (s.site j).f X (s.site j).cutoff A ε :=
+  weak_phase_inverse nonvanishing ha hM hα hδ hε
+
+end AffineElliott
+
+#print axioms AffineElliott.one_array_unconditional
+#print axioms AffineElliott.weak_phase_inverse_unconditional

@@ -137,3 +137,36 @@ The real observable may take all values in $[-1,1]$. The amended [finite tests](
 Apply Proposition 2.2 to each real projection with [one extra site](../AffineElliott/Extend.lean) carrying $\overline{z_i(n+1)}$. That site is allowed to coincide with another auxiliary site. [Recombine](../AffineElliott/Recombine.lean) reconstructs $r_i(n)$ with an error bounded by $|z_i(n+1)-z_i(n)|$. Only the real prefix estimates enter this invocation of sampling. [Translation](../AffineElliott/Translate.lean) and [reindexing](../AffineElliott/MixedArrays.lean) then allow distinct integer shifts and even a separate admissible array at every site.
 
 The default theorem assumes Dirichlet nonvanishing. [The optional composition](../scripts/grh/OneArray.lean.in) specializes it using the independent Lean proof of that input. Its [axiom report](arrays-unconditional.json) concerns this composition. No assertion about Theorem 1.1 follows from Proposition 2.1 alone.
+
+## First simultaneous inverse step
+
+[weak_phase_inverse](../AffineElliott/WeakInverse.lean) gives the first box of candidates for **all** sites in a single statement. Fix the forms, period, lower correlation threshold $\delta>0$, $\alpha>0$ and any $\varepsilon>0$. There is an exponent $A\ge1$ such that, for sufficiently large $X$, every large phase correlation with the allowed cutoffs and cofactor weights admits primitive characters and real frequencies satisfying
+
+$$
+q_j\le(\log X)^A,\qquad |t_j|\le X^A,\qquad
+\mathcal D(f_j,\chi_j n^{it_j};y_j)^2\le \varepsilon\log\log X.
+$$
+
+The sites, tests, interval and weight may vary. The proof uses Proposition 2.1 with the explicit zero hypothesis. The [optional composition](../scripts/grh/WeakInverse.lean.in) fills this hypothesis and gives the same statement, with [the standard axiom set](weak-unconditional.json). It leaves open the boundedness and joint cancellation assertions of Theorem 1.1. A distance that tends to infinity can still be $o(\log\log X)$.
+
+### A finite inverse criterion at one site
+
+Here $U$ is a parameter that can be fixed or growing. [single_inverse](../AffineElliott/SingleInverse.lean) applies for all sufficiently large $U$, $U^8\le\log y$, $\log y/U\le\log N$ and completely multiplicative disk-valued $f$. If the mean of $f(S_y)B(R_y)\chi n^{is}$ on $[1,N]$ has modulus greater than $264/U$, then
+
+$$
+\mathcal D(f,\overline\chi n^{i(\tau-s)};y)^2\le 7\log U
+\quad\text{for some}\quad |\tau|\le(\log N)^8 .
+$$
+
+The proof gives the following changes to §§3 and 5.
+
+* [Harmonic injection](../AffineElliott/Hyperbola.lean). The products $dm$ with $d$ rough up to $N$ and $1\le m\le y$ are pairwise distinct. This bounds the rough harmonic mass by $3\log N/\log y$ for $\log y\ge1$ and $N\ge y$. Insert $\log d$, expand in von Mangoldt weights and use Chebyshev to obtain [a rough count](../AffineElliott/RoughCount.lean) of at most $32N/\log y$ after removing one.
+* [Reciprocal bands](../AffineElliott/BandCost.lean). If the nonnegative selected coefficients have every prefix bounded by $Bu$, their reciprocal sum for $\log(N/d)\le R$ is at most $2B(1+R)$. Use $1/d\le 2\lfloor N/d\rfloor/N$ and interchange the integer sums. This avoids rounding a partition into logarithmic bins.
+* [First moment](../AffineElliott/SmoothTail.lean). The mean of $\log S_y(n)$ is at most $4\log y$ by counting valuations in $N!$. Adding the mean of $\log(N/n)$ gives an upper bound of $6\log y$ for the mean of $\log(N/R_y(n))$. A wider upper threshold $U\log y$ therefore costs $6/U$, with no Rankin estimate. The lower threshold $\log y/U$ costs at most $128/U$. The [central estimate](../AffineElliott/Central.lean) uses a bound of $130U$ for the reciprocal mass in between. Consequently a smooth prefix of length $v$ with $\log v\ge \log y/U-1$ has mean of modulus greater than $1/U^2$.
+* [Halász](../AffineElliott/Halasz.lean). The exact formal result imported from the [OpenAI two-point project](../THIRD_PARTY/OAI/README.md#halász-mean-bound) uses the horizon $(\log v)^8$. Apply it to the function cut off at all primes above $y$. A squared distance of $4\log U$ throughout the horizon contradicts the preceding lower bound. [Extending to y](../AffineElliott/SmoothTest.lean) costs at most $2\log U+O(1)$.
+
+### Missing candidate and separation
+
+[Windows](../AffineElliott/Windows.lean) sets $U=(\log X)^c$ and recovers the entire endpoint window of Proposition 2.1. [Missing](../AffineElliott/Missing.lean) proves the first case of Lemma 3.2 for any $c>0$ with $8c\le\alpha$ and $9c\le\varepsilon$. If no candidate exists in any fixed box eventually, this supplies the moment estimates. [Joint](../AffineElliott/Joint.lean) applies Proposition 2.2 at a chosen site. A contradiction sequence, then a finite maximum over the sites, proves the simultaneous result.
+
+[Separation](../AffineElliott/Separation.lean) uses a common prime range and two disk-valued functions agreeing there. If the combined squared distance is at most $\gamma\log\log X/16$ on a range up to at least $\exp((\log X)^\gamma)$, the lifted characters agree and the heights differ by less than 400. This is a coarser frequency conclusion than the constant one in the paper. It avoids weighted partial summation. On each full dyadic interval the [unweighted GRH bound](../AffineElliott/Repel.lean) saves half the prime count. The nonnegative discrepancy then has at least one quarter of the reciprocal mass. The [last partial interval](../AffineElliott/RepelBand.lean) loses at most three. The common-level argument also covers imprimitive tests.
