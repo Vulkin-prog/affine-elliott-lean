@@ -12,6 +12,8 @@ import AffineElliott.GeneralFits
 import AffineElliott.GeneralReplacement
 import AffineElliott.FormulaCells
 import AffineElliott.AsymptoticFormula
+import AffineElliott.LiouvilleDistance
+import AffineElliott.SignTwist
 import New.Main
 
 /-! Compose the two checked proofs outside the default dependency graph. -/
@@ -370,3 +372,30 @@ theorem standard_formula_unconditional
 end AffineElliott
 end
 #print axioms AffineElliott.standard_formula_unconditional
+
+section
+-- liouville_distance_unconditional
+namespace AffineElliott
+open Real
+variable {A α δ : ℝ}
+
+theorem liouville_distance_unconditional
+    (hA : 0 ≤ A) (hα : 0 < α) (hδ : 0 < δ) :
+    ∀ᶠ X : ℝ in atTop, ∀ y : ℝ, exp ((log X)^α) ≤ y → y ≤ X →
+    ∀ (q : ℕ) [NeZero q], (q:ℝ) ≤ X^A → ∀ (χ : DirichletCharacter ℂ q) (t : ℝ),
+      |t| ≤ X^A → (α-δ)*log (log X) ≤ distSq liou (twist χ t) y :=
+  liouville_distance nonvanishing hA hα hδ
+end AffineElliott
+end
+#print axioms AffineElliott.liouville_distance_unconditional
+
+section
+-- liouville_strong_unconditional
+namespace AffineElliott
+open Real
+theorem liouville_strong_unconditional
+    : Strong liou :=
+  liouville_strong nonvanishing
+end AffineElliott
+end
+#print axioms AffineElliott.liouville_strong_unconditional
