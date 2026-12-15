@@ -2498,6 +2498,15 @@
     "file": "AffineElliott/Joint.lean",
     "kind": "theorem"
   },
+  "AffineElliott.Forms.remaining": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SlowArithmetic.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.FullIntervals": {
     "axioms": [
       "Classical.choice",
@@ -5922,6 +5931,15 @@
     "file": "AffineElliott/SlowWave.lean",
     "kind": "def"
   },
+  "AffineElliott.SlowTest.arithmetic": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SlowArithmetic.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.SlowTest.disk": {
     "axioms": [
       "Classical.choice",
@@ -5938,6 +5956,69 @@
       "propext"
     ],
     "file": "AffineElliott/SlowWave.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.SlowTest.kernels": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SlowArithmetic.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.SlowTest.models": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeNoise.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.SlowTest.modulated": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SlowArithmetic.lean",
+    "kind": "def"
+  },
+  "AffineElliott.SlowTest.modulated_disk": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SlowArithmetic.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.SlowTest.modulated_rule": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SlowArithmetic.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.SlowTest.reduced": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeNoise.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.SlowTest.tail": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeNoise.lean",
     "kind": "theorem"
   },
   "AffineElliott.SlowTest.wave": {
@@ -21164,6 +21245,11 @@
     "file": "AffineElliott/CubeLimit.lean",
     "kind": "theorem"
   },
+  "AffineElliott.remaining": {
+    "axioms": [],
+    "file": "AffineElliott/SlowArithmetic.lean",
+    "kind": "def"
+  },
   "AffineElliott.remove_polynomial": {
     "axioms": [
       "Classical.choice",
@@ -25212,6 +25298,15 @@
       "propext"
     ],
     "file": "AffineElliott/ResidueSamples.lean",
+    "kind": "def"
+  },
+  "AffineElliott.tailHeights": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SlowArithmetic.lean",
     "kind": "def"
   },
   "AffineElliott.taylorCost": {
