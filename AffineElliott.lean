@@ -45,3 +45,4 @@ public import AffineElliott.CandidateSeparation
 public import AffineElliott.CubeFactor
 public import AffineElliott.HaarTail
 public import AffineElliott.RealMaximal
+public import AffineElliott.GowersProfile
