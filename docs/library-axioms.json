@@ -1318,6 +1318,15 @@
     "file": "AffineElliott/DivisorBudget.lean",
     "kind": "theorem"
   },
+  "AffineElliott.native_blocks": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NativeBlocks.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.nearby_logs": {
     "axioms": [
       "Classical.choice",

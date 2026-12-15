@@ -17,3 +17,7 @@ globs = ["ErdosGRH.+"]
 [[lean_lib]]
 name = "Chowla"
 globs = ["Chowla.+"]
+
+[[lean_lib]]
+name = "OAI"
+globs = ["OAI.+"]

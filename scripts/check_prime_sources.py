@@ -23,7 +23,7 @@ if record["commit"] != pin:
 known = set()
 for name, row in record["modules"].items():
     path = Path(*name.split(".")).with_suffix(".lean")
-    if path.parts[0] not in {"Chowla", "ErdosGRH"} or ".." in path.parts:
+    if path.parts[0] not in {"Chowla", "ErdosGRH", "OAI"} or ".." in path.parts:
         sys.exit("Unexpected location")
     source = (root/path).read_bytes()
     if not row["lean_sha256"] == hashlib.sha256(source).hexdigest():
@@ -45,7 +45,7 @@ for name, row in record["modules"].items():
         if status == "unchanged" and original != source:
             sys.exit("Upstream mismatch for " + name)
     known.add(root/path)
-found = {f for d in ("Chowla", "ErdosGRH") for f in (root/d).rglob("*.lean")}
+found = {f for d in ("Chowla", "ErdosGRH", "OAI") for f in (root/d).rglob("*.lean")}
 if known != found:
     sys.exit("Incomplete manifest")
 print(len(found), "modules verified across the three manifests")

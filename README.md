@@ -10,7 +10,7 @@ Lean 4 formalization in progress for [Brice Pouly’s paper](https://doi.org/10.
 * [Prefix](AffineElliott/Prefix.lean) uses the terminal half of one large prefix. The scale is uniform in all variable functions.
 * [Elliott](AffineElliott/Elliott.lean) proves the implications for real cutoffs and for arbitrary windows of sufficiently large harmonic mass. The latter also allows the other functions and the periodic weight to vary with the window.
 
-**Proposition 2.1 and Section 10.** [The length argument](AffineElliott/BlockTransfer.lean) works for varying complex arrays. It assumes three estimates for the wave family, including the final marked estimate. The [harmonic adjoint](Chowla/Levels/Recurrence.lean), the [raising estimate](Chowla/Raising/Single.lean) and [uniformity in the base](AffineElliott/ArrayScales.lean) are proved. The [periodic Mellin estimate](AffineElliott/MellinTransfer.lean) uses a squared prime kernel with a sharp cutoff. See the [argument and its scope](docs/findings.md#sharp-prime-cutoff-in-the-terminal-mellin-estimate).
+**Section 10.** [NativeBlocks](AffineElliott/NativeBlocks.lean) constructs an inverse family and proves the maximal block estimate for complex arrays, assuming Dirichlet nonvanishing to the right of the critical line. The detecting family is independent of the sample length. This composition includes [the final marked estimate](Chowla/Terminal/Proof.lean), [the change of length](Chowla/Ladder/Terminal.lean), [the Mellin estimate](AffineElliott/MellinTransfer.lean) and [integer interval inverse witnesses](THIRD_PARTY/OAI/README.md). See the [argument and its scope](docs/findings.md#sharp-prime-cutoff-in-the-terminal-mellin-estimate).
 
 **Proposition 2.2.** [Sampling](AffineElliott/Sampling.lean) proves the distinguished-site estimate for arbitrary integral shifts and positive slopes. The proof uses the prefix moments at one site and eventual exact dilations at each site. It uses a new four-letter comparison with no rounding of the disk. Proposition 2.1, the analytic input giving the moments, remains open here.
 
@@ -28,7 +28,7 @@ python3 scripts/check_sources.py
 python3 scripts/check_prime_sources.py
 ```
 
-The [audit](docs/library-axioms.json) covers the named entries of the library. A conditional theorem can have only standard axioms. Its hypotheses must still be read. The source check uses the public Zenodo edition. No Palomar submission has been made.
+The inverse-theorem dependency graph makes the first build lengthy. The [audit](docs/library-axioms.json) covers the named entries of the library. A conditional theorem can have only standard axioms. Its hypotheses must still be read. The source check uses the public Zenodo edition. No Palomar submission has been made.
 
 The last command can also take a local checkout of [ordinary-chowla](https://github.com/Vlado-V/ordinary-chowla/tree/eb022d3b81880c295389e55757edebb56e03eb8d) to check the original and local digests of the vendored proofs. The [array manifest](docs/array-source.json) identifies each adapted file. [NOTICE](NOTICE) records attribution and the scope of changes.
 

@@ -52,3 +52,15 @@ ordered tuple and scale arguments from the same ordinary-chowla
 revision. New proofs include the weighted fourth moment, the sum
 over the grid, the full range of sharp prefixes and the application
 to arrays. The license for these files is Apache-2.0.
+
+Inverse witnesses and terminal reduction
+The OAI/Combinatorics/Progressions files are from OpenAI's
+Quasipolynomial Bounds for Arithmetic Progressions, via the same
+revision of ordinary-chowla, Apache License 2.0.
+https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/Combinatorics/Progressions
+See THIRD_PARTY/OAI for the license and the two ports.
+The compatibility work for Lean 4.37.0-rc2 draws on the same
+quartic-liouville-below-half-lean port credited above. Modifications
+of the Vojdanovski proof cover complex prime factors, the terminal
+pairing, the marked graph, the scale filter, the interface to the
+inverse family and the composition in Chowla/Ladder/Native.lean.

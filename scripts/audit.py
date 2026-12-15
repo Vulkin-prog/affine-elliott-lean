@@ -21,7 +21,7 @@ def inventory():
         src = f.read_text()
         if re.search(r"^\s*(?:axiom|admit|sorry|native_decide)\b", src, re.M):
             raise RuntimeError(f"unapproved source in {f.name}")
-        for m in re.finditer(r"^(?:public )?(?:noncomputable )?(theorem|lemma|def|abbrev|instance|inductive|structure)\s+([^\s(\[{]+)", src, re.M):
+        for m in re.finditer(r"^(?:@\[[^\n\]]+\]\s*)?(?:public )?(?:noncomputable )?(theorem|lemma|def|abbrev|instance|inductive|structure)\s+([^\s(\[{]+)", src, re.M):
             kind, name = m.groups()
             qualified = re.search(r"^namespace (\S+)", src, re.M).group(1) + "." + name
             if qualified in result:
@@ -32,7 +32,7 @@ def inventory():
 
 def audit():
     names = inventory()
-    queries = "import AffineElliott\n" + "".join("#print axioms " + n + "\n" for n in names)
+    queries = "module\n\nimport AffineElliott\n" + "".join("#print axioms " + n + "\n" for n in names)
     with tempfile.TemporaryDirectory() as d:
         src = Path(d) / "InspectAxioms.lean"
         src.write_text(queries)
