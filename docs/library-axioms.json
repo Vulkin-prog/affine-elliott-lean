@@ -1271,6 +1271,15 @@
     "file": "AffineElliott/Sites.lean",
     "kind": "abbrev"
   },
+  "AffineElliott.ListApprox": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeDiscount.lean",
+    "kind": "def"
+  },
   "AffineElliott.LocalLower": {
     "axioms": [
       "Classical.choice",
@@ -2679,6 +2688,24 @@
     ],
     "file": "AffineElliott/Model.lean",
     "kind": "def"
+  },
+  "AffineElliott.billingsley": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Billingsley.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.billingsley_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Billingsley.lean",
+    "kind": "theorem"
   },
   "AffineElliott.blockAverage": {
     "axioms": [
@@ -6817,6 +6844,123 @@
     "file": "AffineElliott/SignTwist.lean",
     "kind": "theorem"
   },
+  "AffineElliott.listMean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeRecursion.lean",
+    "kind": "def"
+  },
+  "AffineElliott.listMean_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeRecursion.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.listMean_rec": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeRecursion.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.listRate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeDiscount.lean",
+    "kind": "def"
+  },
+  "AffineElliott.listRate_discount": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeDiscount.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.listRate_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeDiscount.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.listRate_tendsto": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Billingsley.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.list_approx": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Billingsley.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.list_center": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeDiscount.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.list_discount_site": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeDiscount.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.list_discount_total": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeDiscount.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.list_long": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Billingsley.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.list_short": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeDiscount.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.localCost": {
     "axioms": [
       "Classical.choice",
@@ -7076,6 +7220,24 @@
       "propext"
     ],
     "file": "AffineElliott/RealReduction.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.logWeight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeMesh.lean",
+    "kind": "def"
+  },
+  "AffineElliott.logWeight_range": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeMesh.lean",
     "kind": "theorem"
   },
   "AffineElliott.log_bound": {
@@ -9072,6 +9234,15 @@
     "file": "AffineElliott/PDPartition.lean",
     "kind": "theorem"
   },
+  "AffineElliott.pd_quadrature": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeQuadrature.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.pd_unfold": {
     "axioms": [
       "Classical.choice",
@@ -9645,6 +9816,33 @@
     "file": "AffineElliott/Prediction.lean",
     "kind": "theorem"
   },
+  "AffineElliott.prefixR": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LogDivisors.lean",
+    "kind": "def"
+  },
+  "AffineElliott.prefixR_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LogDivisors.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.prefixR_clear": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeRecursion.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.prefix_capture": {
     "axioms": [
       "Classical.choice",
@@ -9771,6 +9969,15 @@
     "file": "AffineElliott/LiouvilleBand.lean",
     "kind": "def"
   },
+  "AffineElliott.primeHeight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeMesh.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.primeList": {
     "axioms": [
       "Classical.choice",
@@ -9806,6 +10013,15 @@
     ],
     "file": "AffineElliott/PrimeLists.lean",
     "kind": "def"
+  },
+  "AffineElliott.primeProfile_break": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeRecursion.lean",
+    "kind": "theorem"
   },
   "AffineElliott.primeProfile_change": {
     "axioms": [
@@ -9879,6 +10095,15 @@
     "file": "AffineElliott/PrimeLists.lean",
     "kind": "theorem"
   },
+  "AffineElliott.primeQuadrature": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeMesh.lean",
+    "kind": "def"
+  },
   "AffineElliott.prime_action_fixed": {
     "axioms": [
       "Classical.choice",
@@ -9915,6 +10140,15 @@
     "file": "AffineElliott/PrimeCells.lean",
     "kind": "theorem"
   },
+  "AffineElliott.prime_discount": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeQuadrature.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.prime_end_change": {
     "axioms": [
       "Classical.choice",
@@ -9949,6 +10183,15 @@
       "propext"
     ],
     "file": "AffineElliott/PrimeLoss.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.prime_integral_prefix": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeQuadrature.lean",
     "kind": "theorem"
   },
   "AffineElliott.prime_interval": {
@@ -9996,6 +10239,24 @@
     "file": "AffineElliott/DirichletDiff.lean",
     "kind": "theorem"
   },
+  "AffineElliott.prime_quadrature": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeQuadrature.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.prime_round_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeRecursion.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.prime_rounded": {
     "axioms": [
       "Classical.choice",
@@ -10003,6 +10264,15 @@
       "propext"
     ],
     "file": "AffineElliott/PrimeInterval.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.prime_subscale": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LogDivisors.lean",
     "kind": "theorem"
   },
   "AffineElliott.prime_sums": {
@@ -10461,6 +10731,51 @@
       "propext"
     ],
     "file": "AffineElliott/CharCut.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.radLog": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LogDivisors.lean",
+    "kind": "def"
+  },
+  "AffineElliott.radLog_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeRecursion.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.radLog_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LogDivisors.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.radLog_loss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LogDivisors.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.radLog_split": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LogDivisors.lean",
     "kind": "theorem"
   },
   "AffineElliott.radius": {
@@ -11297,6 +11612,15 @@
       "propext"
     ],
     "file": "AffineElliott/BandCost.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.rounded_weight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LogDivisors.lean",
     "kind": "theorem"
   },
   "AffineElliott.rowPair": {
@@ -13075,6 +13399,15 @@
     "file": "AffineElliott/Cutoff.lean",
     "kind": "theorem"
   },
+  "AffineElliott.subscale_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LogDivisors.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.subtractRate": {
     "axioms": [
       "Classical.choice",
@@ -13287,6 +13620,15 @@
       "propext"
     ],
     "file": "AffineElliott/Near.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.theta_crude": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LogDivisors.lean",
     "kind": "theorem"
   },
   "AffineElliott.tmean": {
@@ -14122,6 +14464,42 @@
     "file": "AffineElliott/WeakInverse.lean",
     "kind": "theorem"
   },
+  "AffineElliott.weightPrefix": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeMesh.lean",
+    "kind": "def"
+  },
+  "AffineElliott.weight_cell": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeMesh.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.weight_integral_cell": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeMesh.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.weight_mertens": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeMesh.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.weight_one": {
     "axioms": [
       "Classical.choice",
@@ -14129,6 +14507,24 @@
       "propext"
     ],
     "file": "AffineElliott/Factors.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.weight_succ": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeMesh.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.weighted_prime_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeRecursion.lean",
     "kind": "theorem"
   },
   "AffineElliott.weighted_sq_expansion": {

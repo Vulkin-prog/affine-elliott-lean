@@ -385,3 +385,18 @@ It therefore tends to one for every $\log y=o(\log X)$, including the example of
 [MassInsert](../AffineElliott/MassInsert.lean) proves a contraction for the merge of a new mass with a sequence. At each coordinate a comparison sends the larger entry to the output and carries the smaller one. The discrepancy of the two outputs and the two carries is at most the input discrepancy. Summing telescopes. [RankedLists](../AffineElliott/RankedLists.lean) identifies this operation with sorted insertion for nonnegative lists.
 
 [PDLaw](../AffineElliott/PDLaw.lean) constructs the probability measure on $\ell^1$ from the infinite product of uniform measures. [PDPartition](../AffineElliott/PDPartition.lean) identifies the finite terms as the decreasing rearrangements of $U_i\prod_{j<i}(1-U_j)$. These [converge in norm](../AffineElliott/Stick.lean) for every sequence of breaks. Independence of the first break from the shifted sequence gives the distributional recursion. The expected missing mass equals half itself, so the limit has norm one almost surely. These statements require no input theorem on prime-factor statistics.
+
+### One uniform integer
+
+[Billingsley](../AffineElliott/Billingsley.lean) proves the required one-site convergence directly. For every real $X\ge1$ and every $K$-Lipschitz test $f$ on $\ell^1$,
+$$
+\left|\frac1{\lfloor X\rfloor}\sum_{1\le n\le X} f(\mathcal L_X(n))-\int f\,d\mathrm{PD}(1)\right|
+\le \frac{64K}{\sqrt{1+\log X}}.
+$$
+The denominator in $\mathcal L_X$ is $\log X$. At $X=1$ the list is zero. The estimate is sufficient here. The coupling estimate cited from Haddad and Koukoulopoulos in the paper gives a better rate and is not required by this proof.
+
+* Center the test at zero. Set $L=\log X$ and $u_p=\log p/L$. In the sum multiplied by $L$, give each integer weight $\sum_{p\mid n}\log p$ instead. [LogDivisors](../AffineElliott/LogDivisors.lean) bounds the total missing weight by $11\lfloor X\rfloor$ using the first Mertens estimate and Chebyshev. Dividing out $p$ inserts $u_p$ and scales the remaining list by $1-u_p$. [PrimeRecursion](../AffineElliott/PrimeRecursion.lean) bounds the total error, including the rounding at $X/p$, by $14K$ after averaging.
+* [PrimeMesh](../AffineElliott/PrimeMesh.lean) divides $[0,1]$ into consecutive intervals of lengths $(\log p/p)/W$ with $W=\sum_{p\le X}\log p/p$. Each point in the interval of $p$ is at distance at most $17/W$ from $u_p$. This gives the [quadrature estimate](../AffineElliott/PrimeQuadrature.lean) for the PD recursion, with error at most $42K$.
+* The Lipschitz constant after insertion at $u$ is at most $K(1-u)$. In [PrimeDiscount](../AffineElliott/PrimeDiscount.lean), weighting the induction error by $\sqrt{1+L}$ costs at most $\sqrt{1-u}\le 1-u/2$. For $L\ge256$ the prime sum of this last majorant is at most $7L/8$. The resulting slack absorbs the two errors. For smaller $L$ the bound follows from the unit ball support.
+
+The arithmetic inputs are proved in the existing dependencies. No Billingsley, coupling or Poisson–Dirichlet limit theorem is assumed.

@@ -24,3 +24,4 @@ public import AffineElliott.ProductFailure
 public import AffineElliott.LabelVariation
 public import AffineElliott.PrimeLists
 public import AffineElliott.PDPartition
+public import AffineElliott.Billingsley
