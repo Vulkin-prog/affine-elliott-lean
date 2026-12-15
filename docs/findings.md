@@ -745,3 +745,9 @@ Once $p$ lies below each splitting point, the marked function and model at $pL$ 
 ### Exact patch partition and transfer
 
 [PatchCells](../AffineElliott/PatchCells.lean) uses $h=\lfloor 3pn/(4X)\rfloor$ and $r=pn\bmod h$. On a fixed positive range of $n/X$ a large fixed prime $p$ ensures $h\ge 2$, so $m=(pn-r)/h$ belongs to the original closed dyadic interval for $X\ge 4$. This gives finitely many pieces with no discarded grid points, and no transfer of the scale in the scalar. [PatchTest](../AffineElliott/PatchTest.lean) treats the two real faces as null sets and the residue condition by enlarging the period. [QuietLine](../AffineElliott/QuietLine.lean) sums the bounds over the pieces to transfer all-order uniformity to any number of independent coordinates.
+
+### The intrinsic norm in several variables
+
+[ConvexTest](../AffineElliott/ConvexTest.lean) needs only compactness, convexity and nonempty interior. The [cube region](../AffineElliott/CubeDomain.lean) inherits these three properties. Its boundary therefore has Lebesgue measure zero, and its volume is positive. [LatticeNorm](../AffineElliott/LatticeNorm.lean) explicitly identifies the lattice sum with the sum over supported integer cubes and uses exactly the normalization of the one-dimensional theorem. [RegionTriangle](../AffineElliott/RegionTriangle.lean) proves subadditivity on every finite region by embedding all pair sums in a sufficiently large finite group.
+
+[ProductTransfer](../AffineElliott/ProductTransfer.lean) and [ClassSwitch](../AffineElliott/ClassSwitch.lean) transfer cancellation and differences at all orders. Distinct vertices admit separating shifts even for repetitions of the same direction. This gives the same result on compact convex bodies with interior as on polytopes.

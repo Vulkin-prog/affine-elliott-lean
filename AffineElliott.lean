@@ -75,3 +75,4 @@ public import AffineElliott.LatticeTest
 public import AffineElliott.ShiftAveraging
 public import AffineElliott.LatticeControl
 public import AffineElliott.QuietLine
+public import AffineElliott.ClassSwitch
