@@ -5,7 +5,7 @@
   "revision": "ed8973cdab5372e520a9be0f301d96791eddc615",
   "modules": 802,
   "manifest_sha256": "7b6126175e964cc9cd966ff9009baecddb49ec28442af18ada70512543851c00",
-  "source_sha256": "9d539e12cae953260d40e2ae93fe28006fc7fb0bf3f28ca385d3074f317e1ae3",
+  "source_sha256": "94c4d88b69f21141f609a67d20154326d127018acba99274b355c435c3710708",
   "axioms": {
     "AffineElliott.nonvanishing": [
       "Classical.choice",
@@ -43,6 +43,16 @@
       "propext"
     ],
     "AffineElliott.all_conductors_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineElliott.model_corrections_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineElliott.large_model_unconditional": [
       "Classical.choice",
       "Quot.sound",
       "propext"

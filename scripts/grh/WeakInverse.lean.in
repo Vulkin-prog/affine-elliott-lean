@@ -4,6 +4,8 @@ import AffineElliott.Subtraction
 import AffineElliott.Replacement
 import AffineElliott.FiniteMean
 import AffineElliott.AllConductors
+import AffineElliott.Corrections
+import AffineElliott.LargeModel
 import New.Main
 
 /-! Compose the two checked proofs outside the default dependency graph. -/
@@ -115,3 +117,40 @@ theorem all_conductors_unconditional
 end AffineElliott
 end
 #print axioms AffineElliott.all_conductors_unconditional
+
+section
+-- model_corrections_unconditional
+namespace AffineElliott
+open Real
+variable {k M : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ} {α δ : ℝ}
+
+theorem model_corrections_unconditional
+    (ha : Forms a b) (hM : 0 < M) (hα : 0 < α) (hδ : 0 < δ) :
+    ∃ C : ℝ, 1 ≤ C ∧ ∀ᶠ X : ℝ in atTop,
+    ∀ (s : Fin k → PhaseSite) (c : Fin k → Candidate) (w : ℕ → ℂ), Weight M w →
+    (∀ i, (s i).admissible X α) →
+    δ ≤ ‖arithmeticMean a b M s c w (splitScale X α)‖ →
+    (∀ i, δ ≤ ‖(s i).amplitude X (splitScale X α) (c i).H‖) →
+    ∀ i, ((c i).q:ℝ) ≤ C ∧ ∃ τ : ℝ, |τ| < 400 ∧
+      distSq (s i).f (twist (c i).χ ((c i).t+τ)) (s i).cutoff ≤ C :=
+  model_corrections nonvanishing ha hM hα hδ
+end AffineElliott
+end
+#print axioms AffineElliott.model_corrections_unconditional
+
+section
+-- large_model_unconditional
+namespace AffineElliott
+open Real
+variable {k M : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ} {α δ : ℝ}
+
+theorem large_model_unconditional
+    (ha : Forms a b) (hM : 0 < M) (hα : 0 < α) (hu : α ≤ 1) (hδ : 0 < δ) :
+    ∃ D : ℝ, 1 ≤ D ∧ ∀ᶠ X : ℝ in atTop, ∀ r : PhaseInstance a b M α δ X,
+      ∃ c : Fin k → Candidate, (∀ i, (c i).fits (r.site i) X D (fitCost α)) ∧
+      δ/2*X ≤ ‖rawModel a b r.site c (splitScale X α) r.w r.I‖ ∧
+      ∀ i, δ/4 ≤ ‖(r.site i).amplitude X (splitScale X α) (c i).H‖ :=
+  large_model nonvanishing ha hM hα hu hδ
+end AffineElliott
+end
+#print axioms AffineElliott.large_model_unconditional

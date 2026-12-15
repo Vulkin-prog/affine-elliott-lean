@@ -246,6 +246,8 @@ def main():
         declarations.append('AffineElliott.phase_replacement_uniform_unconditional')
         declarations.append('AffineElliott.conductor_bound_unconditional')
         declarations.append('AffineElliott.all_conductors_unconditional')
+        declarations.append('AffineElliott.model_corrections_unconditional')
+        declarations.append('AffineElliott.large_model_unconditional')
     used = {}
     for decl in declarations:
         match = re.search("'"+re.escape(decl)+"' depends on axioms: "+r"\[([^\]]+)\]",output)
