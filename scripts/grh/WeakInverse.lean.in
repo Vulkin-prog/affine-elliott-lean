@@ -41,6 +41,7 @@ import AffineElliott.FreeDetection
 import AffineElliott.FreePolynomial
 import AffineElliott.ClassInverse
 import AffineElliott.ParallelClasses
+import AffineElliott.MultiObservation
 import New.Main
 
 /-! Compose the two checked proofs outside the default dependency graph. -/
@@ -1082,3 +1083,23 @@ theorem class_replacement_unconditional
 end AffineElliott
 end
 #print axioms AffineElliott.class_replacement_unconditional
+
+section
+-- multi_observation_unconditional
+namespace AffineElliott
+open Real Directions
+variable {ι G : Type} [Fintype ι] [Fintype G] {K : Set (ι → ℝ)} {u : G → ι → ℤ}
+    {L : G → Parallel} {M d : ℕ} {α B δ x : ℝ} {X : ℕ → ℝ}
+    {S : ℕ → SiteData L} {E : ℕ → FitData L} {w : ℕ → (ι → ZMod M) → ℂ}
+
+theorem multi_observation_unconditional
+    (h : Geometry K u) (hM : 0 < M)
+    (hα : 0 < α) (hu : α ≤ 1) (hX : Tendsto X atTop atTop)
+    {y : ℕ → CutData L} (hy : ∀ j, Cutoffs X (fun i => y i j) α) (hw : BoundedWeight w)
+    (A : ℕ → ObsData L) (d : ℕ) :
+    RegionSmall K X d (fun i n => observations L u (A i) (y i) (w i) n -
+      w i (reduce M n) * expectations L (A i) (X i) (y i)) :=
+  multi_observation (fun _ _ => nonvanishing) h hM hα hu hX hy hw A d
+end AffineElliott
+end
+#print axioms AffineElliott.multi_observation_unconditional

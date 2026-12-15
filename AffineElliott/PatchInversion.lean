@@ -16,8 +16,9 @@ variable {k : ℕ} {a : Fin (k+1) → ℕ} {b : Fin (k+1) → ℤ}
     {e : ℕ → Fin (k+1) → Candidate}
 
 def Quiet (X : ℕ → ℝ) (f : ℕ → ℕ → ℂ) :=
-  ∀ (P : Patch) (d : ℕ), ∃ V : ℕ → ℕ → ℂ, CubeSmall X d V ∧ (∀ᶠ i in atTop, ∀ n, ‖V i n‖ ≤ 2) ∧
-    ∀ᶠ i in atTop, ∀ n m : ℕ, P.p*n = P.h*m+P.r → f i n = V i m
+  ∀ (P : Patch) (d : ℕ), ∃ V : ℕ → ℕ → ℂ, CubeSmall X d V ∧
+    (∃ B : ℝ, 0 < B ∧ ∀ᶠ i in atTop, ∀ n, ‖V i n‖ ≤ B) ∧
+    ∀ᶠ i in atTop, ∀ n m : ℕ, m ∈ closedDyad (X i) → P.p*n = P.h*m+P.r → f i n = V i m
 
 def noFit (v : Fin (k+1) → ℝ) (X : ℕ → ℝ) (s : ℕ → Fin (k+1) → GeneralSite) :=
   ∀ K : ℝ, ∀ᶠ i in atTop, ¬∃ c, SystemFit v (s i) c (X i) K
@@ -84,8 +85,8 @@ theorem quiet_of_noFit (hG : FreeAssumption k) (ha : Forms a b) (hα : 0 < α)
     (hu : α ≤ 1) (hX : Tendsto X atTop atTop) (hs : FreeSites X s α)
     (hn : noFit (beta a b) X s) : Quiet X (fun i => raw a b (s i)) := by
   intro P d
-  refine ⟨_,?_,Eventually.of_forall (fun i n => (raw_bound _ _ _ n).trans (by norm_num)),
-    P.raw_eq hα hX hs a b⟩
+  refine ⟨_,?_,⟨1,zero_lt_one,Eventually.of_forall (fun _ n => raw_bound _ _ _ n)⟩,
+    (P.raw_eq hα hX hs a b).mono fun _ h n m _ => h n m⟩
   apply CubeSmall.of_bound
   intro δ hδ
   obtain ⟨B,hB,hi⟩ := free_inverse hG (P.forms ha) one_pos hα hu d hδ
@@ -107,10 +108,10 @@ theorem quiet_difference (hG : FreeAssumption k) (ha : Forms a b) (hα : 0 < α)
     filter_upwards [ht,hX.eventually_ge_atTop 1] with i hi hx
     exact P.pull_fit ha hx hK hi
   refine ⟨_,free_replacement hG (P.forms ha) one_pos hα hu hb hX (P.pull_sites hs)
-    (fun _ => weight_one 1) hc d,?_,?_⟩
+    (fun _ => weight_one 1) hc d,⟨2,by norm_num,?_⟩,?_⟩
   · filter_upwards [model_bound (P.slope a) (P.shift a b) hu hX (P.pull_sites hs) e] with i hi n
     exact (norm_sub_le _ _).trans ((add_le_add (raw_bound _ _ _ n) (hi n)).trans_eq (by norm_num))
-  filter_upwards [P.raw_eq hα hX hs a b,P.model_eq hα hX hs a b e] with i hi hi' n m he
+  filter_upwards [P.raw_eq hα hX hs a b,P.model_eq hα hX hs a b e] with i hi hi' n m _ he
   exact congrArg₂ (· - ·) (hi n m he) (hi' n m he)
 
 end Directions

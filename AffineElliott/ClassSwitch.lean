@@ -20,14 +20,14 @@ variable {f g : ℕ → G → ℕ → ℂ} {j : G}
 theorem Quiet.half {f : ℕ → ℕ → ℂ} (h : Quiet X f) :
     Quiet X (fun i n => (1/2:ℂ) * f i n) := by
   intro P d
-  obtain ⟨V,hv,hb,he⟩ := h P d
+  obtain ⟨V,hv,⟨B,hB,hb⟩,he⟩ := h P d
   have hu : ‖(1/2:ℂ)‖ ≤ 1 := by norm_num
-  refine ⟨_,hv.scale (u:=fun _ => (1/2:ℂ)) zero_lt_one (Eventually.of_forall fun _ => hu),?_,?_⟩
+  refine ⟨_,hv.scale (u:=fun _ => (1/2:ℂ)) zero_lt_one (Eventually.of_forall fun _ => hu),⟨B,hB,?_⟩,?_⟩
   · filter_upwards [hb] with i hi n
     rw [norm_mul]
     exact (mul_le_of_le_one_left (norm_nonneg _) hu).trans (hi n)
-  filter_upwards [he] with i hi n m hnm
-  rw [hi n m hnm]
+  filter_upwards [he] with i hi n m hm hnm
+  rw [hi n m hm hnm]
 
 theorem one_change (hK : Body K) (hX : Tendsto X atTop atTop)
     (hM : 0 < M) (hw : BoundedWeight w) (ha : Independent a) (hp : ∀ j, Positive K (a j))

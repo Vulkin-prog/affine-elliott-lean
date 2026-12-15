@@ -77,3 +77,4 @@ public import AffineElliott.LatticeControl
 public import AffineElliott.QuietLine
 public import AffineElliott.ClassSwitch
 public import AffineElliott.ClassInverse
+public import AffineElliott.MultiObservation

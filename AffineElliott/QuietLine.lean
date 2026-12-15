@@ -51,16 +51,30 @@ theorem quiet_patch (hX : Tendsto X atTop atTop) (hM : 0 < M) (ht : Test X U F)
     (hg : ∀ᶠ i in atTop, ∀ j z, ‖g i j z‖ ≤ 1) (hf : Quiet X f) :
     Tendsto (fun i => latticeMean (X i) (fun n => part P u X U i n *
       (f i (u ⬝ᵥ n).toNat * ∏ j, g i j (v j ⬝ᵥ n)))) atTop (𝓝 0) := by
-  obtain ⟨D,hD,hb,he⟩ := hf P (Fintype.card J+1)
+  obtain ⟨D,hD,⟨B,hB,hb⟩,he⟩ := hf P (Fintype.card J+1)
+  have hb' : ∀ᶠ i in atTop, ∀ n, ‖(B:ℂ)⁻¹ * D i n‖ ≤ 2 := by
+    filter_upwards [hb] with i hi n
+    rw [norm_mul,norm_inv,Complex.norm_real,Real.norm_of_nonneg hB.le]
+    exact (inv_mul_le_one_of_le₀ (hi n) hB.le).trans (by norm_num)
+  have hD' := hD.scale (u:=fun _ => (B:ℂ)⁻¹) (inv_pos.mpr hB)
+    (Eventually.of_forall (fun _ => by simp [abs_of_pos hB]))
   have hh := patch_vanish hX (Nat.mul_pos hM P.pos) (ht.part P hu) hu hv
-    (part_on P u U hX) hg hD hb
-  apply hh.congr'
+    (part_on P u U hX) hg hD' hb'
+  have ht' := hh.mul_const (B:ℂ)
+  rw [zero_mul] at ht'
+  apply ht'.congr'
   filter_upwards [he,hX.eventually_ge_atTop 4] with i hi hx
-  apply latticeMean_congr
+  unfold latticeMean
+  rw [div_mul_eq_mul_div,finsum_mul]
+  refine congrArg (· / ((X i:ℂ)^Fintype.card ι)) (finsum_congr ?_)
   intro n
   by_cases hn : part P u X U i n = 0
-  · rw [hn,zero_mul,zero_mul]
-  rw [hi _ _ (P.index_data hx (part_mem hn).2).2]
+  · simp [hn]
+  obtain ⟨hm,he'⟩ := P.index_data hx (part_mem hn).2
+  dsimp only
+  rw [hi _ _ hm he']
+  have hB' : (B:ℂ) ≠ 0 := by exact_mod_cast hB.ne'
+  field_simp
 
 theorem quiet_line (hX : Tendsto X atTop atTop) (hM : 0 < M) (ht : Test X U F)
     (hu : u ≠ 0) (hv : ∀ j, Separates u (v j)) (hc : 0 < c) (hl : InBand X U u c C)
