@@ -25,6 +25,8 @@ All four statements use the namespace `AffineElliott`. The [definitions](AffineE
 
 **Theorem 7.2, inverse implication.** [LocalHeights](AffineElliott/LocalHeights.lean) proves the simultaneous bounds at height $X^{k-1}(X/H)^s$ using [spaced differences](docs/findings.md#local-height-bound-by-spaced-differences). [LocalProfile](AffineElliott/LocalProfile.lean) proves maximal approximation by a periodic weight times a logarithmic phase. The [truncation argument](docs/findings.md#truncation-in-the-maximal-gowers-estimate) works with arbitrarily slowly growing cutoffs. The full profile identity and sharpness examples remain in progress.
 
+**Corollary 7.3.** [PolynomialInverse](AffineElliott/PolynomialInverse.lean) proves inversion, detection and simultaneous rational localization of the coefficients with one fixed denominator. See the [weighted Weyl argument](docs/findings.md#polynomial-twists-and-one-fixed-denominator).
+
 **Theorem 4.1.** The [full formula](AffineElliott/AsymptoticFormula.lean) and [missing-candidate case](AffineElliott/GeneralFits.lean) hold for arbitrary multiplicative sites. The [proof](docs/findings.md#the-full-asymptotic-formula) allows a larger distance bound and handles real endpoints. The arithmetic integral is expressed through the equivalent limit of complete residue averages.
 
 * [Model](AffineElliott/Model.lean) defines the smooth and rough parts with their full valuations, the test family and the target `SimultaneousInverse`.

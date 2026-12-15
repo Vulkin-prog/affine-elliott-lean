@@ -538,3 +538,17 @@ $$
 For each fixed large $W=J$ the term $4R/X+2|G|$ tends to zero. [NoProgression](../AffineElliott/NoProgression.lean) selects $W$ tending to infinity slowly enough that this remains true. The global Gowers norm of $V$ then vanishes by the zero-step inequality. The maximal approximation gives the same conclusion for the original array, a contradiction.
 
 The additional build checks `gowers_inverse_unconditional` and `global_model_unconditional`.
+
+### Polynomial twists and one fixed denominator
+
+[PolynomialInverse](../AffineElliott/PolynomialInverse.lean) proves Corollary 7.3. All real polynomials of bounded degree are allowed, including constants. The convention in [PolyPhase](../AffineElliott/PolyPhase.lean) is $e(t)=\exp(2\pi i t)$. The cancellation of the polynomial on supported integer cubes is exact. [PolyCut](../AffineElliott/PolyCut.lean) then applies the cyclic interval cutoff estimate from the vendored OpenAI library. It suffices here to have a positive threshold depending on the degree and the input signal.
+
+[WeylInverse](../AffineElliott/WeylInverse.lean) proves a weighted form of the rational approximation lemma. The amplitude can be a product of a disk-valued periodic weight of fixed period and a disk-valued function with Lipschitz constant at most $L/X$ on the summation interval. The denominator depends only on the period, the degree, $L$ and the signal threshold. The fixed-denominator form of the conclusion is equivalent, after changing constants, to the form in the paper. A common multiple of all eligible denominators works, by the triangle inequality for distance to the integers.
+
+Here is a variant of the induction. Given a large sum and a fixed sufficiently large integer $H$, use the shift grid $n,2n,\ldots,Hn$ **for each** $1\le n\le X/H$. Some $r\le H$ gives a large first difference at shift $rn$. The new Lipschitz constant is at most $2L/X$ and the period is unchanged. By induction the degree-$d$ coefficient in the difference of a degree-$(d+1)$ polynomial satisfies
+$$
+ \|q(d+1)rn\gamma_{d+1}\|_{\mathbb R/\mathbb Z}\le C/X^d.
+$$
+Multiplication by $H!/r$ gives one estimate for all consecutive multiples of $H!q(d+1)\gamma_{d+1}$. An error below $1/4$ prevents a change of nearest integer after subtracting the corresponding multiple of the first nearest integer. [TurnDistance](../AffineElliott/TurnDistance.lean) thus gains the final factor $1/X$. Split the leading monomial into a periodic phase and a slowly varying phase and apply induction once more. This avoids selecting two dense subsets of steps and uses no Fourier expansion of the weight.
+
+The reduction to the weighted estimate uses [twist_capture](../AffineElliott/PolynomialInverse.lean). If no fixed cutoff works uniformly, take counterexamples with the cutoff diverging and apply maximal approximation at that sequence of cutoffs. The additional build checks `polynomial_inverse_unconditional`.

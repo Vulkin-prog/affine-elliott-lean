@@ -2595,6 +2595,15 @@
     "file": "AffineElliott/PDLaw.lean",
     "kind": "theorem"
   },
+  "AffineElliott.RationalBox": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeylInverse.lean",
+    "kind": "def"
+  },
   "AffineElliott.ResidueMean": {
     "axioms": [
       "Classical.choice",
@@ -2816,6 +2825,42 @@
     "file": "AffineElliott/Model.lean",
     "kind": "def"
   },
+  "AffineElliott.SlowOn": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeylWeight.lean",
+    "kind": "def"
+  },
+  "AffineElliott.SlowOn.log": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeylWeight.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.SlowOn.mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeylWeight.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.SlowOn.step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeylWeight.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.SparseCells": {
     "axioms": [
       "Classical.choice",
@@ -2951,6 +2996,33 @@
     "file": "AffineElliott/LocalMass.lean",
     "kind": "theorem"
   },
+  "AffineElliott.UniformWeyl": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeylInverse.lean",
+    "kind": "def"
+  },
+  "AffineElliott.UniformWeyl.leading": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeylInverse.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.UniformWeyl.succ": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeylInverse.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.Weight": {
     "axioms": [
       "Classical.choice",
@@ -3003,6 +3075,42 @@
       "propext"
     ],
     "file": "AffineElliott/PeriodicForms.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.WeylWeight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeylWeight.lean",
+    "kind": "def"
+  },
+  "AffineElliott.WeylWeight.bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeylWeight.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.WeylWeight.mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeylWeight.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.WeylWeight.step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeylWeight.lean",
     "kind": "theorem"
   },
   "AffineElliott.WordFamily": {
@@ -3725,6 +3833,15 @@
     "file": "AffineElliott/LocalGowers.lean",
     "kind": "theorem"
   },
+  "AffineElliott.blockGowers_half": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PolyCut.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.blockGowers_le_one": {
     "axioms": [
       "Classical.choice",
@@ -3768,6 +3885,24 @@
       "propext"
     ],
     "file": "AffineElliott/LocalGowers.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.blockGowers_poly": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PolyPhase.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.blockGowers_scale": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PolyCut.lean",
     "kind": "theorem"
   },
   "AffineElliott.blockLevel": {
@@ -5360,6 +5495,24 @@
     "file": "AffineElliott/RankinProduct.lean",
     "kind": "theorem"
   },
+  "AffineElliott.cutLevel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PolyCut.lean",
+    "kind": "def"
+  },
+  "AffineElliott.cutLevel_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PolyCut.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.cutMean": {
     "axioms": [
       "Classical.choice",
@@ -5592,6 +5745,42 @@
       "propext"
     ],
     "file": "AffineElliott/LocalGowers.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.cyclicBlock_disk": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PolyCut.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.cyclicBlock_partial": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PolyCut.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.cyclicBlock_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PolyCut.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.cyclicBlock_upper": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PolyCut.lean",
     "kind": "theorem"
   },
   "AffineElliott.cylinder": {
@@ -6520,6 +6709,42 @@
       "propext"
     ],
     "file": "AffineElliott/PDLaw.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.dropPower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeylLeading.lean",
+    "kind": "def"
+  },
+  "AffineElliott.dropPower_coeff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeylLeading.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.dropPower_degree": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeylLeading.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.dropPower_twist": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeylLeading.lean",
     "kind": "theorem"
   },
   "AffineElliott.drop_total": {
@@ -7915,6 +8140,24 @@
     "file": "AffineElliott/NoProgression.lean",
     "kind": "theorem"
   },
+  "AffineElliott.global_from_twist": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PolyCut.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.global_from_twist_two": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PolyCut.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.global_inverse": {
     "axioms": [
       "Classical.choice",
@@ -8536,6 +8779,78 @@
     "file": "AffineElliott/MassInsert.lean",
     "kind": "theorem"
   },
+  "AffineElliott.intGap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TurnDistance.lean",
+    "kind": "def"
+  },
+  "AffineElliott.intGap_dense_grid": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TurnDistance.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.intGap_enlarge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TurnDistance.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.intGap_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TurnDistance.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.intGap_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TurnDistance.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.intGap_multiples": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TurnDistance.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.intGap_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TurnDistance.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.intGap_turn": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TurnDistance.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.integralPower": {
     "axioms": [],
     "file": "AffineElliott/LogDecay.lean",
@@ -9099,6 +9414,15 @@
     "file": "AffineElliott/SingleInverse.lean",
     "kind": "theorem"
   },
+  "AffineElliott.large_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeylInverse.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.last_grid_step": {
     "axioms": [
       "Classical.choice",
@@ -9372,6 +9696,24 @@
       "propext"
     ],
     "file": "AffineElliott/LocalOscillation.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.linear_chord": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeylLinear.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.linear_inverse": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeylLinear.lean",
     "kind": "theorem"
   },
   "AffineElliott.liou": {
@@ -13075,6 +13417,114 @@
     "file": "AffineElliott/PrimePole.lean",
     "kind": "theorem"
   },
+  "AffineElliott.polyOnInt": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PolyPhase.lean",
+    "kind": "def"
+  },
+  "AffineElliott.polyOnInt_cross": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PolyPhase.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.polyStep": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PolyPhase.lean",
+    "kind": "def"
+  },
+  "AffineElliott.polyStep_const": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PolyPhase.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.polyStep_degree": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PolyPhase.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.polyStep_eval": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PolyPhase.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.polyStep_high": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PolyPhase.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.polyStep_linear": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeylLeading.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.polyStep_top": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeylLeading.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.polyTwist": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PolyPhase.lean",
+    "kind": "def"
+  },
+  "AffineElliott.polyTwist_block": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PolyCut.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.polyTwist_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PolyPhase.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.polylog_below": {
     "axioms": [
       "Classical.choice",
@@ -13129,6 +13579,15 @@
     "file": "AffineElliott/ScaledTaylor.lean",
     "kind": "theorem"
   },
+  "AffineElliott.polynomial_inverse": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PolynomialInverse.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.polynomial_separation": {
     "axioms": [
       "Classical.choice",
@@ -13164,6 +13623,15 @@
     ],
     "file": "AffineElliott/LocalLoss.lean",
     "kind": "theorem"
+  },
+  "AffineElliott.powerCost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeylLeading.lean",
+    "kind": "def"
   },
   "AffineElliott.powerPhase": {
     "axioms": [
@@ -13218,6 +13686,15 @@
     ],
     "file": "AffineElliott/CosineBand.lean",
     "kind": "theorem"
+  },
+  "AffineElliott.powerTwist": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeylLeading.lean",
+    "kind": "def"
   },
   "AffineElliott.power_cell": {
     "axioms": [
@@ -14627,6 +15104,15 @@
     "file": "AffineElliott/FitMass.lean",
     "kind": "theorem"
   },
+  "AffineElliott.rational_period": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeylLeading.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.rawModel": {
     "axioms": [
       "Classical.choice",
@@ -15934,6 +16420,15 @@
     "file": "AffineElliott/ShiftSquare.lean",
     "kind": "def"
   },
+  "AffineElliott.shiftSum_polyTwist": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeylWeight.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.shiftWord": {
     "axioms": [
       "Classical.choice",
@@ -16014,6 +16509,15 @@
     ],
     "file": "AffineElliott/ShiftSquare.lean",
     "kind": "def"
+  },
+  "AffineElliott.shifted_boundary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeylLinear.lean",
+    "kind": "theorem"
   },
   "AffineElliott.shifted_real": {
     "axioms": [
@@ -16697,6 +17201,15 @@
       "propext"
     ],
     "file": "AffineElliott/SlowMean.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.slow_power": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeylLeading.lean",
     "kind": "theorem"
   },
   "AffineElliott.slow_prefix_range": {
@@ -17545,6 +18058,15 @@
     "file": "AffineElliott/NeighborWave.lean",
     "kind": "def"
   },
+  "AffineElliott.stepWeight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeylWeight.lean",
+    "kind": "def"
+  },
   "AffineElliott.step_forms": {
     "axioms": [
       "Classical.choice",
@@ -17885,6 +18407,15 @@
       "propext"
     ],
     "file": "AffineElliott/Cutoff.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.supportedCube_poly": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PolyPhase.lean",
     "kind": "theorem"
   },
   "AffineElliott.supported_divisor": {
@@ -18367,6 +18898,15 @@
     "file": "AffineElliott/TrialExpansion.lean",
     "kind": "theorem"
   },
+  "AffineElliott.trim_norm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeylLinear.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.trim_sum": {
     "axioms": [
       "Classical.choice",
@@ -18457,6 +18997,78 @@
     "file": "AffineElliott/GridBudget.lean",
     "kind": "theorem"
   },
+  "AffineElliott.turn": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PolyPhase.lean",
+    "kind": "def"
+  },
+  "AffineElliott.turn_add": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PolyPhase.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.turn_diff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TurnDistance.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.turn_int": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PolyPhase.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.turn_neg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PolyPhase.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.turn_norm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PolyPhase.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.turn_sub": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PolyPhase.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.turn_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PolyPhase.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.twist": {
     "axioms": [
       "Classical.choice",
@@ -18465,6 +19077,15 @@
     ],
     "file": "AffineElliott/Model.lean",
     "kind": "def"
+  },
+  "AffineElliott.twist_capture": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PolynomialInverse.lean",
+    "kind": "theorem"
   },
   "AffineElliott.twist_disk": {
     "axioms": [
@@ -18518,6 +19139,15 @@
       "propext"
     ],
     "file": "AffineElliott/WideSeparation.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.twist_removal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PolynomialInverse.lean",
     "kind": "theorem"
   },
   "AffineElliott.twist_witness": {
@@ -19184,6 +19814,24 @@
       "propext"
     ],
     "file": "AffineElliott/InkPairs.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.weighted_weyl": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeylInverse.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.weyl_power": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeylLeading.lean",
     "kind": "theorem"
   },
   "AffineElliott.wide_endpoints": {

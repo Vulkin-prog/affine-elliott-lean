@@ -40,3 +40,4 @@ public import AffineElliott.ArithmeticBand
 public import AffineElliott.LocalProfile
 public import AffineElliott.LocalHeights
 public import AffineElliott.GowersInverse
+public import AffineElliott.PolynomialInverse
