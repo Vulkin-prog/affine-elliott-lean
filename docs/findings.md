@@ -448,3 +448,15 @@ $$
 (\delta+2s L^{2^s}/h)X
 $$
 for every fixed $h,\delta>0$ and large enough $X$. In fact the proof only uses moments of order $2^s$. Take $h$ large first. The width is then fixed independently of $X$. The covering inequality yields the entire maximal Gowers conclusion under separated moments. No density estimate for nearly degenerate integer cubes is needed.
+
+### Subexponential word tests
+
+[WordFamily](../AffineElliott/WordFamily.lean) spells out the max-norm nets, closure under contiguous subwords and the empty supremum. The sliding window inequality has error $6h/m$ for arrays bounded by two, including the case $h>m$.
+
+[SeparatedExponential](../AffineElliott/SeparatedExponential.lean) replaces the auxiliary sign draws by the chord inequality $\exp(tu)\le\cosh t+u\sinh t$ for $|u|\le1$. Multiply over separated sites and expand. Every nonconstant term has vanishing mean by expansion in conjugated and unconjugated coordinates. This also works for arbitrary complex disk coefficients.
+
+For words of length $Dm$ divide the positions into $D$ residue classes. [WordNetBound](../AffineElliott/WordNetBound.lean) uses four quarter turns of each class sum for each net point. For a $\delta$-net with at most $\exp(m\delta^2/4)$ centers, the [sum over starting points](../AffineElliott/LocalTests.lean) is bounded for large $X$ by
+$$
+X\big(12\delta+24D\exp(-m\delta^2/4)\big).
+$$
+Fix $\delta$ first and then choose $m$ large. The entropy hypothesis supplies the net. The sliding window inequality and the same covering argument finish the word estimate. The theorem `local_of_separated` uses a single supremum of the sum of both tests, with the interval chosen separately at each starting point.

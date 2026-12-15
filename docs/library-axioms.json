@@ -2239,6 +2239,24 @@
     "file": "AffineElliott/SeparatedMoments.lean",
     "kind": "theorem"
   },
+  "AffineElliott.SeparatedMoments.exponential": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SeparatedExponential.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.SeparatedMoments.major": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SeparatedExponential.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.SeparatedMoments.paired": {
     "axioms": [
       "Classical.choice",
@@ -2248,6 +2266,15 @@
     "file": "AffineElliott/SeparatedMoments.lean",
     "kind": "theorem"
   },
+  "AffineElliott.SeparatedMoments.real": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SeparatedExponential.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.SeparatedMoments.single": {
     "axioms": [
       "Classical.choice",
@@ -2255,6 +2282,15 @@
       "propext"
     ],
     "file": "AffineElliott/SeparatedMoments.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.SeparatedMoments.subproduct": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SeparatedExponential.lean",
     "kind": "theorem"
   },
   "AffineElliott.SeparatedPoints": {
@@ -2414,6 +2450,33 @@
     ],
     "file": "AffineElliott/PeriodicForms.lean",
     "kind": "theorem"
+  },
+  "AffineElliott.WordFamily": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WordFamily.lean",
+    "kind": "structure"
+  },
+  "AffineElliott.WordNet": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WordFamily.lean",
+    "kind": "def"
+  },
+  "AffineElliott.WordQuery": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WordNetBound.lean",
+    "kind": "abbrev"
   },
   "AffineElliott.abel_step": {
     "axioms": [
@@ -3025,6 +3088,69 @@
       "propext"
     ],
     "file": "AffineElliott/FiniteModel.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.blockWord": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WordFamily.lean",
+    "kind": "def"
+  },
+  "AffineElliott.blockWord_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WordFamily.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.blockWord_ge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WordFamily.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.blockWord_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WordFamily.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.blockWord_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WordFamily.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.blockWord_score": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WordNetBound.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.blockWord_windows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WordFamily.lean",
     "kind": "theorem"
   },
   "AffineElliott.block_at_cap": {
@@ -3697,6 +3823,29 @@
     ],
     "file": "AffineElliott/SlowClasses.lean",
     "kind": "def"
+  },
+  "AffineElliott.classPositions": {
+    "axioms": [],
+    "file": "AffineElliott/WordNetBound.lean",
+    "kind": "def"
+  },
+  "AffineElliott.classPositions_gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WordNetBound.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.classPositions_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WordNetBound.lean",
+    "kind": "theorem"
   },
   "AffineElliott.classSum": {
     "axioms": [
@@ -5696,6 +5845,33 @@
     "file": "AffineElliott/ExceptionalPrimes.lean",
     "kind": "theorem"
   },
+  "AffineElliott.expMajor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SeparatedExponential.lean",
+    "kind": "def"
+  },
+  "AffineElliott.expMajor_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SeparatedExponential.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.expMajor_prod_expand": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SeparatedExponential.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.exp_return": {
     "axioms": [
       "Classical.choice",
@@ -5703,6 +5879,15 @@
       "propext"
     ],
     "file": "AffineElliott/SimultaneousApprox.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.expandRealPart": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SeparatedExponential.lean",
     "kind": "theorem"
   },
   "AffineElliott.expand_means": {
@@ -8252,6 +8437,15 @@
     "file": "AffineElliott/MaximalBlocks.lean",
     "kind": "theorem"
   },
+  "AffineElliott.localTest": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalTests.lean",
+    "kind": "def"
+  },
   "AffineElliott.localValue": {
     "axioms": [
       "Classical.choice",
@@ -8322,6 +8516,15 @@
       "propext"
     ],
     "file": "AffineElliott/LocalDetection.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.local_of_separated": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalTests.lean",
     "kind": "theorem"
   },
   "AffineElliott.localize_test": {
@@ -9803,6 +10006,15 @@
       "propext"
     ],
     "file": "AffineElliott/ClassDilation.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.negligible_of_cast": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SeparatedExponential.lean",
     "kind": "theorem"
   },
   "AffineElliott.negligible_of_tendsto": {
@@ -12250,6 +12462,33 @@
     "file": "AffineElliott/PublicData.lean",
     "kind": "theorem"
   },
+  "AffineElliott.quarterTurn": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WordNetBound.lean",
+    "kind": "def"
+  },
+  "AffineElliott.quarterTurn_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WordNetBound.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.quarterTurn_norm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WordNetBound.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.queries": {
     "axioms": [
       "Classical.choice",
@@ -12285,6 +12524,24 @@
   "AffineElliott.queryPeriod_pos": {
     "axioms": [],
     "file": "AffineElliott/QueryList.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.queryWeight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WordNetBound.lean",
+    "kind": "def"
+  },
+  "AffineElliott.queryWeight_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WordNetBound.lean",
     "kind": "theorem"
   },
   "AffineElliott.query_cap": {
@@ -13759,6 +14016,15 @@
     "file": "AffineElliott/LocalUniformity.lean",
     "kind": "theorem"
   },
+  "AffineElliott.separated_local_words": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalTests.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.sharp_prime_prefix": {
     "axioms": [
       "Classical.choice",
@@ -13849,6 +14115,15 @@
     "file": "AffineElliott/ShiftSquare.lean",
     "kind": "theorem"
   },
+  "AffineElliott.shift_range_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WordFamily.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.shift_square": {
     "axioms": [
       "Classical.choice",
@@ -13928,6 +14203,24 @@
       "propext"
     ],
     "file": "AffineElliott/ShortTransfer.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.short_word_small": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalTests.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.short_word_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalTests.lean",
     "kind": "theorem"
   },
   "AffineElliott.signBit": {
@@ -14324,6 +14617,15 @@
       "propext"
     ],
     "file": "AffineElliott/Slices.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.sliding_windows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WordFamily.lean",
     "kind": "theorem"
   },
   "AffineElliott.slopeCost": {
@@ -16826,6 +17128,87 @@
     "file": "AffineElliott/GeneralSite.lean",
     "kind": "theorem"
   },
+  "AffineElliott.wordScore": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WordNetBound.lean",
+    "kind": "def"
+  },
+  "AffineElliott.wordScore_control": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WordNetBound.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.wordScore_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WordNetBound.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.wordScore_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalTests.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.wordSum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WordFamily.lean",
+    "kind": "def"
+  },
+  "AffineElliott.wordSum_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WordFamily.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.wordSum_net_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WordNetBound.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.wordValues": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WordFamily.lean",
+    "kind": "def"
+  },
+  "AffineElliott.wordValues_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WordFamily.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.zero_mem_localValues": {
     "axioms": [
       "Classical.choice",
@@ -16833,6 +17216,15 @@
       "propext"
     ],
     "file": "AffineElliott/MaximalBlocks.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.zero_mem_wordValues": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WordFamily.lean",
     "kind": "theorem"
   }
 }
