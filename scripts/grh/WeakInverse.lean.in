@@ -2,6 +2,8 @@ import AffineElliott.PrimeSums
 import AffineElliott.WeakInverse
 import AffineElliott.Subtraction
 import AffineElliott.Replacement
+import AffineElliott.FiniteMean
+import AffineElliott.AllConductors
 import New.Main
 
 /-! Compose the two checked proofs outside the default dependency graph. -/
@@ -81,3 +83,35 @@ theorem phase_replacement_uniform_unconditional
 end AffineElliott
 end
 #print axioms AffineElliott.phase_replacement_uniform_unconditional
+
+section
+-- conductor_bound_unconditional
+namespace AffineElliott
+open Real
+variable {k M : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ} {δ : ℝ}
+
+theorem conductor_bound_unconditional
+    (ha : Forms a b) (hM : 0 < M) (hδ : 0 < δ) (d : ℕ) :
+    ∃ T : ℕ, ∀ (q Q : ℕ), 0 < q → q ≤ Q → Q ≤ q^d →
+    ∀ w : ℕ → ℂ, Weight M w → ∀ F : Fin k → ℕ → ℂ, (∀ i, BasedOn Q (F i)) →
+    ∀ χ : DirichletCharacter ℂ q, χ.IsPrimitive → ∀ j, CharacterAway Q χ (F j) →
+    δ ≤ ‖finiteMean a b M Q w F‖ → q ≤ T :=
+  conductor_bound nonvanishing ha hM hδ d
+end AffineElliott
+end
+#print axioms AffineElliott.conductor_bound_unconditional
+
+section
+-- all_conductors_unconditional
+namespace AffineElliott
+open Real
+variable {k M : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ} {δ : ℝ}
+
+theorem all_conductors_unconditional
+    (ha : Forms a b) (hM : 0 < M) (hδ : 0 < δ) :
+    ∃ T : ℕ, 0 < T ∧ ∀ q : Fin k → ℕ, (∀ i, 0 < q i) →
+    LocalLower a b M δ q → ∀ i, q i ∣ T ∧ q i ≤ T :=
+  all_conductors nonvanishing ha hM hδ
+end AffineElliott
+end
+#print axioms AffineElliott.all_conductors_unconditional

@@ -212,7 +212,7 @@ def main():
     cli.add_argument('--work',type=Path,default=GRH)
     cli.add_argument('--src',type=Path,help='Optional binary-goldbach-chowla checkout')
     cli.add_argument('--jobs',type=int,default=2)
-    cli.add_argument('--weak',action='store_true',help='Include the weak phase inverse theorem')
+    cli.add_argument('--weak',action='store_true',help='Include the first inverse step, subtraction, phase replacement and conductor bounds')
     cli.add_argument('--arrays',action='store_true',help='Also discharge the hypothesis of Proposition 2.1')
     cli.add_argument('--prepare-only',action='store_true')
     args = cli.parse_args()
@@ -244,6 +244,8 @@ def main():
         declarations.append('AffineElliott.weak_phase_inverse_unconditional')
         declarations.append('AffineElliott.subtraction_estimate_unconditional')
         declarations.append('AffineElliott.phase_replacement_uniform_unconditional')
+        declarations.append('AffineElliott.conductor_bound_unconditional')
+        declarations.append('AffineElliott.all_conductors_unconditional')
     used = {}
     for decl in declarations:
         match = re.search("'"+re.escape(decl)+"' depends on axioms: "+r"\[([^\]]+)\]",output)
