@@ -3245,6 +3245,24 @@
     "file": "AffineElliott/KataiCube.lean",
     "kind": "theorem"
   },
+  "AffineElliott.Katai.GoodPair.size": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairWindow.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Katai.PairBlock": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairWindow.lean",
+    "kind": "def"
+  },
   "AffineElliott.Katai.amplify": {
     "axioms": [
       "Classical.choice",
@@ -3272,6 +3290,24 @@
     "file": "AffineElliott/KataiAffine.lean",
     "kind": "theorem"
   },
+  "AffineElliott.Katai.arg_in_dyad": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairWindow.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Katai.block_pairs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairWindow.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.Katai.compare": {
     "axioms": [
       "Classical.choice",
@@ -3279,6 +3315,15 @@
       "propext"
     ],
     "file": "AffineElliott/Katai.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Katai.connected_block": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairWindow.lean",
     "kind": "theorem"
   },
   "AffineElliott.Katai.count_slice": {
@@ -3450,6 +3495,60 @@
       "propext"
     ],
     "file": "AffineElliott/KataiAffine.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Katai.ordered_cover": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairWindow.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Katai.overlap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairWindow.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Katai.pairScale": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairWindow.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Katai.pairScale_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairWindow.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Katai.pairScale_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairWindow.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Katai.pair_cover": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairWindow.lean",
     "kind": "theorem"
   },
   "AffineElliott.Katai.pair_diagonal": {
@@ -4033,6 +4132,304 @@
     ],
     "file": "AffineElliott/GridDetection.lean",
     "kind": "def"
+  },
+  "AffineElliott.Paired.at_arg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairRows.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Paired.avoid_ratio": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairForms.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Paired.beta_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairForms.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Paired.both": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairRows.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Paired.both_row": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairRows.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Paired.center": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairForms.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Paired.fill": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairMoments.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Paired.forms": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairForms.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Paired.gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairMoments.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Paired.gap_ne": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairMoments.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Paired.identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairMoments.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Paired.index": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairForms.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Paired.loss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairMoments.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Paired.loss_ge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairMoments.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Paired.mask": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairRows.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Paired.mask_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairRows.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Paired.mask_global": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairRows.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Paired.mix": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairRows.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Paired.mix_row": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairRows.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Paired.pull": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairRows.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Paired.pull_value": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairRows.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Paired.pull_weight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairRows.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Paired.recover": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairMoments.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Paired.recover_centered": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairMoments.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Paired.reflect": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairMoments.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Paired.roots": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairForms.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Paired.shift": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairForms.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Paired.side": {
+    "axioms": [],
+    "file": "AffineElliott/PairForms.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Paired.side_cases": {
+    "axioms": [],
+    "file": "AffineElliott/PairForms.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Paired.slope": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairForms.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Paired.split": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairRows.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Paired.tailRow": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairRows.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Paired.weight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairRows.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Paired.weight_ok": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairRows.lean",
+    "kind": "theorem"
   },
   "AffineElliott.Phase": {
     "axioms": [
@@ -4845,6 +5242,15 @@
     "file": "AffineElliott/Model.lean",
     "kind": "def"
   },
+  "AffineElliott.Resonance.adjust": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MoveMoments.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.Resonance.enlarge": {
     "axioms": [
       "Classical.choice",
@@ -4854,6 +5260,15 @@
     "file": "AffineElliott/PhaseReduction.lean",
     "kind": "theorem"
   },
+  "AffineElliott.Resonance.later": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MoveMoments.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.Resonance.total": {
     "axioms": [
       "Classical.choice",
@@ -4861,6 +5276,15 @@
       "propext"
     ],
     "file": "AffineElliott/PhaseWindow.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Resonance.translate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MoveMoments.lean",
     "kind": "theorem"
   },
   "AffineElliott.RestrictedVariation": {
@@ -6403,6 +6827,15 @@
     "file": "AffineElliott/SampleLimits.lean",
     "kind": "theorem"
   },
+  "AffineElliott.blockGowers_congr": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LongBlock.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.blockGowers_cyclic": {
     "axioms": [
       "Classical.choice",
@@ -6646,6 +7079,15 @@
     "file": "AffineElliott/PolynomialTests.lean",
     "kind": "theorem"
   },
+  "AffineElliott.block_inverse": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LongBlock.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.block_left": {
     "axioms": [
       "Classical.choice",
@@ -6671,6 +7113,15 @@
       "propext"
     ],
     "file": "AffineElliott/BlockCycle.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.block_total": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LongBlock.lean",
     "kind": "theorem"
   },
   "AffineElliott.block_vanish": {
@@ -21680,6 +22131,15 @@
     "file": "AffineElliott/Separation.lean",
     "kind": "theorem"
   },
+  "AffineElliott.separated_blocks": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LongBlock.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.separated_local_gowers": {
     "axioms": [
       "Classical.choice",
@@ -24543,6 +25003,24 @@
       "propext"
     ],
     "file": "AffineElliott/Translate.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.translationCost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MoveMoments.lean",
+    "kind": "def"
+  },
+  "AffineElliott.translationCost_ge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MoveMoments.lean",
     "kind": "theorem"
   },
   "AffineElliott.trial": {
