@@ -16,7 +16,7 @@ variable {k : ℕ} {a : Fin (k+1) → ℕ} {b : Fin (k+1) → ℤ}
     {e : ℕ → Fin (k+1) → Candidate}
 
 def Quiet (X : ℕ → ℝ) (f : ℕ → ℕ → ℂ) :=
-  ∀ (P : Patch) (d : ℕ), ∃ V : ℕ → ℕ → ℂ, CubeSmall X d V ∧
+  ∀ (P : Patch) (d : ℕ), ∃ V : ℕ → ℕ → ℂ, CubeSmall X d V ∧ (∀ᶠ i in atTop, ∀ n, ‖V i n‖ ≤ 2) ∧
     ∀ᶠ i in atTop, ∀ n m : ℕ, P.p*n = P.h*m+P.r → f i n = V i m
 
 def noFit (v : Fin (k+1) → ℝ) (X : ℕ → ℝ) (s : ℕ → Fin (k+1) → GeneralSite) :=
@@ -68,11 +68,24 @@ theorem model_eq (hα : 0 < α) (hX : Tendsto X atTop atTop) (hs : FreeSites X s
 
 end Patch
 
+theorem model_bound (a : Fin (k+1) → ℕ) (b : Fin (k+1) → ℤ)
+    (hu : α ≤ 1) (hX : Tendsto X atTop atTop) (hs : FreeSites X s α) (e : ℕ → Fin (k+1) → Candidate) :
+    ∀ᶠ i in atTop, ∀ n, ‖model a b (X i) α (s i) (e i) n‖ ≤ 1 := by
+  filter_upwards [hs 1,(tendsto_log_atTop.comp hX).eventually_ge_atTop 1,hX.eventually_gt_atTop 0]
+    with i hi hl hx n
+  unfold model
+  rw [← common_model hi hu le_rfl hl]
+  exact modelRow_bound (weight_one 1) hx zero_lt_one hl (common_admissible hx α (s i) (e i)) _ _ _ _
+
+theorem raw_bound (a : Fin (k+1) → ℕ) (b : Fin (k+1) → ℤ)
+    (s : Fin (k+1) → GeneralSite) (n : ℕ) : ‖raw a b s n‖ ≤ 1 := markedRow_bound (weight_one 1) _ _ _
+
 theorem quiet_of_noFit (hG : FreeAssumption k) (ha : Forms a b) (hα : 0 < α)
     (hu : α ≤ 1) (hX : Tendsto X atTop atTop) (hs : FreeSites X s α)
     (hn : noFit (beta a b) X s) : Quiet X (fun i => raw a b (s i)) := by
   intro P d
-  refine ⟨_,?_,P.raw_eq hα hX hs a b⟩
+  refine ⟨_,?_,Eventually.of_forall (fun i n => (raw_bound _ _ _ n).trans (by norm_num)),
+    P.raw_eq hα hX hs a b⟩
   apply CubeSmall.of_bound
   intro δ hδ
   obtain ⟨B,hB,hi⟩ := free_inverse hG (P.forms ha) one_pos hα hu d hδ
@@ -94,7 +107,9 @@ theorem quiet_difference (hG : FreeAssumption k) (ha : Forms a b) (hα : 0 < α)
     filter_upwards [ht,hX.eventually_ge_atTop 1] with i hi hx
     exact P.pull_fit ha hx hK hi
   refine ⟨_,free_replacement hG (P.forms ha) one_pos hα hu hb hX (P.pull_sites hs)
-    (fun _ => weight_one 1) hc d,?_⟩
+    (fun _ => weight_one 1) hc d,?_,?_⟩
+  · filter_upwards [model_bound (P.slope a) (P.shift a b) hu hX (P.pull_sites hs) e] with i hi n
+    exact (norm_sub_le _ _).trans ((add_le_add (raw_bound _ _ _ n) (hi n)).trans_eq (by norm_num))
   filter_upwards [P.raw_eq hα hX hs a b,P.model_eq hα hX hs a b e] with i hi hi' n m he
   exact congrArg₂ (· - ·) (hi n m he) (hi' n m he)
 

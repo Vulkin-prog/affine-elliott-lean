@@ -1420,6 +1420,15 @@
     "file": "AffineElliott/LatticeTest.lean",
     "kind": "structure"
   },
+  "AffineElliott.Directions.OnPatch": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeFieldRoom.lean",
+    "kind": "def"
+  },
   "AffineElliott.Directions.Patch": {
     "axioms": [
       "propext"
@@ -1583,6 +1592,42 @@
     "file": "AffineElliott/PatchInversion.lean",
     "kind": "def"
   },
+  "AffineElliott.Directions.Room": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeFieldRoom.lean",
+    "kind": "structure"
+  },
+  "AffineElliott.Directions.Room.lift": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeFieldRoom.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Directions.Room.slope_ne": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeFieldRoom.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Directions.Separates": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DirectionBounds.lean",
+    "kind": "def"
+  },
   "AffineElliott.Directions.Test": {
     "axioms": [
       "Classical.choice",
@@ -1628,6 +1673,15 @@
     "file": "AffineElliott/LatticeTest.lean",
     "kind": "theorem"
   },
+  "AffineElliott.Directions.Test.short": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ShortShifts.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.Directions.Test.small_shift": {
     "axioms": [
       "Classical.choice",
@@ -1635,6 +1689,15 @@
       "propext"
     ],
     "file": "AffineElliott/LatticeTest.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Directions.Test.small_shift_two": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ShortShifts.lean",
     "kind": "theorem"
   },
   "AffineElliott.Directions.Test.subseq": {
@@ -1655,6 +1718,15 @@
     "file": "AffineElliott/LatticeSampling.lean",
     "kind": "def"
   },
+  "AffineElliott.Directions.cancel_length": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LatticeControl.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.Directions.card_zbox": {
     "axioms": [
       "Classical.choice",
@@ -1673,6 +1745,20 @@
     "file": "AffineElliott/LatticeMean.lean",
     "kind": "theorem"
   },
+  "AffineElliott.Directions.center": {
+    "axioms": [],
+    "file": "AffineElliott/LatticeLift.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Directions.center_scaled": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LatticeLift.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.Directions.contract_fit": {
     "axioms": [
       "Classical.choice",
@@ -1682,6 +1768,15 @@
     "file": "AffineElliott/ScalePrime.lean",
     "kind": "theorem"
   },
+  "AffineElliott.Directions.coordinate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DirectionBounds.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.Directions.cuts_top": {
     "axioms": [
       "Classical.choice",
@@ -1689,6 +1784,24 @@
       "propext"
     ],
     "file": "AffineElliott/PatchInversion.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Directions.dominate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DirectionBounds.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Directions.dyad_fits": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LatticeLift.lean",
     "kind": "theorem"
   },
   "AffineElliott.Directions.expand": {
@@ -1754,6 +1867,96 @@
     "file": "AffineElliott/ScalePrime.lean",
     "kind": "theorem"
   },
+  "AffineElliott.Directions.field_room": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeFieldRoom.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Directions.form": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DirectionBounds.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Directions.form_avoid": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DirectionBounds.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Directions.form_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DirectionBounds.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Directions.form_continuous": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DirectionBounds.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Directions.form_scaled": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DirectionBounds.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Directions.form_surj": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DirectionBounds.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Directions.fraction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ShortShifts.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Directions.fraction_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ShortShifts.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Directions.fraction_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ShortShifts.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.Directions.grid_limit": {
     "axioms": [
       "Classical.choice",
@@ -1763,6 +1966,20 @@
     "file": "AffineElliott/LatticeCells.lean",
     "kind": "theorem"
   },
+  "AffineElliott.Directions.index": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeFieldRoom.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Directions.index_eq": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeFieldRoom.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.Directions.invariant_sum": {
     "axioms": [
       "Classical.choice",
@@ -1770,6 +1987,15 @@
       "propext"
     ],
     "file": "AffineElliott/ShiftAveraging.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Directions.large_dot": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DirectionBounds.lean",
     "kind": "theorem"
   },
   "AffineElliott.Directions.latticeMean": {
@@ -1826,6 +2052,15 @@
     "file": "AffineElliott/LatticeMean.lean",
     "kind": "theorem"
   },
+  "AffineElliott.Directions.lattice_line_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LatticeLine.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.Directions.lattice_zero": {
     "axioms": [
       "Classical.choice",
@@ -1833,6 +2068,69 @@
       "propext"
     ],
     "file": "AffineElliott/LatticeSampling.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Directions.liftBlock": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LatticeLift.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Directions.liftBlock_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LatticeLift.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Directions.liftBlock_eval": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LatticeLift.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Directions.liftBlock_gowers": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LatticeLift.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Directions.liftedProduct": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LatticeLine.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Directions.line_control": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LatticeControl.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Directions.line_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LatticeLine.lean",
     "kind": "theorem"
   },
   "AffineElliott.Directions.majorant": {
@@ -1898,6 +2196,15 @@
     "file": "AffineElliott/LatticeMean.lean",
     "kind": "theorem"
   },
+  "AffineElliott.Directions.mixed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LatticeControl.lean",
+    "kind": "def"
+  },
   "AffineElliott.Directions.model": {
     "axioms": [
       "Classical.choice",
@@ -1906,6 +2213,15 @@
     ],
     "file": "AffineElliott/PatchInversion.lean",
     "kind": "def"
+  },
+  "AffineElliott.Directions.model_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PatchInversion.lean",
+    "kind": "theorem"
   },
   "AffineElliott.Directions.noFit": {
     "axioms": [
@@ -1955,6 +2271,24 @@
     "file": "AffineElliott/ScalePrime.lean",
     "kind": "theorem"
   },
+  "AffineElliott.Directions.period_direction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DirectionBounds.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Directions.prime_size": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DirectionBounds.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.Directions.quadrature": {
     "axioms": [
       "Classical.choice",
@@ -2000,6 +2334,42 @@
     "file": "AffineElliott/PatchInversion.lean",
     "kind": "def"
   },
+  "AffineElliott.Directions.raw_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PatchInversion.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Directions.ray": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LatticeLine.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Directions.ray_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LatticeLine.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Directions.ray_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LatticeLine.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.Directions.realMean": {
     "axioms": [
       "Classical.choice",
@@ -2018,6 +2388,42 @@
     "file": "AffineElliott/LatticeMean.lean",
     "kind": "def"
   },
+  "AffineElliott.Directions.reduce_add": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LatticeLift.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Directions.reduce_center": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LatticeLift.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Directions.reduce_dot": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LatticeLine.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Directions.reduce_nsmul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LatticeLine.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.Directions.reduce_residue": {
     "axioms": [
       "Classical.choice",
@@ -2025,6 +2431,15 @@
       "propext"
     ],
     "file": "AffineElliott/LatticeCells.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Directions.reduce_sub": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LatticeLift.lean",
     "kind": "theorem"
   },
   "AffineElliott.Directions.sampling": {
@@ -2063,6 +2478,15 @@
     "file": "AffineElliott/LatticeMean.lean",
     "kind": "theorem"
   },
+  "AffineElliott.Directions.scaled_line": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ShortShifts.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.Directions.scaled_neg": {
     "axioms": [
       "Classical.choice",
@@ -2072,6 +2496,24 @@
     "file": "AffineElliott/LatticeMean.lean",
     "kind": "theorem"
   },
+  "AffineElliott.Directions.shiftMod": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeFieldRoom.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Directions.shift_lift": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LatticeLift.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.Directions.shift_sum": {
     "axioms": [
       "Classical.choice",
@@ -2079,6 +2521,51 @@
       "propext"
     ],
     "file": "AffineElliott/ShiftAveraging.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Directions.size": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DirectionBounds.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Directions.size_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DirectionBounds.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Directions.slopeMod": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeFieldRoom.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Directions.small_nonzero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LatticeLine.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Directions.support_move": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ShortShifts.lean",
     "kind": "theorem"
   },
   "AffineElliott.Directions.tileValue": {
