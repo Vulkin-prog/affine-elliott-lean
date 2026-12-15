@@ -509,3 +509,17 @@ Replace the arithmetic part above $W$ by $a'$, keeping the low primes and the ar
 [CappedRow](../AffineElliott/CappedRow.lean) bounds the additional total absolute error from capping through $W$ at level $J$ by $2kFX/2^J$. [LocalMass](../AffineElliott/LocalMass.lean) converts this estimate to a maximal one via zero steps in the paired translates inequality. [LocalProfile](../AffineElliott/LocalProfile.lean) combines the two steps. Thus at any divergent $J$ the periodic times logarithmic approximation holds for the model, and also for the original array when the distance test holds. The period $M(W!)^{J+3}$ may exceed the length of the sample in this approximation. Later uses of periodic averaging will require a suitable choice of the two cutoffs.
 
 In this result $a'$ is the product of the first-digit means, which suffices with a divergent cutoff. It need not equal the exact high-prime mean at fixed $W$. The proof covers general multiplicative inputs. It does not impose complete multiplicativity or exclude zeros. The additional build checks `local_periodic_reduction_unconditional`.
+
+### Local height bound by spaced differences
+
+[LocalHeights](../AffineElliott/LocalHeights.lean) proves the inverse implication of Theorem 7.2, including all the simultaneous moment constraints, bounded conductors and distances and the individual bound $K X^{k-1}(X/H)^s$. The proof of this implication yields a simplification for the revision.
+
+Write $B$ for the sum of the $k$ normalized absolute moments, equivalent to $B_*$ up to the fixed factor $k$. Take a large fixed integer $h$ and $\ell=\lfloor H/(2h^2)\rfloor$. In every direction, take two independent translates drawn uniformly from $0,\ell,\ldots,(h-1)\ell$. A coincidence contributes at most $2X/h$ to the averaged sum. For distinct translates the mean value theorem costs at least one factor $\ell$ in the derivative lower bound. [PairedJet](../AffineElliott/PairedJet.lean) proves the precise operation on a good interval trimmed on the right by $h\ell$. The derivative scale changes from $B$ to $B|u-v|/X$ for shifts $u,v$.
+
+Choose a derivative order $d$ above the fixed polynomial height exponent plus one. Use the sparse exceptional set for the **original** logarithmic phase at order $d+s+1$. On each remaining interval, after $s$ differences the scale is between $B(\ell/X)^s$ and $B$. The grid estimate from §4 gives cancellation once the first quantity exceeds the fixed grid threshold. [SpacedBoxes](../AffineElliott/SpacedBoxes.lean) bounds the sum of the nonnegative paired averages by
+$$
+ k(12+3s)X/h
+$$
+under the explicit hypotheses of `log_high_boxes`. [LocalOscillation](../AffineElliott/LocalOscillation.lean) takes the local supremum directly. If $B(H/X)^s$ diverges, the maximal Gowers average for a periodic weight of any fixed period times the phase tends to zero. The grid size is fixed before sending $X,H$ to infinity.
+
+[ProfileSelection](../AffineElliott/ProfileSelection.lean) chooses the period to grow sufficiently slowly, then uses the arithmetic reduction for that sequence. This proves the height implication without estimating poles of rational functions with moving vertices. It also avoids a low/high split according to the size of the differenced phase relative to $X^{1/2}$. The continuous cube identity and the examples of sharpness are separate questions. The additional build checks `local_inverse_unconditional`.

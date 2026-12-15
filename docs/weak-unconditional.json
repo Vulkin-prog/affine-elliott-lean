@@ -5,7 +5,7 @@
   "revision": "ed8973cdab5372e520a9be0f301d96791eddc615",
   "modules": 802,
   "manifest_sha256": "7b6126175e964cc9cd966ff9009baecddb49ec28442af18ada70512543851c00",
-  "source_sha256": "1582b2a1080f93afe5716a3ad615c4cb093637feebf0222583fe2a891adc9efb",
+  "source_sha256": "5c14314fb3e8ff4fd6aa59f77e6b573212a247131be197c4db4fdf4d12792891",
   "axioms": {
     "AffineElliott.nonvanishing": [
       "Classical.choice",
@@ -198,6 +198,11 @@
       "propext"
     ],
     "AffineElliott.local_periodic_reduction_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineElliott.local_inverse_unconditional": [
       "Classical.choice",
       "Quot.sound",
       "propext"

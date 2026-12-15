@@ -38,3 +38,4 @@ public import AffineElliott.LocalReplacement
 public import AffineElliott.LocalCapture
 public import AffineElliott.ArithmeticBand
 public import AffineElliott.LocalProfile
+public import AffineElliott.LocalHeights

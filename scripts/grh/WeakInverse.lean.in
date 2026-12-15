@@ -25,6 +25,7 @@ import AffineElliott.LocalElliott
 import AffineElliott.LocalObservations
 import AffineElliott.LocalReplacement
 import AffineElliott.LocalProfile
+import AffineElliott.LocalHeights
 import New.Main
 
 /-! Compose the two checked proofs outside the default dependency graph. -/
@@ -660,3 +661,22 @@ theorem local_periodic_reduction_unconditional
 end AffineElliott
 end
 #print axioms AffineElliott.local_periodic_reduction_unconditional
+
+section
+-- local_inverse_unconditional
+namespace AffineElliott
+open Real
+variable {k M : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ} {α δ : ℝ}
+
+theorem local_inverse_unconditional
+    (ha : Forms a b) (hM : 0 < M) (hα : 0 < α) (hu : α ≤ 1)
+    (C : ℝ) (d : ℕ) (hδ : 0 < δ) :
+    ∃ K : ℝ, 1 ≤ K ∧ ∀ (Y : ℝ) (H : ℕ), K ≤ Y → K ≤ H → H ≤ (closedDyad Y).card →
+      ∀ s : Fin k → GeneralSite, (∀ j, (s j).admissible Y α) →
+      ∀ w : ℕ → ℂ, Weight M w →
+        δ*Y ≤ maxTotal Y H C (blockGowers (d+1) (markedRow a b s w)) →
+        ∃ c : Fin k → Candidate, LocalFit (beta a b) s c Y H (d+1) K :=
+  local_inverse nonvanishing ha hM hα hu C d hδ
+end AffineElliott
+end
+#print axioms AffineElliott.local_inverse_unconditional

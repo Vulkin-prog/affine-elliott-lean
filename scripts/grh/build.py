@@ -277,6 +277,7 @@ def main():
         declarations.append('AffineElliott.local_observations_unconditional')
         declarations.append('AffineElliott.local_replacement_unconditional')
         declarations.append('AffineElliott.local_periodic_reduction_unconditional')
+        declarations.append('AffineElliott.local_inverse_unconditional')
     used = {}
     for decl in declarations:
         match = re.search("'"+re.escape(decl)+"' depends on axioms: "+r"\[([^\]]+)\]",output)
