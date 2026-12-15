@@ -636,3 +636,8 @@ For the lower bound, fix any rational and real tests. Sample their product on a 
 [NeighborSums](../AffineElliott/NeighborSums.lean) avoids the exceptional random draws in the proof of Corollary 8.5. On a counterexample sequence, a large original sum bounds the norm deficit at the distinguished site. The two unit phases used at a prime above the fixed cap both have the same real inner product with the original value. Thus **every** draw stays within bounded squared distance by [signed_close](../AffineElliott/SignDistance.lean). Choose a large draw and apply distinguished sampling. The only growth required at the other sites is divergence of their cutoffs.
 
 [Neighbors](../AffineElliott/Neighbors.lean) applies this to separated translates, retaining both maximal word tests and all fixed orders of the Gowers norm. The specialization to a fixed strongly nonpretentious function uses the elementary prime budget to raise the cutoff. Both results are checked in the additional build.
+
+### The fixed-prime test in Section 8
+
+* `prime_class_supply` proves unbounded reciprocal mass beyond any fixed cutoff. Mathlib's lower bound concerns the residue-class von Mangoldt series. Multiplication by the distance to the pole permits dominated convergence under the contrary assumption, since \(t\log p\,p^{-t}\le 1\) for \(t>0\). The contribution from higher prime powers has a summable majorant.
+* `fixed_prime_criterion` chooses one finite list and one correlation threshold before seeing the data. The only required dilation relations are on coprime arguments for primes on that list. The proof uses the exact prime-divisor variance from the ordinary law and bounds the cost of repeated factors by \(2N\sum p^{-2}\). It is independent of the zero-free half-plane result.

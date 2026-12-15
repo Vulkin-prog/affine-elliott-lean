@@ -23,7 +23,15 @@ def inventory():
             raise RuntimeError(f"unapproved source in {f.name}")
         for m in re.finditer(r"^(?:@\[[^\n\]]+\]\s*)?(?:public )?(?:noncomputable )?(theorem|lemma|def|abbrev|instance|inductive|structure)\s+([^\s(\[{]+)", src, re.M):
             kind, name = m.groups()
-            qualified = re.search(r"^namespace (\S+)", src, re.M).group(1) + "." + name
+            stack = []
+            for cmd, label in re.findall(r"^(namespace|end) (\S+)", src[:m.start()], re.M):
+                if cmd == "namespace":
+                    stack.append(label)
+                elif stack and stack[-1] == label:
+                    stack.pop()
+            if not stack:
+                raise RuntimeError(f"no namespace for {name}")
+            qualified = ".".join(stack + [name])
             if qualified in result:
                 raise RuntimeError("duplicate " + qualified)
             result[qualified] = {"kind": kind, "file": str(f.relative_to(ROOT))}

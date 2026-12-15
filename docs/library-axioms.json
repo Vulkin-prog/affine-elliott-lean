@@ -1213,6 +1213,15 @@
     "file": "AffineElliott/Extend.lean",
     "kind": "theorem"
   },
+  "AffineElliott.FixedPrimeRule": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/KataiWeights.lean",
+    "kind": "def"
+  },
   "AffineElliott.FlatOn": {
     "axioms": [
       "Classical.choice",
@@ -2012,6 +2021,114 @@
       "propext"
     ],
     "file": "AffineElliott/PeriodicWave.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Katai.amplify": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Katai.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Katai.compare": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Katai.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Katai.count_slice": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/KataiWeights.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Katai.dilation_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/KataiWeights.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Katai.extract": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Katai.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Katai.gram": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Katai.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Katai.insert_weight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/KataiWeights.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Katai.pair_diagonal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Katai.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Katai.repeated": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/KataiWeights.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Katai.small_pairs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Katai.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Katai.variance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/KataiWeights.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Katai.weighted_cs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Katai.lean",
     "kind": "theorem"
   },
   "AffineElliott.Letter": {
@@ -2877,6 +2994,15 @@
       "propext"
     ],
     "file": "AffineElliott/Outer.lean",
+    "kind": "def"
+  },
+  "AffineElliott.PrimeRule": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/KataiWeights.lean",
     "kind": "def"
   },
   "AffineElliott.PrimeSigns": {
@@ -7793,6 +7919,15 @@
     "file": "AffineElliott/SignDistance.lean",
     "kind": "theorem"
   },
+  "AffineElliott.disk_weight_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/KataiWeights.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.distSq": {
     "axioms": [
       "Classical.choice",
@@ -8996,6 +9131,15 @@
       "propext"
     ],
     "file": "AffineElliott/Neighbors.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.fixed_prime_criterion": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Katai.lean",
     "kind": "theorem"
   },
   "AffineElliott.flag_range": {
@@ -16263,6 +16407,15 @@
     "file": "AffineElliott/PrimeOrder.lean",
     "kind": "def"
   },
+  "AffineElliott.primePair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Katai.lean",
+    "kind": "def"
+  },
   "AffineElliott.primeProfile": {
     "axioms": [
       "Classical.choice",
@@ -16414,6 +16567,24 @@
       "propext"
     ],
     "file": "AffineElliott/PrimeCells.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.prime_class_not_summable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeProgression.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.prime_class_supply": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeProgression.lean",
     "kind": "theorem"
   },
   "AffineElliott.prime_discount": {
