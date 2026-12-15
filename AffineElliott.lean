@@ -52,3 +52,4 @@ public import AffineElliott.PolynomialProfile
 public import AffineElliott.Neighbors
 public import AffineElliott.PrimeCubes
 public import AffineElliott.FiniteEdges
+public import AffineElliott.DimensionInduction

@@ -85,3 +85,10 @@ that release. The adapted module headers, exposure, options and Lean
 https://github.com/Vulkin-prog/shifted-cofactor-cancellation-lean/tree/f891ac6f67b81e72327cc8dfdf5a9efa1ac7792c/scripts/two_point
 See THIRD_PARTY/OAI/README.md and halasz.json for provenance, authors,
 transformations and file digests. The prior credits are retained.
+
+Fixed-dimension descent
+AffineElliott/FixedDescent.lean adapts Chowla/Horizontal/Descent.lean,
+Chowla/Vertical/Drop.lean and Chowla/Vertical/Dichotomy.lean by Vlado
+Vojdanovski from the same ordinary-chowla revision, Apache-2.0. The
+changes select the target geometry independently of the scale, handle
+the abelian case and retain the full central character in nonzero modes.

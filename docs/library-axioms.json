@@ -1283,6 +1283,15 @@
     "file": "AffineElliott/HorizontalGrid.lean",
     "kind": "def"
   },
+  "AffineElliott.FH.Excluded": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DimensionInduction.lean",
+    "kind": "def"
+  },
   "AffineElliott.FH.Gridded": {
     "axioms": [
       "Classical.choice",
@@ -1382,6 +1391,42 @@
     "file": "AffineElliott/PairedOrbit.lean",
     "kind": "theorem"
   },
+  "AffineElliott.FH.Lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DimensionInduction.lean",
+    "kind": "def"
+  },
+  "AffineElliott.FH.Lower.adapted": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DimensionInduction.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.FH.Lower.no_approx": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DimensionInduction.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.FH.Lower.no_invariant": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DimensionInduction.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.FH.NoApprox": {
     "axioms": [
       "Classical.choice",
@@ -1400,6 +1445,78 @@
     "file": "AffineElliott/FiniteEdges.lean",
     "kind": "theorem"
   },
+  "AffineElliott.FH.PrefixData": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrefixTests.lean",
+    "kind": "structure"
+  },
+  "AffineElliott.FH.PrefixData.excluded": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DimensionInduction.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.FH.PrefixData.height": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrefixTests.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.FH.PrefixData.large_overlap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrefixTests.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.FH.PrefixData.many": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DimensionInduction.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.FH.PrefixData.obtain_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrefixTests.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.FH.SimpleTest": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrefixTests.lean",
+    "kind": "def"
+  },
+  "AffineElliott.FH.VerticalMany": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrefixTests.lean",
+    "kind": "def"
+  },
   "AffineElliott.FH.all_twins": {
     "axioms": [
       "Classical.choice",
@@ -1417,6 +1534,24 @@
     ],
     "file": "AffineElliott/CommonCenter.lean",
     "kind": "def"
+  },
+  "AffineElliott.FH.center_quotient_lt": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FixedDescent.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.FH.center_split": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FixedDescent.lean",
+    "kind": "theorem"
   },
   "AffineElliott.FH.coef": {
     "axioms": [
@@ -1463,6 +1598,24 @@
     "file": "AffineElliott/PairedForms.lean",
     "kind": "theorem"
   },
+  "AffineElliott.FH.cut_native": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrefixTests.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.FH.dim_zero_simple": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DimensionInduction.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.FH.finite_height": {
     "axioms": [
       "Classical.choice",
@@ -1506,6 +1659,15 @@
       "propext"
     ],
     "file": "AffineElliott/IntegralGrids.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.FH.horizontal_drop": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FixedDescent.lean",
     "kind": "theorem"
   },
   "AffineElliott.FH.horizontal_grid": {
@@ -1580,6 +1742,15 @@
     "file": "AffineElliott/CommonCenter.lean",
     "kind": "theorem"
   },
+  "AffineElliott.FH.no_vertical": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrefixTests.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.FH.orbitMix": {
     "axioms": [
       "Classical.choice",
@@ -1605,6 +1776,15 @@
       "propext"
     ],
     "file": "AffineElliott/PairedOrbit.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.FH.overlap_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrefixTests.lean",
     "kind": "theorem"
   },
   "AffineElliott.FH.paired": {
@@ -1661,6 +1841,15 @@
     "file": "AffineElliott/CommonCenter.lean",
     "kind": "theorem"
   },
+  "AffineElliott.FH.prefix_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrefixTests.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.FH.see_move": {
     "axioms": [
       "Classical.choice",
@@ -1687,6 +1876,15 @@
     ],
     "file": "AffineElliott/PairedForms.lean",
     "kind": "theorem"
+  },
+  "AffineElliott.FH.tested": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrefixTests.lean",
+    "kind": "def"
   },
   "AffineElliott.FH.through": {
     "axioms": [
@@ -1722,6 +1920,15 @@
       "propext"
     ],
     "file": "AffineElliott/PairedLayers.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.FH.vertical_drop": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FixedDescent.lean",
     "kind": "theorem"
   },
   "AffineElliott.Far": {
