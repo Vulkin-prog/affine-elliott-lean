@@ -11,7 +11,9 @@ Lean 4 formalization in progress for [Brice Pouly’s paper](https://doi.org/10.
 | Ordinary Elliott | `elliott_ordinary` | `elliott_ordinary_unconditional` |
 | Logarithmic Elliott | `elliott_log` | `elliott_log_unconditional` |
 
-All four statements use the namespace `AffineElliott`. The [definitions](AffineElliott/Model.lean) specify the quantifiers, including the uniform height range in the strong nonpretentiousness condition. The [phase case](AffineElliott/PhaseInverse.lean) also gives the asymptotic formula with candidates for phases. Other results of the paper remain in progress.
+All four statements use the namespace `AffineElliott`. The [definitions](AffineElliott/Model.lean) specify the quantifiers, including the uniform height range in the strong nonpretentiousness condition. Other results of the paper remain in progress.
+
+**Theorem 4.1.** The [full formula](AffineElliott/AsymptoticFormula.lean) and [missing-candidate case](AffineElliott/GeneralFits.lean) hold for arbitrary multiplicative sites. The [proof](docs/findings.md#the-full-asymptotic-formula) allows a larger distance bound and handles real endpoints. The arithmetic integral is expressed through the equivalent limit of complete residue averages.
 
 * [Model](AffineElliott/Model.lean) defines the smooth and rough parts with their full valuations, the test family and the target `SimultaneousInverse`.
 * [Height](AffineElliott/Height.lean) gives an explicit inverse Vandermonde constant.

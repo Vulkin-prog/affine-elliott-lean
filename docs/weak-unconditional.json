@@ -5,7 +5,7 @@
   "revision": "ed8973cdab5372e520a9be0f301d96791eddc615",
   "modules": 802,
   "manifest_sha256": "7b6126175e964cc9cd966ff9009baecddb49ec28442af18ada70512543851c00",
-  "source_sha256": "1ccb0f75a567e03eb950617389e96a2fa073f26c69b07602fa7e49325db96fe8",
+  "source_sha256": "464fee02875c13c569b2916b0283fae22833bf739b9a6a41c174357b13959a99",
   "axioms": {
     "AffineElliott.nonvanishing": [
       "Classical.choice",
@@ -88,6 +88,31 @@
       "propext"
     ],
     "AffineElliott.elliott_log_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineElliott.missing_candidate_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineElliott.general_replacement_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineElliott.cell_formula_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineElliott.asymptotic_formula_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineElliott.standard_formula_unconditional": [
       "Classical.choice",
       "Quot.sound",
       "propext"

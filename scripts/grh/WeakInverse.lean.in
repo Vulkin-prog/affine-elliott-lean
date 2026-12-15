@@ -8,6 +8,10 @@ import AffineElliott.Corrections
 import AffineElliott.LargeModel
 import AffineElliott.PhaseInverse
 import AffineElliott.Inverse
+import AffineElliott.GeneralFits
+import AffineElliott.GeneralReplacement
+import AffineElliott.FormulaCells
+import AffineElliott.AsymptoticFormula
 import New.Main
 
 /-! Compose the two checked proofs outside the default dependency graph. -/
@@ -269,3 +273,100 @@ theorem elliott_log_unconditional
 end AffineElliott
 end
 #print axioms AffineElliott.elliott_log_unconditional
+
+section
+-- missing_candidate_unconditional
+namespace AffineElliott
+open Real
+variable {k M : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ} {α δ : ℝ}
+
+theorem missing_candidate_unconditional
+    (ha : Forms a b) (hM : 0 < M) (hα : 0 < α) (hu : α ≤ 1) (hδ : 0 < δ) :
+    ∀ᶠ X : ℝ in atTop, ∀ s : Fin k → GeneralSite, (∀ j, (s j).admissible X α) →
+      (∃ j, ¬ ∃ c : Candidate, c.standard (s j) k X α) →
+      ∀ w : ℕ → ℂ, Weight M w → ∀ I : Finset ℕ, InScale X I →
+      ‖joint a b (fun j => (s j).value) w I‖ < δ * X :=
+  missing_candidate nonvanishing ha hM hα hu hδ
+end AffineElliott
+end
+#print axioms AffineElliott.missing_candidate_unconditional
+
+section
+-- general_replacement_unconditional
+namespace AffineElliott
+open Real
+variable {k M : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ} {α D ε δ : ℝ}
+
+theorem general_replacement_unconditional
+    (ha : Forms a b) (hM : 0 < M) (hα : 0 < α) (hu : α ≤ 1) (hD : 1 ≤ D)
+    (he : 2*ε < fitCost α) (hδ : 0 < δ) :
+    ∀ᶠ X : ℝ in atTop, ∀ (s : Fin k → GeneralSite) (c : Fin k → Candidate),
+      (∀ j, (s j).admissible X α) → (∀ j, (c j).matchesSite (s j) X D ε) →
+      ∀ w : ℕ → ℂ, Weight M w → ∀ I : Finset ℕ, InScale X I →
+      ‖joint a b (fun j => (s j).value) w I -
+        joint a b (fun j => (s j).approx X (splitScale X α) (c j).H) w I‖ ≤ δ * X :=
+  general_replacement nonvanishing ha hM hα hu hD he hδ
+end AffineElliott
+end
+#print axioms AffineElliott.general_replacement_unconditional
+
+section
+-- cell_formula_unconditional
+namespace AffineElliott
+open Real
+variable {k M : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ} {α D ε δ : ℝ}
+
+theorem cell_formula_unconditional
+    (ha : Forms a b) (hM : 0 < M) (hα : 0 < α) (hu : α ≤ 1) (hD : 1 ≤ D)
+    (he : 2*ε < fitCost α) (hδ : 0 < δ) :
+    ∀ᶠ X : ℝ in atTop, ∀ (s : Fin k → GeneralSite) (c : Fin k → Candidate),
+      (∀ j, (s j).admissible X α) → (∀ j, (c j).matchesSite (s j) X D ε) →
+      ∀ w : ℕ → ℂ, Weight M w → ∀ I : Finset ℕ, InScale X I →
+      ‖joint a b (fun j => (s j).value) w I -
+        generalFactor a b M X α s c w * cellIntegral (logPhase a b (fun j => (c j).t)) I‖ ≤
+          δ * X :=
+  cell_formula nonvanishing ha hM hα hu hD he hδ
+end AffineElliott
+end
+#print axioms AffineElliott.cell_formula_unconditional
+
+section
+-- asymptotic_formula_unconditional
+namespace AffineElliott
+open Real
+variable {k M : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ} {α D ε δ : ℝ}
+
+theorem asymptotic_formula_unconditional
+    (ha : Forms a b) (hM : 0 < M) (hα : 0 < α) (hu : α ≤ 1) (hD : 1 ≤ D)
+    (he : 2*ε < fitCost α) (hδ : 0 < δ) :
+    ∀ᶠ X : ℝ in atTop, ∀ (s : Fin k → GeneralSite) (c : Fin k → Candidate),
+      (∀ j, (s j).admissible X α) → (∀ j, (c j).matchesSite (s j) X D ε) →
+      ∀ w : ℕ → ℂ, Weight M w → ∀ u v : ℝ, X ≤ u → u ≤ v → v ≤ 2*X →
+      ∀ I : Finset ℕ, IntervalPoints u v I →
+      ‖joint a b (fun j => (s j).value) w I / (X:ℂ) -
+        generalFactor a b M X α s c w *
+        ((∫ x in u..v, wave (logPhase a b (fun j => (c j).t)) x) / (X:ℂ))‖ ≤ δ :=
+  asymptotic_formula nonvanishing ha hM hα hu hD he hδ
+end AffineElliott
+end
+#print axioms AffineElliott.asymptotic_formula_unconditional
+
+section
+-- standard_formula_unconditional
+namespace AffineElliott
+open Real
+variable {k M : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ} {α δ : ℝ}
+
+theorem standard_formula_unconditional
+    (ha : Forms a b) (hM : 0 < M) (hα : 0 < α) (hu : α ≤ 1) (hδ : 0 < δ) :
+    ∀ᶠ X : ℝ in atTop, ∀ (s : Fin k → GeneralSite) (c : Fin k → Candidate),
+      (∀ j, (s j).admissible X α) → (∀ j, (c j).standard (s j) k X α) →
+      ∀ w : ℕ → ℂ, Weight M w → ∀ u v : ℝ, X ≤ u → u ≤ v → v ≤ 2*X →
+      ∀ I : Finset ℕ, IntervalPoints u v I →
+      ‖joint a b (fun j => (s j).value) w I / (X:ℂ) -
+        generalFactor a b M X α s c w *
+        ((∫ x in u..v, wave (logPhase a b (fun j => (c j).t)) x) / (X:ℂ))‖ ≤ δ :=
+  standard_formula nonvanishing ha hM hα hu hδ
+end AffineElliott
+end
+#print axioms AffineElliott.standard_formula_unconditional

@@ -255,6 +255,11 @@ def main():
         declarations.append('AffineElliott.varying_functions_unconditional')
         declarations.append('AffineElliott.elliott_ordinary_unconditional')
         declarations.append('AffineElliott.elliott_log_unconditional')
+        declarations.append('AffineElliott.missing_candidate_unconditional')
+        declarations.append('AffineElliott.general_replacement_unconditional')
+        declarations.append('AffineElliott.cell_formula_unconditional')
+        declarations.append('AffineElliott.asymptotic_formula_unconditional')
+        declarations.append('AffineElliott.standard_formula_unconditional')
     used = {}
     for decl in declarations:
         match = re.search("'"+re.escape(decl)+"' depends on axioms: "+r"\[([^\]]+)\]",output)

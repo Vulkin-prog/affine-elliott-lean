@@ -21,15 +21,19 @@ def ResidueMean (a : Fin k → ℕ) (b : Fin k → ℤ)
   ∀ ε : ℝ, 0 < ε → ∃ P : ℕ, 0 < P ∧ ∀ N : ℕ, formSize a b ≤ N → P ∣ N →
     ‖c - dyadicAverage a b N w F‖ ≤ ε
 
-theorem finiteMean_residue (ha : Forms a b) (hM : 0 < M) (hQ : 0 < Q) (hw : Weight M w)
-    (hF : ∀ i, BasedOn Q (F i)) : ResidueMean a b w F (finiteMean a b M Q w F) := by
+theorem stable_finiteMean_residue (ha : Forms a b) (hM : 0 < M) (hQ : 0 < Q) (hw : Weight M w)
+    (hF : ∀ i, StableAt Q (F i)) : ResidueMean a b w F (finiteMean a b M Q w F) := by
   intro ε he
   obtain ⟨J,hJ⟩ := (capCost_small a b (half_pos he)).exists
   refine ⟨_,capPeriod_pos hM hQ J,fun N hN hd => ?_⟩
-  have h := finiteMean_error ha hM hQ hw hF J
+  have h := stable_finiteMean_error ha hM hQ hw hF J
   rw [norm_sub_rev] at h
   exact (norm_sub_le_norm_sub_add_norm_sub _ _ _).trans
-    ((add_le_add h (block_sample ha hM hQ hw hF J hN hd)).trans (by linarith))
+    ((add_le_add h (stable_block_sample ha hM hQ hw hF J hN hd)).trans (by linarith))
+
+theorem finiteMean_residue (ha : Forms a b) (hM : 0 < M) (hQ : 0 < Q) (hw : Weight M w)
+    (hF : ∀ i, BasedOn Q (F i)) : ResidueMean a b w F (finiteMean a b M Q w F) :=
+  stable_finiteMean_residue ha hM hQ hw (fun i => (hF i).stableAt)
 
 theorem cutMean_sample (ha : Forms a b) (hM : 0 < M) (hw : Weight M w)
     (hq : ∀ i, 0 < q i) (χ : (i : Fin k) → DirichletCharacter ℂ (q i)) (F : Fin k → ℕ → ℂ)

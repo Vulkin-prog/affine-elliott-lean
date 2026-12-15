@@ -15,18 +15,24 @@ open ErdosGRH
 variable {k M Q q : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ} {δ : ℝ}
     {w : ℕ → ℂ} {F : Fin k → ℕ → ℂ}
 
-theorem block_compare (ha : Forms a b) (hM : 0 < M) (hQ : 0 < Q) (hw : Weight M w)
-    (hF : ∀ j, BasedOn Q (F j)) (J L : ℕ) :
+theorem stable_block_compare (ha : Forms a b) (hM : 0 < M) (hQ : 0 < Q) (hw : Weight M w)
+    (hF : ∀ j, StableAt Q (F j)) (J L : ℕ) :
     ‖blockAverage a b M Q J w F - blockAverage a b M Q L w F‖ ≤
       capCost a b J + capCost a b L := by
   let N := capPeriod M Q (max J L) * formSize a b
   have hN : formSize a b ≤ N := Nat.le_mul_of_pos_left _ (capPeriod_pos hM hQ _)
-  have h₁ := block_sample ha hM hQ hw hF J hN
+  have h₁ := stable_block_sample ha hM hQ hw hF J hN
     ((capPeriod_dvd (le_max_left _ L) M Q).trans (dvd_mul_right _ _))
-  have h₂ := block_sample ha hM hQ hw hF L hN
+  have h₂ := stable_block_sample ha hM hQ hw hF L hN
     ((capPeriod_dvd (le_max_right J _) M Q).trans (dvd_mul_right _ _))
   rw [norm_sub_rev] at h₂
   exact (norm_sub_le_norm_sub_add_norm_sub _ _ _).trans (add_le_add h₁ h₂)
+
+theorem block_compare (ha : Forms a b) (hM : 0 < M) (hQ : 0 < Q) (hw : Weight M w)
+    (hF : ∀ j, BasedOn Q (F j)) (J L : ℕ) :
+    ‖blockAverage a b M Q J w F - blockAverage a b M Q L w F‖ ≤
+      capCost a b J + capCost a b L :=
+  stable_block_compare ha hM hQ hw (fun i => (hF i).stableAt) J L
 
 /-- Use any fixed sufficiently deep cap, then sample at exactly its period.
 Here the correlation at the new scale is an ordinary phase correlation. -/
