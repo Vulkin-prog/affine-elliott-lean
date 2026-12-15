@@ -570,3 +570,20 @@ $$
 Measurability and sequential equicontinuity at every interior point suffice for $F_i$. In particular the Lipschitz hypothesis is sufficient. The real moment uses a Lebesgue integral on the base and all steps, with zero extension outside the unit interval. [CubeCoordinates](../AffineElliott/CubeCoordinates.lean) proves that the boundary hyperplanes are null and the normalizing volume is positive.
 
 A short way to avoid partial cells is to integrate over the entire coordinate space. For each residue $r$ and coordinate $x$ sample the integer $q\lfloor mx/q\rfloor+r$. Each residue vector contributes a step function with cells of volume $(q/m)^{s+1}$. [GridCubes](../AffineElliott/GridCubes.lean) sums these integrals exactly to the supported cube sum, with the volume factor. [CubeLimit](../AffineElliott/CubeLimit.lean) applies dominated convergence to the **difference** of the sampled and continuous integrands. The amplitudes themselves need not converge. Averaging the residue factors gives the cyclic Gowers moment and removes any dependence on the starting residue. The constant amplitude gives convergence of the normalizing counts by the same argument.
+
+### Arithmetic profile via a second scale
+
+[ArithmeticCubes](../AffineElliott/ArithmeticCubes.lean) defines the Haar moment by complete finite quotients, with base and steps independent. For a given $z$ take $Q=\lfloor z\rfloor !$, cap the valuations at depth $J$ and average the cube over $\mathbb Z/(MQ^{J+3})$. Both this sequence as $J\to\infty$ and the dyadic Gowers moments of the untruncated arithmetic row as $N\to\infty$ converge to the same value. The proof combines the fixed-period calculation with a uniform mean estimate for truncation.
+
+This gives a way to dispense with a separate argument for conductor growth on profinite cubes. Fix a row and its $z$ first. On an auxiliary scale $N$ set both the multiplicative function and the rough test at each site to its exact finite part $P_j$, with cutoff $N$. Use the same character at height zero. [FlatSites](../AffineElliott/FlatSites.lean) verifies the following properties.
+
+* The new marked row is exactly $P$. The fitted distances are bounded independently of $N$ for each fixed row.
+* Once the new split passes $z$, the model kernel is $P_j$. At a lower split $W\le z$ it is exactly the old finite part at $W$.
+* The new individual band scalar equals the old one. Above $z$ the new ratio is one.
+
+For a sequence of rows choose $N_i$ after the row, its split and both truncations, so that the finite-quotient limits are sampled with error at most $1/(i+1)$. If the largest conductor tends to infinity, apply the discrete escape result on this scale. For the band estimate apply separated translates on this same scale. [HaarTail](../AffineElliott/HaarTail.lean) proves vanishing in the first case and
+$$
+ \|P\|_{U^s(\widehat{\mathbb Z})}^D
+ -\left|\prod_j a_j\right|^D\|U_0\|_{U^s(\mathbb Z/(M(W!)^{J+3}))}^D \longrightarrow 0
+$$
+in the second, where $a_j$ denotes the individual band mean and $U_0$ the capped row. The latter holds for arbitrary divergent $W,J$ with every conductor at most $W\le z$. It does not require nonvanishing. This qualitative replacement suffices for the profile limit. The proof does not recover the separate $O_{s,k}(1/W)$ estimate in the manuscript.

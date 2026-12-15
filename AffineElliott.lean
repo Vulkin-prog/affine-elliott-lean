@@ -43,3 +43,4 @@ public import AffineElliott.GowersInverse
 public import AffineElliott.PolynomialInverse
 public import AffineElliott.CandidateSeparation
 public import AffineElliott.CubeFactor
+public import AffineElliott.HaarTail
