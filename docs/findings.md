@@ -170,3 +170,22 @@ The proof gives the following changes to §§3 and 5.
 [Windows](../AffineElliott/Windows.lean) sets $U=(\log X)^c$ and recovers the entire endpoint window of Proposition 2.1. [Missing](../AffineElliott/Missing.lean) proves the first case of Lemma 3.2 for any $c>0$ with $8c\le\alpha$ and $9c\le\varepsilon$. If no candidate exists in any fixed box eventually, this supplies the moment estimates. [Joint](../AffineElliott/Joint.lean) applies Proposition 2.2 at a chosen site. A contradiction sequence, then a finite maximum over the sites, proves the simultaneous result.
 
 [Separation](../AffineElliott/Separation.lean) uses a common prime range and two disk-valued functions agreeing there. If the combined squared distance is at most $\gamma\log\log X/16$ on a range up to at least $\exp((\log X)^\gamma)$, the lifted characters agree and the heights differ by less than 400. This is a coarser frequency conclusion than the constant one in the paper. It avoids weighted partial summation. On each full dyadic interval the [unweighted GRH bound](../AffineElliott/Repel.lean) saves half the prime count. The nonnegative discrepancy then has at least one quarter of the reciprocal mass. The [last partial interval](../AffineElliott/RepelBand.lean) loses at most three. The common-level argument also covers imprimitive tests.
+
+## Twisting before subtraction
+
+The formal Halász theorem supplies a height of order $(\log X)^8$. Direct partial summation in the last paragraph of §3 would lose this factor and exceed the available saving. The following argument handles all these frequencies in the approximation to the cofactor mean itself.
+
+Write $M_t(x,F)=x^{-1}\sum_{n\le x}F(n)n^{it}$ and $P_t(x)=x^{it}/(1+it)$. Let $V\ge2$, $\log y\ge V^{120}$, $K=V^{60}$ and let $C$ be any function on the positive integers with $|C|\le1$. [cofactor_rate](../AffineElliott/CofactorDrift.lean) gives
+
+$$
+|M_t(x,C\circ R_y)-P_t(x)M_0(x',C\circ R_y)|\le 82000/V^{25}
+$$
+
+when both logarithms are at least $4K$, their difference in absolute value is at most $K$, and $(3+|t|\log x)\log y\le e^K$. Choosing $V=(\log X)^{\alpha/120}$ admits any fixed power of $\log X$ as the frequency bound in the range needed for subtraction.
+
+1. The [power sum](../AffineElliott/TwistKernel.lean) differs from its integral by at most $3+|t|\log x$. In the [Möbius expansion](../AffineElliott/Moebius.lean) of the smooth indicator the identity $d^{it}P_t(x/d)=P_t(x)$ eliminates the dependence of the main term on $d$.
+2. For [smooth means](../AffineElliott/SmoothDrift.lean), keep a common set of divisors with enough room for the integral estimate. The rough reciprocal band estimate controls those discarded at either end. Repeat this argument in the [outer cofactor sum](../AffineElliott/CofactorWindow.lean) with the first moment for the long tail. This gives a simultaneous estimate for changes of scale and frequency.
+3. Let $h=f*\mu$ for a completely multiplicative phase $f$. Then $|h(n)|=\prod_{p\mid n}|f(p)-1|$. The [Euler bound](../AffineElliott/EulerCost.lean) follows by majorizing the prefix by the divisor sum of $N!$. If $\sum_{n\le N}|h(n)|/n\le V$ for every $N$, then [the logarithmic moment](../AffineElliott/DiffBand.lean) is at most $16VN$ without the reciprocal weight. Indeed $|h(ap^j)|\le2|h(a)|$ regardless of whether $p\mid a$. Expanding $\log n$ as a divisor sum of von Mangoldt weights and applying Chebyshev suffices. For $f(p)=1$ above $z$, the [reciprocally weighted logarithmic moment](../AffineElliott/DiffTail.lean) is at most $8V\log z$. The latter first moment suffices in place of a second use of Rankin’s trick.
+4. Apply these bounds to the two convolutions at the [middle](../AffineElliott/MiddleDrift.lean) and [small](../AffineElliott/LowDrift.lean) primes, centering at $M_0(X,G_2)$. For $\log z\le V^{40}$ the two mass bounds give a residual mean bounded by $86000/V^{19}$ at $|\log x-\log X|\le K/2$. [Restriction to units](../AffineElliott/UnitMask.lean) uses exact dilations at divisors of $b$ and costs at most $1+\log b$. At $1+\log b\le V$ and $|\log x-\log X|\le K/4$ the final bound is $86000/V^{18}$.
+
+These finite estimates do not use GRH. Their hypotheses on the two convolutions and their masses are explicit.

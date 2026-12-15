@@ -14,6 +14,8 @@ Lean 4 formalization in progress for [Brice Pouly’s paper](https://doi.org/10.
 
 **First inverse step.** [WeakInverse](AffineElliott/WeakInverse.lean) obtains simultaneous primitive fits for a large correlation of completely multiplicative phases with arbitrary cofactor tests. For every fixed $\varepsilon>0$, one fixed $A$ suffices for conductors at most $(\log X)^A$, heights at most $X^A$ and squared distances at most $\varepsilon\log\log X$. This leaves the bounded parameters, joint frequency relations and general multiplicative inputs of Theorem 1.1. See [the estimates](docs/findings.md#first-simultaneous-inverse-step) and [optional unconditional specialization](scripts/grh/WeakInverse.lean.in).
 
+**Section 3.** [CofactorDrift](AffineElliott/CofactorDrift.lean) approximates twisted cofactor means for arbitrary bounded weights. [LowDrift](AffineElliott/LowDrift.lean) and [UnitMask](AffineElliott/UnitMask.lean) give a quantitative bound on the centered mean under explicit convolution and mass hypotheses. See [the change of argument](docs/findings.md#twisting-before-subtraction).
+
 **Section 10.** [NativeBlocks](AffineElliott/NativeBlocks.lean) constructs an inverse family and proves the maximal block estimate for complex arrays, assuming Dirichlet nonvanishing to the right of the critical line. The detecting family is independent of the sample length. This composition includes [the final marked estimate](Chowla/Terminal/Proof.lean), [the change of length](Chowla/Ladder/Terminal.lean), [the Mellin estimate](AffineElliott/MellinTransfer.lean) and [integer interval inverse witnesses](THIRD_PARTY/OAI/README.md). See the [argument and its scope](docs/findings.md#sharp-prime-cutoff-in-the-terminal-mellin-estimate).
 
 **Proposition 2.2.** [Sampling](AffineElliott/Sampling.lean) proves the distinguished-site estimate for arbitrary integral shifts and positive slopes. The proof uses the prefix moments at one site and eventual exact dilations at each site. It uses a new four-letter comparison with no rounding of the disk. Proposition 2.1 supplies these moments through `ArrayLimit.prefix`.
@@ -30,11 +32,12 @@ lake build
 python3 scripts/audit.py --check
 python3 scripts/check_sources.py
 python3 scripts/check_prime_sources.py
+python3 scripts/check_halasz.py
 ```
 
 The inverse-theorem dependency graph makes the first build lengthy. The [audit](docs/library-axioms.json) covers the named entries of the library. A conditional theorem can have only standard axioms. Its hypotheses must still be read. The source check uses the public Zenodo edition. No Palomar submission has been made.
 
-The last command can also take a local checkout of [ordinary-chowla](https://github.com/Vlado-V/ordinary-chowla/tree/eb022d3b81880c295389e55757edebb56e03eb8d) to check the original and local digests of the vendored proofs. The [array manifest](docs/array-source.json) identifies each adapted file. [NOTICE](NOTICE) records attribution and the scope of changes.
+The prime source check can also take a local checkout of [ordinary-chowla](https://github.com/Vlado-V/ordinary-chowla/tree/eb022d3b81880c295389e55757edebb56e03eb8d) to check the original and local digests of the vendored proofs. The [array manifest](docs/array-source.json) identifies each adapted file. [NOTICE](NOTICE) records attribution and the scope of changes.
 
 ### Optional verification without the GRH hypothesis
 
