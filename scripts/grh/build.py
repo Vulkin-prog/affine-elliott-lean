@@ -242,6 +242,8 @@ def main():
         declarations.append('AffineElliott.one_array_unconditional')
     if args.weak:
         declarations.append('AffineElliott.weak_phase_inverse_unconditional')
+        declarations.append('AffineElliott.subtraction_estimate_unconditional')
+        declarations.append('AffineElliott.phase_replacement_uniform_unconditional')
     used = {}
     for decl in declarations:
         match = re.search("'"+re.escape(decl)+"' depends on axioms: "+r"\[([^\]]+)\]",output)

@@ -5,7 +5,7 @@
   "revision": "ed8973cdab5372e520a9be0f301d96791eddc615",
   "modules": 802,
   "manifest_sha256": "7b6126175e964cc9cd966ff9009baecddb49ec28442af18ada70512543851c00",
-  "source_sha256": "2e1b647f2ceaef5fb53c58d3e4360e8e6a6b284c4f65067b4b23b60df0f0ba33",
+  "source_sha256": "74ea991b0b41aef16dd4ebe9a17e49fa4443f4d541c3b82fc4a451b547aa5db9",
   "axioms": {
     "AffineElliott.nonvanishing": [
       "Classical.choice",
@@ -23,6 +23,16 @@
       "propext"
     ],
     "AffineElliott.weak_phase_inverse_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineElliott.subtraction_estimate_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineElliott.phase_replacement_uniform_unconditional": [
       "Classical.choice",
       "Quot.sound",
       "propext"

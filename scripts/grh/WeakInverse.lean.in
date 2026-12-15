@@ -1,5 +1,7 @@
 import AffineElliott.PrimeSums
 import AffineElliott.WeakInverse
+import AffineElliott.Subtraction
+import AffineElliott.Replacement
 import New.Main
 
 /-! Compose the two checked proofs outside the default dependency graph. -/
@@ -43,3 +45,39 @@ end AffineElliott
 
 #print axioms AffineElliott.one_array_unconditional
 #print axioms AffineElliott.weak_phase_inverse_unconditional
+
+section
+-- subtraction_estimate_unconditional
+namespace AffineElliott
+open Real
+variable {α D A : ℝ}
+
+theorem subtraction_estimate_unconditional
+    (hα : 0 < α) (hu : α ≤ 1) (hD : 1 ≤ D) (hA : 1 ≤ A) :
+    ∀ᶠ X : ℝ in atTop, ∀ (s : PhaseSite) (c : Candidate), s.admissible X α →
+    c.fits s X D (fitCost α) →
+    ∀ (b : ℕ) [NeZero b], (b:ℝ) ≤ (log X)^A → ∀ ψ : DirichletCharacter ℂ b,
+    ∀ t : ℝ, |t| ≤ X^A → ∀ x : ℝ, 0 < x → |log x-log X| ≤ A*(log (log X))^2 →
+    ‖tested ψ t x (s.residual X (splitScale X α) c.H)‖ ≤ 43000*x/(log X)^(subtractRate α) :=
+  subtraction_estimate nonvanishing hα hu hD hA
+end AffineElliott
+end
+#print axioms AffineElliott.subtraction_estimate_unconditional
+
+section
+-- phase_replacement_uniform_unconditional
+namespace AffineElliott
+open Real
+variable {k M : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ} {α D δ : ℝ}
+
+theorem phase_replacement_uniform_unconditional
+    (ha : Forms a b) (hM : 0 < M) (hα : 0 < α) (hu : α ≤ 1) (hD : 1 ≤ D)
+    (hδ : 0 < δ) :
+    ∀ᶠ x : ℝ in atTop, ∀ (s : Fin k → PhaseSite) (c : Fin k → Candidate),
+    (∀ j, (s j).admissible x α) → (∀ j, (c j).fits (s j) x D (fitCost α)) →
+    ∀ w : ℕ → ℂ, Weight M w → ∀ I : Finset ℕ, InScale x I →
+    ‖joint a b (fun j => (s j).value) w I - modelJoint a b x α s c w I‖ ≤ δ*x :=
+  phase_replacement_uniform nonvanishing ha hM hα hu hD hδ
+end AffineElliott
+end
+#print axioms AffineElliott.phase_replacement_uniform_unconditional
