@@ -266,6 +266,11 @@ def main():
         declarations.append('AffineElliott.separate_observations_unconditional')
         declarations.append('AffineElliott.poisson_dirichlet_residue_unconditional')
         declarations.append('AffineElliott.poisson_dirichlet_unconditional')
+        declarations.append('AffineElliott.selection_density_unconditional')
+        declarations.append('AffineElliott.four_signs_unconditional')
+        declarations.append('AffineElliott.four_square_root_unconditional')
+        declarations.append('AffineElliott.four_prefix_unconditional')
+        declarations.append('AffineElliott.four_harmonic_unconditional')
     used = {}
     for decl in declarations:
         match = re.search("'"+re.escape(decl)+"' depends on axioms: "+r"\[([^\]]+)\]",output)

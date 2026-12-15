@@ -407,3 +407,15 @@ The arithmetic inputs are proved in the existing dependencies. No Billingsley, c
 
 * Set $y=\exp(\sqrt{\log X})$. For every $C\ge1$ and $\log X\ge1$ the [total distance](../AffineElliott/ListTruncation.lean) from the intrinsic list to the truncated list with common denominator, over positive integers through $CX$, is at most $CX(6+\log C)/\sqrt{\log X}$. Injectivity transfers this cost to each form. [ListJoint](../AffineElliott/ListJoint.lean) gives the limit of products of tests against any fixed periodic weight.
 * [ProductCriterion](../AffineElliott/ProductCriterion.lean) justifies passage from product tests to weak convergence for finite products of complete separable metric spaces. Given an open set, first approximate its limiting probability from inside by a compact set. Cover that compact set with finitely many smaller balls whose doubled balls lie in the open set. Each ball has a [product of Lipschitz cutoffs](../AffineElliott/CylinderTests.lean) equal to one on the ball and zero off the doubled ball. Subtract the product of the complements from one. The resulting function lies between the two indicators and its integral converges by finite expansion. The open-set criterion now applies. In particular no finite cutoff on list length or auxiliary tightness assumption is required.
+
+### The Dickman law and the four-sign example
+
+[The largest stick](../AffineElliott/LargestStick.lean) has an atomless distribution. For $t>0$ put $\rho(t)=\Pr(tZ\le1)$, where $Z$ is the first coordinate of PD(1). The [stick recursion](../AffineElliott/DickmanIntegral.lean) gives $Z\stackrel{d}{=}\max(U,(1-U)Z')$ with $Z'$ an independent copy of $Z$. For $t\ge1$ integration over $0\le U\le1/t$ gives
+$$
+t\rho(t)=\int_{t-1}^t\rho(s)\,ds .
+$$
+This proves continuity and then [the delay equation](../AffineElliott/Dickman.lean) $t\rho'(t)=-\rho(t-1)$. The proof includes uniqueness by induction over unit intervals and $\rho(t)=1-\log t$ on $[1,2]$. It can replace the differentiation of multiple integrals in §6. At zero, use $Z\ge U$ almost surely.
+
+[LargestFactor](../AffineElliott/LargestFactor.lean) identifies the leading coordinate and proves the equivalence with the strict intrinsic prime threshold. [PrimeSelections](../AffineElliott/PrimeSelections.lean) handles all finite systems, all sign prescriptions and all thresholds simultaneously in any fixed residue class. The boundary has zero limiting probability. One may omit a prime restriction by setting its threshold to zero.
+
+[FourSigns](../AffineElliott/FourSigns.lean) specializes to $3n$ through $3n+3$ and gives $(\log 2)^3/16$ at the three square-root thresholds. [FourWindows](../AffineElliott/FourWindows.lean) includes the ordinary prefix and any moving harmonic window of divergent mass. The [transfer](../AffineElliott/DyadDensity.lean) is general for events with a limiting dyadic frequency.

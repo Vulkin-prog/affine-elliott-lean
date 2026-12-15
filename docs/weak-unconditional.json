@@ -5,7 +5,7 @@
   "revision": "ed8973cdab5372e520a9be0f301d96791eddc615",
   "modules": 802,
   "manifest_sha256": "7b6126175e964cc9cd966ff9009baecddb49ec28442af18ada70512543851c00",
-  "source_sha256": "c1bc280a0b78c70204d5a858af3aabb8ea64848864da0e0eca2551e011b024ad",
+  "source_sha256": "6052bd0587c78bd1f2caa8c224a088c5729b44ac03652badd3d53b3508a516a6",
   "axioms": {
     "AffineElliott.nonvanishing": [
       "Classical.choice",
@@ -143,6 +143,31 @@
       "propext"
     ],
     "AffineElliott.poisson_dirichlet_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineElliott.selection_density_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineElliott.four_signs_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineElliott.four_square_root_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineElliott.four_prefix_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineElliott.four_harmonic_unconditional": [
       "Classical.choice",
       "Quot.sound",
       "propext"

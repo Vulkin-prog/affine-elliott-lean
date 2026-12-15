@@ -17,6 +17,9 @@ import AffineElliott.SignTwist
 import AffineElliott.SlowClasses
 import AffineElliott.Separate
 import AffineElliott.JointBillingsley
+import AffineElliott.PrimeSelections
+import AffineElliott.FourSigns
+import AffineElliott.FourWindows
 import New.Main
 
 /-! Compose the two checked proofs outside the default dependency graph. -/
@@ -467,3 +470,74 @@ theorem poisson_dirichlet_unconditional
 end AffineElliott
 end
 #print axioms AffineElliott.poisson_dirichlet_unconditional
+
+section
+-- selection_density_unconditional
+namespace AffineElliott
+open Real
+variable {k : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ} {M r : ℕ} {I : ℝ → Finset ℕ}
+
+theorem selection_density_unconditional
+    (ha : Forms a b)
+    (hr : r < M) (hi : FullIntervals I) (θ : Fin k → ℝ) (σ : Fin k → Bool) :
+    Tendsto (fun X => (((dyadClass (I X) M r).filter (primeSelection a b θ σ)).card:ℝ) /
+      (dyadClass (I X) M r).card) atTop (𝓝 ((∏ j, largeProbability (θ j)) / 2^k)) :=
+  selection_density nonvanishing ha hr hi θ σ
+end AffineElliott
+end
+#print axioms AffineElliott.selection_density_unconditional
+
+section
+-- four_signs_unconditional
+namespace AffineElliott
+open Real
+theorem four_signs_unconditional
+    {I : ℝ → Finset ℕ} (hi : FullIntervals I) {θ : Fin 3 → ℝ}
+    (hθ : ∀ i, 0 < θ i) (σ : Fin 4 → Bool) :
+    Tendsto (fun X => (((I X).filter (fourSelection θ σ)).card:ℝ) / (I X).card)
+      atTop (𝓝 ((∏ i, (1-dickman (1/θ i))) / 16)) :=
+  four_signs nonvanishing hi hθ σ
+end AffineElliott
+end
+#print axioms AffineElliott.four_signs_unconditional
+
+section
+-- four_square_root_unconditional
+namespace AffineElliott
+open Real
+theorem four_square_root_unconditional
+    {I : ℝ → Finset ℕ} (hi : FullIntervals I) (σ : Fin 4 → Bool) :
+    Tendsto (fun X => (((I X).filter (fourSelection (fun _ => 1/2) σ)).card:ℝ) / (I X).card)
+      atTop (𝓝 ((log 2)^3 / 16)) :=
+  four_square_root nonvanishing hi σ
+end AffineElliott
+end
+#print axioms AffineElliott.four_square_root_unconditional
+
+section
+-- four_prefix_unconditional
+namespace AffineElliott
+open Real
+theorem four_prefix_unconditional
+    {θ : Fin 3 → ℝ} (hθ : ∀ i, 0 < θ i) (σ : Fin 4 → Bool) :
+    Tendsto (fun X : ℝ => eventFrequency (fourSelection θ σ) (Icc 1 ⌊X⌋₊)) atTop
+      (𝓝 ((∏ i, (1-dickman (1/θ i))) / 16)) :=
+  four_prefix nonvanishing hθ σ
+end AffineElliott
+end
+#print axioms AffineElliott.four_prefix_unconditional
+
+section
+-- four_harmonic_unconditional
+namespace AffineElliott
+open Real
+theorem four_harmonic_unconditional
+    {θ : Fin 3 → ℝ} (hθ : ∀ i, 0 < θ i) (σ : Fin 4 → Bool)
+    {ι : Type} {l : Filter ι} {U V : ι → ℝ} (huv : ∀ᶠ i in l, U i ≤ V i)
+    (hm : Tendsto (fun i => mass ⌊U i⌋₊ ⌊V i⌋₊) l atTop) :
+    Tendsto (fun i => harmonicFrequency (fourSelection θ σ) (U i) (V i))
+      l (𝓝 ((∏ i, (1-dickman (1/θ i))) / 16)) :=
+  four_harmonic nonvanishing hθ σ huv hm
+end AffineElliott
+end
+#print axioms AffineElliott.four_harmonic_unconditional
