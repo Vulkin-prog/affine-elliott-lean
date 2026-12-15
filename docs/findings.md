@@ -42,3 +42,22 @@ Here $D\le a\le b\le2D$. The set of integer points of $J$ must contain all inter
 3. [PrimeIntegral](../AffineElliott/PrimeIntegral.lean) and [PrimeCells](../AffineElliott/PrimeCells.lean) subtract the continuous mass in each cell before Abel summation. Freezing $1/\log v$ at the upper endpoint costs at most its drop across the cell. The errors telescope.
 4. [PrimeEnds](../AffineElliott/PrimeEnds.lean) and [PrimeInterval](../AffineElliott/PrimeInterval.lean) handle the two endpoint choices with an additive error at most two in the sum and $2/\log 2$ in the integral. [PrimeSums](../AffineElliott/PrimeSums.lean) gives `prime_sums` and packages its assertion as `PrimeSumsStatement`.
 5. The default proof uses the explicit half-plane hypothesis in `ErdosGRH.Bridge.Defs`. The [optional application](../scripts/grh/PrimeSums.lean.in) fills precisely that hypothesis with `New.grh`. Lean checked the resulting theorem `prime_sums_unconditional` with no hypothesis about zeros and [only the usual axioms](prime-unconditional.json). This additional verification concerns the prime estimate. Proposition 2.1 and Theorem 1.1 remain open here.
+
+## A different finite argument for Proposition 2.2
+
+[Prediction](../AffineElliott/Prediction.lean) proves the following inequality without rounding the disk or taking conditional expectations. Fix $H$ rows and a finite set of sites $p$. Each row $i$ has at most $V$ active queries $d$, each reading $s$ sites $B_{id}$. The sets for a fixed row are disjoint. The sets for different rows may overlap arbitrarily. The observations $S_i$, coefficients $a_{id}$ and letters $f_p$ lie in the closed unit disk.
+
+Choose $\sigma_p$ independently among $1,-1,i,-i$ with probabilities $(1+2\rho\Re(f_p\overline{\sigma_p}))/4$, where $0<\rho\le1/4$. The mean is exactly $\rho f_p$. The query score $T_i=\sum_d a_{id}\prod_{p\in B_{id}}\sigma_p$ thus has expectation $\rho^s\sum_d a_{id}\prod_{p\in B_{id}}f_p$. The expected squared modulus is at most $(1+\rho^{2s}V)$ times the number of active queries in row $i$.
+
+Fix $\tau>0$ and set $K_i=\tau T_i$ if $\tau|T_i|\le1/2$, and zero otherwise. Let $R$ be the density of the tilted sign law relative to the uniform one, and $Z=\prod_i(1+\Re(S_i K_i))$. Then
+
+$$
+\tau\Re\sum_i S_i T_i \le 2\tau^2\sum_i |T_i|^2 + \log Z,
+\qquad R\log(Z/R)\le Z-R.
+$$
+
+Taking expectations and using $\log R\le 2\rho\sum_p|f_p|$ gives an upper bound for $\tau\rho^s\Re\sum_{i,d} S_i a_{id}\prod_{p\in B_{id}}f_p$. The bound is the sum of $2\tau^2(1+\rho^{2s}V)$ times the total number of queries, $2\rho\sum_p|f_p|$, and the **uniform** average of $Z-1$. The uniform average uses no $f_p$.
+
+[PublicData](../AffineElliott/PublicData.lean) proves that this last term averages to $o(X)$ over the starting point when the query design and coefficients depend only on a fixed residue and a bounded number of moving cuts. The proof only uses the $u=0$ instances of the distinct-shift moments with nonnegative shifts. It does not infer independence of disk-valued observations from these moments.
+
+[DivisorBudget](../AffineElliott/DivisorBudget.lean) converts [Vojdanovski's divisor supply](../Chowla/Divisors/Families.lean) to ordinary finite estimates, including an estimate for the discarded multiplicity. The upstream construction uses auxiliary prime tags. The concentration and size conclusions needed for sampling agree with those used in the paper.

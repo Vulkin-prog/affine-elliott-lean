@@ -1,0 +1,106 @@
+{
+  "commit": "eb022d3b81880c295389e55757edebb56e03eb8d",
+  "modules": {
+    "Chowla.Basic": {
+      "lean_sha256": "21eaa39a1ccb0349ac162ea83820b12805e7d291294e8a8e1e608c1e2ce2e81c",
+      "original_sha256": "21eaa39a1ccb0349ac162ea83820b12805e7d291294e8a8e1e608c1e2ce2e81c"
+    },
+    "Chowla.Divisors.Assemble": {
+      "lean_sha256": "270c9190d00c59582651f5713b56d0c647ba9b29f5ccf83c6d33064018c7df86",
+      "original_sha256": "270c9190d00c59582651f5713b56d0c647ba9b29f5ccf83c6d33064018c7df86"
+    },
+    "Chowla.Divisors.Basic": {
+      "lean_sha256": "0b4458cf78c7e4ac489cdd9326c8f5962cd79b9e5a148b55db16f6a399241d11",
+      "original_sha256": "0b4458cf78c7e4ac489cdd9326c8f5962cd79b9e5a148b55db16f6a399241d11"
+    },
+    "Chowla.Divisors.Blocks": {
+      "lean_sha256": "25088e5d22c00092bead75ddc379c320b0048bda9a2553b5a6c25b3d16d45d9d",
+      "original_sha256": "25088e5d22c00092bead75ddc379c320b0048bda9a2553b5a6c25b3d16d45d9d"
+    },
+    "Chowla.Divisors.Caps": {
+      "lean_sha256": "c63febd4a9dc6e52251f3fad13199190faa481a978841c6e23b24635295231f3",
+      "original_sha256": "c63febd4a9dc6e52251f3fad13199190faa481a978841c6e23b24635295231f3"
+    },
+    "Chowla.Divisors.Choice": {
+      "lean_sha256": "672468afad476ec8eb170bc8f405c59e81e4611b87dd5303e8e73dc3ff326c98",
+      "original_sha256": "672468afad476ec8eb170bc8f405c59e81e4611b87dd5303e8e73dc3ff326c98"
+    },
+    "Chowla.Divisors.Concentration": {
+      "lean_sha256": "96609c04d2551aea17f82883050a8aa79174b5b6edf63536913bd67afdd6e9fa",
+      "original_sha256": "96609c04d2551aea17f82883050a8aa79174b5b6edf63536913bd67afdd6e9fa"
+    },
+    "Chowla.Divisors.Families": {
+      "lean_sha256": "076a6e35282a341a0476ea42e03b9bdbd406d4123aa2e76c6dd320c101e0aa34",
+      "original_sha256": "076a6e35282a341a0476ea42e03b9bdbd406d4123aa2e76c6dd320c101e0aa34"
+    },
+    "Chowla.Divisors.Laws": {
+      "lean_sha256": "0e7aeace98a858bf34fdaf00a29f8929d943005e3e6ff85510a9941220d86e69",
+      "original_sha256": "0e7aeace98a858bf34fdaf00a29f8929d943005e3e6ff85510a9941220d86e69"
+    },
+    "Chowla.Divisors.Period": {
+      "lean_sha256": "42e732969818bec4708d07cba2f5f960e074a986557a5fc67969a832b7876d70",
+      "original_sha256": "42e732969818bec4708d07cba2f5f960e074a986557a5fc67969a832b7876d70"
+    },
+    "Chowla.Divisors.Profile": {
+      "lean_sha256": "5e742063fc1ac3112fe6cf3e98cbf154982ed529852277b7493e4868ec2b4978",
+      "original_sha256": "5e742063fc1ac3112fe6cf3e98cbf154982ed529852277b7493e4868ec2b4978"
+    },
+    "Chowla.Divisors.Rare": {
+      "lean_sha256": "4b6adddabf088fb9095bb25b444c7e40e7002ffc15cf4b13469e5818d55d6742",
+      "original_sha256": "4b6adddabf088fb9095bb25b444c7e40e7002ffc15cf4b13469e5818d55d6742"
+    },
+    "Chowla.Divisors.Room": {
+      "lean_sha256": "6d847176a3db001e732361cf151637657382deae8731ed36c5df48740285ff69",
+      "original_sha256": "6d847176a3db001e732361cf151637657382deae8731ed36c5df48740285ff69"
+    },
+    "Chowla.Divisors.Rows": {
+      "lean_sha256": "b9d73367dc9604c538735ac0221de3ecff32fedccb36852aafd92b35f67b1e41",
+      "original_sha256": "b9d73367dc9604c538735ac0221de3ecff32fedccb36852aafd92b35f67b1e41"
+    },
+    "Chowla.Divisors.Scales": {
+      "lean_sha256": "5896b00088b2bfa55ca41bdeb3a2b684e4a85e23468daa5b9b08d72496f3ed21",
+      "original_sha256": "5896b00088b2bfa55ca41bdeb3a2b684e4a85e23468daa5b9b08d72496f3ed21"
+    },
+    "Chowla.Divisors.Subsets": {
+      "lean_sha256": "a02fb62a9da8442efee322bb86c42a6afe9ca34b612df24f50f9e5b0c58b54ae",
+      "original_sha256": "a02fb62a9da8442efee322bb86c42a6afe9ca34b612df24f50f9e5b0c58b54ae"
+    },
+    "Chowla.Divisors.Supply": {
+      "lean_sha256": "4e580e1b86836524149454b7c54eddafefe28167f873eedfe802cbc9cbcbf18e",
+      "original_sha256": "4e580e1b86836524149454b7c54eddafefe28167f873eedfe802cbc9cbcbf18e"
+    },
+    "Chowla.Divisors.Tags": {
+      "lean_sha256": "c4023e845b8df4b9c441343d1f650db5e4134ab9ba739da0a39e406b09496788",
+      "original_sha256": "024b6f20aa7336986ae37b6f534adc807c7a429e335942024a97fbe29676e411"
+    },
+    "Chowla.Divisors.Thresholds": {
+      "lean_sha256": "179121b574d1e9f3d8f84e1083537ea58c47f1693b241a3752f3e97c6f7a06c2",
+      "original_sha256": "179121b574d1e9f3d8f84e1083537ea58c47f1693b241a3752f3e97c6f7a06c2"
+    },
+    "Chowla.Divisors.Truncation": {
+      "lean_sha256": "089a278e4cf98cc6573f0fc4aead67bf4e501b5e62c515e1b606e1f1f2588d6b",
+      "original_sha256": "089a278e4cf98cc6573f0fc4aead67bf4e501b5e62c515e1b606e1f1f2588d6b"
+    },
+    "Chowla.Law.Actions": {
+      "lean_sha256": "67d5c269c47cebf9379460ac5c3e148d29e2fe825869f9854fc8f2411e0adef8",
+      "original_sha256": "67d5c269c47cebf9379460ac5c3e148d29e2fe825869f9854fc8f2411e0adef8"
+    },
+    "Chowla.Law.Basic": {
+      "lean_sha256": "da38fe2868c58972bc4b4ed03d987142150945ccf13ffb29f98890b99bf31074",
+      "original_sha256": "da38fe2868c58972bc4b4ed03d987142150945ccf13ffb29f98890b99bf31074"
+    },
+    "Chowla.Law.Integral": {
+      "lean_sha256": "010c1a4c0f2a5a03f8818969351742abea6faee33d05f3c197647eebab553118",
+      "original_sha256": "010c1a4c0f2a5a03f8818969351742abea6faee33d05f3c197647eebab553118"
+    },
+    "Chowla.Swap.Division": {
+      "lean_sha256": "96efe3bc383fb8c7e7bd1917647196a92e422c8ab1ad8f2d342a9e79c49d6fc3",
+      "original_sha256": "96efe3bc383fb8c7e7bd1917647196a92e422c8ab1ad8f2d342a9e79c49d6fc3"
+    },
+    "Chowla.Swap.Moments": {
+      "lean_sha256": "7afac80a9279801118563385628c7d0ffbfffac72e0eb5cfbbff7732087d08b9",
+      "original_sha256": "7afac80a9279801118563385628c7d0ffbfffac72e0eb5cfbbff7732087d08b9"
+    }
+  },
+  "repository": "https://github.com/Vlado-V/ordinary-chowla"
+}

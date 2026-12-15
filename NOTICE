@@ -26,3 +26,10 @@ The GRH build script and manifest derive from the Apache-2.0 software in
 https://github.com/Vulkin-prog/quartic-liouville-below-half-lean/tree/97795c32c5525b6291f43518447c4075b584aca2/scripts/chowla
 and https://github.com/Vulkin-prog/reflected-liouville-patterns-lean/tree/1e8a414fd91d8a2b2ae825ec2d23511a2057c6c4/scripts/goldbach
 The application here composes New.grh with a new prime sum estimate.
+
+Divisor concentration
+Chowla/Basic.lean, Chowla/Law, Chowla/Swap and Chowla/Divisors
+are the 25 modules needed for Chowla.Divisors.Families from the same
+revision of Vlado Vojdanovski's ordinary-chowla, Apache License 2.0.
+See docs/divisor-source.json. In Divisors/Tags.lean a trailing blank
+was removed and a file header added. The proof is unchanged.

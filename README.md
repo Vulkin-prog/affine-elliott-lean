@@ -26,7 +26,7 @@ python3 scripts/check_prime_sources.py
 
 The [audit](docs/library-axioms.json) covers the named entries of the library. A conditional theorem can have only standard axioms. Its hypotheses must still be read. The source check uses the public Zenodo edition. No Palomar submission has been made.
 
-The last command can also take a local checkout of [ordinary-chowla](https://github.com/Vlado-V/ordinary-chowla/tree/eb022d3b81880c295389e55757edebb56e03eb8d) to compare every vendored proof byte for byte.
+The last command can also take a local checkout of [ordinary-chowla](https://github.com/Vlado-V/ordinary-chowla/tree/eb022d3b81880c295389e55757edebb56e03eb8d) to check the original and local digests of the vendored proofs. The sole whitespace edit is listed in [NOTICE](NOTICE).
 
 ### Optional verification without the GRH hypothesis
 
