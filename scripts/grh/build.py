@@ -271,6 +271,8 @@ def main():
         declarations.append('AffineElliott.four_square_root_unconditional')
         declarations.append('AffineElliott.four_prefix_unconditional')
         declarations.append('AffineElliott.four_harmonic_unconditional')
+        declarations.append('AffineElliott.prime_ordering_unconditional')
+        declarations.append('AffineElliott.prime_cdf_unconditional')
     used = {}
     for decl in declarations:
         match = re.search("'"+re.escape(decl)+"' depends on axioms: "+r"\[([^\]]+)\]",output)

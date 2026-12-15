@@ -27,3 +27,4 @@ public import AffineElliott.PDPartition
 public import AffineElliott.Billingsley
 public import AffineElliott.JointBillingsley
 public import AffineElliott.FourWindows
+public import AffineElliott.PrimeOrder

@@ -20,6 +20,7 @@ import AffineElliott.JointBillingsley
 import AffineElliott.PrimeSelections
 import AffineElliott.FourSigns
 import AffineElliott.FourWindows
+import AffineElliott.PrimeOrder
 import New.Main
 
 /-! Compose the two checked proofs outside the default dependency graph. -/
@@ -541,3 +542,36 @@ theorem four_harmonic_unconditional
 end AffineElliott
 end
 #print axioms AffineElliott.four_harmonic_unconditional
+
+section
+-- prime_ordering_unconditional
+namespace AffineElliott
+open Real
+variable {k : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ} {M r : ℕ} {I : ℝ → Finset ℕ}
+
+theorem prime_ordering_unconditional
+    (ha : Forms a b)
+    (hr : r < M) (hi : FullIntervals I) (σ : Equiv.Perm (Fin k)) :
+    Tendsto (fun X => eventFrequency (primeOrdering a b σ) (dyadClass (I X) M r)) atTop
+      (𝓝 (1/k.factorial : ℝ)) :=
+  prime_ordering nonvanishing ha hr hi σ
+end AffineElliott
+end
+#print axioms AffineElliott.prime_ordering_unconditional
+
+section
+-- prime_cdf_unconditional
+namespace AffineElliott
+open Real
+variable {k : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ} {M r : ℕ} {I : ℝ → Finset ℕ}
+
+theorem prime_cdf_unconditional
+    (ha : Forms a b)
+    (hr : r < M) (hi : FullIntervals I) (j : Fin k) {θ : ℝ} (hθ : 0 < θ) :
+    Tendsto (fun X => eventFrequency (fun n =>
+      let m := lin (a j) (b j) n
+      log (plusPrime m) / log m ≤ θ) (dyadClass (I X) M r)) atTop (𝓝 (dickman (1/θ))) :=
+  prime_cdf nonvanishing ha hr hi j hθ
+end AffineElliott
+end
+#print axioms AffineElliott.prime_cdf_unconditional
