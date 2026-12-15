@@ -227,3 +227,27 @@ Use [injectivity of the forms](../AffineElliott/L1Joint.lean) and the [finite bo
 4. [Amplitude](../AffineElliott/Amplitude.lean) applies the one-variable inverse estimate at constant threshold. The middle phase equals one up to the split point, so separation applied there forces the correcting frequency to have modulus less than 400. [Corrections](../AffineElliott/Corrections.lean) restores the full distance up to the site cutoff and checks stability of all moment inequalities. Both the amplitude and arithmetic hypotheses are needed for the distance conclusion.
 
 The [extra build](../scripts/grh/WeakInverse.lean.in) checks the large-model and correction theorems without a zero hypothesis. The remaining estimate on the discrete model sum concerns oscillation and approximation by periodic functions. General multiplicative inputs also require a further reduction.
+
+## One expansion for the finite primes
+
+[CharExpansion](../AffineElliott/CharExpansion.lean) applies simultaneously to the phase case and the general multiplicative case of §4. Suppose $|P|\le1$ and $P(p^a)=\chi(p^a)$ for $p>z$. Take the Dirichlet convolution $h=P*(\mu\chi)$. Its support is $z$-smooth and $|h(d)|\le\tau(d)$, where $\tau$ counts divisors. One has
+
+$$
+P(n)=\sum_{d\mid n}h(d)\chi(n/d).
+$$
+
+The identity includes primes dividing the level of $\chi$. The [cut at D](../AffineElliott/CharCut.lean) is exact if $S_z(n)\le D$ and always bounded by $\tau(S_z(n))^2$. Its scalar coefficients have total mass at most $D^2$. Each remaining quotient test has period $dq$, where $q$ is the level.
+
+**Simultaneous estimate.** Put $S_i=S_z(L_i(n))$ and $\theta=1/(4k\sqrt{\log X})$. If any $S_i>D$, then
+
+$$
+D^\theta\prod_i\tau(S_i)^2
+\le \prod_i\left(\tau(S_i)^2 S_i^\theta\right)
+\le \sum_i \tau(S_i)^{2k} S_i^{k\theta}.
+$$
+
+This [maximum argument](../AffineElliott/RankinProduct.lean) avoids Hölder's inequality and a separate moment estimate for the extended character. The [moment bound](../AffineElliott/RankinMean.lean) is valid for every integer sample length $N$. Majorize the value at $S_z(n)$ by the sum over all smooth divisors, then count multiples. For $r\log z\le1/4$, $r\ge0$, the [local sum](../AffineElliott/RankinWeight.lean) over positive valuations is at most $C_k/p$ with $C_k=4\sum_{m\ge0}m^{2k}(3/4)^m$. This proves the mean bound $\exp(C_k\sum_{p\le z}1/p)$ for $\tau(S_z(n))^{2k}S_z(n)^r$. Take $r=k\theta$.
+
+[CutScales](../AffineElliott/CutScales.lean) uses the paper's $D=\lfloor\exp((\log X)^{3/4})\rfloor$. The resulting error divided by $X$ is at most $2k(1+\sum_j(2a_j+|b_j|))/\log X$ for sufficiently large $X$. [ResidueApprox](../AffineElliott/ResidueApprox.lean) transfers the same error to the finite-prime mean by using a common multiple of all the periods and a sufficiently fine valuation cap.
+
+**The analytic input.** [ShortTransfer](../AffineElliott/ShortTransfer.lean) asks for an error at most $X/(X^\eta)^2$ against each bounded test of period at most $X^\eta$, for some $\eta>0$. The total coefficient mass and each period are eventually at most $X^\eta$. The input therefore gives the required separation for every fixed box. [RealReduction](../AffineElliott/RealReduction.lean) also checks the inference from a large model sum to a large finite mean and joint resonance using decay of the real integral. The two real-variable estimates are stated explicitly in [RealWave](../AffineElliott/RealWave.lean). Integrals here are over the union of unit cells starting at the integers of the interval.
