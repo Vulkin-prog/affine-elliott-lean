@@ -41,3 +41,5 @@ public import AffineElliott.LocalProfile
 public import AffineElliott.LocalHeights
 public import AffineElliott.GowersInverse
 public import AffineElliott.PolynomialInverse
+public import AffineElliott.CandidateSeparation
+public import AffineElliott.CubeFactor

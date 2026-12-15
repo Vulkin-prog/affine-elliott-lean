@@ -188,6 +188,15 @@
     "file": "AffineElliott/Cap.lean",
     "kind": "theorem"
   },
+  "AffineElliott.BlockCube": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/GridCubes.lean",
+    "kind": "abbrev"
+  },
   "AffineElliott.BlockMean": {
     "axioms": [
       "Classical.choice",
@@ -434,6 +443,24 @@
       "propext"
     ],
     "file": "AffineElliott/LargeModel.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Candidate.inBox.mono": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CandidateSeparation.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Candidate.localStandard": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CandidateSeparation.lean",
     "kind": "def"
   },
   "AffineElliott.Candidate.matchesSite": {
@@ -793,6 +820,11 @@
     ],
     "file": "AffineElliott/TwistedMean.lean",
     "kind": "def"
+  },
+  "AffineElliott.CubeCoord": {
+    "axioms": [],
+    "file": "AffineElliott/CubeCoordinates.lean",
+    "kind": "abbrev"
   },
   "AffineElliott.CylinderLimit": {
     "axioms": [
@@ -2604,6 +2636,24 @@
     "file": "AffineElliott/WeylInverse.lean",
     "kind": "def"
   },
+  "AffineElliott.RegularUnit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeLimit.lean",
+    "kind": "def"
+  },
+  "AffineElliott.RegularUnit.pad_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeLimit.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.ResidueMean": {
     "axioms": [
       "Classical.choice",
@@ -3021,6 +3071,51 @@
       "propext"
     ],
     "file": "AffineElliott/WeylInverse.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.UnitAmplitude": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeCoordinates.lean",
+    "kind": "def"
+  },
+  "AffineElliott.UnitAmplitude.dom": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeCoordinates.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.UnitAmplitude.integrable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeCoordinates.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.UnitAmplitude.meas": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeCoordinates.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.UnitAmplitude.pad": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeCoordinates.lean",
     "kind": "theorem"
   },
   "AffineElliott.Weight": {
@@ -3725,6 +3820,11 @@
     "file": "AffineElliott/ArithmeticBand.lean",
     "kind": "theorem"
   },
+  "AffineElliott.baseCoord": {
+    "axioms": [],
+    "file": "AffineElliott/CubeCoordinates.lean",
+    "kind": "def"
+  },
   "AffineElliott.beta": {
     "axioms": [
       "Classical.choice",
@@ -4408,6 +4508,51 @@
       "propext"
     ],
     "file": "AffineElliott/RealWave.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.cellPoint": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ResidueCells.lean",
+    "kind": "def"
+  },
+  "AffineElliott.cellPoint_close": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ResidueCells.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.cellPoint_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ResidueCells.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.cellPoint_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeLimit.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.cellPoint_mod": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ResidueCells.lean",
     "kind": "theorem"
   },
   "AffineElliott.cell_approx": {
@@ -5225,6 +5370,15 @@
     "file": "AffineElliott/PrimeSums.lean",
     "kind": "theorem"
   },
+  "AffineElliott.conductorsEscape": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CandidateSeparation.lean",
+    "kind": "def"
+  },
   "AffineElliott.conjChoice": {
     "axioms": [
       "Classical.choice",
@@ -5297,6 +5451,24 @@
     "file": "AffineElliott/SeparatedMoments.lean",
     "kind": "theorem"
   },
+  "AffineElliott.conjugationPower_cont": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeCoordinates.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.constant_unit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeCoordinates.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.conv_at": {
     "axioms": [
       "Classical.choice",
@@ -5331,6 +5503,60 @@
       "propext"
     ],
     "file": "AffineElliott/MiddleDrift.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.corner": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeCoordinates.lean",
+    "kind": "def"
+  },
+  "AffineElliott.corner_avoid": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeCoordinates.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.corner_base": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeCoordinates.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.corner_continuous": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeCoordinates.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.corner_linear": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeCoordinates.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.corner_mod": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/GridCubes.lean",
     "kind": "theorem"
   },
   "AffineElliott.corrected_log": {
@@ -5457,6 +5683,87 @@
       "propext"
     ],
     "file": "AffineElliott/ProductCriterion.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.cubeBox": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeCoordinates.lean",
+    "kind": "def"
+  },
+  "AffineElliott.cubeBox_integrable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeCoordinates.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.cubeCoords": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/GridCubes.lean",
+    "kind": "def"
+  },
+  "AffineElliott.cubeCoords_inj": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/GridCubes.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.cubeCoords_mem": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/GridCubes.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.cubeDensity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PeriodicCubes.lean",
+    "kind": "def"
+  },
+  "AffineElliott.cubeDensity_top": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PeriodicCubes.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.cubeTensor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeCoordinates.lean",
+    "kind": "def"
+  },
+  "AffineElliott.cube_factor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeFactor.lean",
     "kind": "theorem"
   },
   "AffineElliott.cutBox": {
@@ -6504,6 +6811,15 @@
     "file": "AffineElliott/SignDistance.lean",
     "kind": "theorem"
   },
+  "AffineElliott.disk_mul_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PeriodicCubes.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.disk_triangle": {
     "axioms": [
       "Classical.choice",
@@ -6521,6 +6837,15 @@
     ],
     "file": "AffineElliott/Model.lean",
     "kind": "def"
+  },
+  "AffineElliott.dist_primeExtension": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CandidateSeparation.lean",
+    "kind": "theorem"
   },
   "AffineElliott.distance_edited": {
     "axioms": [
@@ -8230,6 +8555,24 @@
     "file": "AffineElliott/GowersInverse.lean",
     "kind": "theorem"
   },
+  "AffineElliott.gridScaled": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/GridCubes.lean",
+    "kind": "def"
+  },
+  "AffineElliott.grid_block_moment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeFactor.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.grid_cancellation": {
     "axioms": [
       "Classical.choice",
@@ -8248,6 +8591,15 @@
     "file": "AffineElliott/GridChoice.lean",
     "kind": "theorem"
   },
+  "AffineElliott.grid_corner": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/GridCubes.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.grid_range": {
     "axioms": [
       "Classical.choice",
@@ -8264,6 +8616,24 @@
       "propext"
     ],
     "file": "AffineElliott/GridChoice.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.grid_support": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/GridCubes.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.grid_value": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/GridCubes.lean",
     "kind": "theorem"
   },
   "AffineElliott.group_marked": {
@@ -10004,6 +10374,15 @@
     "file": "AffineElliott/LocalLimit.lean",
     "kind": "theorem"
   },
+  "AffineElliott.localStandard_matches": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CandidateSeparation.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.localSup": {
     "axioms": [
       "Classical.choice",
@@ -10157,6 +10536,15 @@
     "file": "AffineElliott/LocalElliott.lean",
     "kind": "theorem"
   },
+  "AffineElliott.local_escape": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CandidateSeparation.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.local_frequency_bound": {
     "axioms": [
       "Classical.choice",
@@ -10182,6 +10570,15 @@
       "propext"
     ],
     "file": "AffineElliott/LocalHeights.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.local_missing": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CandidateSeparation.lean",
     "kind": "theorem"
   },
   "AffineElliott.local_observations": {
@@ -10236,6 +10633,15 @@
       "propext"
     ],
     "file": "AffineElliott/LocalReplacement.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.local_standard_capture": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CandidateSeparation.lean",
     "kind": "theorem"
   },
   "AffineElliott.localize_test": {
@@ -11101,6 +11507,15 @@
       "propext"
     ],
     "file": "AffineElliott/MassInsert.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.matches_unique": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CandidateSeparation.lean",
     "kind": "theorem"
   },
   "AffineElliott.maxTotal": {
@@ -12115,6 +12530,15 @@
     "file": "AffineElliott/PrimeLoss.lean",
     "kind": "theorem"
   },
+  "AffineElliott.normalize_moment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeFactor.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.nullBoundary_all": {
     "axioms": [
       "Classical.choice",
@@ -13024,6 +13448,33 @@
     "file": "AffineElliott/PeriodicForms.lean",
     "kind": "theorem"
   },
+  "AffineElliott.periodicTensor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/GridCubes.lean",
+    "kind": "def"
+  },
+  "AffineElliott.periodicTensor_avg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PeriodicCubes.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.periodicTensor_shift": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PeriodicCubes.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.periodic_approx": {
     "axioms": [
       "Classical.choice",
@@ -13051,6 +13502,15 @@
     "file": "AffineElliott/PeriodicError.lean",
     "kind": "theorem"
   },
+  "AffineElliott.periodic_cube_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PeriodicCubes.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.periodic_discrete": {
     "axioms": [
       "Classical.choice",
@@ -13076,6 +13536,15 @@
     "file": "AffineElliott/Cycle.lean",
     "kind": "theorem"
   },
+  "AffineElliott.periodic_grid": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeFactor.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.periodic_mod": {
     "axioms": [
       "Quot.sound",
@@ -13091,6 +13560,15 @@
       "propext"
     ],
     "file": "AffineElliott/SlowClasses.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.periodic_quadrature": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/GridCubes.lean",
     "kind": "theorem"
   },
   "AffineElliott.periodic_shift_sum": {
@@ -13956,6 +14434,15 @@
     ],
     "file": "AffineElliott/LiouvilleBand.lean",
     "kind": "def"
+  },
+  "AffineElliott.primeExtension": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CandidateSeparation.lean",
+    "kind": "theorem"
   },
   "AffineElliott.primeHeight": {
     "axioms": [
@@ -15149,6 +15636,96 @@
     "file": "AffineElliott/Recombine.lean",
     "kind": "theorem"
   },
+  "AffineElliott.realCubeIntegral": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeCoordinates.lean",
+    "kind": "def"
+  },
+  "AffineElliott.realCubeMoment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeCoordinates.lean",
+    "kind": "def"
+  },
+  "AffineElliott.realCube_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeFactor.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.realCube_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeFactor.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.realTensor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeCoordinates.lean",
+    "kind": "def"
+  },
+  "AffineElliott.realTensor_box": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeCoordinates.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.realTensor_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeCoordinates.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.realTensor_support": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeCoordinates.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.real_grid": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeFactor.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.real_grid_constant": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeFactor.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.real_sum_expect": {
     "axioms": [
       "Classical.choice",
@@ -15302,6 +15879,24 @@
     "file": "AffineElliott/ShiftSampling.lean",
     "kind": "theorem"
   },
+  "AffineElliott.regular_const": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeLimit.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.regular_lip": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeLimit.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.regular_log": {
     "axioms": [
       "Classical.choice",
@@ -15309,6 +15904,15 @@
       "propext"
     ],
     "file": "AffineElliott/SlopePacking.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.regular_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeLimit.lean",
     "kind": "theorem"
   },
   "AffineElliott.remove_powers": {
@@ -15386,6 +15990,15 @@
     "file": "AffineElliott/PeriodicForms.lean",
     "kind": "def"
   },
+  "AffineElliott.residueBlock": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/GridCubes.lean",
+    "kind": "def"
+  },
   "AffineElliott.residueBound": {
     "axioms": [
       "Classical.choice",
@@ -15394,6 +16007,105 @@
     ],
     "file": "AffineElliott/Slices.lean",
     "kind": "def"
+  },
+  "AffineElliott.residueMoment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeFactor.lean",
+    "kind": "def"
+  },
+  "AffineElliott.residueMoment_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeFactor.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.residueMoment_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeFactor.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.residueMoment_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeFactor.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.residuePoint": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ResidueCells.lean",
+    "kind": "def"
+  },
+  "AffineElliott.residueTile": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ResidueCells.lean",
+    "kind": "def"
+  },
+  "AffineElliott.residueTile_finite": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ResidueCells.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.residueTile_meas": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ResidueCells.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.residueTile_other": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ResidueCells.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.residueTile_self": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ResidueCells.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.residueTile_volume": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ResidueCells.lean",
+    "kind": "theorem"
   },
   "AffineElliott.residue_cast": {
     "axioms": [
@@ -15404,6 +16116,15 @@
     "file": "AffineElliott/PeriodicForms.lean",
     "kind": "theorem"
   },
+  "AffineElliott.residue_cube_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeLimit.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.residue_cut": {
     "axioms": [
       "Classical.choice",
@@ -15411,6 +16132,24 @@
       "propext"
     ],
     "file": "AffineElliott/ResidueApprox.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.residue_difference": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PeriodicCubes.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.residue_expand": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ResidueCells.lean",
     "kind": "theorem"
   },
   "AffineElliott.residue_grid": {
@@ -15429,6 +16168,24 @@
       "propext"
     ],
     "file": "AffineElliott/MomentGrid.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.residue_integrable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ResidueCells.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.residue_quadrature": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ResidueCells.lean",
     "kind": "theorem"
   },
   "AffineElliott.residue_subinterval": {
@@ -16042,6 +16799,33 @@
     "file": "AffineElliott/SampleMass.lean",
     "kind": "theorem"
   },
+  "AffineElliott.sampledTensor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/GridCubes.lean",
+    "kind": "def"
+  },
+  "AffineElliott.sampledTensor_int": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/GridCubes.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.sampledTensor_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeLimit.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.save_step": {
     "axioms": [
       "Classical.choice",
@@ -16122,6 +16906,15 @@
     ],
     "file": "AffineElliott/DriftScales.lean",
     "kind": "theorem"
+  },
+  "AffineElliott.scaledCubeSum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PeriodicCubes.lean",
+    "kind": "def"
   },
   "AffineElliott.scaledJet": {
     "axioms": [
@@ -16510,6 +17303,15 @@
     "file": "AffineElliott/ShiftSquare.lean",
     "kind": "def"
   },
+  "AffineElliott.shiftedResidue": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeFactor.lean",
+    "kind": "def"
+  },
   "AffineElliott.shifted_boundary": {
     "axioms": [
       "Classical.choice",
@@ -16517,6 +17319,24 @@
       "propext"
     ],
     "file": "AffineElliott/WeylLinear.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.shifted_moment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeFactor.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.shifted_nat": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeFactor.lean",
     "kind": "theorem"
   },
   "AffineElliott.shifted_real": {
@@ -18409,6 +19229,15 @@
     "file": "AffineElliott/Cutoff.lean",
     "kind": "theorem"
   },
+  "AffineElliott.supplied_capture": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CandidateSeparation.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.supportedCube_poly": {
     "axioms": [
       "Classical.choice",
@@ -18497,6 +19326,42 @@
     "file": "AffineElliott/ArrayScales.lean",
     "kind": "theorem"
   },
+  "AffineElliott.tensor_change": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeCoordinates.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.tensor_disk": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeCoordinates.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.tensor_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeCoordinates.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.tensor_nz": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeCoordinates.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.testFactor": {
     "axioms": [
       "Classical.choice",
@@ -18567,6 +19432,15 @@
       "propext"
     ],
     "file": "AffineElliott/LogDivisors.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.tile_integrable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ResidueCells.lean",
     "kind": "theorem"
   },
   "AffineElliott.tmean": {
@@ -19348,6 +20222,15 @@
     "file": "AffineElliott/UnitChord.lean",
     "kind": "def"
   },
+  "AffineElliott.unitPad": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeCoordinates.lean",
+    "kind": "def"
+  },
   "AffineElliott.unitProbe": {
     "axioms": [
       "Classical.choice",
@@ -19356,6 +20239,24 @@
     ],
     "file": "AffineElliott/CylinderTests.lean",
     "kind": "def"
+  },
+  "AffineElliott.unitVolume": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeCoordinates.lean",
+    "kind": "def"
+  },
+  "AffineElliott.unitVolume_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeCoordinates.lean",
+    "kind": "theorem"
   },
   "AffineElliott.unit_diff": {
     "axioms": [
@@ -19373,6 +20274,15 @@
       "propext"
     ],
     "file": "AffineElliott/SignTwist.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.unit_grid_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CubeFactor.lean",
     "kind": "theorem"
   },
   "AffineElliott.unit_phase": {

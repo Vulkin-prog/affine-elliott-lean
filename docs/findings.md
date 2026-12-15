@@ -552,3 +552,21 @@ $$
 Multiplication by $H!/r$ gives one estimate for all consecutive multiples of $H!q(d+1)\gamma_{d+1}$. An error below $1/4$ prevents a change of nearest integer after subtracting the corresponding multiple of the first nearest integer. [TurnDistance](../AffineElliott/TurnDistance.lean) thus gains the final factor $1/X$. Split the leading monomial into a periodic phase and a slowly varying phase and apply induction once more. This avoids selecting two dense subsets of steps and uses no Fourier expansion of the weight.
 
 The reduction to the weighted estimate uses [twist_capture](../AffineElliott/PolynomialInverse.lean). If no fixed cutoff works uniformly, take counterexamples with the cutoff diverging and apply maximal approximation at that sequence of cutoffs. The additional build checks `polynomial_inverse_unconditional`.
+
+### Cube factorization by residue cells
+
+[CandidateSeparation](../AffineElliott/CandidateSeparation.lean) handles the discrete side of the missing-candidate and escaping-conductor cases in Theorem 7.2. Extend the prime values of the original disk-valued function completely multiplicatively for the separation test alone. Both distances are unchanged. Separation and primitivity force agreement of the two characters, even when the candidates have different fixed boxes.
+
+[CubeFactor](../AffineElliott/CubeFactor.lean) proves a version of the local cell estimate for varying amplitudes. Write $s=d+1$ and $D=2^s$. For a fixed period $q$, with arbitrary starting points $a_i$, let
+$$
+ V_i(a_i+n)=U_i(a_i+n)F_i(n/m_i),\qquad 0\le n<m_i,\qquad m_i\to\infty .
+$$
+The weights $U_i$ are periodic modulo $q$ and all amplitudes are bounded by one. The conclusion is
+$$
+ \|V_i\|_{U^s([a_i,a_i+m_i))}^{D}
+ - \|U_i\|_{U^s(\mathbb Z/q\mathbb Z)}^{D}
+   \|F_i\|_{U^s([0,1])}^{D}\longrightarrow 0 .
+$$
+Measurability and sequential equicontinuity at every interior point suffice for $F_i$. In particular the Lipschitz hypothesis is sufficient. The real moment uses a Lebesgue integral on the base and all steps, with zero extension outside the unit interval. [CubeCoordinates](../AffineElliott/CubeCoordinates.lean) proves that the boundary hyperplanes are null and the normalizing volume is positive.
+
+A short way to avoid partial cells is to integrate over the entire coordinate space. For each residue $r$ and coordinate $x$ sample the integer $q\lfloor mx/q\rfloor+r$. Each residue vector contributes a step function with cells of volume $(q/m)^{s+1}$. [GridCubes](../AffineElliott/GridCubes.lean) sums these integrals exactly to the supported cube sum, with the volume factor. [CubeLimit](../AffineElliott/CubeLimit.lean) applies dominated convergence to the **difference** of the sampled and continuous integrands. The amplitudes themselves need not converge. Averaging the residue factors gives the cyclic Gowers moment and removes any dependence on the starting residue. The constant amplitude gives convergence of the normalizing counts by the same argument.
