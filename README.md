@@ -27,7 +27,7 @@ All four statements use the namespace `AffineElliott`. The [definitions](AffineE
 
 **Corollary 7.3.** [PolynomialInverse](AffineElliott/PolynomialInverse.lean) proves inversion, detection and simultaneous rational localization of the coefficients with one fixed denominator. See the [weighted Weyl argument](docs/findings.md#polynomial-twists-and-one-fixed-denominator).
 
-**Corollary 7.4, fixed period.** [PolynomialFactor](AffineElliott/PolynomialFactor.lean) proves the separation of the two suprema at bounded local frequency by [sampling on two grids](docs/findings.md#polynomial-optimization-on-two-grids). The full arithmetic factor remains in progress.
+**Corollary 7.4.** [PolynomialFactor](AffineElliott/PolynomialFactor.lean) proves the separation of the two suprema at bounded local frequency by [sampling on two grids](docs/findings.md#polynomial-optimization-on-two-grids). [PolynomialProfile](AffineElliott/PolynomialProfile.lean) gives both versions of the maximal profile with [the rational supremum on Haar residues](docs/findings.md#the-rational-supremum-on-haar-residues).
 
 **Theorem 4.1.** The [full formula](AffineElliott/AsymptoticFormula.lean) and [missing-candidate case](AffineElliott/GeneralFits.lean) hold for arbitrary multiplicative sites. The [proof](docs/findings.md#the-full-asymptotic-formula) allows a larger distance bound and handles real endpoints. The arithmetic integral is expressed through the equivalent limit of complete residue averages.
 

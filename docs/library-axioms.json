@@ -2938,6 +2938,15 @@
     "file": "AffineElliott/PolynomialTests.lean",
     "kind": "theorem"
   },
+  "AffineElliott.RationalTest.haar": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RationalHaar.lean",
+    "kind": "def"
+  },
   "AffineElliott.RationalTest.move": {
     "axioms": [],
     "file": "AffineElliott/PolynomialSplit.lean",
@@ -9681,6 +9690,24 @@
     "file": "AffineElliott/HaarTail.lean",
     "kind": "def"
   },
+  "AffineElliott.haarMax": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RationalHaar.lean",
+    "kind": "def"
+  },
+  "AffineElliott.haarMax_sample": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RationalHaar.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.haarMoment": {
     "axioms": [
       "Classical.choice",
@@ -15498,6 +15525,33 @@
     "file": "AffineElliott/CutScales.lean",
     "kind": "theorem"
   },
+  "AffineElliott.polynomialPrediction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PolynomialProfile.lean",
+    "kind": "def"
+  },
+  "AffineElliott.polynomialPrediction_none": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PolynomialProfile.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.polynomialPrediction_some": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PolynomialProfile.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.polynomialTest": {
     "axioms": [
       "Classical.choice",
@@ -15523,6 +15577,15 @@
       "propext"
     ],
     "file": "AffineElliott/ScaledTaylor.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.polynomial_hasHaar": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RationalHaar.lean",
     "kind": "theorem"
   },
   "AffineElliott.polynomial_inverse": {
@@ -15552,6 +15615,15 @@
     "file": "AffineElliott/ResidualPhase.lean",
     "kind": "theorem"
   },
+  "AffineElliott.polynomial_profile": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PolynomialProfile.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.polynomial_remainder": {
     "axioms": [
       "Classical.choice",
@@ -15568,6 +15640,15 @@
       "propext"
     ],
     "file": "AffineElliott/WideSeparation.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.polynomial_supplied": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PolynomialProfile.lean",
     "kind": "theorem"
   },
   "AffineElliott.positivePart": {
@@ -17158,6 +17239,15 @@
     "file": "AffineElliott/FitMass.lean",
     "kind": "theorem"
   },
+  "AffineElliott.rational_limits": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RationalHaar.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.rational_period": {
     "axioms": [
       "Classical.choice",
@@ -18448,6 +18538,24 @@
     "file": "AffineElliott/Slices.lean",
     "kind": "theorem"
   },
+  "AffineElliott.sampleAvg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RationalSamples.lean",
+    "kind": "def"
+  },
+  "AffineElliott.sampleAvg_periodic": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RationalSamples.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.sampleCap": {
     "axioms": [],
     "file": "AffineElliott/Extraction.lean",
@@ -18543,6 +18651,15 @@
     "file": "AffineElliott/PolynomialFactor.lean",
     "kind": "def"
   },
+  "AffineElliott.sampleMax_close": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RationalSamples.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.sampleMax_periodic": {
     "axioms": [
       "Classical.choice",
@@ -18550,6 +18667,15 @@
       "propext"
     ],
     "file": "AffineElliott/PolynomialFactor.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.sampleMax_small": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RationalSamples.lean",
     "kind": "theorem"
   },
   "AffineElliott.sampleMoment": {
@@ -18805,6 +18931,15 @@
       "propext"
     ],
     "file": "AffineElliott/RefinedBlocks.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.samples_close": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RationalSamples.lean",
     "kind": "theorem"
   },
   "AffineElliott.save_step": {
@@ -22291,6 +22426,15 @@
       "propext"
     ],
     "file": "AffineElliott/PDLaw.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.uniform_sample_sup": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RationalSamples.lean",
     "kind": "theorem"
   },
   "AffineElliott.uniforms": {

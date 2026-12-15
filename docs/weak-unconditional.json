@@ -5,7 +5,7 @@
   "revision": "ed8973cdab5372e520a9be0f301d96791eddc615",
   "modules": 802,
   "manifest_sha256": "7b6126175e964cc9cd966ff9009baecddb49ec28442af18ada70512543851c00",
-  "source_sha256": "a1c124d02fd07abbd2b9be723e5ad23c47ba9411e9f0b32982225d585e1f7f7e",
+  "source_sha256": "a34398b58dce1405b79eb43d1e030b35288b879e23b6ce9901d918e9e0daa44c",
   "axioms": {
     "AffineElliott.nonvanishing": [
       "Classical.choice",
@@ -238,6 +238,16 @@
       "propext"
     ],
     "AffineElliott.local_sharp_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineElliott.polynomial_supplied_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineElliott.polynomial_profile_unconditional": [
       "Classical.choice",
       "Quot.sound",
       "propext"

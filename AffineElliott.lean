@@ -48,3 +48,4 @@ public import AffineElliott.RealMaximal
 public import AffineElliott.GowersProfile
 public import AffineElliott.Sharpness
 public import AffineElliott.PolynomialFactor
+public import AffineElliott.PolynomialProfile
