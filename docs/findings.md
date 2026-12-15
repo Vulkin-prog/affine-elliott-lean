@@ -344,3 +344,11 @@ The same assertion holds against any bounded test $v$ with the first term replac
 2. The cutoff-dependent height bound and character separation treat the nonprincipal characters. The constant subtracted from the unsigned observable costs only a bounded [character sum](../AffineElliott/PeriodicError.lean).
 3. [Induct on the modulus](../AffineElliott/ClassCharacters.lean). If the residue and modulus share a prime $p$, divide the argument by $p$ and change the prefix parameter to $r/p$. Exact dilation gives a phase times a sum at a smaller modulus. Subtracting all these nonunit classes from the unrestricted sum handles the principal character. Orthogonality gives all unit classes. This avoids an additional inclusion-exclusion argument.
 4. A [common grid lemma](../AffineElliott/MomentSlices.lean) now handles both mixed moments and single-site sums. The latter pass to [moving affine windows](../AffineElliott/ClassAffine.lean) with weights of fixed period.
+
+## Separate observations
+
+[Separate](../AffineElliott/Separate.lean) proves the uniform estimate (rough) of Theorem 1.4. Given a positive tolerance, take a common lower bound $Y$ for $X$ and one exceptional cutoff. The exceptional site can itself vary. The remaining sites have $\exp((\log X)^\alpha)\le y_j\le X$. The result is uniform for real intervals with either endpoint convention, varying tests and varying weights of the fixed period.
+
+* The [two sign coefficients](../AffineElliott/Observation.lean) lie in the disk. The signed site absorbs the factor $\lambda(R_y(n))$ into its cofactor input. Finite distributivity expands both products over the same set of sign choices.
+* For each choice the [ordinary-range sites](../AffineElliott/FastParity.lean) have all mixed moments for the centered errors. For an unsigned factor the trivial candidate gives exactly its mean, and a signed factor admits no fit in any of the required boxes.
+* [OneSlow](../AffineElliott/OneSlow.lean) keeps the exceptional site intact during all these replacements. It needs only the exact fixed dilations. Its last replacement follows from (slowap). This gives the unnormalized formula with the exact sum of the weight. Replacing that sum by the length times the cycle average costs at most $4M+2$.

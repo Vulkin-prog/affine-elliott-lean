@@ -13,6 +13,8 @@ Lean 4 formalization in progress for [Brice Pouly’s paper](https://doi.org/10.
 
 All four statements use the namespace `AffineElliott`. The [definitions](AffineElliott/Model.lean) specify the quantifiers, including the uniform height range in the strong nonpretentiousness condition. Other results of the paper remain in progress.
 
+**Theorem 1.4, product estimate.** [Separate](AffineElliott/Separate.lean) proves the product law for arbitrary sign and rough-part tests, including one arbitrarily slow cutoff. See the [proof](docs/findings.md#separate-observations) and [unconditional verification](docs/weak-unconditional.json).
+
 **Theorem 4.1.** The [full formula](AffineElliott/AsymptoticFormula.lean) and [missing-candidate case](AffineElliott/GeneralFits.lean) hold for arbitrary multiplicative sites. The [proof](docs/findings.md#the-full-asymptotic-formula) allows a larger distance bound and handles real endpoints. The arithmetic integral is expressed through the equivalent limit of complete residue averages.
 
 * [Model](AffineElliott/Model.lean) defines the smooth and rough parts with their full valuations, the test family and the target `SimultaneousInverse`.

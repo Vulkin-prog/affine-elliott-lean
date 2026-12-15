@@ -15,6 +15,7 @@ import AffineElliott.AsymptoticFormula
 import AffineElliott.LiouvilleDistance
 import AffineElliott.SignTwist
 import AffineElliott.SlowClasses
+import AffineElliott.Separate
 import New.Main
 
 /-! Compose the two checked proofs outside the default dependency graph. -/
@@ -417,3 +418,22 @@ theorem slow_progression_unconditional
 end AffineElliott
 end
 #print axioms AffineElliott.slow_progression_unconditional
+
+section
+-- separate_observations_unconditional
+namespace AffineElliott
+open Real
+variable {k M : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ} {α δ : ℝ}
+
+theorem separate_observations_unconditional
+    (ha : Forms a b) (hM : 0 < M) (hα : 0 < α) (hu : α ≤ 1) (hδ : 0 < δ) :
+    ∀ᶠ Y : ℝ in atTop, ∀ j : Fin k, ∀ X : ℝ, Y ≤ X → ∀ y : Fin k → ℝ, Y ≤ y j →
+      (∀ l, l ≠ j → exp ((log X)^α) ≤ y l) → (∀ l, y l ≤ X) →
+      ∀ (A : Fin k → Observation) (w : ℕ → ℂ), Weight M w →
+      ∀ u v : ℝ, X ≤ u → u ≤ v → v ≤ 2*X → ∀ I : Finset ℕ, IntervalPoints u v I →
+      ‖joint a b (fun l => (A l).value (y l)) w I / (X:ℂ) -
+        ((v-u:ℝ):ℂ) / X * cycle M w * (∏ l, (A l).mean X (y l))‖ ≤ δ :=
+  separate_observations nonvanishing ha hM hα hu hδ
+end AffineElliott
+end
+#print axioms AffineElliott.separate_observations_unconditional

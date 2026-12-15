@@ -19,3 +19,4 @@ public import AffineElliott.Inverse
 public import AffineElliott.AsymptoticFormula
 public import AffineElliott.SignTwist
 public import AffineElliott.SlowClasses
+public import AffineElliott.Separate
