@@ -72,3 +72,19 @@ Taking expectations and using $\log R\le 2\rho\sum_p|f_p|$ gives an upper bound 
 * Write $U=\exp((c-\gamma)(\log\log Q)^2)$ and $V=\exp((c+\gamma)(\log\log Q)^2)$ with the constant of the divisor supply. At target error $\eta$ take $\gamma=c/(8s+2)$, $\rho=\exp(-4\gamma(\log\log Q)^2)$, $\tau=\eta/(\rho^s V)$. Then $\rho^{2s}V\ge1$ and eventually $\rho V/U\le\eta^2$. The [normalization](../AffineElliott/SampleNormalize.lean) gives a bound $C_{s,h}\eta X$ with no dependence on $Q$ in $C_{s,h}$. Choose $Q$ first, then take $X$ to infinity. [ShiftSampling](../AffineElliott/ShiftSampling.lean) uses a single rotation of the periodic weight at each scale to control the modulus.
 
 This replaces the conditional entropy argument with a finite calculation on four complex signs. It also shows that one can use just the $u=0$ nonnegative-shift moments throughout Proposition 2.2. The proof of these input moments under the hypotheses of Proposition 2.1 is a separate obligation.
+
+## Proposition 2.1 and Section 10
+
+### Prime phases and products
+
+[Outer](../AffineElliott/Outer.lean) proves `fixed_action_of_primes`. For Proposition 2.2 it suffices to give an eventual multiplier of modulus one at each fixed prime. Induction over products produces a multiplier at each fixed positive integer. The resulting identity for an integer $d$ need only hold sufficiently far along the sequence, with the threshold depending on $d$. There is no need to specify phases at composite inputs in advance. This also avoids an extra coherence requirement on phases at indices where the signal vanishes.
+
+### The phase of the adjoint
+
+The [array](../Chowla/Levels/Marks.lean) is held fixed within a single application of the length argument. At zero we use zero. The only effect of this convention is to simplify identities on the naturals. [Recurrence](../Chowla/Levels/Recurrence.lean) proves the adjoint identity for the complex harmonic pairing with the first entry linear, and extracts one ordered prime even when that prime divides the cofactor. In the raising step [Adjoint](../Chowla/Raising/Adjoint.lean) computes the off-diagonal pair with the labels exchanged, and [Lowering](../Chowla/Raising/Lowering.lean) sums it, including the diagonal correction. The factor in the lower restriction is $\overline{\omega(p)}$. The upper row uses $\omega(p)$. The common finite net in [Rounding](../Chowla/Raising/Rounding.lean) may be applied after rotation, since the hull is closed under all unit scalars. [Single](../Chowla/Raising/Single.lean) gives the raising estimate for all choices of prime phases with the same budget.
+
+### Uniformity of the change of length
+
+[ArrayScales](../AffineElliott/ArrayScales.lean) derives joint convergence of the scale and signal from the hypotheses of Proposition 2.1. At every fixed order $k$ the terminal argument can spend a factor $\exp((\log\log\log x)^k)$, which is smaller than each fixed positive power of $\log x$ eventually. [The scale filter](../Chowla/Ladder/Array.lean) records these inequalities simultaneously over bounded logarithmic ranges. [Apply](../Chowla/Ladder/Apply.lean) checks $|\log x-\log X|\le (J+10)\log\log X$ at the last depth $J$. This leaves room within the paper's range $O((\log\log X)^2)$.
+
+[BlockTransfer](../AffineElliott/BlockTransfer.lean) proves `blocks_of_marked`, the length argument for an arbitrary sequence of original lengths tending to infinity. The location may range over any fixed multiplicative neighborhood of the reference scale. The remaining hypotheses on the wave family are the finite nets, the approximation of prime-progression averages, and the final marked estimate `Chowla.Ladder.Marked`. The lift proves a reduction with these hypotheses. Establishing them for a suitable detecting family and the recovery argument of Section 11 are still needed for Proposition 2.1.

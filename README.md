@@ -10,6 +10,8 @@ Lean 4 formalization in progress for [Brice Pouly’s paper](https://doi.org/10.
 * [Prefix](AffineElliott/Prefix.lean) uses the terminal half of one large prefix. The scale is uniform in all variable functions.
 * [Elliott](AffineElliott/Elliott.lean) proves the implications for real cutoffs and for arbitrary windows of sufficiently large harmonic mass. The latter also allows the other functions and the periodic weight to vary with the window.
 
+**Proposition 2.1 and Section 10.** [The length argument](AffineElliott/BlockTransfer.lean) works for varying complex arrays. It assumes three estimates for the wave family, including the final marked estimate. The [harmonic adjoint](Chowla/Levels/Recurrence.lean), the [raising estimate](Chowla/Raising/Single.lean) and [uniformity in the base](AffineElliott/ArrayScales.lean) are proved.
+
 **Proposition 2.2.** [Sampling](AffineElliott/Sampling.lean) proves the distinguished-site estimate for arbitrary integral shifts and positive slopes. The proof uses the prefix moments at one site and eventual exact dilations at each site. It uses a new four-letter comparison with no rounding of the disk. Proposition 2.1, the analytic input giving the moments, remains open here.
 
 **Lemma 3.1.** [PrimeSums](AffineElliott/PrimeSums.lean) proves the full prime estimate including the principal integral, saving a logarithm. [The optional proof](scripts/grh/PrimeSums.lean.in) removes the zero hypothesis for this lemma. See the [derivation and constants](docs/findings.md) and [credits](NOTICE).
@@ -28,7 +30,7 @@ python3 scripts/check_prime_sources.py
 
 The [audit](docs/library-axioms.json) covers the named entries of the library. A conditional theorem can have only standard axioms. Its hypotheses must still be read. The source check uses the public Zenodo edition. No Palomar submission has been made.
 
-The last command can also take a local checkout of [ordinary-chowla](https://github.com/Vlado-V/ordinary-chowla/tree/eb022d3b81880c295389e55757edebb56e03eb8d) to check the original and local digests of the vendored proofs. The sole whitespace edit is listed in [NOTICE](NOTICE).
+The last command can also take a local checkout of [ordinary-chowla](https://github.com/Vlado-V/ordinary-chowla/tree/eb022d3b81880c295389e55757edebb56e03eb8d) to check the original and local digests of the vendored proofs. The [array manifest](docs/array-source.json) identifies each adapted file. [NOTICE](NOTICE) records attribution and the scope of changes.
 
 ### Optional verification without the GRH hypothesis
 

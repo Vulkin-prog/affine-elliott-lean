@@ -1,4 +1,22 @@
 {
+  "AffineElliott.ArrayControl": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Outer.lean",
+    "kind": "def"
+  },
+  "AffineElliott.BlockMean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/BlockTransfer.lean",
+    "kind": "def"
+  },
   "AffineElliott.Close": {
     "axioms": [
       "Classical.choice",
@@ -107,6 +125,15 @@
     "file": "AffineElliott/MomentGrid.lean",
     "kind": "def"
   },
+  "AffineElliott.PrimeAction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Outer.lean",
+    "kind": "def"
+  },
   "AffineElliott.PrimeSumsStatement": {
     "axioms": [
       "Classical.choice",
@@ -168,6 +195,15 @@
       "propext"
     ],
     "file": "AffineElliott/Model.lean",
+    "kind": "def"
+  },
+  "AffineElliott.TwistSavings": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Outer.lean",
     "kind": "def"
   },
   "AffineElliott.Weight": {
@@ -233,6 +269,24 @@
     "file": "AffineElliott/Sampling.lean",
     "kind": "def"
   },
+  "AffineElliott.array_zone": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ArrayScales.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.arrays_comparable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/BlockTransfer.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.atypical": {
     "axioms": [
       "Classical.choice",
@@ -295,6 +349,15 @@
     ],
     "file": "AffineElliott/Model.lean",
     "kind": "def"
+  },
+  "AffineElliott.blocks_of_marked": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/BlockTransfer.lean",
+    "kind": "theorem"
   },
   "AffineElliott.bounded_entry": {
     "axioms": [
@@ -584,6 +647,15 @@
     "file": "AffineElliott/Model.lean",
     "kind": "def"
   },
+  "AffineElliott.eventually_log_multiple": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Outer.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.extract_all": {
     "axioms": [
       "Classical.choice",
@@ -618,6 +690,15 @@
       "propext"
     ],
     "file": "AffineElliott/PrimeBudget.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.fixed_action_of_primes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Outer.lean",
     "kind": "theorem"
   },
   "AffineElliott.fullCount": {
@@ -1219,6 +1300,24 @@
     "file": "AffineElliott/DivisorBudget.lean",
     "kind": "theorem"
   },
+  "AffineElliott.nearby_logs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Outer.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.nearby_rates": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ArrayScales.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.negligible": {
     "axioms": [
       "Classical.choice",
@@ -1568,6 +1667,15 @@
       "propext"
     ],
     "file": "AffineElliott/PrimeIntegral.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.prime_action_fixed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Outer.lean",
     "kind": "theorem"
   },
   "AffineElliott.prime_cells": {
@@ -2239,6 +2347,15 @@
     "file": "AffineElliott/SampleParameters.lean",
     "kind": "theorem"
   },
+  "AffineElliott.signal_twist_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ArrayScales.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.site": {
     "axioms": [
       "Classical.choice",
@@ -2426,6 +2543,15 @@
       "propext"
     ],
     "file": "AffineElliott/Cutoff.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.tendsto_arrays": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ArrayScales.lean",
     "kind": "theorem"
   },
   "AffineElliott.translateN": {
