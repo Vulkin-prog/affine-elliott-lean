@@ -51,3 +51,4 @@ public import AffineElliott.PolynomialFactor
 public import AffineElliott.PolynomialProfile
 public import AffineElliott.Neighbors
 public import AffineElliott.PrimeCubes
+public import AffineElliott.FiniteEdges
