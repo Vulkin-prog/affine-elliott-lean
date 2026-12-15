@@ -460,3 +460,7 @@ $$
 X\big(12\delta+24D\exp(-m\delta^2/4)\big).
 $$
 Fix $\delta$ first and then choose $m$ large. The entropy hypothesis supplies the net. The sliding window inequality and the same covering argument finish the word estimate. The theorem `local_of_separated` uses a single supremum of the sum of both tests, with the interval chosen separately at each starting point.
+
+### Application to corrected Elliott
+
+[SpreadForms](../AffineElliott/SpreadForms.lean) handles any finite family of translates and conjugations. A common gap larger than all differences of translation parameters makes the expanded system nonproportional. The new periodic weight has the same period. [LocalElliott](../AffineElliott/LocalElliott.lean) applies the strong prefix bound at both ends of the closed dyadic interval, including integral endpoints. Inversion of the character and negation of the height give the required strong hypothesis also at a conjugated copy. This proves Theorem 6.2 for its second array, with all other functions and the periodic weights allowed to vary along the sequence. The additional build checks `local_elliott_unconditional`.

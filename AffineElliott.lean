@@ -32,3 +32,4 @@ public import AffineElliott.LocalGowers
 public import AffineElliott.LocalLimit
 public import AffineElliott.LocalUniformity
 public import AffineElliott.LocalTests
+public import AffineElliott.LocalElliott

@@ -21,6 +21,7 @@ import AffineElliott.PrimeSelections
 import AffineElliott.FourSigns
 import AffineElliott.FourWindows
 import AffineElliott.PrimeOrder
+import AffineElliott.LocalElliott
 import New.Main
 
 /-! Compose the two checked proofs outside the default dependency graph. -/
@@ -575,3 +576,22 @@ theorem prime_cdf_unconditional
 end AffineElliott
 end
 #print axioms AffineElliott.prime_cdf_unconditional
+
+section
+-- local_elliott_unconditional
+namespace AffineElliott
+open Real
+variable {k M : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ} {X : ℕ → ℝ} {w : ℕ → ℕ → ℂ} {j : Fin k} {g : ℕ → ℂ} {f : ℕ → Fin k → ℕ → ℂ}
+
+theorem local_elliott_unconditional
+    (ha : Forms a b)
+    (hM : 0 < M) (hX : Tendsto X atTop atTop) (hs : Strong g)
+    (hf : ∀ i l, MultiplicativeDisk (f i l)) (hw : ∀ i, Weight M (w i))
+    (hj : ∀ i, f i j = g) {H : ℕ → ℕ} (hH : Tendsto H atTop atTop)
+    (C : ℝ) (W : WordFamily) (d : ℕ) :
+    Tendsto (fun i => maxTotal (X i) (H i) C (localTest W (d+1) (entry a b (f i) (w i))) / X i)
+      atTop (𝓝 0) :=
+  local_elliott nonvanishing ha hM hX hs hf hw hj hH C W d
+end AffineElliott
+end
+#print axioms AffineElliott.local_elliott_unconditional
