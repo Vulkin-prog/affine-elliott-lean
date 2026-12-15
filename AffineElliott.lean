@@ -63,3 +63,4 @@ public import AffineElliott.PairMoments
 public import AffineElliott.FastCapture
 public import AffineElliott.PartialSwitch
 public import AffineElliott.FreeBand
+public import AffineElliott.SlowWave

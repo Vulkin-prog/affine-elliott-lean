@@ -1204,6 +1204,15 @@
     "file": "AffineElliott/FreeMultiplier.lean",
     "kind": "theorem"
   },
+  "AffineElliott.CubeSmall.approx": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SlowWave.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.CubeSmall.bound": {
     "axioms": [
       "Classical.choice",
@@ -2955,6 +2964,15 @@
       "propext"
     ],
     "file": "AffineElliott/OneChoice.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.GeneralSite.testOne_disk": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/OneFront.lean",
     "kind": "theorem"
   },
   "AffineElliott.GeneralSite.testOne_rule": {
@@ -5895,6 +5913,42 @@
     "file": "AffineElliott/WeylWeight.lean",
     "kind": "theorem"
   },
+  "AffineElliott.SlowTest": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SlowWave.lean",
+    "kind": "def"
+  },
+  "AffineElliott.SlowTest.disk": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SlowWave.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.SlowTest.grows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SlowWave.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.SlowTest.wave": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SlowWave.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.SparseCells": {
     "axioms": [
       "Classical.choice",
@@ -5938,6 +5992,193 @@
       "propext"
     ],
     "file": "AffineElliott/BlockCycle.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Stretch.abel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AbelCubes.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Stretch.coeff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/StretchCubes.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Stretch.coeff_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/StretchCubes.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Stretch.front": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/StretchAffine.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Stretch.front_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/OneFront.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Stretch.front_large": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/OneFront.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Stretch.front_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/OneWeighted.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Stretch.lin_add": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/StretchAffine.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Stretch.periodic": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/StretchAffine.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Stretch.prefix_transport": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/StretchAffine.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Stretch.quiet": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/StretchAffine.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Stretch.readAt": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/StretchAffine.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Stretch.reflection": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/StretchCubes.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Stretch.residue": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AbelCubes.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Stretch.residue_next": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AbelCubes.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Stretch.rule": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/StretchAffine.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Stretch.stretch_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/StretchCubes.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Stretch.stride": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "AffineElliott/StretchCubes.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Stretch.support_change": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/StretchCubes.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Stretch.transport": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/StretchCubes.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Stretch.weighted": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/OneWeighted.lean",
     "kind": "theorem"
   },
   "AffineElliott.Strong": {
@@ -7293,6 +7534,15 @@
       "propext"
     ],
     "file": "AffineElliott/PairSwitch.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.blockGowers_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AbelCubes.lean",
     "kind": "theorem"
   },
   "AffineElliott.blockLevel": {
@@ -15300,6 +15550,15 @@
       "propext"
     ],
     "file": "AffineElliott/DiffBand.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.log_increments": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AbelCubes.lean",
     "kind": "theorem"
   },
   "AffineElliott.log_inv_anti": {
