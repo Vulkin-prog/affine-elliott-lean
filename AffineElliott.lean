@@ -68,3 +68,5 @@ public import AffineElliott.FreeNoise
 public import AffineElliott.FreeInverse
 public import AffineElliott.FreeModel
 public import AffineElliott.FreeFormula
+public import AffineElliott.FreeDetection
+public import AffineElliott.FreePolynomial

@@ -719,3 +719,9 @@ In [SlowSubtraction](../AffineElliott/SlowSubtraction.lean) a large test against
 ### A common splitting point with exact scalar
 
 [RebaseSite](../AffineElliott/RebaseSite.lean) freezes the multiplicative function at the prescribed splitting point and uses the twist above it. The new rough-part mark is the twist times the original scalar normalized by the actual count $\lfloor X\rfloor$. This keeps it in the disk and restores the original scalar exactly after normalization by $X$. Both the finite arithmetic function and the full model agree exactly at the larger common split. [FreeFormula](../AffineElliott/FreeFormula.lean) applies this to every site, including the cutoff with no rate condition, and proves the formula uniformly over all real subintervals.
+
+### Bounded-step detection at the free cutoff
+
+[FreeProjection](../AffineElliott/FreeProjection.lean) tests the common model against the conjugate of its capped periodic part. If detection fails at every fixed cost then these tests vanish, first for each fixed cap and then for a cap tending to infinity sufficiently slowly. [FreeDetection](../AffineElliott/FreeDetection.lean) uses the resulting bound on the squared mass of the profile to contradict a large Gowers norm. The argument uses the zeroth moment and the higher moments through the same simultaneous fit.
+
+The cutoff threshold can absorb every lower bound on the scale because $X\ge y_0$. In [FreePolynomial](../AffineElliott/FreePolynomial.lean) a fixed cap therefore retains at least half the signal, uniformly over every site, interval and phase. The weighted Weyl bound at its fixed period gives one denominator for all those choices. The one-site argument uses `one_free` and the general case can use the additional verified nonvanishing theorem.

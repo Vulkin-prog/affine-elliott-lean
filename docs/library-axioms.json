@@ -12860,6 +12860,15 @@
     "file": "AffineElliott/FreeModel.lean",
     "kind": "def"
   },
+  "AffineElliott.free_cap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeDetection.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.free_cells": {
     "axioms": [
       "Classical.choice",
@@ -12905,6 +12914,15 @@
     "file": "AffineElliott/FreeFormula.lean",
     "kind": "theorem"
   },
+  "AffineElliott.free_gowers": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeDetection.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.free_inverse": {
     "axioms": [
       "Classical.choice",
@@ -12912,6 +12930,42 @@
       "propext"
     ],
     "file": "AffineElliott/FreeInverse.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.free_no_choice": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeProjection.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.free_no_factor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeProjection.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.free_no_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeDetection.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.free_polynomial": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreePolynomial.lean",
     "kind": "theorem"
   },
   "AffineElliott.free_preliminary": {
@@ -12948,6 +13002,15 @@
       "propext"
     ],
     "file": "AffineElliott/ReplaceTail.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.free_twist_capture": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreePolynomial.lean",
     "kind": "theorem"
   },
   "AffineElliott.freezeFirst": {

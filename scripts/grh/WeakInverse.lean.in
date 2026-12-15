@@ -37,6 +37,8 @@ import AffineElliott.FastCapture
 import AffineElliott.FreeInverse
 import AffineElliott.FreeModel
 import AffineElliott.FreeFormula
+import AffineElliott.FreeDetection
+import AffineElliott.FreePolynomial
 import New.Main
 
 /-! Compose the two checked proofs outside the default dependency graph. -/
@@ -999,3 +1001,42 @@ theorem free_formula_unconditional
 end AffineElliott
 end
 #print axioms AffineElliott.free_formula_unconditional
+
+section
+-- free_gowers_unconditional
+namespace AffineElliott
+open Real
+variable {k M : ℕ} {a : Fin (k+1) → ℕ} {b : Fin (k+1) → ℤ} {α K δ : ℝ}
+
+theorem free_gowers_unconditional
+    (ha : Forms a b) (hM : 0 < M)
+    (hα : 0 < α) (hu : α ≤ 1) (d : ℕ) (hδ : 0 < δ) :
+    ∃ K : ℝ, 1 ≤ K ∧ ∀ (x : ℝ) (s : Fin (k+1) → GeneralSite),
+      FreeRange s x α K → ∀ w, Weight M w → δ ≤ globalGowers (d+1) (markedRow a b s w) x →
+      (∃ c : Fin (k+1) → Candidate, SystemFit (beta a b) s c x K) ∧
+        Detected x K (markedRow a b s w) :=
+  free_gowers (fun _ => nonvanishing) ha hM hα hu d hδ
+end AffineElliott
+end
+#print axioms AffineElliott.free_gowers_unconditional
+
+section
+-- free_polynomial_unconditional
+namespace AffineElliott
+open Real
+variable {k M : ℕ} {a : Fin (k+1) → ℕ} {b : Fin (k+1) → ℤ} {α K δ : ℝ}
+
+theorem free_polynomial_unconditional
+    (ha : Forms a b) (hM : 0 < M)
+    (hα : 0 < α) (hu : α ≤ 1) (d : ℕ) (hδ : 0 < δ) :
+    ∃ q : ℕ, 0 < q ∧ ∃ K : ℝ, 1 ≤ K ∧ (q:ℝ) ≤ K ∧
+    ∀ (Y : ℝ) (s : Fin (k+1) → GeneralSite), FreeRange s Y α K →
+      ∀ w : ℕ → ℂ, Weight M w → ∀ I : Finset ℕ, InScale Y I →
+      ∀ p : Polynomial ℝ, p.natDegree ≤ d →
+        δ*Y ≤ ‖∑ n ∈ I, polyTwist (markedRow a b s w) p n‖ →
+        Simultaneous (beta a b) (fun j => (s j).f) (fun j => (s j).cutoff) Y K ∧
+        Detected Y K (markedRow a b s w) ∧ RationalBox d q Y K p :=
+  free_polynomial (fun _ => nonvanishing) ha hM hα hu d hδ
+end AffineElliott
+end
+#print axioms AffineElliott.free_polynomial_unconditional
