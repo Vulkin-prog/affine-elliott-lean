@@ -251,3 +251,20 @@ This [maximum argument](../AffineElliott/RankinProduct.lean) avoids Hölder's in
 [CutScales](../AffineElliott/CutScales.lean) uses the paper's $D=\lfloor\exp((\log X)^{3/4})\rfloor$. The resulting error divided by $X$ is at most $2k(1+\sum_j(2a_j+|b_j|))/\log X$ for sufficiently large $X$. [ResidueApprox](../AffineElliott/ResidueApprox.lean) transfers the same error to the finite-prime mean by using a common multiple of all the periods and a sufficiently fine valuation cap.
 
 **The analytic input.** [ShortTransfer](../AffineElliott/ShortTransfer.lean) asks for an error at most $X/(X^\eta)^2$ against each bounded test of period at most $X^\eta$, for some $\eta>0$. The total coefficient mass and each period are eventually at most $X^\eta$. The input therefore gives the required separation for every fixed box. [RealReduction](../AffineElliott/RealReduction.lean) also checks the inference from a large model sum to a large finite mean and joint resonance using decay of the real integral. The two real-variable estimates are stated explicitly in [RealWave](../AffineElliott/RealWave.lean). Integrals here are over the union of unit cells starting at the integers of the interval.
+
+## Period multiples in van der Corput differencing
+
+The [finite inequality](../AffineElliott/ShiftSquare.lean) permits any positive shift step $W$ and $H$ translates, provided $HW\le X$. For $|f|\le1$ write $S=\sum_{n\in I}f(n)$. If the correlations at all shifts $hW$ with $1\le h\le H$ have modulus at most $E$ on the precise overlaps, then
+
+$$
+|S|^2 \le 3X(2X/H+E).
+$$
+
+Use zero extension and translate forward on the common integer range from zero to $\lfloor 2X\rfloor$. Every row has sum $S$ exactly, including the two boundary rows. Apply Cauchy–Schwarz, then group the shift pairs into the diagonal and its complement.
+
+For $f(n)=w(n)e^{i\phi(n)}$ take $W$ a multiple of the period $P$. Each difference has weight $|w|^2$ of the same period. Every nonzero shift is between $W$ and $HW$. Thus there is no need to split into progressions or estimate a separate collection of small shifts. [Jets](../AffineElliott/Jets.lean) gives the mean-value argument with both derivative bounds, on the closed span of the exact overlap.
+
+* [PeriodicWave](../AffineElliott/PeriodicWave.lean) uses the discrete primitive of $w$ minus its mean. It is periodic, of modulus at most $2P$. With $|\phi'|\le U$ the sum differs from the mean times the cell integral by at most $4P+|I|(2P+1)U$.
+* [Nonstationary](../AffineElliott/Nonstationary.lean) bounds the integral by $2/L+|I|V/L^2$ for $|\phi'|\ge L>0$ and $|\phi''|\le V$. The boundary function is $e^{i\phi}/(i\phi')$. No monotonicity is required.
+* [GridCancellation](../AffineElliott/GridCancellation.lean) gives $9X/T$ after $d$ differences when $T\ge1$, $H\ge T^{2^d}$ and the preceding two bounds total at most $9X/T^{2^d}$ for every product of shifts between $W^d$ and $(HW)^d$. The induction replaces $T$ by $T^2$ at each step.
+* [SparseCells](../AffineElliott/SparseCells.lean) allows a real exceptional set containing no $k$ points spaced at least $r$ apart. If every subinterval with no exceptional point in its closed cells satisfies a bound $E$, the whole one-bounded sum is at most $k(E+r+2)$. Take the first bad cell, keep the good prefix, discard at most $\lceil r\rceil+1$ cells and repeat on the suffix.

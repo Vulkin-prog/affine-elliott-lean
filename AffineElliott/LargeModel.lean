@@ -2,6 +2,7 @@ module
 
 public import AffineElliott.Corrections
 public import AffineElliott.Replacement
+public import AffineElliott.Cells
 
 /-! # From a large observed correlation to a large unscaled model sum -/
 open Finset Real Filter
@@ -15,13 +16,6 @@ open ErdosGRH
 variable {k M : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ}
     {s : Fin k → PhaseSite} {c : Fin k → Candidate} {w : ℕ → ℂ} {I : Finset ℕ}
     {X z α δ : ℝ}
-
-theorem InScale.card_le (hX : 1 ≤ X) (hI : InScale X I) : (I.card:ℝ) ≤ 2*X := by
-  have hs : I ⊆ Ioc 0 ⌊2*X⌋₊ := by
-    intro n hn
-    exact mem_Ioc.mpr ⟨by exact_mod_cast hX.trans (hI.2 n hn).1,Nat.le_floor (hI.2 n hn).2⟩
-  have he : I.card ≤ ⌊2*X⌋₊ := by simpa using card_le_card hs
-  exact (Nat.cast_le.mpr he).trans (Nat.floor_le (by linarith))
 
 theorem positivePart_bound {f : ℕ → ℂ} (hf : ∀ n, 0 < n → ‖f n‖ ≤ 1) (n : ℕ) :
     ‖positivePart f n‖ ≤ 1 := by
