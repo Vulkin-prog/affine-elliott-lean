@@ -14,6 +14,7 @@ import AffineElliott.FormulaCells
 import AffineElliott.AsymptoticFormula
 import AffineElliott.LiouvilleDistance
 import AffineElliott.SignTwist
+import AffineElliott.SlowClasses
 import New.Main
 
 /-! Compose the two checked proofs outside the default dependency graph. -/
@@ -399,3 +400,20 @@ theorem liouville_strong_unconditional
 end AffineElliott
 end
 #print axioms AffineElliott.liouville_strong_unconditional
+
+section
+-- slow_progression_unconditional
+namespace AffineElliott
+open Real
+variable {X : ℕ → ℝ} {s : ℕ → PhaseSite} {e : Bool} {r : ℝ} {q a : ℕ}
+
+theorem slow_progression_unconditional
+    (hX : Tendsto X atTop atTop) (hy : Tendsto (fun i => (s i).cutoff) atTop atTop)
+    (hu : ∀ᶠ i in atTop, (s i).cutoff ≤ X i) (hf : ∀ i, (s i).f = parityPhase e)
+    (ha : a < q) (hr : 0 < r) :
+    negligible X (fun i => classSum (s i).value (r*X i) q a -
+      ((r*X i:ℝ):ℂ)/q * (s i).parityMean e (X i)) :=
+  slow_progression nonvanishing hX hy hu hf ha hr
+end AffineElliott
+end
+#print axioms AffineElliott.slow_progression_unconditional
