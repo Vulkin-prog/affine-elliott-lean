@@ -20,8 +20,6 @@ open ErdosGRH
 open Chowla (Signal)
 variable {X : ℕ → ℝ} {s : ℕ → Signal} {d : ℕ → ℕ → ℂ}
 
-open Chowla.Law (primes)
-
 variable {Y : Type*} [MeasurableSpace Y] {P : ℕ}
 
 def Slides (S : Y → Y) (P : ℕ) (C : Y → ℂ) (D : Finset (Fin P → ℂ)) :=
@@ -29,13 +27,13 @@ def Slides (S : Y → Y) (P : ℕ) (C : Y → ℂ) (D : Finset (Fin P → ℂ)) 
 
 def error (μ : Measure Ω) (D : ℕ → Ω → Y) (φ : ℕ → ℂ)
     (M : Ω → ℂ) (P : ℕ) (C : Y → ℂ) :=
-  (∑ p ∈ primes P, ∫ y, ‖C (D p y) - φ p * M y‖^2 ∂μ) / (primes P).card
+  (∑ p ∈ Chowla.Law.primes P, ∫ y, ‖C (D p y) - φ p * M y‖^2 ∂μ) / (Chowla.Law.primes P).card
 
 def Recover (μ : Measure Ω) (S : Y → Y) (D : ℕ → Ω → Y) (φ : ℕ → ℂ) (M : Ω → ℂ) :=
   ∃ (C : ℕ → Y → ℂ) (B : ∀ P, Finset (Fin P → ℂ)),
     (∀ P, Slides S P (C P) (B P)) ∧
     (∀ P, (B P).card = 1 ∧ error μ D φ M P (C P) = 0) ∧
-    (fun P => log (B P).card) =o[atTop] (fun P => ((primes P).card:ℝ)) ∧
+    (fun P => log (B P).card) =o[atTop] (fun P => ((Chowla.Law.primes P).card:ℝ)) ∧
     Tendsto (fun P => error μ D φ M P (C P)) atTop (𝓝 0)
 
 theorem zero_recovery (S : Y → Y) (D : ℕ → Ω → Y) (φ : ℕ → ℂ)
@@ -65,6 +63,14 @@ theorem recovery [IsFiniteMeasure μ] (hGRH : DirichletLNonvanishingRightOfHalf)
     (h : IsLimit μ T X s d) (S : Y → Y) (D : ℕ → Ω → Y) (φ : ℕ → ℂ) :
     Recover μ S D φ (μ[T.letter 0 | field T {0}ᶜ]) := by
   exact zero_recovery S D φ ((exterior_means hGRH hs hd h).1 0)
+
+omit [MeasurableSpace Y] in
+/-- Check the interval and both endpoints independently of name resolution. -/
+theorem recovery_band (μ : Measure Ω) (D : ℕ → Ω → Y) (φ : ℕ → ℂ)
+    (M : Ω → ℂ) (P : ℕ) (C : Y → ℂ) :
+    error μ D φ M P C =
+      (∑ p ∈ (Ico P (2*P)).filter Nat.Prime, ∫ y, ‖C (D p y) - φ p * M y‖^2 ∂μ) /
+        ((Ico P (2*P)).filter Nat.Prime).card := rfl
 
 end LimitLaw
 

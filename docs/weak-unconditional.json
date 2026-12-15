@@ -5,7 +5,7 @@
   "revision": "ed8973cdab5372e520a9be0f301d96791eddc615",
   "modules": 802,
   "manifest_sha256": "7b6126175e964cc9cd966ff9009baecddb49ec28442af18ada70512543851c00",
-  "source_sha256": "6c01ad6cf99141a0d941e01017cffbaef5b572c25dd68d088ae6be48e0857973",
+  "source_sha256": "b37c9d5362f3f8dafa0912f85a01222e2b0be0d1c31a94e2de6030b710ad9ed0",
   "axioms": {
     "AffineElliott.nonvanishing": [
       "Classical.choice",
@@ -328,6 +328,11 @@
       "propext"
     ],
     "AffineElliott.recovery_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineElliott.marked_law_unconditional": [
       "Classical.choice",
       "Quot.sound",
       "propext"

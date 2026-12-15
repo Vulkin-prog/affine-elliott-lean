@@ -8190,6 +8190,15 @@
     "file": "AffineElliott/ArrayLaw.lean",
     "kind": "def"
   },
+  "AffineElliott.LimitLaw.Centered.bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PeakEstimate.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LimitLaw.Centered.distinct": {
     "axioms": [
       "Classical.choice",
@@ -8199,6 +8208,15 @@
     "file": "AffineElliott/ConditionalProducts.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LimitLaw.Centered.estimate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PeakEstimate.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LimitLaw.Centered.exterior": {
     "axioms": [
       "Classical.choice",
@@ -8206,6 +8224,15 @@
       "propext"
     ],
     "file": "AffineElliott/ExteriorMeans.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.Centered.insertion": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ExponentialScore.lean",
     "kind": "theorem"
   },
   "AffineElliott.LimitLaw.Centered.integral": {
@@ -8226,6 +8253,15 @@
     "file": "AffineElliott/ConditionalProducts.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LimitLaw.Centered.mixture_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ScoreMajorant.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LimitLaw.Centered.pull": {
     "axioms": [
       "Classical.choice",
@@ -8235,6 +8271,15 @@
     "file": "AffineElliott/ConditionalProducts.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LimitLaw.Centered.score_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ExponentialScore.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LimitLaw.Centered.with_product": {
     "axioms": [
       "Classical.choice",
@@ -8242,6 +8287,51 @@
       "propext"
     ],
     "file": "AffineElliott/ConditionalProducts.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.Dictionary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LawNet.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LimitLaw.Dictionary.dominate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LawNet.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.Dictionary.maximum_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeightedPeak.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.Estimates": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PeakEstimate.lean",
+    "kind": "structure"
+  },
+  "AffineElliott.LimitLaw.Estimates.int": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PeakEstimate.lean",
     "kind": "theorem"
   },
   "AffineElliott.LimitLaw.Exterior": {
@@ -8261,6 +8351,51 @@
     ],
     "file": "AffineElliott/ArrayLaw.lean",
     "kind": "def"
+  },
+  "AffineElliott.LimitLaw.IsLimit.compare": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SliceDensity.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.IsLimit.density": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SliceDensity.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.IsLimit.mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SliceDensity.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.IsLimit.res_lt": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SliceDensity.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.IsLimit.residue": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SliceDensity.lean",
+    "kind": "theorem"
   },
   "AffineElliott.LimitLaw.Recover": {
     "axioms": [
@@ -8360,6 +8495,42 @@
     "file": "AffineElliott/Threshold.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LimitLaw.average": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PeakEstimate.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LimitLaw.bandMod": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeWeights.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LimitLaw.bandMod_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeWeights.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.band_nonempty": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkedLaw.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LimitLaw.base": {
     "axioms": [
       "Classical.choice",
@@ -8423,6 +8594,15 @@
     "file": "AffineElliott/ArrayLaw.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LimitLaw.chord": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ExponentialScore.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LimitLaw.conditional_zero": {
     "axioms": [
       "Classical.choice",
@@ -8430,6 +8610,15 @@
       "propext"
     ],
     "file": "AffineElliott/LawFields.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.continuous_peak": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeightedPeak.lean",
     "kind": "theorem"
   },
   "AffineElliott.LimitLaw.coord_int": {
@@ -8440,6 +8629,15 @@
     ],
     "file": "AffineElliott/ExteriorTests.lean",
     "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.correlations": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkedLaw.lean",
+    "kind": "def"
   },
   "AffineElliott.LimitLaw.cut": {
     "axioms": [
@@ -8459,6 +8657,15 @@
     "file": "AffineElliott/Threshold.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LimitLaw.dictionary_exists": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LawNet.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LimitLaw.distinguished": {
     "axioms": [
       "Classical.choice",
@@ -8467,6 +8674,24 @@
     ],
     "file": "AffineElliott/RationalSampling.lean",
     "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.divides_band": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeWeights.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.energy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ScoreMajorant.lean",
+    "kind": "def"
   },
   "AffineElliott.LimitLaw.entry": {
     "axioms": [
@@ -8522,6 +8747,15 @@
     "file": "AffineElliott/ExteriorMeans.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LimitLaw.fiber": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SliceDensity.lean",
+    "kind": "def"
+  },
   "AffineElliott.LimitLaw.field": {
     "axioms": [
       "Classical.choice",
@@ -8576,6 +8810,33 @@
     "file": "AffineElliott/LogSampling.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LimitLaw.linear": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ScoreMajorant.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LimitLaw.linear_close": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LawNet.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.linear_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ScoreMajorant.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LimitLaw.log_sample": {
     "axioms": [
       "Classical.choice",
@@ -8583,6 +8844,15 @@
       "propext"
     ],
     "file": "AffineElliott/LogSampling.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.marked_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkedLaw.lean",
     "kind": "theorem"
   },
   "AffineElliott.LimitLaw.mask": {
@@ -8603,6 +8873,24 @@
     "file": "AffineElliott/ArrayLaw.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LimitLaw.maximum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeightedPeak.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LimitLaw.maximum_measurable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeightedPeak.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LimitLaw.measurable_base": {
     "axioms": [
       "Classical.choice",
@@ -8619,6 +8907,15 @@
       "propext"
     ],
     "file": "AffineElliott/LawFields.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.measurable_fiber": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SliceDensity.lean",
     "kind": "theorem"
   },
   "AffineElliott.LimitLaw.measurable_part": {
@@ -8639,6 +8936,15 @@
     "file": "AffineElliott/ExteriorTests.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LimitLaw.measurable_tanh": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ExponentialScore.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LimitLaw.measurable_turn": {
     "axioms": [
       "Classical.choice",
@@ -8646,6 +8952,33 @@
       "propext"
     ],
     "file": "AffineElliott/ExteriorTests.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.mixture": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ScoreMajorant.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LimitLaw.mixture_int": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ScoreMajorant.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.mixture_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ScoreMajorant.lean",
     "kind": "theorem"
   },
   "AffineElliott.LimitLaw.monomial": {
@@ -8666,6 +8999,15 @@
     "file": "AffineElliott/RationalSampling.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LimitLaw.normalized": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkedLaw.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LimitLaw.part": {
     "axioms": [
       "Classical.choice",
@@ -8684,6 +9026,33 @@
     "file": "AffineElliott/LawFields.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LimitLaw.peak": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeightedPeak.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LimitLaw.peak_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeightedPeak.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.peak_sub": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeightedPeak.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LimitLaw.polynomial_zero": {
     "axioms": [
       "Classical.choice",
@@ -8691,6 +9060,24 @@
       "propext"
     ],
     "file": "AffineElliott/Threshold.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.prime_estimates": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeWeights.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.prime_means": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeWeights.lean",
     "kind": "theorem"
   },
   "AffineElliott.LimitLaw.prod_bound": {
@@ -8729,6 +9116,24 @@
     "file": "AffineElliott/ExteriorTests.lean",
     "kind": "def"
   },
+  "AffineElliott.LimitLaw.projection": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ExponentialScore.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LimitLaw.projection_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ExponentialScore.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LimitLaw.ramp": {
     "axioms": [
       "Classical.choice",
@@ -8745,6 +9150,42 @@
       "propext"
     ],
     "file": "AffineElliott/Recovery.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.recovery_band": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Recovery.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.residue_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SliceDensity.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.residue_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SliceDensity.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.rotate_exact": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LawNet.lean",
     "kind": "theorem"
   },
   "AffineElliott.LimitLaw.sample": {
@@ -8765,6 +9206,51 @@
     "file": "AffineElliott/RationalSampling.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LimitLaw.score": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ExponentialScore.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LimitLaw.score_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ExponentialScore.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.score_exp": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ScoreMajorant.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.score_int": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ExponentialScore.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.score_measurable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ExponentialScore.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LimitLaw.separated": {
     "axioms": [
       "Classical.choice",
@@ -8782,6 +9268,33 @@
     ],
     "file": "AffineElliott/LogSampling.lean",
     "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.tilt": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ExponentialScore.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LimitLaw.tilt_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ExponentialScore.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.total": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ScoreMajorant.lean",
+    "kind": "def"
   },
   "AffineElliott.LimitLaw.translate_num": {
     "axioms": [
@@ -8828,6 +9341,15 @@
     "file": "AffineElliott/RationalSampling.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LimitLaw.uniform_average": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PeakEstimate.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LimitLaw.uniform_sums": {
     "axioms": [
       "Classical.choice",
@@ -8835,6 +9357,24 @@
       "propext"
     ],
     "file": "AffineElliott/LogSampling.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.values": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeightedPeak.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LimitLaw.values_bdd": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeightedPeak.lean",
     "kind": "theorem"
   },
   "AffineElliott.LimitLaw.visible_letter": {
@@ -8862,6 +9402,33 @@
       "propext"
     ],
     "file": "AffineElliott/LawFields.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.weight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeWeights.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LimitLaw.weight_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeWeights.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.weight_measurable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeWeights.lean",
     "kind": "theorem"
   },
   "AffineElliott.LimitLaw.zero_recovery": {

@@ -45,6 +45,8 @@ All four statements use the namespace `AffineElliott`. The [definitions](AffineE
 
 **Lemmas 11.1 and 11.2.** [ExteriorMeans](AffineElliott/ExteriorMeans.lean) and [Recovery](AffineElliott/Recovery.lean) prove the two assertions on compact slices of any subsequential limit in §11. [Reordering the proof](docs/findings.md#the-complex-limit-law-after-proposition-21) shows that all the exterior means vanish. One sliding word suffices at every scale.
 
+**Lemma 11.3.** [MarkedLaw](AffineElliott/MarkedLaw.lean) proves the maximal weighted estimate on every sufficiently large integer scale. The [proof by exponential moments](docs/findings.md#the-weighted-local-estimate-from-conditional-centering) gives a finite bound in terms of the approximation mesh.
+
 **Theorem 4.1.** The [full formula](AffineElliott/AsymptoticFormula.lean) and [missing-candidate case](AffineElliott/GeneralFits.lean) hold for arbitrary multiplicative sites. The [proof](docs/findings.md#the-full-asymptotic-formula) allows a larger distance bound and handles real endpoints. The arithmetic integral is expressed through the equivalent limit of complete residue averages.
 
 * [Model](AffineElliott/Model.lean) defines the smooth and rough parts with their full valuations, the test family and the target `SimultaneousInverse`.

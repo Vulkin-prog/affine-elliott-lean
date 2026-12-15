@@ -811,3 +811,22 @@ The proof order matters. [OneArray](../AffineElliott/OneArray.lean) obtains Prop
 * [LawFields](../AffineElliott/LawFields.lean) identifies the least sigma algebra making the time, all residues and any specified set of letters measurable. [Threshold](../AffineElliott/Threshold.lean) uses polynomial approximations to continuous ramps and dominated convergence, allowing atoms in the distributions of the real and imaginary parts. [ExteriorTests](../AffineElliott/ExteriorTests.lean) extends the identities to the generated sigma algebra.
 * [ConditionalProducts](../AffineElliott/ConditionalProducts.lean) proves conditional cancellation even with repeated other letters. [ExteriorMeans](../AffineElliott/ExteriorMeans.lean) proves Lemma 11.1 with the simultaneous zero version on every finite time slice. The base contains time, so the same version works on a countable cover of the time axis. The conclusion concerns first powers at the distinguished site. It does not assert independence of the complex coordinates.
 * [Recovery](../AffineElliott/Recovery.lean) proves Lemma 11.2 for every positive integer scale. Use the zero observation on the full target space. Every sliding word is zero, the dictionary has cardinality one and the recovery error vanishes exactly for any version of the conditional mean. This argument is specific to the analytic assumptions of Proposition 2.1. The divisor-exchange argument of the paper has broader structural uses.
+
+### The weighted local estimate from conditional centering
+
+[ExponentialScore](../AffineElliott/ExponentialScore.lean) proves an estimate for any fixed disk word. Write $u_v$ for the nonnegative weights measurable from the base, and $a_v$ for the real part of the product of the letter at $v$ with the word at $v$. For every real $t$,
+$$
+\exp\left(t\sum_v u_v a_v-\tfrac12t^2\sum_v u_v^2\right)
+\le \prod_v (1+a_v\tanh(tu_v)).
+$$
+The product on the right integrates to the mass of the slice. Remove its factors one at a time by conditioning on the base and the other letters. This argument needs neither a pointwise cutoff on the weights nor conditional independence.
+
+[ScoreMajorant](../AffineElliott/ScoreMajorant.lean) averages the products over a finite dictionary. [LawNet](../AffineElliott/LawNet.lean) covers all the native tests including an arbitrary constant phase, so the bound on real parts controls the modulus. [WeightedPeak](../AffineElliott/WeightedPeak.lean) proves continuity of the supremum as a function of the finite input and hence measurability.
+
+At fixed mesh $\delta>0$, the logarithm of the dictionary size is at most $C_\delta\log P$ eventually. [PeakEstimate](../AffineElliott/PeakEstimate.lean) takes $t=P^{-1/2}$ to obtain the upper bound
+$$
+(3 C_\delta+29)\frac{\log P}{\sqrt P}+3\delta .
+$$
+First send $P$ to infinity and then $\delta$ to zero. [SliceDensity](../AffineElliott/SliceDensity.lean) proves directly from the sample limits that the projected measure of each residue modulo $M$ is at most $3/M$ if the ratio of the time endpoints is at most $5/2$. [PrimeWeights](../AffineElliott/PrimeWeights.lean) uses the exact prime marks and the complete-period second moment to bound the integral of $\sum_v u_v^2$ by $3P(1+16\log P)$. [MarkedLaw](../AffineElliott/MarkedLaw.lean) proves Lemma 11.3 uniformly for all sufficiently large integer scales.
+
+**Verification correction.** The first commit of Recovery used an unqualified `primes` that resolved to the prefix of primes in the outer namespace. Both occurrences now read `Chowla.Law.primes`. The equality `recovery_band` separately checks the formula with the interval $[P,2P)$ written out. The one-word proof works for any finite prime set and was unchanged.

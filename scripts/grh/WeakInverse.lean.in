@@ -47,6 +47,7 @@ import AffineElliott.BoxDetection
 import AffineElliott.LocalArray
 import AffineElliott.ExteriorMeans
 import AffineElliott.Recovery
+import AffineElliott.MarkedLaw
 import New.Main
 
 /-! Compose the two checked proofs outside the default dependency graph. -/
@@ -1203,3 +1204,22 @@ theorem recovery_unconditional
 end AffineElliott
 end
 #print axioms AffineElliott.recovery_unconditional
+
+section
+-- marked_law_unconditional
+namespace AffineElliott
+open Real MeasureTheory LimitLaw
+open Chowla (Signal)
+variable {r : ℕ} {Q ε : ℝ}
+
+theorem marked_law_unconditional
+    (hr : 1 ≤ r) (hQ : 0 ≤ Q) (hε : 0 < ε) :
+    ∀ᶠ P : ℕ in atTop, ∀ {Ω : Type*} [MeasurableSpace Ω] {μ : Measure Ω}
+      [IsFiniteMeasure μ] {T : Slice Ω} {X : ℕ → ℝ} {s : ℕ → Signal} {d : ℕ → ℕ → ℂ},
+      ArrayControl X s → (∀ i n, 0 < n → ‖d i n‖ = 1) →
+      IsLimit μ T X s d → 2*T.hi ≤ 5*T.lo →
+      |∫ y, sSup (correlations T P r Q y) ∂μ| < ε :=
+  marked_law nonvanishing hr hQ hε
+end AffineElliott
+end
+#print axioms AffineElliott.marked_law_unconditional

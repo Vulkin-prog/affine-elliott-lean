@@ -303,6 +303,7 @@ def main():
         declarations.append('AffineElliott.local_array_unconditional')
         declarations.append('AffineElliott.exterior_means_unconditional')
         declarations.append('AffineElliott.recovery_unconditional')
+        declarations.append('AffineElliott.marked_law_unconditional')
     used = {}
     for decl in declarations:
         match = re.search("'"+re.escape(decl)+"' depends on axioms: "+r"\[([^\]]+)\]",output)
