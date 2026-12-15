@@ -61,3 +61,4 @@ public import AffineElliott.OneSite
 public import AffineElliott.PairRows
 public import AffineElliott.PairMoments
 public import AffineElliott.FastCapture
+public import AffineElliott.PartialSwitch

@@ -4512,6 +4512,78 @@
     "file": "AffineElliott/PairRows.lean",
     "kind": "theorem"
   },
+  "AffineElliott.PartialModel.general": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PartialGeneral.lean",
+    "kind": "def"
+  },
+  "AffineElliott.PartialModel.general_disk": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PartialGeneral.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.PartialModel.general_transfer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PartialGeneral.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.PartialModel.global": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PartialSwitch.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.PartialModel.phase": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PartialPhase.lean",
+    "kind": "def"
+  },
+  "AffineElliott.PartialModel.phase_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PartialPhase.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.PartialModel.phase_uniform": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PartialPhase.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.PartialModel.switch_rule": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PartialSwitch.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.Phase": {
     "axioms": [
       "Classical.choice",
@@ -5438,6 +5510,15 @@
       "propext"
     ],
     "file": "AffineElliott/SeparatedExponential.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.SeparatedMoments.global": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PartialSwitch.lean",
     "kind": "theorem"
   },
   "AffineElliott.SeparatedMoments.major": {
