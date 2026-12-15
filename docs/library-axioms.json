@@ -1366,6 +1366,24 @@
     "file": "AffineElliott/Jets.lean",
     "kind": "theorem"
   },
+  "AffineElliott.Directions.Admissible": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ParallelClasses.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Directions.Admissible.lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ParallelClasses.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.Directions.Axes": {
     "axioms": [],
     "file": "AffineElliott/CubeDomain.lean",
@@ -1560,6 +1578,51 @@
     "file": "AffineElliott/LatticeMean.lean",
     "kind": "theorem"
   },
+  "AffineElliott.Directions.FitData": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ParallelClasses.lean",
+    "kind": "abbrev"
+  },
+  "AffineElliott.Directions.Fitted": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ParallelClasses.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Directions.Fitted.heights": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ParallelClasses.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Directions.Geometry": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ParallelClasses.lean",
+    "kind": "structure"
+  },
+  "AffineElliott.Directions.Growing": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ParallelClasses.lean",
+    "kind": "def"
+  },
   "AffineElliott.Directions.InBand": {
     "axioms": [
       "Classical.choice",
@@ -1586,6 +1649,15 @@
     ],
     "file": "AffineElliott/CubeDirections.lean",
     "kind": "theorem"
+  },
+  "AffineElliott.Directions.Input": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ParallelClasses.lean",
+    "kind": "def"
   },
   "AffineElliott.Directions.Multiplier": {
     "axioms": [
@@ -1618,6 +1690,15 @@
     "axioms": [],
     "file": "AffineElliott/ProductTransfer.lean",
     "kind": "abbrev"
+  },
+  "AffineElliott.Directions.Parallel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ParallelClasses.lean",
+    "kind": "structure"
   },
   "AffineElliott.Directions.Patch": {
     "axioms": [
@@ -1951,6 +2032,15 @@
     "file": "AffineElliott/CubeDirections.lean",
     "kind": "theorem"
   },
+  "AffineElliott.Directions.SiteData": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ParallelClasses.lean",
+    "kind": "abbrev"
+  },
   "AffineElliott.Directions.Test": {
     "axioms": [
       "Classical.choice",
@@ -2130,6 +2220,33 @@
       "propext"
     ],
     "file": "AffineElliott/LatticeLift.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Directions.class_inverse": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ClassInverse.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Directions.class_inverse_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ClassInverse.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Directions.class_replacement": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ParallelClasses.lean",
     "kind": "theorem"
   },
   "AffineElliott.Directions.contract_fit": {
@@ -2785,6 +2902,24 @@
     "file": "AffineElliott/PatchInversion.lean",
     "kind": "theorem"
   },
+  "AffineElliott.Directions.models": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ParallelClasses.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Directions.models_disk": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ParallelClasses.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.Directions.noFit": {
     "axioms": [
       "Classical.choice",
@@ -2954,6 +3089,24 @@
     ],
     "file": "AffineElliott/ProductTransfer.lean",
     "kind": "theorem"
+  },
+  "AffineElliott.Directions.productModel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ParallelClasses.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Directions.productRow": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ParallelClasses.lean",
+    "kind": "def"
   },
   "AffineElliott.Directions.product_change": {
     "axioms": [
@@ -3261,6 +3414,24 @@
     "file": "AffineElliott/ProductTransfer.lean",
     "kind": "theorem"
   },
+  "AffineElliott.Directions.rows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ParallelClasses.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Directions.rows_disk": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ParallelClasses.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.Directions.sampling": {
     "axioms": [
       "Classical.choice",
@@ -3340,6 +3511,15 @@
       "propext"
     ],
     "file": "AffineElliott/ShiftAveraging.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Directions.singleton_input": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ParallelClasses.lean",
     "kind": "theorem"
   },
   "AffineElliott.Directions.size": {

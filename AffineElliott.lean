@@ -76,3 +76,4 @@ public import AffineElliott.ShiftAveraging
 public import AffineElliott.LatticeControl
 public import AffineElliott.QuietLine
 public import AffineElliott.ClassSwitch
+public import AffineElliott.ClassInverse
