@@ -63,9 +63,9 @@ theorem core_restrict (t : ℝ) (hv : 2 ≤ V) (hX : V^120 ≤ log X)
     _ ≤ _ := (div_le_iff₀ h₃).mpr (mul_le_mul_of_nonneg_left
       ((pow_le_pow_right₀ hv₁ (by decide : 85 ≤ 120)).trans hX) (by norm_num))
 
-theorem middle_drift (hv : 2 ≤ V) (hX : 0 < X) (hL : V^120 ≤ log X)
+theorem middle_drift_room (hv : 2 ≤ V) (hX : 0 < X) (hL : V^120 ≤ log X)
     (hy : 1 ≤ y) (hly : V^120 ≤ log y) (hx : 0 < x)
-    (he : |log x-log X| ≤ V^60) (ht : (3+|t| * log x)*log y ≤ exp (V^60))
+    (he : |log x-log X| ≤ V^60) (ht : CofactorRoom t x y (V^60) (V^25))
     (hf : Phase f) (hm : MassBound f V) (hB : ∀ n, 0 < n → ‖B n‖ ≤ 1)
     (hc : Convolves (diffCoeff f) (observe y B) g) :
     ‖tmean t x g - waveAverage t x * tmean 0 X g‖ ≤ 84000/V^24 := by
@@ -80,14 +80,11 @@ theorem middle_drift (hv : 2 ≤ V) (hX : 0 < X) (hL : V^120 ≤ log X)
     intro d hd
     obtain ⟨hd,hl⟩ := mem_core.mp hd
     have h₀ : (0:ℝ) < d := by positivity
-    refine ⟨hd,cofactor_rate hv hy hly (by positivity) (by positivity) ?_ ?_ ?_ ?_ hB⟩
+    refine ⟨hd,cofactor_rate_room hv hy hly (by positivity) (by positivity) ?_ ?_ ?_ ?_ hB⟩
     · rw [log_div hx.ne' h₀.ne']; linarith [(abs_le.mp he).1]
     · rw [log_div hX.ne' h₀.ne']; linarith
     · rwa [log_div hx.ne' h₀.ne',log_div hX.ne' h₀.ne',sub_sub_sub_cancel_right]
-    · have hy' : 0 ≤ log y := log_nonneg hy
-      apply le_trans _ ht
-      gcongr
-      exact div_le_self hx.le (by exact_mod_cast hd)
+    · exact ht.shrink hy (by positivity) (div_le_self hx.le (by exact_mod_cast hd))
   have hh := compare_main (g:=diffCoeff f) hx h₁
   have h₂ : (∑ d ∈ coreDivisors X V, ‖diffCoeff f d‖/d) ≤ V := hm _
   have hw := hh.trans (mul_le_mul_of_nonneg_right h₂ (by positivity))
@@ -95,6 +92,14 @@ theorem middle_drift (hv : 2 ≤ V) (hX : 0 < X) (hL : V^120 ≤ log X)
   refine (compare_three (wave_average_bound _ hx) ha hw hb).trans ?_
   rw [show V*(82000/V^25) = 82000/V^24 by field_simp,← add_div,← add_div]
   exact div_le_div_of_nonneg_right (by norm_num) (by positivity)
+
+theorem middle_drift (hv : 2 ≤ V) (hX : 0 < X) (hL : V^120 ≤ log X)
+    (hy : 1 ≤ y) (hly : V^120 ≤ log y) (hx : 0 < x)
+    (he : |log x-log X| ≤ V^60) (ht : (3+|t| * log x)*log y ≤ exp (V^60))
+    (hf : Phase f) (hm : MassBound f V) (hB : ∀ n, 0 < n → ‖B n‖ ≤ 1)
+    (hc : Convolves (diffCoeff f) (observe y B) g) :
+    ‖tmean t x g - waveAverage t x * tmean 0 X g‖ ≤ 84000/V^24 :=
+  middle_drift_room hv hX hL hy hly hx he (Or.inl ht) hf hm hB hc
 
 end
 end AffineElliott

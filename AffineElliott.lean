@@ -54,3 +54,5 @@ public import AffineElliott.PrimeCubes
 public import AffineElliott.FiniteEdges
 public import AffineElliott.DimensionInduction
 public import AffineElliott.FixedPrimeInverse
+public import AffineElliott.SlowAligned
+public import AffineElliott.SlowDetection

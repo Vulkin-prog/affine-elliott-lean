@@ -68,9 +68,9 @@ theorem low_transfer (hv : 2 ≤ V) (hx : 0 < x) (hX : 0 < X) (hz : 1 ≤ z) (hz
 
 /-- A uniform estimate for every eligible frequency. The mean used in the
 subtraction depends on X and the input, never on x or the twist. -/
-theorem residual_drift (hv : 2 ≤ V) (hX : 0 < X) (hL : V^120 ≤ log X) (hz : 1 ≤ z)
+theorem residual_drift_room (hv : 2 ≤ V) (hX : 0 < X) (hL : V^120 ≤ log X) (hz : 1 ≤ z)
     (hz' : log z ≤ V^40) (hy : 1 ≤ y) (hly : V^120 ≤ log y) (hx : 0 < x)
-    (he : |log x-log X| ≤ V^60/2) (ht : (3+|t| * log x)*log y ≤ exp (V^60))
+    (he : |log x-log X| ≤ V^60/2) (ht : CofactorRoom t x y (V^60) (V^25))
     (hf : Phase f) (hm : MassBound f V) (hs : ∀ p : ℕ, p.Prime → z < p → f p = 1)
     (hh : Phase h) (hhm : MassBound h V) (hB : ∀ n, 0 < n → ‖B n‖ ≤ 1)
     (hg : ∀ n, 0 < n → ‖g n‖ ≤ 1) (hc : Convolves (diffCoeff h) (observe y B) g)
@@ -79,15 +79,22 @@ theorem residual_drift (hv : 2 ≤ V) (hX : 0 < X) (hL : V^120 ≤ log X) (hz : 
   apply low_transfer hv hx hX hz hz' hf hm hs hg hw
   intro d hd hl
   have hp : (0:ℝ) < d := by positivity
-  refine center_drift hv hX hL hy hly (by positivity) ?_ ?_ hh hhm hB hg hc
+  refine center_drift_room hv hX hL hy hly (by positivity) ?_ ?_ hh hhm hB hg hc
   · rw [log_div hx.ne' hp.ne',abs_le]
     rw [abs_le] at he
     have hd' : 0 ≤ log d := log_nonneg (by exact_mod_cast hd)
     constructor <;> linarith
-  · have hy' := log_nonneg hy
-    apply le_trans _ ht
-    gcongr
-    exact div_le_self hx.le (by exact_mod_cast hd)
+  · exact ht.shrink hy (by positivity) (div_le_self hx.le (by exact_mod_cast hd))
+
+theorem residual_drift (hv : 2 ≤ V) (hX : 0 < X) (hL : V^120 ≤ log X) (hz : 1 ≤ z)
+    (hz' : log z ≤ V^40) (hy : 1 ≤ y) (hly : V^120 ≤ log y) (hx : 0 < x)
+    (he : |log x-log X| ≤ V^60/2) (ht : (3+|t| * log x)*log y ≤ exp (V^60))
+    (hf : Phase f) (hm : MassBound f V) (hs : ∀ p : ℕ, p.Prime → z < p → f p = 1)
+    (hh : Phase h) (hhm : MassBound h V) (hB : ∀ n, 0 < n → ‖B n‖ ≤ 1)
+    (hg : ∀ n, 0 < n → ‖g n‖ ≤ 1) (hc : Convolves (diffCoeff h) (observe y B) g)
+    (hw : Convolves (diffCoeff f) (center X g) w) :
+    ‖tmean t x w‖ ≤ 86000/V^19 :=
+  residual_drift_room hv hX hL hz hz' hy hly hx he (Or.inl ht) hf hm hs hh hhm hB hg hc hw
 
 end
 end AffineElliott
