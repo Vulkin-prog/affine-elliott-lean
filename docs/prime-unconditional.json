@@ -1,0 +1,21 @@
+{
+  "lean": "v4.37.0-rc2",
+  "mathlib": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
+  "repository": "https://github.com/Goldbach-Proofs/binary-goldbach-chowla",
+  "revision": "ed8973cdab5372e520a9be0f301d96791eddc615",
+  "modules": 802,
+  "manifest_sha256": "7b6126175e964cc9cd966ff9009baecddb49ec28442af18ada70512543851c00",
+  "source_sha256": "d486e6d51a038606179f1d37773e7be183b480bf2013cf972d66030399ef6bca",
+  "axioms": {
+    "AffineElliott.nonvanishing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineElliott.prime_sums_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

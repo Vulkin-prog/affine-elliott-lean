@@ -24,3 +24,21 @@ The proved reduction requires only `InverseAt a b M 1` for the given forms and p
 * **Corollary 1.3.** `strong_uniform` uses finiteness at each bounded conductor. `strong_bound` raises the common cutoff to $N^k$, sufficient to cover the twisting height. `corrected_ordinary` uses real endpoints. `abel_window` is an exact complex identity. `log_bound` gives a bound $2+N_0+\varepsilon\sum_{a<n\le b}1/n$ when all ordinary means beyond $N_0$ have modulus at most $\varepsilon$. Thus `corrected_log_uniform` and `corrected_log` allow all other inputs and the weight to vary with the window. They must be held fixed *inside* any one window.
 
 These are proofs of implications. The application does not assume that proving the zero hypothesis would by itself supply the dyadic inverse theorem.
+
+## Lemma 3.1 and a stronger uniform estimate
+
+The proof gives, for $2\le D$ and all real $t$, all moduli $q\ge1$ and any character modulo $q$,
+
+$$
+\left|\sum_{p\in J}\chi(p)p^{it}
+ - {\bf1}_{\chi=1}\int_a^b\frac{v^{it}}{\log v}\,dv\right|
+\le 144012\sqrt D\, \log^3\!\left(4q(1+|t|)(2D+6)\right).
+$$
+
+Here $D\le a\le b\le2D$. The set of integer points of $J$ must contain all interior integers and may include either endpoint. The statement includes the empty interval, a singleton, imprimitive characters, and $t=0$. Under $X\ge2$, $D\le X^2$, $q,|t|\le X^A$ and $A\ge0$, the right side is at most $144012(2A+7)^3\sqrt D\,(\log X)^3$. This saves a logarithm over the printed bound. The author may wish to cite the stronger result in a revision.
+
+1. The 21 files in [the source manifest](prime-source.json) are the unmodified dependency closure of Vojdanovski's `Chowla.PrimeTwist.PrimeSum`. See [NOTICE](../NOTICE) for the bridge by Banthia and additional attributions. Bounding the principal contribution in absolute value would not give the required discrepancy.
+2. [PrimePole](../AffineElliott/PrimePole.lean) keeps the residue in the translated Perron formula. Its primitive differs from the unit average of the primitive by at most one since the integrand has modulus one. Higher prime powers contribute at most $2\sqrt{x}\log x$. This gives the complex log-weighted prefix bound `sharp_prime_prefix`.
+3. [PrimeIntegral](../AffineElliott/PrimeIntegral.lean) and [PrimeCells](../AffineElliott/PrimeCells.lean) subtract the continuous mass in each cell before Abel summation. Freezing $1/\log v$ at the upper endpoint costs at most its drop across the cell. The errors telescope.
+4. [PrimeEnds](../AffineElliott/PrimeEnds.lean) and [PrimeInterval](../AffineElliott/PrimeInterval.lean) handle the two endpoint choices with an additive error at most two in the sum and $2/\log 2$ in the integral. [PrimeSums](../AffineElliott/PrimeSums.lean) gives `prime_sums` and packages its assertion as `PrimeSumsStatement`.
+5. The default proof uses the explicit half-plane hypothesis in `ErdosGRH.Bridge.Defs`. The [optional application](../scripts/grh/PrimeSums.lean.in) fills precisely that hypothesis with `New.grh`. Lean checked the resulting theorem `prime_sums_unconditional` with no hypothesis about zeros and [only the usual axioms](prime-unconditional.json). This additional verification concerns the prime estimate. Proposition 2.1 and Theorem 1.1 remain open here.

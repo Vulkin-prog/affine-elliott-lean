@@ -1,0 +1,13 @@
+import AffineElliott.PrimeSums
+import New.Main
+
+/-! Compose the two checked proofs outside the small default dependency graph. -/
+theorem AffineElliott.nonvanishing : ErdosGRH.DirichletLNonvanishingRightOfHalf :=
+  New.grh
+
+/-- The prime sum with the zero hypothesis discharged. -/
+theorem AffineElliott.prime_sums_unconditional : AffineElliott.PrimeSumsStatement :=
+  AffineElliott.prime_sums_input AffineElliott.nonvanishing
+
+#print axioms AffineElliott.nonvanishing
+#print axioms AffineElliott.prime_sums_unconditional

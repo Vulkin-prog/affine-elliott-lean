@@ -9,3 +9,11 @@ rev = "v4.37.0-rc2"
 
 [[lean_lib]]
 name = "AffineElliott"
+
+[[lean_lib]]
+name = "ErdosGRH"
+globs = ["ErdosGRH.+"]
+
+[[lean_lib]]
+name = "Chowla"
+globs = ["Chowla.+"]

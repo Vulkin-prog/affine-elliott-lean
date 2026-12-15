@@ -10,6 +10,8 @@ Lean 4 formalization in progress for [Brice Pouly’s paper](https://doi.org/10.
 * [Prefix](AffineElliott/Prefix.lean) uses the terminal half of one large prefix. The scale is uniform in all variable functions.
 * [Elliott](AffineElliott/Elliott.lean) proves the implications for real cutoffs and for arbitrary windows of sufficiently large harmonic mass. The latter also allows the other functions and the periodic weight to vary with the window.
 
+**Lemma 3.1.** [PrimeSums](AffineElliott/PrimeSums.lean) proves the full prime estimate including the principal integral, saving a logarithm. [The optional proof](scripts/grh/PrimeSums.lean.in) removes the zero hypothesis for this lemma. See the [derivation and constants](docs/findings.md) and [credits](NOTICE).
+
 ## Check the project
 
 Use [Lean 4.37.0-rc2](lean-toolchain) and the pinned [manifest](lake-manifest.json).
@@ -19,8 +21,20 @@ lake exe cache get
 lake build
 python3 scripts/audit.py --check
 python3 scripts/check_sources.py
+python3 scripts/check_prime_sources.py
 ```
 
 The [audit](docs/library-axioms.json) covers the named entries of the library. A conditional theorem can have only standard axioms. Its hypotheses must still be read. The source check uses the public Zenodo edition. No Palomar submission has been made.
+
+The last command can also take a local checkout of [ordinary-chowla](https://github.com/Vlado-V/ordinary-chowla/tree/eb022d3b81880c295389e55757edebb56e03eb8d) to compare every vendored proof byte for byte.
+
+### Optional verification without the GRH hypothesis
+
+The following additional build retrieves the pinned sources for the 802-module dependency closure of [New.Main](https://github.com/Goldbach-Proofs/binary-goldbach-chowla/tree/ed8973cdab5372e520a9be0f301d96791eddc615), verifies both source and port hashes, compiles the port, then checks the composition with Lean at trust level zero. It can take several hours on a new machine. Use a fresh build directory when verifying a third-party checkout.
+
+```sh
+lake env python3 scripts/grh/build.py --jobs 2
+cmp docs/prime-unconditional.json .lake/grh/verified.json
+```
 
 Software under Apache-2.0. The original paper is CC BY 4.0. Formalization and accompanying research notes by OpenAI Codex (GPT-6) at the author’s request.

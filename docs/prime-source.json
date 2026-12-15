@@ -1,0 +1,90 @@
+{
+  "commit": "eb022d3b81880c295389e55757edebb56e03eb8d",
+  "modules": {
+    "Chowla.PrimeTwist.PartialSummation": {
+      "lean_sha256": "27489524eda99344463a0443005305b4985324054a8cfad97cccd46b78ca67cc",
+      "original_sha256": "27489524eda99344463a0443005305b4985324054a8cfad97cccd46b78ca67cc"
+    },
+    "Chowla.PrimeTwist.Pole": {
+      "lean_sha256": "7d66ec1e196bbcf2223e170cf06dedc24cde9be66feb1465da0eb098057076b1",
+      "original_sha256": "7d66ec1e196bbcf2223e170cf06dedc24cde9be66feb1465da0eb098057076b1"
+    },
+    "Chowla.PrimeTwist.PrimeSum": {
+      "lean_sha256": "dc0e7ad3d1a58648ec9558c0f6dc727e76e99737d91245b0027f7a6293f5d4ce",
+      "original_sha256": "dc0e7ad3d1a58648ec9558c0f6dc727e76e99737d91245b0027f7a6293f5d4ce"
+    },
+    "Chowla.PrimeTwist.Primitive": {
+      "lean_sha256": "5b7351cd10527472f6e6a5877411515eb6a61bb9733230fb0517af46a4fac570",
+      "original_sha256": "5b7351cd10527472f6e6a5877411515eb6a61bb9733230fb0517af46a4fac570"
+    },
+    "Chowla.PrimeTwist.Regular": {
+      "lean_sha256": "9e931f9012012e215cc75102a7882d2e44936c0e1f3f32715307c598bea4c423",
+      "original_sha256": "9e931f9012012e215cc75102a7882d2e44936c0e1f3f32715307c598bea4c423"
+    },
+    "Chowla.PrimeTwist.TwistedEngine": {
+      "lean_sha256": "286c7ed89642ed38e6ba010b89552ce99f1b7d116ff77ecdd0da7c0173744f49",
+      "original_sha256": "286c7ed89642ed38e6ba010b89552ce99f1b7d116ff77ecdd0da7c0173744f49"
+    },
+    "Chowla.PrimeTwist.Uniform": {
+      "lean_sha256": "c0e16154cf0ddda04fec4cdc68670cc625c4ba34b4f2f068cea16e301ec93ed3",
+      "original_sha256": "c0e16154cf0ddda04fec4cdc68670cc625c4ba34b4f2f068cea16e301ec93ed3"
+    },
+    "ErdosGRH.Bridge.ContourShift": {
+      "lean_sha256": "6ee55a2f575891e257993723c3d13edbb088db4819a47d36f757a29b0baf6537",
+      "original_sha256": "6ee55a2f575891e257993723c3d13edbb088db4819a47d36f757a29b0baf6537"
+    },
+    "ErdosGRH.Bridge.Defs": {
+      "lean_sha256": "3672357d630b88bc8624bdd87c20f7dc325bc370a271c90d11d1a47265296171",
+      "original_sha256": "3672357d630b88bc8624bdd87c20f7dc325bc370a271c90d11d1a47265296171"
+    },
+    "ErdosGRH.Bridge.Engine": {
+      "lean_sha256": "8a642c80dece83b5ffd6e462af130c26f5e792665ab13f1731c9fd33362a5fbf",
+      "original_sha256": "8a642c80dece83b5ffd6e462af130c26f5e792665ab13f1731c9fd33362a5fbf"
+    },
+    "ErdosGRH.Bridge.EntireL": {
+      "lean_sha256": "c612a26b7d575ca21f2bba9d165d83ced58f5c98fc4b004e6034495689915084",
+      "original_sha256": "c612a26b7d575ca21f2bba9d165d83ced58f5c98fc4b004e6034495689915084"
+    },
+    "ErdosGRH.Bridge.Growth": {
+      "lean_sha256": "7c7c04ab70ec0775c7efe00137cce1bec3987602364de3fc7cccb343f3691398",
+      "original_sha256": "7c7c04ab70ec0775c7efe00137cce1bec3987602364de3fc7cccb343f3691398"
+    },
+    "ErdosGRH.Bridge.HolLog": {
+      "lean_sha256": "c7380e952eaf00f668d72929b656e8cd399cb356638a80c31ea2ec0ea5287296",
+      "original_sha256": "c7380e952eaf00f668d72929b656e8cd399cb356638a80c31ea2ec0ea5287296"
+    },
+    "ErdosGRH.Bridge.Kernel": {
+      "lean_sha256": "1f9d231a02843dea5aa9973182f18233bb6b5a9c28f2f837b3733b62ca8cdc15",
+      "original_sha256": "1f9d231a02843dea5aa9973182f18233bb6b5a9c28f2f837b3733b62ca8cdc15"
+    },
+    "ErdosGRH.Bridge.LogDeriv": {
+      "lean_sha256": "4ceaa837c82eeb4a71dc0fc8906e6093f2e6ef8274701b921b1bd780a65ec00f",
+      "original_sha256": "4ceaa837c82eeb4a71dc0fc8906e6093f2e6ef8274701b921b1bd780a65ec00f"
+    },
+    "ErdosGRH.Bridge.LowerBound": {
+      "lean_sha256": "246a4d675023d6ec2491d50bebd80c50ee0e6032c8439309b1b335208a12a50e",
+      "original_sha256": "246a4d675023d6ec2491d50bebd80c50ee0e6032c8439309b1b335208a12a50e"
+    },
+    "ErdosGRH.Bridge.MainTerm": {
+      "lean_sha256": "9822a5d6b7c95afff7502b251b0c9a3da854efd1a33c276f726c5c3abed6e83a",
+      "original_sha256": "9822a5d6b7c95afff7502b251b0c9a3da854efd1a33c276f726c5c3abed6e83a"
+    },
+    "ErdosGRH.Bridge.Nonvanishing": {
+      "lean_sha256": "83e1a8a6f95a06e324765c688c8bcf6cdbfa47f3eb58a23491187e2836d4d709",
+      "original_sha256": "83e1a8a6f95a06e324765c688c8bcf6cdbfa47f3eb58a23491187e2836d4d709"
+    },
+    "ErdosGRH.Bridge.Perron": {
+      "lean_sha256": "1dd3fe886a3d6f4e91b8a082372f237f19c2c972f9e6cf93c26e67acf9a10d69",
+      "original_sha256": "1dd3fe886a3d6f4e91b8a082372f237f19c2c972f9e6cf93c26e67acf9a10d69"
+    },
+    "ErdosGRH.Bridge.PerronKernel": {
+      "lean_sha256": "5057502133f0dea11adac5339870db4ae9ff3166cf2325694e11500e717b9b5d",
+      "original_sha256": "5057502133f0dea11adac5339870db4ae9ff3166cf2325694e11500e717b9b5d"
+    },
+    "ErdosGRH.Bridge.VerticalBound": {
+      "lean_sha256": "854ddd221acb67076a2557615f42bb20788ef675d207d6baa848bef491fb1391",
+      "original_sha256": "854ddd221acb67076a2557615f42bb20788ef675d207d6baa848bef491fb1391"
+    }
+  },
+  "repository": "https://github.com/Vlado-V/ordinary-chowla"
+}
