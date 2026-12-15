@@ -32,6 +32,7 @@ import AffineElliott.PolynomialInverse
 import AffineElliott.GowersProfile
 import AffineElliott.Sharpness
 import AffineElliott.PolynomialProfile
+import AffineElliott.Neighbors
 import New.Main
 
 /-! Compose the two checked proofs outside the default dependency graph. -/
@@ -881,3 +882,43 @@ theorem polynomial_profile_unconditional
 end AffineElliott
 end
 #print axioms AffineElliott.polynomial_profile_unconditional
+
+section
+-- local_neighbors_unconditional
+namespace AffineElliott
+open Real
+variable {k M : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ} {X : ℕ → ℝ}
+    {s : ℕ → Fin k → GeneralSite} {w : ℕ → ℕ → ℂ} {j : Fin k} {α : ℝ} {H : ℕ → ℕ}
+
+theorem local_neighbors_unconditional
+    (ha : Forms a b) (hM : 0 < M) (hα : 0 < α) (hu : α ≤ 1)
+    (hX : Tendsto X atTop atTop) (hy : GrowingSites X s) (hw : ∀ i, Weight M (w i))
+    (hs : ∀ᶠ i in atTop, (s i j).admissible (X i) α)
+    (h : CentralStrong X (fun i => s i j)) (hH : Tendsto H atTop atTop)
+    (C : ℝ) (W : WordFamily) (d : ℕ) :
+    Tendsto (fun i => maxTotal (X i) (H i) C (localTest W (d+1)
+      (markedRow a b (s i) (w i))) / X i) atTop (𝓝 0) :=
+  local_neighbors nonvanishing ha hM hα hu hX hy hw hs h hH C W d
+end AffineElliott
+end
+#print axioms AffineElliott.local_neighbors_unconditional
+
+section
+-- fixed_neighbors_unconditional
+namespace AffineElliott
+open Real
+variable {k M : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ} {X : ℕ → ℝ}
+    {s : ℕ → Fin k → GeneralSite} {w : ℕ → ℕ → ℂ} {j : Fin k} {α : ℝ} {H : ℕ → ℕ}
+
+theorem fixed_neighbors_unconditional
+    (ha : Forms a b) (hM : 0 < M) (hX : Tendsto X atTop atTop)
+    (hy : GrowingSites X s) (hw : ∀ i, Weight M (w i))
+    {g : ℕ → ℂ} (hg : Strong g) (hf : ∀ i, (s i j).f = g)
+    {ρ : ℝ} (hρ : 0 < ρ) (hl : ∀ᶠ i in atTop, (X i)^ρ ≤ (s i j).cutoff)
+    (hH : Tendsto H atTop atTop) (C : ℝ) (W : WordFamily) (d : ℕ) :
+    Tendsto (fun i => maxTotal (X i) (H i) C (localTest W (d+1)
+      (markedRow a b (s i) (w i))) / X i) atTop (𝓝 0) :=
+  fixed_neighbors nonvanishing ha hM hX hy hw hg hf hρ hl hH C W d
+end AffineElliott
+end
+#print axioms AffineElliott.fixed_neighbors_unconditional

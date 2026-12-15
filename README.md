@@ -29,6 +29,8 @@ All four statements use the namespace `AffineElliott`. The [definitions](AffineE
 
 **Corollary 7.4.** [PolynomialFactor](AffineElliott/PolynomialFactor.lean) proves the separation of the two suprema at bounded local frequency by [sampling on two grids](docs/findings.md#polynomial-optimization-on-two-grids). [PolynomialProfile](AffineElliott/PolynomialProfile.lean) gives both versions of the maximal profile with [the rational supremum on Haar residues](docs/findings.md#the-rational-supremum-on-haar-residues).
 
+**Corollary 8.5.** [Neighbors](AffineElliott/Neighbors.lean) proves local cancellation with arbitrarily slow neighbouring cutoffs, including the specialization to a fixed function. The [proof](docs/findings.md#neighbours-with-arbitrarily-slow-cutoffs) gives a deterministic estimate for every random realization.
+
 **Theorem 4.1.** The [full formula](AffineElliott/AsymptoticFormula.lean) and [missing-candidate case](AffineElliott/GeneralFits.lean) hold for arbitrary multiplicative sites. The [proof](docs/findings.md#the-full-asymptotic-formula) allows a larger distance bound and handles real endpoints. The arithmetic integral is expressed through the equivalent limit of complete residue averages.
 
 * [Model](AffineElliott/Model.lean) defines the smooth and rough parts with their full valuations, the test family and the target `SimultaneousInverse`.
