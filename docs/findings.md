@@ -497,3 +497,15 @@ $$
 \le\frac{2kF}{2^J}+\frac{2kF+4k^2}{W}.
 $$
 The integral denotes the complete-residue limit. This replaces the high-prime mean in the approximation by a product of **individual** means. It is especially useful when comparing two systems of translated forms sharing the same low primes.
+
+### Truncation in the maximal Gowers estimate
+
+[ModelBand](../AffineElliott/ModelBand.lean) and [BandSwitch](../AffineElliott/BandSwitch.lean) give a sequential form of the arithmetic reduction in §7. Let $W\to\infty$ be **any** integer cutoff with $\max_j q_j\le W\le z$. Put
+$$
+a'=\prod_{j,W<p\le z}(1+(u_{jp}-1)/p).
+$$
+Replace the arithmetic part above $W$ by $a'$, keeping the low primes and the archimedean phase. The difference of the two models is small in the maximal local Gowers estimate. The proof first fixes a finite set of separated translates. Its nonzero determinants are fixed integers, so every sufficiently large $W$ excludes all collisions above $W$ simultaneously. In the expansion of a product of differences, freeze each reduced site at $W$ and put its individual scalar outside the sum. The arithmetic approximation then gives the same main term for all choices, including after conjugation. The paired translates principle finishes the proof. This bypasses the collision count over growing sets of shifts in the published argument. The conclusion is qualitative and does not assert the intermediate fixed-$W$ rate.
+
+[CappedRow](../AffineElliott/CappedRow.lean) bounds the additional total absolute error from capping through $W$ at level $J$ by $2kFX/2^J$. [LocalMass](../AffineElliott/LocalMass.lean) converts this estimate to a maximal one via zero steps in the paired translates inequality. [LocalProfile](../AffineElliott/LocalProfile.lean) combines the two steps. Thus at any divergent $J$ the periodic times logarithmic approximation holds for the model, and also for the original array when the distance test holds. The period $M(W!)^{J+3}$ may exceed the length of the sample in this approximation. Later uses of periodic averaging will require a suitable choice of the two cutoffs.
+
+In this result $a'$ is the product of the first-digit means, which suffices with a divergent cutoff. It need not equal the exact high-prime mean at fixed $W$. The proof covers general multiplicative inputs. It does not impose complete multiplicativity or exclude zeros. The additional build checks `local_periodic_reduction_unconditional`.
