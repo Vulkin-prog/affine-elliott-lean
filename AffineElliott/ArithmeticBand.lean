@@ -33,7 +33,7 @@ theorem capBandCost_zero (a : Fin k → ℕ) (b : Fin k → ℤ) {W J : ℕ → 
     h.add (h'.const_mul (2*k*(formSize a b:ℝ) + (2*(k:ℝ))^2))
 
 theorem band_sample (ha : Forms a b) (hM : 0 < M) (hw : Weight M w)
-    (hm : M ≤ W) (hz : (W:ℝ) ≤ z) (hq : ∀ j, (c j).q ≤ W)
+    (hm : LowLevel M W) (hz : (W:ℝ) ≤ z) (hq : ∀ j, (c j).q ≤ W)
     (hN : formSize a b ≤ N)
     (hd : modulus (capPeriod M W.factorial J) (primeBand W z) ∣ N) :
     ‖dyadicAverage a b N w (fun j => (s j).finitePart (c j) z) -
@@ -50,7 +50,7 @@ theorem band_sample (ha : Forms a b) (hM : 0 < M) (hw : Weight M w)
   have hZ (j) : MultiplicativeDisk (Z j) := (s j).mult.ratio (c j).phase
   have hZ' (p) (h : p ∈ S) (j) := (hZ j).2.1 p ((mem_primeBand hz).mp h).1.pos
   have he := digit_product_sample ha (capPeriod_pos hM W.factorial_pos J)
-    (hw.enlarge (dvd_mul_right _ _)) hF hN (primeBand_good hz hm hM J) hZ' hd
+    (hw.enlarge (dvd_mul_right _ _)) hF hN (primeBand_good hz hm J) hZ' hd
   change ‖dyadicAverage _ _ _ _ _ - cycle _ (periodicProduct _ a b w F) * _‖ ≤ _
   rw [← he,dyadicAverage,← sub_div,norm_div,Complex.norm_natCast,div_le_iff₀ h0]
   have h := lin_in_scale ha (Nat.cast_le.mpr hN) (natural_scale N)
@@ -60,12 +60,12 @@ theorem band_sample (ha : Forms a b) (hM : 0 < M) (hw : Weight M w)
       rw [positivePart,ite_eq_right hn.ne']
       exact ((s j).finite_disk (c j) z).2.1 _ hn)
     (fun j n _ => (withDigits_weight hF hZ' j).2 n)).trans
-  refine (sum_le_sum (fun j _ => (s j).band_total (hM.trans_le hm) hz (hq j) (formSize a b*N) J)).trans_eq ?_
+  refine (sum_le_sum (fun j _ => (s j).band_total hm.1 hz (hq j) (formSize a b*N) J)).trans_eq ?_
   rw [sum_const,card_univ,Fintype.card_fin,nsmul_eq_mul,Nat.cast_mul,capCost]
   ring
 
 theorem band_sample_independent (ha : Forms a b) (hM : 0 < M) (hw : Weight M w)
-    (hm : M ≤ W) (hz : (W:ℝ) ≤ z) (hq : ∀ j, (c j).q ≤ W)
+    (hm : LowLevel M W) (hz : (W:ℝ) ≤ z) (hq : ∀ j, (c j).q ≤ W)
     (hr : ∀ p : ℕ, W < p → p.Prime → SimpleRoots a b p) (hN : formSize a b ≤ N)
     (hd : modulus (capPeriod M W.factorial J) (primeBand W z) ∣ N) :
     ‖dyadicAverage a b N w (fun j => (s j).finitePart (c j) z) -
@@ -77,12 +77,12 @@ theorem band_sample_independent (ha : Forms a b) (hM : 0 < M) (hw : Weight M w)
   refine (add_le_add (d:=(2*(k:ℝ))^2*(1/(W:ℝ))) (band_sample (s:=s) ha hM hw hm hz hq hN hd) ?_).trans_eq ?_
   · rw [← mul_sub,norm_mul]
     exact (mul_le_of_le_one_left (norm_nonneg _) hh).trans
-      (band_independence (hM.trans_le hm) hz hr (fun j => (s j).mult.ratio (c j).phase))
+      (band_independence hm.1 hz hr (fun j => (s j).mult.ratio (c j).phase))
   · unfold capBandCost
     ring
 
-theorem arithmetic_band (ha : Forms a b) (hM : 0 < M) (hw : Weight M w)
-    (hm : M ≤ W) (hz : (W:ℝ) ≤ z) (hq : ∀ j, (c j).q ≤ W)
+theorem arithmetic_band_low (ha : Forms a b) (hM : 0 < M) (hw : Weight M w)
+    (hm : LowLevel M W) (hz : (W:ℝ) ≤ z) (hq : ∀ j, (c j).q ≤ W)
     (hr : ∀ p : ℕ, W < p → p.Prime → SimpleRoots a b p) (s : Fin k → GeneralSite) (J : ℕ) :
     ‖generalArithmetic a b M s c w z -
       capMean a b M W J s c w * ∏ j, bandScalar W z (siteRatio s c j)‖ ≤
@@ -101,6 +101,14 @@ theorem arithmetic_band (ha : Forms a b) (hM : 0 < M) (hw : Weight M w)
     (add_le_add (h N hN (dvd_mul_of_dvd_left (dvd_mul_left _ _) _))
       (band_sample_independent ha hM hw hm hz hq hr hN
         (dvd_mul_of_dvd_left (dvd_mul_right _ _) _)))
+
+theorem arithmetic_band (ha : Forms a b) (hM : 0 < M) (hw : Weight M w)
+    (hm : M ≤ W) (hz : (W:ℝ) ≤ z) (hq : ∀ j, (c j).q ≤ W)
+    (hr : ∀ p : ℕ, W < p → p.Prime → SimpleRoots a b p) (s : Fin k → GeneralSite) (J : ℕ) :
+    ‖generalArithmetic a b M s c w z -
+      capMean a b M W J s c w * ∏ j, bandScalar W z (siteRatio s c j)‖ ≤
+        capBandCost a b W J :=
+  arithmetic_band_low ha hM hw (LowLevel.of_le hM hm) hz hq hr s J
 
 end
 end AffineElliott

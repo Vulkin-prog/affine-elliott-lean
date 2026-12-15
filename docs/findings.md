@@ -523,3 +523,18 @@ $$
 under the explicit hypotheses of `log_high_boxes`. [LocalOscillation](../AffineElliott/LocalOscillation.lean) takes the local supremum directly. If $B(H/X)^s$ diverges, the maximal Gowers average for a periodic weight of any fixed period times the phase tends to zero. The grid size is fixed before sending $X,H$ to infinity.
 
 [ProfileSelection](../AffineElliott/ProfileSelection.lean) chooses the period to grow sufficiently slowly, then uses the arithmetic reduction for that sequence. This proves the height implication without estimating poles of rational functions with moving vertices. It also avoids a low/high split according to the size of the differenced phase relative to $X^{1/2}$. The continuous cube identity and the examples of sharpness are separate questions. The additional build checks `local_inverse_unconditional`.
+
+### Detection on a progression
+
+[GowersInverse](../AffineElliott/GowersInverse.lean) proves Theorem 7.1 with one common bound for resonance, approximation by primitive characters, the progression step and the reciprocal correlation threshold. [GlobalGowers](../AffineElliott/GlobalGowers.lean) proves the final approximation with the zero convention. Both statements quantify uniformly over the coefficient functions, cutoffs, cofactor tests and periodic weight.
+
+The full dyad is admissible at every point. Applying the local bound with $H=|J_X|$ gives bounded real moments. By [PhaseWindow](../AffineElliott/PhaseWindow.lean), these give an interval where the cell integral has modulus at least $\eta X$ for a fixed $\eta>0$. If the progression conclusion fails along an increasing sequence of bounds, sums against any further fixed-period weight are $o(X)$ on every subinterval by splitting into residue classes. The formula on that interval forces the arithmetic coefficient, including the amplitudes, to tend to zero for each such period.
+
+Here is a way to finish without a full cube calculation at fixed $W$. Test by the conjugate of the capped low-prime row $U_0$, including its periodic weight. Write $P=M(W!)^{J+3}$ and $R=P(W!)^{J+3}$. The arithmetic bound works with a period larger than $W$ provided that every prime divisor is at most $W$, so it applies at period $P$. The new capped row is exactly $|U_0|^2$ at all positive arguments. With $G$ the tested main coefficient and $V$ the capped model, [CapProjection](../AffineElliott/CapProjection.lean) proves the estimate
+$$
+\sum_{n\in J_X}|V(n)|^{2^s}
+\le 4R+2X\left(|G|+\frac{2kF}{2^J}+\frac{2kF+4k^2}{W}\right).
+$$
+For each fixed large $W=J$ the term $4R/X+2|G|$ tends to zero. [NoProgression](../AffineElliott/NoProgression.lean) selects $W$ tending to infinity slowly enough that this remains true. The global Gowers norm of $V$ then vanishes by the zero-step inequality. The maximal approximation gives the same conclusion for the original array, a contradiction.
+
+The additional build checks `gowers_inverse_unconditional` and `global_model_unconditional`.

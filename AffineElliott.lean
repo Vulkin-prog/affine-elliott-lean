@@ -39,3 +39,4 @@ public import AffineElliott.LocalCapture
 public import AffineElliott.ArithmeticBand
 public import AffineElliott.LocalProfile
 public import AffineElliott.LocalHeights
+public import AffineElliott.GowersInverse

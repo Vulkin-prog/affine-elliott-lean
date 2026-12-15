@@ -77,14 +77,23 @@ theorem digit_product_sample (ha : Forms a b) (hQ : 0 < Q) (hw : Weight Q w)
     rw [hsteps,← hprod, prod_insert hn, digitMean]
     ring
 
-theorem primeBand_good {z : ℝ} (hz : (W:ℝ) ≤ z) (hw : M ≤ W) (hM : 0 < M)
+def LowLevel (M W : ℕ) := 0 < W ∧ ∀ p, Nat.Prime p → p ∣ M → p ≤ W
+
+theorem LowLevel.of_le (hM : 0 < M) (hm : M ≤ W) : LowLevel M W :=
+  ⟨hM.trans_le hm, fun _ _ hd => (Nat.le_of_dvd hM hd).trans hm⟩
+
+theorem LowLevel.cap (hm : LowLevel M W) (J : ℕ) :
+    LowLevel (capPeriod M W.factorial J) W := by
+  refine ⟨hm.1,fun p hp hd => ?_⟩
+  rcases hp.dvd_mul.mp hd with h|h
+  · exact hm.2 _ hp h
+  exact hp.dvd_factorial.mp (hp.dvd_of_dvd_pow h)
+
+theorem primeBand_good {z : ℝ} (hz : (W:ℝ) ≤ z) (hw : LowLevel M W)
     (J : ℕ) (p : ℕ) (hp : p ∈ primeBand W z) :
     p.Prime ∧ ¬p ∣ capPeriod M W.factorial J := by
   obtain ⟨pr,hl,_⟩ := (mem_primeBand hz).mp hp
-  refine ⟨pr,fun h => ?_⟩
-  rcases pr.dvd_mul.mp h with hm | hfac
-  · exact (not_le.mpr hl) ((Nat.le_of_dvd hM hm).trans hw)
-  exact (not_le.mpr hl) (pr.dvd_factorial.mp (pr.dvd_of_dvd_pow hfac))
+  exact ⟨pr,fun h => (not_le.mpr hl) ((hw.cap J).2 _ pr h)⟩
 
 def cappedSite (s : GeneralSite) (c : Candidate) (W J : ℕ) :=
   capWeight W.factorial J (s.finitePart c W)

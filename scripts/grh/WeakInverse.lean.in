@@ -26,6 +26,8 @@ import AffineElliott.LocalObservations
 import AffineElliott.LocalReplacement
 import AffineElliott.LocalProfile
 import AffineElliott.LocalHeights
+import AffineElliott.GlobalGowers
+import AffineElliott.GowersInverse
 import New.Main
 
 /-! Compose the two checked proofs outside the default dependency graph. -/
@@ -680,3 +682,42 @@ theorem local_inverse_unconditional
 end AffineElliott
 end
 #print axioms AffineElliott.local_inverse_unconditional
+
+section
+-- global_model_unconditional
+namespace AffineElliott
+open Real
+variable {k M : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ} {α δ : ℝ}
+
+theorem global_model_unconditional
+    (ha : Forms a b) (hM : 0 < M) (hα : 0 < α) (hu : α ≤ 1)
+    (d : ℕ) (hδ : 0 < δ) :
+    ∀ᶠ Y : ℝ in atTop, ∀ s : Fin k → GeneralSite, (∀ j, (s j).admissible Y α) →
+      ∀ w : ℕ → ℂ, Weight M w →
+      (∀ c : Fin k → Candidate, (∀ j, (c j).standard (s j) k Y α) →
+        globalGowers (d+1) (fun n => markedRow a b s w n - modelRow a b Y α s c w n) Y ≤ δ) ∧
+      ((∃ j, ¬∃ c : Candidate, c.standard (s j) k Y α) →
+        globalGowers (d+1) (markedRow a b s w) Y ≤ δ) :=
+  global_model nonvanishing ha hM hα hu d hδ
+end AffineElliott
+end
+#print axioms AffineElliott.global_model_unconditional
+
+section
+-- gowers_inverse_unconditional
+namespace AffineElliott
+open Real
+variable {k M : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ} {α δ : ℝ}
+
+theorem gowers_inverse_unconditional
+    (ha : Forms a b) (hM : 0 < M) (hα : 0 < α) (hu : α ≤ 1)
+    (d : ℕ) (hδ : 0 < δ) :
+    ∃ K : ℝ, 1 ≤ K ∧ ∀ᶠ Y : ℝ in atTop, ∀ s : Fin k → GeneralSite,
+      (∀ j, (s j).admissible Y α) → ∀ w : ℕ → ℂ, Weight M w →
+        δ ≤ globalGowers (d+1) (markedRow a b s w) Y →
+        Simultaneous (beta a b) (fun j => (s j).f) (fun j => (s j).cutoff) Y K ∧
+        Detected Y K (markedRow a b s w) :=
+  gowers_inverse nonvanishing ha hM hα hu d hδ
+end AffineElliott
+end
+#print axioms AffineElliott.gowers_inverse_unconditional
