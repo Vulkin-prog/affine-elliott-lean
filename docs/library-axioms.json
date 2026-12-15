@@ -2545,6 +2545,15 @@
     "file": "AffineElliott/MeanCompare.lean",
     "kind": "theorem"
   },
+  "AffineElliott.comparison_budget": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/GridBudget.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.complete_halasz": {
     "axioms": [
       "Classical.choice",
@@ -3119,6 +3128,15 @@
       "propext"
     ],
     "file": "AffineElliott/Separation.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.difference_integral_budget": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/GridBudget.lean",
     "kind": "theorem"
   },
   "AffineElliott.digit": {
@@ -3985,6 +4003,15 @@
     "file": "AffineElliott/GridCancellation.lean",
     "kind": "theorem"
   },
+  "AffineElliott.grid_choice": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/GridChoice.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.grid_range": {
     "axioms": [
       "Classical.choice",
@@ -3992,6 +4019,15 @@
       "propext"
     ],
     "file": "AffineElliott/AffineGrid.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.grid_size": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/GridChoice.lean",
     "kind": "theorem"
   },
   "AffineElliott.group_marked": {
@@ -4629,6 +4665,15 @@
     "file": "AffineElliott/SingleInverse.lean",
     "kind": "theorem"
   },
+  "AffineElliott.last_grid_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/GridChoice.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.leftCut": {
     "axioms": [
       "Classical.choice",
@@ -5057,6 +5102,24 @@
     "file": "AffineElliott/Windows.lean",
     "kind": "theorem"
   },
+  "AffineElliott.log_high": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrequencyRanges.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.log_high_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrequencyRanges.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.log_hyperbola": {
     "axioms": [
       "Classical.choice",
@@ -5073,6 +5136,15 @@
       "propext"
     ],
     "file": "AffineElliott/PrimeIntegral.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.log_low": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrequencyRanges.lean",
     "kind": "theorem"
   },
   "AffineElliott.log_margin": {
@@ -5109,6 +5181,15 @@
       "propext"
     ],
     "file": "AffineElliott/SingleInverse.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.log_short": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LogShort.lean",
     "kind": "theorem"
   },
   "AffineElliott.log_small": {
@@ -5517,6 +5598,13 @@
     "file": "AffineElliott/Amplitude.lean",
     "kind": "theorem"
   },
+  "AffineElliott.minPower": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "AffineElliott/GridChoice.lean",
+    "kind": "def"
+  },
   "AffineElliott.missing_estimate": {
     "axioms": [
       "Classical.choice",
@@ -5623,6 +5711,15 @@
       "propext"
     ],
     "file": "AffineElliott/LargeModel.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.model_separation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PhaseInverse.lean",
     "kind": "theorem"
   },
   "AffineElliott.model_separation_of_real": {
@@ -6455,6 +6552,33 @@
     ],
     "file": "AffineElliott/Corrections.lean",
     "kind": "def"
+  },
+  "AffineElliott.phaseMain": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PhaseInverse.lean",
+    "kind": "def"
+  },
+  "AffineElliott.phase_formula": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PhaseInverse.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.phase_inverse": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PhaseInverse.lean",
+    "kind": "theorem"
   },
   "AffineElliott.phase_norm": {
     "axioms": [
@@ -7549,6 +7673,13 @@
     "file": "AffineElliott/Telescope.lean",
     "kind": "theorem"
   },
+  "AffineElliott.requiredPower": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "AffineElliott/GridChoice.lean",
+    "kind": "def"
+  },
   "AffineElliott.residual_drift": {
     "axioms": [
       "Classical.choice",
@@ -8012,6 +8143,15 @@
     "file": "AffineElliott/Dyadic.lean",
     "kind": "theorem"
   },
+  "AffineElliott.scale_hierarchy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/GridBudget.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.scale_nat": {
     "axioms": [
       "Classical.choice",
@@ -8073,6 +8213,15 @@
       "propext"
     ],
     "file": "AffineElliott/ScaledTaylor.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.select_exponent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LogShort.lean",
     "kind": "theorem"
   },
   "AffineElliott.selectedRow": {
@@ -8822,6 +8971,13 @@
     "file": "AffineElliott/TrialExpansion.lean",
     "kind": "theorem"
   },
+  "AffineElliott.spreadPower": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "AffineElliott/GridChoice.lean",
+    "kind": "def"
+  },
   "AffineElliott.square_norm_sum": {
     "axioms": [
       "Classical.choice",
@@ -9001,6 +9157,13 @@
     ],
     "file": "AffineElliott/CharCut.lean",
     "kind": "theorem"
+  },
+  "AffineElliott.switchPower": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "AffineElliott/GridChoice.lean",
+    "kind": "def"
   },
   "AffineElliott.taylorCost": {
     "axioms": [
@@ -9257,6 +9420,15 @@
       "propext"
     ],
     "file": "AffineElliott/SmoothTest.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.tuned_grid": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/GridBudget.lean",
     "kind": "theorem"
   },
   "AffineElliott.twist": {

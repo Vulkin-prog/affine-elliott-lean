@@ -277,3 +277,15 @@ For $f(n)=w(n)e^{i\phi(n)}$ take $W$ a multiple of the period $P$. Each differen
 2. On $[X,3X]$ any $k$ points spaced by $X/T$ give arguments $X/x$ separated by at least $1/(9T)$. [Interpolation](../AffineElliott/Interpolation.lean) uses the Vandermonde determinant and bounds every adjugate entry by $k!$. If the polynomial values have modulus at most $E$, then each coefficient is bounded by $k\cdot k!\cdot E(9T)^{k^2}$. Thus for $B>0$ the [small-derivative set](../AffineElliott/SlopePacking.lean) defined by
    $|\Phi^{(d+1)}(x)|<B/(X^{d+1}T^m)$ cannot contain such a configuration when $T$ is large and $T^m\le X$.
 3. The [upper bounds](../AffineElliott/SlopeBounds.lean) are $C_dB/X^{d+1}$ for all orders throughout the interval. Take $d=0$ in the preceding sublevel estimate. On each good subinterval the integral estimate costs at most $4X/T$, and the sparse-cell estimate gives the stated total.
+
+## The inverse theorem for phases
+
+[LogShort](../AffineElliott/LogShort.lean) proves the remaining short-period estimate. The following choices avoid both dyadic sorting by derivative size and a separate argument for very short shifts. The exponents are for convenience and are not optimized.
+
+* For $|t_i|\le X^A$ choose an integer $d>A+1$. Eventually $B\le X^d$ uniformly. Write $m=k^2+1$, $n=2^d$, $g=(n+3)d$, $j=g+2m+n+1$, $N=j+n+3$ and $T=X^{1/N}$. For sufficiently large $X$ consider any period $P\le T$.
+* [Low range](../AffineElliott/FrequencyRanges.lean). At $B\le T^j$ the direct periodic approximation costs at most $5X/T^n$ using the first derivative upper bound. This includes $B=0$.
+* [High range](../AffineElliott/GridChoice.lean). For $B\ge T^j$ take $H=\lceil T^n\rceil$ and choose the **last positive multiple** $W$ of $P$ for which $B(HW)^d\le T^j X^d$. Such a multiple exists since $B\le X^d$ and $(HP)^d\le T^g$. Then $HW\le X$, and the next multiple is at most $2W$. Consequently for every $W^d\le r\le (HW)^d$,
+  $T^{2m+n+1}\le Br/X^d\le T^j$.
+* The [two errors](../AffineElliott/GridBudget.lean) after $d$ differences cost at most $5X/T^n$ and $4X/T^n$ on a good interval. The grid bound and the sparse-cell estimate give $12kX/T$ for the sum in the high range. The integral contributes at most $7kX/T$. Taking $\eta=1/(3N)$ proves the required estimate with a single exponent for the period range and the saving.
+
+[PhaseInverse](../AffineElliott/PhaseInverse.lean) composes these results with the discrete replacement and arithmetic recovery. It proves Theorem 1.1 for **all completely multiplicative phases**, with arbitrary admissible cofactor tests and all parameters uniform as in the statement. It also proves the candidate case of Theorem 4.1 for phases at the larger distance threshold. The [optional verification](../scripts/grh/WeakInverse.lean.in) supplies the zero hypothesis and checks both conclusions at trust level zero. This is a claim about those formal statements and their checked dependencies. It leaves the comparison to general bounded multiplicative functions as a separate step.

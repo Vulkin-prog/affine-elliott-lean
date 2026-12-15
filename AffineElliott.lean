@@ -14,3 +14,4 @@ public import AffineElliott.RealReduction
 public import AffineElliott.GridCancellation
 public import AffineElliott.SparseCells
 public import AffineElliott.LogDecay
+public import AffineElliott.PhaseInverse

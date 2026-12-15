@@ -2,7 +2,9 @@
 
 Lean 4 formalization in progress for [Brice Pouly’s paper](https://doi.org/10.5281/zenodo.25210647). [Proof status and refinements](docs/findings.md) · [Statement index](docs/concordance.md) · [Edition and digests](docs/source.json)
 
-**Conditional result.** The ordinary and logarithmic forms of corrected Elliott and the estimate for varying functions are proved *from the dyadic inverse statement at α = 1*. The dyadic inverse theorem itself is open in this repository. In particular, these reductions do not establish Elliott from Dirichlet GRH.
+**Theorem 1.1 for phases.** [PhaseInverse](AffineElliott/PhaseInverse.lean) proves the full dyadic inverse theorem for completely multiplicative phases and the asymptotic formula with candidates in that case. The [optional composition](scripts/grh/WeakInverse.lean.in) also discharges Dirichlet nonvanishing. See the [proof outline](docs/findings.md#the-inverse-theorem-for-phases) and [axiom audit](docs/weak-unconditional.json).
+
+**General inputs.** The ordinary and logarithmic forms of corrected Elliott and the estimate for varying functions are proved *from the dyadic inverse statement at α = 1*. The extension of the dyadic inverse theorem to general bounded multiplicative inputs is open in this repository. In particular, these reductions do not establish Elliott from Dirichlet GRH.
 
 * [Model](AffineElliott/Model.lean) defines the smooth and rough parts with their full valuations, the test family and the target `SimultaneousInverse`.
 * [Height](AffineElliott/Height.lean) gives an explicit inverse Vandermonde constant.
@@ -16,7 +18,7 @@ Lean 4 formalization in progress for [Brice Pouly’s paper](https://doi.org/10.
 
 **Lemma 3.2 and the discrete replacement.** [Subtraction](AffineElliott/Subtraction.lean) and [Missing](AffineElliott/Missing.lean) prove the two cases at the stated exponent. [Replacement](AffineElliott/Replacement.lean) proves the uniform model replacement in §4 for phase inputs. The argument [estimates twists before subtraction](docs/findings.md#twisting-before-subtraction) and uses [a common prime range](docs/findings.md#uniform-subtraction-and-the-phase-replacement-formula). Both the second-case estimate and the replacement have an [optional proof without the zero hypothesis](scripts/grh/WeakInverse.lean.in).
 
-**Finite-prime part of §4.** [One divisor expansion](docs/findings.md#one-expansion-for-the-finite-primes) suffices even at conductor primes. [RealReduction](AffineElliott/RealReduction.lean) reduces model separation to [two real-variable estimates](AffineElliott/RealWave.lean). [LogDecay](AffineElliott/LogDecay.lean) proves [uniform decay](docs/findings.md#uniform-decay-of-the-logarithmic-integral). [GridCancellation](AffineElliott/GridCancellation.lean) gives a [van der Corput bound](docs/findings.md#period-multiples-in-van-der-corput-differencing) for the remaining short-period sum estimate.
+**Finite-prime part of §4.** [One divisor expansion](docs/findings.md#one-expansion-for-the-finite-primes) suffices even at conductor primes. [RealReduction](AffineElliott/RealReduction.lean) reduces model separation to [two real-variable estimates](AffineElliott/RealWave.lean). [LogDecay](AffineElliott/LogDecay.lean) proves [uniform decay](docs/findings.md#uniform-decay-of-the-logarithmic-integral). [GridCancellation](AffineElliott/GridCancellation.lean) gives a [van der Corput bound](docs/findings.md#period-multiples-in-van-der-corput-differencing) used in [the short-period sum estimate](AffineElliott/LogShort.lean).
 
 **Lemma 5.1.** [AllConductors](AffineElliott/AllConductors.lean) bounds the conductors from the local lower bounds. [A second use of the phase inverse step](docs/findings.md#a-second-scale-for-the-conductor-bound) gives the result for the limit of complete residue averages. [FiniteMean](AffineElliott/FiniteMean.lean) also treats a common modulus supported at many primes.
 

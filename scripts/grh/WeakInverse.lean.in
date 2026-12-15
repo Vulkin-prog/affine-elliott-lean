@@ -6,6 +6,7 @@ import AffineElliott.FiniteMean
 import AffineElliott.AllConductors
 import AffineElliott.Corrections
 import AffineElliott.LargeModel
+import AffineElliott.PhaseInverse
 import New.Main
 
 /-! Compose the two checked proofs outside the default dependency graph. -/
@@ -154,3 +155,35 @@ theorem large_model_unconditional
 end AffineElliott
 end
 #print axioms AffineElliott.large_model_unconditional
+
+section
+-- phase_formula_unconditional
+namespace AffineElliott
+open Real
+variable {k M : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ} {α D δ : ℝ}
+
+theorem phase_formula_unconditional
+    (ha : Forms a b) (hM : 0 < M) (hα : 0 < α) (hu : α ≤ 1) (hD : 1 ≤ D)
+    (hδ : 0 < δ) :
+    ∀ᶠ X : ℝ in atTop, ∀ (s : Fin k → PhaseSite) (c : Fin k → Candidate),
+      (∀ j, (s j).admissible X α) → (∀ j, (c j).fits (s j) X D (fitCost α)) →
+      ∀ w : ℕ → ℂ, Weight M w → ∀ I : Finset ℕ, InScale X I →
+      ‖joint a b (fun j => (s j).value) w I - phaseMain a b M X α s c w I‖ ≤ δ * X :=
+  phase_formula nonvanishing ha hM hα hu hD hδ
+end AffineElliott
+end
+#print axioms AffineElliott.phase_formula_unconditional
+
+section
+-- phase_inverse_unconditional
+namespace AffineElliott
+open Real
+variable {k M : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ} {α : ℝ}
+
+theorem phase_inverse_unconditional
+    (ha : Forms a b) (hM : 0 < M) (hα : 0 < α) (hu : α ≤ 1) :
+    PhaseInverseAt a b M α :=
+  phase_inverse nonvanishing ha hM hα hu
+end AffineElliott
+end
+#print axioms AffineElliott.phase_inverse_unconditional
