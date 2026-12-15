@@ -677,6 +677,33 @@
     "file": "AffineElliott/PhaseReduction.lean",
     "kind": "theorem"
   },
+  "AffineElliott.CoarseFit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalCapture.lean",
+    "kind": "def"
+  },
+  "AffineElliott.CoarseFit.matches": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalCapture.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.CoarseFit.unchoose": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalCapture.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.CompleteDisk": {
     "axioms": [
       "Classical.choice",
@@ -4259,6 +4286,15 @@
       "propext"
     ],
     "file": "AffineElliott/LocalElliott.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.coarse_dyad": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalCapture.lean",
     "kind": "theorem"
   },
   "AffineElliott.coeff_mass": {
@@ -8932,6 +8968,15 @@
     "file": "AffineElliott/MaximalBlocks.lean",
     "kind": "theorem"
   },
+  "AffineElliott.local_capture": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalCapture.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.local_conductor": {
     "axioms": [
       "Classical.choice",
@@ -9633,6 +9678,15 @@
       "propext"
     ],
     "file": "AffineElliott/LocalReplacement.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.markedRow_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalCapture.lean",
     "kind": "theorem"
   },
   "AffineElliott.markedSum": {
@@ -10618,6 +10672,15 @@
       "propext"
     ],
     "file": "AffineElliott/LargeLabels.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.no_coarse_separated": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalCapture.lean",
     "kind": "theorem"
   },
   "AffineElliott.no_fit_array": {
