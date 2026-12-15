@@ -33,6 +33,8 @@ All four statements use the namespace `AffineElliott`. The [definitions](AffineE
 
 **Lemma 8.3.** [FixedPrimeInverse](AffineElliott/FixedPrimeInverse.lean) proves the interval inverse theorem for disk-valued arrays. The [finite form](docs/findings.md#a-finite-form-of-the-one-site-inverse-theorem) requires the dilation law only on a bounded list of primes congruent to one modulo any prescribed positive integer.
 
+**Proposition 8.4.** [OneSite](AffineElliott/OneSite.lean) gives both bounded-height detection and replacement for every bounded fit at any divergent cutoff. The [proof](docs/findings.md#the-two-conclusions-at-an-unrestricted-site) is uniform in both endpoints and unconditional in the default build.
+
 **Corollary 8.5.** [Neighbors](AffineElliott/Neighbors.lean) proves local cancellation with arbitrarily slow neighbouring cutoffs, including the specialization to a fixed function. The [proof](docs/findings.md#neighbours-with-arbitrarily-slow-cutoffs) gives a deterministic estimate for every random realization.
 
 **Theorem 4.1.** The [full formula](AffineElliott/AsymptoticFormula.lean) and [missing-candidate case](AffineElliott/GeneralFits.lean) hold for arbitrary multiplicative sites. The [proof](docs/findings.md#the-full-asymptotic-formula) allows a larger distance bound and handles real endpoints. The arithmetic integral is expressed through the equivalent limit of complete residue averages.

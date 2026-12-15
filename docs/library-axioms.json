@@ -2471,6 +2471,15 @@
     "file": "AffineElliott/GeneralModel.lean",
     "kind": "theorem"
   },
+  "AffineElliott.GeneralSite.approx_coprime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/OneChoice.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.GeneralSite.approx_disk": {
     "axioms": [
       "Classical.choice",
@@ -2840,6 +2849,42 @@
     "file": "AffineElliott/GeneralFits.lean",
     "kind": "theorem"
   },
+  "AffineElliott.GeneralSite.testOne": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/OneChoice.lean",
+    "kind": "def"
+  },
+  "AffineElliott.GeneralSite.testOne_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/OneChoice.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.GeneralSite.testOne_rule": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/OneChoice.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.GeneralSite.testOne_total": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/OneChoice.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.GeneralSite.total_error": {
     "axioms": [
       "Classical.choice",
@@ -2875,6 +2920,15 @@
     ],
     "file": "AffineElliott/GeneralSite.lean",
     "kind": "def"
+  },
+  "AffineElliott.GeneralSite.value_coprime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/OneChoice.lean",
+    "kind": "theorem"
   },
   "AffineElliott.GeneralSite.value_splice": {
     "axioms": [
@@ -4412,6 +4466,24 @@
     "file": "AffineElliott/Missing.lean",
     "kind": "def"
   },
+  "AffineElliott.PhaseSite.testOne": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SlowSelection.lean",
+    "kind": "def"
+  },
+  "AffineElliott.PhaseSite.testOne_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SlowSelection.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.PhaseSite.unwind": {
     "axioms": [
       "Classical.choice",
@@ -4993,6 +5065,33 @@
     ],
     "file": "AffineElliott/Model.lean",
     "kind": "def"
+  },
+  "AffineElliott.SingleChoice": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SlowSelection.lean",
+    "kind": "def"
+  },
+  "AffineElliott.SingleChoice.realize": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/OneChoice.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.SingleChoice.weaken": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/OneResidues.lean",
+    "kind": "theorem"
   },
   "AffineElliott.SlowOn": {
     "axioms": [
@@ -6906,6 +7005,15 @@
       "propext"
     ],
     "file": "AffineElliott/CapProjection.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.cap_residue": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/OneChoice.lean",
     "kind": "theorem"
   },
   "AffineElliott.cap_test_bound": {
@@ -10990,6 +11098,15 @@
     "file": "AffineElliott/CenteredRows.lean",
     "kind": "theorem"
   },
+  "AffineElliott.floor_room": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/OneResidues.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.formGap": {
     "axioms": [
       "Classical.choice",
@@ -11358,6 +11475,15 @@
     "file": "AffineElliott/FormulaCells.lean",
     "kind": "theorem"
   },
+  "AffineElliott.general_quiet": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/OneResidues.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.general_replacement": {
     "axioms": [
       "Classical.choice",
@@ -11365,6 +11491,15 @@
       "propext"
     ],
     "file": "AffineElliott/GeneralReplacement.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.general_residues": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/OneResidues.lean",
     "kind": "theorem"
   },
   "AffineElliott.general_stable": {
@@ -12900,6 +13035,15 @@
       "propext"
     ],
     "file": "AffineElliott/LargeModel.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.large_prefix": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/OneResidues.lean",
     "kind": "theorem"
   },
   "AffineElliott.large_prime_lower": {
@@ -16296,6 +16440,24 @@
     "file": "AffineElliott/SampleMass.lean",
     "kind": "theorem"
   },
+  "AffineElliott.one_site": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/OneSite.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.one_site_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/OneSite.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.one_slow": {
     "axioms": [
       "Classical.choice",
@@ -17297,6 +17459,15 @@
       "propext"
     ],
     "file": "AffineElliott/Replacement.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.phase_residues": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SlowSelection.lean",
     "kind": "theorem"
   },
   "AffineElliott.phase_unit": {
@@ -20205,6 +20376,15 @@
     "file": "AffineElliott/ResidueCells.lean",
     "kind": "theorem"
   },
+  "AffineElliott.residue_norm_total": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/OneResidues.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.residue_quadrature": {
     "axioms": [
       "Classical.choice",
@@ -20230,6 +20410,15 @@
       "propext"
     ],
     "file": "AffineElliott/Slices.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.residue_transfer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/OneChoice.lean",
     "kind": "theorem"
   },
   "AffineElliott.residue_weight": {
@@ -22184,6 +22373,15 @@
     "file": "AffineElliott/SingleInverse.lean",
     "kind": "theorem"
   },
+  "AffineElliott.single_site": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/OneSite.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.site": {
     "axioms": [
       "Classical.choice",
@@ -22560,6 +22758,15 @@
       "propext"
     ],
     "file": "AffineElliott/SlowAligned.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.slow_split_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/OneResidues.lean",
     "kind": "theorem"
   },
   "AffineElliott.slow_subtraction": {
@@ -23945,6 +24152,33 @@
     ],
     "file": "AffineElliott/CapProjection.lean",
     "kind": "def"
+  },
+  "AffineElliott.testOne_characters": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SlowSelection.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.testOne_classes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SlowSelection.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.testOne_dilations": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SlowSelection.lean",
+    "kind": "theorem"
   },
   "AffineElliott.testRow": {
     "axioms": [
