@@ -468,3 +468,17 @@ Fix $\delta$ first and then choose $m$ large. The entropy hypothesis supplies th
 [CenteredRows](../AffineElliott/CenteredRows.lean) expands a product of differences with one Boolean choice per translate. A common main term cancels because the signed sum over choices is zero. Keeping constant observations at omitted sites leaves the period unchanged. Their true mean with the paper's normalization is $\lfloor X\rfloor/X$. The module bounds the resulting total error by twice the number of expanded sites before division by $X$.
 
 [LocalObservations](../AffineElliott/LocalObservations.lean) applies this argument to Theorem 1.4 with every threshold in range. This proves the third array of Theorem 6.2 with varying observations, cutoffs and periodic weights. The additional build checks `local_observations_unconditional`.
+
+### Local replacement, completing Theorem 6.2
+
+[ModelChoice](../AffineElliott/ModelChoice.lean) conjugates the entire marked site, including the rough test, the primitive character and the full twist which fills in conductor primes. Negating the height preserves the fixed box and the squared distance.
+
+[FreezeSite](../AffineElliott/FreezeSite.lean) keeps the original cutoff $y$ and chooses
+$$
+f^\#(n)= f(S_z(n))H(R_z(n)),\qquad B^\#(u)=H(u).
+$$
+The proof that the same candidate is admissible works for **any** conductor. The distance charge is unchanged at primes through $z$. Above $z$ it vanishes at primes coprime to the conductor. At a prime dividing the conductor both the old and the new charge are $1/p$ because the Dirichlet twist is zero. The argument that all conductor primes eventually lie below $z$ is thus unnecessary at this step.
+
+For positive $n$, the frozen site has value $f^\#(n)$. After model replacement, each splice contributes exactly $f^\#(n)$ and the result is $\lfloor X\rfloor f^\#(n)/X$. Retain the prefactor $m_j$ outside the replacement. This gives a common model for every choice in the product of differences up to the previously bounded rounding error.
+
+[LocalReplacement](../AffineElliott/LocalReplacement.lean) proves the first array in Theorem 6.2. All three conclusions are formulated along arbitrary real scales $X_i\to\infty$ and arbitrary integer minimum lengths $H_i\to\infty$, with no relation required between their rates. The order is written as $d+1$ with $d\ge0$. The definition of the local supremum uses precisely the closed dyadic sample, both distance endpoints and the empty-family convention. The additional build checks `local_replacement_unconditional`.

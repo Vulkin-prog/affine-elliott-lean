@@ -23,6 +23,7 @@ import AffineElliott.FourWindows
 import AffineElliott.PrimeOrder
 import AffineElliott.LocalElliott
 import AffineElliott.LocalObservations
+import AffineElliott.LocalReplacement
 import New.Main
 
 /-! Compose the two checked proofs outside the default dependency graph. -/
@@ -616,3 +617,24 @@ theorem local_observations_unconditional
 end AffineElliott
 end
 #print axioms AffineElliott.local_observations_unconditional
+
+section
+-- local_replacement_unconditional
+namespace AffineElliott
+open Real
+variable {k M : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ} {X : ℕ → ℝ} {w : ℕ → ℕ → ℂ} {α A ε : ℝ} {s : ℕ → Fin k → GeneralSite} {c : ℕ → Fin k → Candidate}
+
+theorem local_replacement_unconditional
+    (ha : Forms a b) (hM : 0 < M) (hα : 0 < α) (hu : α ≤ 1)
+    (hA : 1 ≤ A) (he : 2*ε < fitCost α)
+    (hX : Tendsto X atTop atTop) (hw : ∀ i, Weight M (w i))
+    (hs : ∀ᶠ i in atTop, ∀ j, (s i j).admissible (X i) α)
+    (hc : ∀ᶠ i in atTop, ∀ j, (c i j).matchesSite (s i j) (X i) A ε)
+    {H : ℕ → ℕ} (hH : Tendsto H atTop atTop) (C : ℝ) (W : WordFamily) (d : ℕ) :
+    Tendsto (fun i => maxTotal (X i) (H i) C
+      (localTest W (d+1) (fun n => markedRow a b (s i) (w i) n -
+        modelRow a b (X i) α (s i) (c i) (w i) n)) / X i) atTop (𝓝 0) :=
+  local_replacement nonvanishing ha hM hα hu hA he hX hw hs hc hH C W d
+end AffineElliott
+end
+#print axioms AffineElliott.local_replacement_unconditional

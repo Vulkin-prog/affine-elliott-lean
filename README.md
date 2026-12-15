@@ -19,6 +19,8 @@ All four statements use the namespace `AffineElliott`. The [definitions](AffineE
 
 **Corollary 6.1.** [JointBillingsley](AffineElliott/JointBillingsley.lean) proves convergence in law of the entire ordered prime-factor lists with their Liouville signs, including every fixed residue class. The [one-integer proof](AffineElliott/Billingsley.lean) gives the explicit error $64K/\sqrt{1+\log X}$ for $K$-Lipschitz tests. The [construction of PD(1)](docs/findings.md#ordered-prime-factors-and-the-limit-measure) uses independent uniforms and convergence in real $\ell^1$.
 
+**Theorem 6.2.** The [local principle](AffineElliott/LocalTests.lean) and all three arrays are proved. See [model replacement](AffineElliott/LocalReplacement.lean), [strong nonpretentiousness](AffineElliott/LocalElliott.lean) and [centered observations](AffineElliott/LocalObservations.lean). The [paired translates proof](docs/findings.md#paired-translates-for-local-gowers-norms) avoids a mixed-cube tiling. All three results are also checked in the additional build.
+
 **Theorem 4.1.** The [full formula](AffineElliott/AsymptoticFormula.lean) and [missing-candidate case](AffineElliott/GeneralFits.lean) hold for arbitrary multiplicative sites. The [proof](docs/findings.md#the-full-asymptotic-formula) allows a larger distance bound and handles real endpoints. The arithmetic integral is expressed through the equivalent limit of complete residue averages.
 
 * [Model](AffineElliott/Model.lean) defines the smooth and rough parts with their full valuations, the test family and the target `SimultaneousInverse`.

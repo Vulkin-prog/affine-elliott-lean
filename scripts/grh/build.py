@@ -275,6 +275,7 @@ def main():
         declarations.append('AffineElliott.prime_cdf_unconditional')
         declarations.append('AffineElliott.local_elliott_unconditional')
         declarations.append('AffineElliott.local_observations_unconditional')
+        declarations.append('AffineElliott.local_replacement_unconditional')
     used = {}
     for decl in declarations:
         match = re.search("'"+re.escape(decl)+"' depends on axioms: "+r"\[([^\]]+)\]",output)
