@@ -21,3 +21,4 @@ public import AffineElliott.SignTwist
 public import AffineElliott.SlowClasses
 public import AffineElliott.Separate
 public import AffineElliott.ProductFailure
+public import AffineElliott.LabelVariation
