@@ -38,8 +38,9 @@ structure PrefixData (D : ℕ → Scene) : Prop where
   start : ∀ i, (D i).X = 1
   pos : ∀ i, 0 < (D i).h
   growing : Tendsto (fun i => (D i).h) atTop atTop
-  factor : ∃ (U : ℕ → Word) (l v : ℕ → ℕ), (∀ i n, 0 < n → ‖U i n‖ ≤ 1) ∧
-    (∀ p : ℕ, p.Prime → 2 < p → ∀ᶠ i in atTop, PrimeRule (U i) p) ∧
+  factor : ∃ (U : ℕ → Word) (l v : ℕ → ℕ) (a M : ℕ), 0 < a ∧
+    (∀ i n, 0 < n → ‖U i n‖ ≤ 1) ∧
+    (∀ p : ℕ, p.Prime → (p:ZMod a) = 1 → M < p → ∀ᶠ i in atTop, PrimeRule (U i) p) ∧
     ∀ i n, tested (D i) n = if n ∈ Ico (l i) (v i) then U i n else 0
   simple : ∀ r : ℝ, ∀ᶠ i in atTop, ∀ f, (D i).Large (exp r) 1 f → ¬ SimpleTest r f
 
@@ -95,9 +96,10 @@ theorem PrefixData.large_overlap (G : Geometry s d) (h : PrefixData D) (r : ℝ)
       ∀ᶠ i in atTop, ∀ f T, (D i).Large (exp r) 1 f → Native G (D i).h r 1 f T →
         ∃ g, Native G (D i).h r 1 g T ∧ ∃ p ∈ A, ∃ q ∈ A, p ≠ q ∧ ε*(D i).h ≤
           ‖MarkedGraph.overlap ((D i).h+1) g g p q‖ := by
-  obtain ⟨U,l,v,hu,hp,heq⟩ := h.factor
-  obtain ⟨A,ε,hε,hA,he⟩ := fixed_prime_criterion one_pos 2 (exp_pos (-r))
-  have hr := (eventually_all_finset A).mpr fun p h' => hp p (hA p h').1 (hA p h').2.2
+  obtain ⟨U,l,v,a,M,ha,hu,hp,heq⟩ := h.factor
+  obtain ⟨A,ε,hε,hA,he⟩ := fixed_prime_criterion ha M (exp_pos (-r))
+  have hr := (eventually_all_finset A).mpr fun p h' =>
+    hp p (hA p h').1 (hA p h').2.1 (hA p h').2.2
   refine ⟨A,ε,hε,fun p hp => (hA p hp).1.pos,?_⟩
   filter_upwards [h.growing.eventually he,hr] with i hi h' f T hf hn
   let g := fun n => if n ∈ Ico (l i) (v i) then f n else 0

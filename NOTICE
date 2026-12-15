@@ -92,3 +92,7 @@ Chowla/Vertical/Drop.lean and Chowla/Vertical/Dichotomy.lean by Vlado
 Vojdanovski from the same ordinary-chowla revision, Apache-2.0. The
 changes select the target geometry independently of the scale, handle
 the abelian case and retain the full central character in nonzero modes.
+
+The rational pullback half_pull in AffineElliott/EvenOrbits.lean adapts
+Geometry.word_affine in Chowla/Direct/NativeSource.lean, also by Vlado
+Vojdanovski from the same revision under Apache-2.0.

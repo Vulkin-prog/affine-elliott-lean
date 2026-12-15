@@ -53,3 +53,4 @@ public import AffineElliott.Neighbors
 public import AffineElliott.PrimeCubes
 public import AffineElliott.FiniteEdges
 public import AffineElliott.DimensionInduction
+public import AffineElliott.FixedPrimeInverse
