@@ -43,6 +43,7 @@ import AffineElliott.ClassInverse
 import AffineElliott.ParallelClasses
 import AffineElliott.MultiObservation
 import AffineElliott.MultiFormula
+import AffineElliott.BoxDetection
 import New.Main
 
 /-! Compose the two checked proofs outside the default dependency graph. -/
@@ -1128,3 +1129,25 @@ theorem multi_formula_unconditional
 end AffineElliott
 end
 #print axioms AffineElliott.multi_formula_unconditional
+
+section
+-- multi_inverse_unconditional
+namespace AffineElliott
+open Real Directions
+variable {ι G : Type} [Fintype ι] [Fintype G] {K : Set (ι → ℝ)} {u : G → ι → ℤ}
+    {L : G → Parallel} {M d : ℕ} {α B δ x : ℝ} {X : ℕ → ℝ}
+    {S : ℕ → SiteData L} {E : ℕ → FitData L} {w : ℕ → (ι → ZMod M) → ℂ}
+
+theorem multi_inverse_unconditional
+    (h : Geometry K u) (hM : 0 < M)
+    (hα : 0 < α) (hu : α ≤ 1) (d : ℕ) (hδ : 0 < δ) :
+    ∃ B : ℝ, 1 ≤ B ∧ ∀ x : ℝ, B ≤ x → ∀ s : SiteData L, Admissible L s x α B →
+      ∀ w : (ι → ZMod M) → ℂ, (∀ r, ‖w r‖ ≤ 1) →
+        δ ≤ regionNorm K (d+1) (productRow L u s w) x →
+        Found K x B (productRow L u s w) ∧
+        ∃ e : FitData L, Fitted L s e x B ∧ ∀ j r,
+          |(e j r).t| ≤ amplification (beta (L j).a (L j).b) * B * x^(L j).k :=
+  multi_inverse (fun _ _ => nonvanishing) h hM hα hu d hδ
+end AffineElliott
+end
+#print axioms AffineElliott.multi_inverse_unconditional

@@ -81,3 +81,4 @@ public import AffineElliott.MultiObservation
 public import AffineElliott.CompareProduct
 public import AffineElliott.JointFormula
 public import AffineElliott.MultiFormula
+public import AffineElliott.BoxDetection
