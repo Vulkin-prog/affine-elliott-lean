@@ -983,6 +983,15 @@
     "file": "AffineElliott/PairAlignment.lean",
     "kind": "theorem"
   },
+  "AffineElliott.Close.candidate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RemoveHeight.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.Close.enlarge": {
     "axioms": [
       "Classical.choice",
@@ -2444,6 +2453,42 @@
     "file": "AffineElliott/Extend.lean",
     "kind": "theorem"
   },
+  "AffineElliott.FixedFit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RemoveHeight.lean",
+    "kind": "def"
+  },
+  "AffineElliott.FixedFit.close": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RemoveHeight.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.FixedFit.demod": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RemoveHeight.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.FixedFit.enlarge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeInverse.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.FixedPrimeRule": {
     "axioms": [
       "Classical.choice",
@@ -2505,6 +2550,87 @@
       "propext"
     ],
     "file": "AffineElliott/SlowArithmetic.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.FreeAssumption": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeSites.lean",
+    "kind": "def"
+  },
+  "AffineElliott.FreeRange": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeSites.lean",
+    "kind": "def"
+  },
+  "AffineElliott.FreeRange.lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeInverse.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.FreeSites": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeSites.lean",
+    "kind": "def"
+  },
+  "AffineElliott.FreeSites.freeze": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeModel.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.FreeSites.growing": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeSites.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.FreeSites.lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeSites.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.FreeSites.split": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeModel.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.FreeSites.tail": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeSites.lean",
     "kind": "theorem"
   },
   "AffineElliott.FullIntervals": {
@@ -2694,6 +2820,51 @@
       "propext"
     ],
     "file": "AffineElliott/ModelChoice.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.GeneralSite.demod": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RemoveHeight.lean",
+    "kind": "def"
+  },
+  "AffineElliott.GeneralSite.demod_approx": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RemoveHeight.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.GeneralSite.demod_distance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RemoveHeight.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.GeneralSite.demod_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RemoveHeight.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.GeneralSite.demod_value": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RemoveHeight.lean",
     "kind": "theorem"
   },
   "AffineElliott.GeneralSite.factorial_stable": {
@@ -4277,6 +4448,15 @@
     "file": "AffineElliott/PairAlignment.lean",
     "kind": "theorem"
   },
+  "AffineElliott.Paired.Preliminary.tail": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeSites.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.Paired.align": {
     "axioms": [
       "Classical.choice",
@@ -5850,6 +6030,15 @@
     "file": "AffineElliott/GowersInverse.lean",
     "kind": "theorem"
   },
+  "AffineElliott.Simultaneous.system": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeSites.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.SimultaneousInverse": {
     "axioms": [
       "Classical.choice",
@@ -6323,6 +6512,69 @@
       "propext"
     ],
     "file": "AffineElliott/PairTransfer.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.SystemFit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeSites.lean",
+    "kind": "def"
+  },
+  "AffineElliott.SystemFit.enlarge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeInverse.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.SystemFit.simultaneous": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeSites.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.SystemFit.slow": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeModel.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.SystemFit.tail": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeSites.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.TailFit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeSites.lean",
+    "kind": "def"
+  },
+  "AffineElliott.TailFit.restore": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeInverse.lean",
     "kind": "theorem"
   },
   "AffineElliott.TestError": {
@@ -12428,6 +12680,24 @@
     "file": "AffineElliott/FourSigns.lean",
     "kind": "theorem"
   },
+  "AffineElliott.freeCut": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeModel.lean",
+    "kind": "def"
+  },
+  "AffineElliott.freeModel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeModel.lean",
+    "kind": "def"
+  },
   "AffineElliott.free_deficit": {
     "axioms": [
       "Classical.choice",
@@ -12436,6 +12706,78 @@
     ],
     "file": "AffineElliott/NeighborSums.lean",
     "kind": "theorem"
+  },
+  "AffineElliott.free_early": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeModel.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.free_exclusion": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ReplaceTail.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.free_inverse": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeInverse.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.free_preliminary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeInverse.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.free_replacement": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeModel.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.free_split": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeModel.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.free_test": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ReplaceTail.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.freezeFirst": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeModel.lean",
+    "kind": "def"
   },
   "AffineElliott.freeze_kernel": {
     "axioms": [
@@ -12543,6 +12885,15 @@
       "propext"
     ],
     "file": "AffineElliott/PhaseFactor.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.frozen_split": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeModel.lean",
     "kind": "theorem"
   },
   "AffineElliott.fullCount": {
@@ -13962,6 +14313,15 @@
     ],
     "file": "AffineElliott/PrimeCubes.lean",
     "kind": "theorem"
+  },
+  "AffineElliott.keepFirst": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ReplaceTail.lean",
+    "kind": "def"
   },
   "AffineElliott.keepOne": {
     "axioms": [
@@ -17645,6 +18005,15 @@
     "file": "AffineElliott/WaveMarginal.lean",
     "kind": "theorem"
   },
+  "AffineElliott.one_free": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeModel.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.one_letter_mass": {
     "axioms": [
       "Classical.choice",
@@ -20795,6 +21164,15 @@
     "file": "AffineElliott/FitMass.lean",
     "kind": "theorem"
   },
+  "AffineElliott.ratio_flat": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RemoveHeight.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.ratio_mul": {
     "axioms": [
       "Classical.choice",
@@ -21293,6 +21671,15 @@
       "propext"
     ],
     "file": "AffineElliott/Telescope.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.replace_tail": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ReplaceTail.lean",
     "kind": "theorem"
   },
   "AffineElliott.replacement_separated": {
@@ -25308,6 +25695,24 @@
     ],
     "file": "AffineElliott/SlowArithmetic.lean",
     "kind": "def"
+  },
+  "AffineElliott.tailModel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ReplaceTail.lean",
+    "kind": "def"
+  },
+  "AffineElliott.tail_matches": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreeSites.lean",
+    "kind": "theorem"
   },
   "AffineElliott.taylorCost": {
     "axioms": [

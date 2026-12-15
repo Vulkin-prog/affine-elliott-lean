@@ -65,3 +65,5 @@ public import AffineElliott.PartialSwitch
 public import AffineElliott.FreeBand
 public import AffineElliott.SlowWave
 public import AffineElliott.FreeNoise
+public import AffineElliott.FreeInverse
+public import AffineElliott.FreeModel
