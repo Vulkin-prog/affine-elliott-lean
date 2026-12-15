@@ -5,7 +5,7 @@
   "revision": "ed8973cdab5372e520a9be0f301d96791eddc615",
   "modules": 802,
   "manifest_sha256": "7b6126175e964cc9cd966ff9009baecddb49ec28442af18ada70512543851c00",
-  "source_sha256": "987aaef05b55e66ed55429bdf0b1d7d03972e8ea80c439a6e941ac480b062c4b",
+  "source_sha256": "1ccb0f75a567e03eb950617389e96a2fa073f26c69b07602fa7e49325db96fe8",
   "axioms": {
     "AffineElliott.nonvanishing": [
       "Classical.choice",
@@ -63,6 +63,31 @@
       "propext"
     ],
     "AffineElliott.phase_inverse_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineElliott.inverse_at_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineElliott.simultaneous_inverse_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineElliott.varying_functions_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineElliott.elliott_ordinary_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineElliott.elliott_log_unconditional": [
       "Classical.choice",
       "Quot.sound",
       "propext"

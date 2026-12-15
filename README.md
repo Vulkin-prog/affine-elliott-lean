@@ -2,9 +2,16 @@
 
 Lean 4 formalization in progress for [Brice Pouly’s paper](https://doi.org/10.5281/zenodo.25210647). [Proof status and refinements](docs/findings.md) · [Statement index](docs/concordance.md) · [Edition and digests](docs/source.json)
 
-**Theorem 1.1 for phases.** [PhaseInverse](AffineElliott/PhaseInverse.lean) proves the full dyadic inverse theorem for completely multiplicative phases and the asymptotic formula with candidates in that case. The [optional composition](scripts/grh/WeakInverse.lean.in) also discharges Dirichlet nonvanishing. See the [proof outline](docs/findings.md#the-inverse-theorem-for-phases) and [axiom audit](docs/weak-unconditional.json).
+**Theorem 1.1 and the corrected Elliott conjecture.** [Inverse](AffineElliott/Inverse.lean) proves simultaneous inversion for arbitrary multiplicative functions in the closed unit disk, then derives Corollaries 1.2 and 1.3. [The default library](AffineElliott.lean) uses the paper's explicit Dirichlet nonvanishing hypothesis. [The additional build](scripts/grh/WeakInverse.lean.in) discharges it using the separately checked proof of `New.grh`. See the [proof outline](docs/findings.md#general-multiplicative-functions-and-corrected-elliott) and [axiom audit](docs/weak-unconditional.json).
 
-**General inputs.** The ordinary and logarithmic forms of corrected Elliott and the estimate for varying functions are proved *from the dyadic inverse statement at α = 1*. The extension of the dyadic inverse theorem to general bounded multiplicative inputs is open in this repository. In particular, these reductions do not establish Elliott from Dirichlet GRH.
+| Result | Default build | Additional build |
+|---|---|---|
+| Simultaneous inverse theorem | `simultaneous_inverse` | `simultaneous_inverse_unconditional` |
+| Varying functions | `varying_functions` | `varying_functions_unconditional` |
+| Ordinary Elliott | `elliott_ordinary` | `elliott_ordinary_unconditional` |
+| Logarithmic Elliott | `elliott_log` | `elliott_log_unconditional` |
+
+All four statements use the namespace `AffineElliott`. The [definitions](AffineElliott/Model.lean) specify the quantifiers, including the uniform height range in the strong nonpretentiousness condition. The [phase case](AffineElliott/PhaseInverse.lean) also gives the asymptotic formula with candidates for phases. Other results of the paper remain in progress.
 
 * [Model](AffineElliott/Model.lean) defines the smooth and rough parts with their full valuations, the test family and the target `SimultaneousInverse`.
 * [Height](AffineElliott/Height.lean) gives an explicit inverse Vandermonde constant.
@@ -14,7 +21,7 @@ Lean 4 formalization in progress for [Brice Pouly’s paper](https://doi.org/10.
 
 **Proposition 2.1.** [OneArray](AffineElliott/OneArray.lean) proves the full complex array statement with Dirichlet nonvanishing. [MixedArrays](AffineElliott/MixedArrays.lean) allows different rows at the different shifts, a moving lower endpoint and varying bounded periodic weights. The proof uses [a slowly varying multiplier](Chowla/Tuning/Slow.lean) to reduce to real moments. The [optional verification](scripts/grh/OneArray.lean.in) also discharges the zero hypothesis. See the [proof and its dependencies](docs/findings.md#recovery-of-complex-moments).
 
-**First inverse step.** [WeakInverse](AffineElliott/WeakInverse.lean) obtains simultaneous primitive fits for a large correlation of completely multiplicative phases with arbitrary cofactor tests. For every fixed $\varepsilon>0$, one fixed $A$ suffices for conductors at most $(\log X)^A$, heights at most $X^A$ and squared distances at most $\varepsilon\log\log X$. This leaves the bounded parameters, joint frequency relations and general multiplicative inputs of Theorem 1.1. See [the estimates](docs/findings.md#first-simultaneous-inverse-step) and [optional unconditional specialization](scripts/grh/WeakInverse.lean.in).
+**First inverse step.** [WeakInverse](AffineElliott/WeakInverse.lean) obtains simultaneous primitive fits for a large correlation of completely multiplicative phases with arbitrary cofactor tests. For every fixed $\varepsilon>0$, one fixed $A$ suffices for conductors at most $(\log X)^A$, heights at most $X^A$ and squared distances at most $\varepsilon\log\log X$. The later arguments bound the parameters and recover the joint frequency relations. See [the estimates](docs/findings.md#first-simultaneous-inverse-step) and [optional unconditional specialization](scripts/grh/WeakInverse.lean.in).
 
 **Lemma 3.2 and the discrete replacement.** [Subtraction](AffineElliott/Subtraction.lean) and [Missing](AffineElliott/Missing.lean) prove the two cases at the stated exponent. [Replacement](AffineElliott/Replacement.lean) proves the uniform model replacement in §4 for phase inputs. The argument [estimates twists before subtraction](docs/findings.md#twisting-before-subtraction) and uses [a common prime range](docs/findings.md#uniform-subtraction-and-the-phase-replacement-formula). Both the second-case estimate and the replacement have an [optional proof without the zero hypothesis](scripts/grh/WeakInverse.lean.in).
 

@@ -7,6 +7,7 @@ import AffineElliott.AllConductors
 import AffineElliott.Corrections
 import AffineElliott.LargeModel
 import AffineElliott.PhaseInverse
+import AffineElliott.Inverse
 import New.Main
 
 /-! Compose the two checked proofs outside the default dependency graph. -/
@@ -187,3 +188,84 @@ theorem phase_inverse_unconditional
 end AffineElliott
 end
 #print axioms AffineElliott.phase_inverse_unconditional
+
+section
+-- inverse_at_unconditional
+namespace AffineElliott
+open Real
+variable {k M : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ} {α : ℝ}
+
+theorem inverse_at_unconditional
+    (ha : Forms a b) (hM : 0 < M) (hα : 0 < α) (hu : α ≤ 1) : InverseAt a b M α :=
+  inverse_at nonvanishing ha hM hα hu
+end AffineElliott
+end
+#print axioms AffineElliott.inverse_at_unconditional
+
+section
+-- simultaneous_inverse_unconditional
+namespace AffineElliott
+open Real
+theorem simultaneous_inverse_unconditional
+    :
+    SimultaneousInverse :=
+  simultaneous_inverse nonvanishing
+end AffineElliott
+end
+#print axioms AffineElliott.simultaneous_inverse_unconditional
+
+section
+-- varying_functions_unconditional
+namespace AffineElliott
+open Real
+variable {k M : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ}
+
+theorem varying_functions_unconditional
+    (ha : Forms a b) (hM : 0 < M) {η : ℝ} (hη : 0 < η) :
+    ∃ A₀ : ℝ, 1 ≤ A₀ ∧ ∀ A : ℝ, A₀ ≤ A →
+      ∀ᶠ X : ℝ in atTop, ∀ (f : Fin k → ℕ → ℂ) (w : ℕ → ℂ),
+        (∀ j, MultiplicativeDisk (f j)) → Weight M w →
+        (∃ j, Far (f j) A (A*X^(k-1))) →
+        ‖partialSum (entry a b f w) ⌊X⌋₊‖ ≤ η*X :=
+  varying_functions nonvanishing ha hM hη
+end AffineElliott
+end
+#print axioms AffineElliott.varying_functions_unconditional
+
+section
+-- elliott_ordinary_unconditional
+namespace AffineElliott
+open Real
+variable {k M : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ}
+
+theorem elliott_ordinary_unconditional
+    (ha : Forms a b) (hM : 0 < M)
+    {j : Fin k} {g : ℕ → ℂ} (hs : Strong g)
+    (f : ℝ → Fin k → ℕ → ℂ) (w : ℝ → ℕ → ℂ)
+    (hf : ∀ X, ∀ i, MultiplicativeDisk (f X i)) (hw : ∀ X, Weight M (w X))
+    (he : ∀ X, f X j = g) :
+    Tendsto (fun X : ℝ => partialSum (entry a b (f X) (w X)) ⌊X⌋₊ / (X:ℂ)) atTop (𝓝 0) :=
+  elliott_ordinary nonvanishing ha hM hs f w hf hw he
+end AffineElliott
+end
+#print axioms AffineElliott.elliott_ordinary_unconditional
+
+section
+-- elliott_log_unconditional
+namespace AffineElliott
+open Real
+variable {k M : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ}
+
+theorem elliott_log_unconditional
+    (ha : Forms a b) (hM : 0 < M)
+    {j : Fin k} {g : ℕ → ℂ} (hs : Strong g)
+    {ι : Type} {l : Filter ι} {U V : ι → ℝ} (huv : ∀ᶠ i in l, U i ≤ V i)
+    (hm : Tendsto (fun i => mass ⌊U i⌋₊ ⌊V i⌋₊) l atTop)
+    (f : ι → Fin k → ℕ → ℂ) (w : ι → ℕ → ℂ)
+    (hf : ∀ i j, MultiplicativeDisk (f i j)) (hw : ∀ i, Weight M (w i))
+    (hj : ∀ i, f i j = g) :
+    Tendsto (fun i => logMean (entry a b (f i) (w i)) (U i) (V i)) l (𝓝 0) :=
+  elliott_log nonvanishing ha hM hs huv hm f w hf hw hj
+end AffineElliott
+end
+#print axioms AffineElliott.elliott_log_unconditional

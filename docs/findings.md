@@ -41,7 +41,7 @@ Here $D\le a\le b\le2D$. The set of integer points of $J$ must contain all inter
 2. [PrimePole](../AffineElliott/PrimePole.lean) keeps the residue in the translated Perron formula. Its primitive differs from the unit average of the primitive by at most one since the integrand has modulus one. Higher prime powers contribute at most $2\sqrt{x}\log x$. This gives the complex log-weighted prefix bound `sharp_prime_prefix`.
 3. [PrimeIntegral](../AffineElliott/PrimeIntegral.lean) and [PrimeCells](../AffineElliott/PrimeCells.lean) subtract the continuous mass in each cell before Abel summation. Freezing $1/\log v$ at the upper endpoint costs at most its drop across the cell. The errors telescope.
 4. [PrimeEnds](../AffineElliott/PrimeEnds.lean) and [PrimeInterval](../AffineElliott/PrimeInterval.lean) handle the two endpoint choices with an additive error at most two in the sum and $2/\log 2$ in the integral. [PrimeSums](../AffineElliott/PrimeSums.lean) gives `prime_sums` and packages its assertion as `PrimeSumsStatement`.
-5. The default proof uses the explicit half-plane hypothesis in `ErdosGRH.Bridge.Defs`. The [optional application](../scripts/grh/PrimeSums.lean.in) fills precisely that hypothesis with `New.grh`. Lean checked the resulting theorem `prime_sums_unconditional` with no hypothesis about zeros and [only the usual axioms](prime-unconditional.json). The optional verification below also applies it to Proposition 2.1. Theorem 1.1 remains open here.
+5. The default proof uses the explicit half-plane hypothesis in `ErdosGRH.Bridge.Defs`. The [optional application](../scripts/grh/PrimeSums.lean.in) fills precisely that hypothesis with `New.grh`. Lean checked the resulting theorem `prime_sums_unconditional` with no hypothesis about zeros and [only the usual axioms](prime-unconditional.json). The optional verification below also applies it to Proposition 2.1.
 
 ## A different finite argument for Proposition 2.2
 
@@ -147,7 +147,7 @@ q_j\le(\log X)^A,\qquad |t_j|\le X^A,\qquad
 \mathcal D(f_j,\chi_j n^{it_j};y_j)^2\le \varepsilon\log\log X.
 $$
 
-The sites, tests, interval and weight may vary. The proof uses Proposition 2.1 with the explicit zero hypothesis. The [optional composition](../scripts/grh/WeakInverse.lean.in) fills this hypothesis and gives the same statement, with [the standard axiom set](weak-unconditional.json). It leaves open the boundedness and joint cancellation assertions of Theorem 1.1. A distance that tends to infinity can still be $o(\log\log X)$.
+The sites, tests, interval and weight may vary. The proof uses Proposition 2.1 with the explicit zero hypothesis. The [optional composition](../scripts/grh/WeakInverse.lean.in) fills this hypothesis and gives the same statement, with [the standard axiom set](weak-unconditional.json). At this stage the bounds still depend on the scale. A distance that tends to infinity can still be $o(\log\log X)$.
 
 ### A finite inverse criterion at one site
 
@@ -288,4 +288,29 @@ For $f(n)=w(n)e^{i\phi(n)}$ take $W$ a multiple of the period $P$. Each differen
   $T^{2m+n+1}\le Br/X^d\le T^j$.
 * The [two errors](../AffineElliott/GridBudget.lean) after $d$ differences cost at most $5X/T^n$ and $4X/T^n$ on a good interval. The grid bound and the sparse-cell estimate give $12kX/T$ for the sum in the high range. The integral contributes at most $7kX/T$. Taking $\eta=1/(3N)$ proves the required estimate with a single exponent for the period range and the saving.
 
-[PhaseInverse](../AffineElliott/PhaseInverse.lean) composes these results with the discrete replacement and arithmetic recovery. It proves Theorem 1.1 for **all completely multiplicative phases**, with arbitrary admissible cofactor tests and all parameters uniform as in the statement. It also proves the candidate case of Theorem 4.1 for phases at the larger distance threshold. The [optional verification](../scripts/grh/WeakInverse.lean.in) supplies the zero hypothesis and checks both conclusions at trust level zero. This is a claim about those formal statements and their checked dependencies. It leaves the comparison to general bounded multiplicative functions as a separate step.
+[PhaseInverse](../AffineElliott/PhaseInverse.lean) composes these results with the discrete replacement and arithmetic recovery. It proves Theorem 1.1 for **all completely multiplicative phases**, with arbitrary admissible cofactor tests and all parameters uniform as in the statement. It also proves the candidate case of Theorem 4.1 for phases at the larger distance threshold. The [optional verification](../scripts/grh/WeakInverse.lean.in) supplies the zero hypothesis and checks both conclusions at trust level zero. This is a claim about those formal statements and their checked dependencies.
+
+## General multiplicative functions and corrected Elliott
+
+[Inverse](../AffineElliott/Inverse.lean) now proves Theorem 1.1 with precisely the quantifiers of `SimultaneousInverse`, as well as Corollaries 1.2 and 1.3. The [proof at the end of the additional build](../scripts/grh/WeakInverse.lean.in) composes each result with the proof of the Dirichlet input. Its [axiom report](weak-unconditional.json) includes both forms of Elliott. All analytic steps between the prime estimate and Elliott are proved in the dependency graph.
+
+### Replacing a probabilistic existence argument by a pointwise bound
+
+For each $p>W$ up to $X$, choose independently either endpoint $u_\pm$ of the chord of the unit circle with midpoint $z=f(p)$. For $z=0$ take the two real signs. At smaller and remaining primes put $u=1$. Use the completely multiplicative extension $\omega$. [UnitChord](../AffineElliott/UnitChord.lean) proves
+$$
+\Re(u_\pm\overline z)=|z|^2,\qquad
+1-\Re(u_\pm\overline v)\le 2(1-\Re(z\overline v))\quad(|v|\le1).
+$$
+The second inequality follows by adding the two nonnegative left sides. For every realization and $y\le X$ the [squared distance to the original function](../AffineElliott/SignDistance.lean) is therefore at most
+$$
+2\sum_{p\le y}(1-|f(p)|)/p + 2\sum_{p\le W}1/p .
+$$
+The same assertion holds against any bounded test $v$ with the first term replaced by $2\mathcal D(f,v;y)^2$. These two deterministic bounds remove the Markov and variance steps in §§5 and 4 respectively.
+
+### Error and uniformity
+
+* [SquareTail](../AffineElliott/SquareTail.lean) counts at most $N/W$ multiples of squares $p^2$ for $p>W$ on $[1,N]$. Outside this set the average at the smooth part of the argument restores the rough part relative to $W$ by [finite independence](../AffineElliott/PrimeSigns.lean).
+* [SmallCap](../AffineElliott/SmallCap.lean) retains all small-prime values $f(p^a)$ by using the positive representative of the argument modulo $(W!)^{W+2}$. The cost is at most $2N/2^W$. In total the [error](../AffineElliott/GeneralSite.lean) for a single site is at most $4N/W$. The new period for the joint weight is $M(W!)^{W+2}$.
+* At a large correlation every site has large mean modulus on the prefix with $N=\lfloor CX\rfloor$, where $C$ is the fixed bound `formSize`. [Deficit](../AffineElliott/Deficit.lean) uses a completely multiplicative majorant off the exceptional squares. Its values at primes in $(W,y]$ are $|f(p)|$ and at all other primes they are one. The fixed-horizon inverse estimate bounds the prime defect uniformly.
+* [IndependentJoint](../AffineElliott/IndependentJoint.lean) passes from prefix errors to all the affine forms by injection. The cost in normalized mean is at most $4kC/W$. [LargeRealization](../AffineElliott/LargeRealization.lean) chooses $W$ once in terms of the forms and $\delta$, then selects one sign vector with correlation at least $\delta/2$ in modulus. The deterministic distance bound already holds at all sites.
+* Apply the phase case at the enlarged fixed period. The triangle estimate for disk values includes conductor primes, where the tested character can vanish. It retains all the same heights and moment bounds. The reduction in [Elliott](../AffineElliott/Elliott.lean) then applies with $\alpha=1$.

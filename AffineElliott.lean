@@ -15,3 +15,4 @@ public import AffineElliott.GridCancellation
 public import AffineElliott.SparseCells
 public import AffineElliott.LogDecay
 public import AffineElliott.PhaseInverse
+public import AffineElliott.Inverse
