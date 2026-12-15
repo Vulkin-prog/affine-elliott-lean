@@ -71,3 +71,5 @@ public import AffineElliott.FreeFormula
 public import AffineElliott.FreeDetection
 public import AffineElliott.FreePolynomial
 public import AffineElliott.PatchInversion
+public import AffineElliott.LatticeTest
+public import AffineElliott.ShiftAveraging
