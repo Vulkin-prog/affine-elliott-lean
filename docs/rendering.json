@@ -1,6 +1,6 @@
 {
   "tool": "https://github.com/PalomarRegistry/verso/tree/822fb5789080d95bd20302e90cea438d1c2af396",
-  "statement_sha256": "5b249ae26a916cc9df7bdeb6ac01162c8b2d926209254e568a1f046174bf7a89",
+  "statement_sha256": "f099f5532a3e529c08dba9d45b7ee5fc0d5b6076358fd018b6911d4d58bff0ec",
   "scope": "Local check of the Challenge with the merged Verso toolchain, Palomar’s core notation audit, metadata reader and bundle sanitizer. Independent of any registry run.",
   "statements_found": 10,
   "checks_commit": "e54accd4d2753bddebc7a485cad6f6ca73ec6df5",
@@ -31,12 +31,12 @@
   "formalization_sha256": "921d8e847a3f3a8e63157c8b46afce06800baba896203177d63b43ca8fc7fee0",
   "raw": {
     "file_count": 141,
-    "total_bytes": 2436582,
-    "largest_bytes": 584733
+    "total_bytes": 2437829,
+    "largest_bytes": 585980
   },
   "sanitized": {
     "file_count": 76,
-    "total_bytes": 1820378,
-    "largest_bytes": 561699
+    "total_bytes": 1821670,
+    "largest_bytes": 562946
   }
 }

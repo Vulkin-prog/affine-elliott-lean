@@ -72,7 +72,7 @@ theorem waveTest_mean (N : ℕ) (t y : ℝ) :
   have e : ∀ n ∈ Ioc 0 N, ∑ b, (waveTest t).test (rough y n) b = 2*roughWave y t n := by
     intro n hn
     simp [waveTest,roughWave,positivePart,(mem_Ioc.mp hn).1.ne',two_mul]
-  rw [Observation.mean,Nat.floor_natCast,Complex.ofReal_natCast,sum_congr rfl e,← mul_sum,
+  rw [Observation.mean,Nat.cast_ofNat,Nat.floor_natCast,Complex.ofReal_natCast,sum_congr rfl e,← mul_sum,
     mul_div_mul_left _ _ (by norm_num : (2:ℂ) ≠ 0)]
 
 theorem marginal_small (hA : 0 < A) (hδ : 0 < δ) :

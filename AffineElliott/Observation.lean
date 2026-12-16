@@ -34,7 +34,7 @@ def Observation.value (A : Observation) (y : ℝ) :=
 /-- The scalar in Theorem 1.4, averaged over the two fair signs and
 the initial interval with real upper endpoint X. -/
 def Observation.mean (A : Observation) (X y : ℝ) :=
-  (∑ n ∈ Ioc 0 ⌊X⌋₊, ∑ b, A.test (rough y n) b) / (2 * (X:ℂ))
+  (∑ n ∈ Ioc 0 ⌊X⌋₊, ∑ b, A.test (rough y n) b) / (((2:ℕ):ℂ) * (X:ℂ))
 
 def Observation.coeff (A : Observation) (e : Bool) (d : ℕ) :=
   if e then (A.test d false - A.test d true)/2 else (A.test d false + A.test d true)/2

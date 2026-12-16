@@ -5,6 +5,7 @@ public import Mathlib.NumberTheory.DirichletCharacter.Orthogonality
 public import Mathlib.NumberTheory.ArithmeticFunction.Liouville
 public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 public import Mathlib.Analysis.SpecialFunctions.Pow.Complex
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-! # Affine correlations of multiplicative functions
 
@@ -169,7 +170,7 @@ def Observation.value (A : Observation) (y : ℝ) :=
 /-- The scalar in Theorem 1.4, averaged over the two fair signs and
 the initial interval with real upper endpoint X. -/
 def Observation.mean (A : Observation) (X y : ℝ) :=
-  (∑ n ∈ Ioc 0 ⌊X⌋₊, ∑ b, A.test (rough y n) b) / (2 * (X:ℂ))
+  (∑ n ∈ Ioc 0 ⌊X⌋₊, ∑ b, A.test (rough y n) b) / (((2:ℕ):ℂ) * (X:ℂ))
 
 /-- The raw sum without placing structure on the site functions. -/
 def joint {k : ℕ} (a : Fin k → ℕ) (b : Fin k → ℤ) (F : Fin k → ℕ → ℂ)
