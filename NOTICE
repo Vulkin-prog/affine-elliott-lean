@@ -154,3 +154,12 @@ They come from the OpenAI math release at 0a7d702ba75db81ba09de7600adeefcd637588
 under Apache-2.0, via the port identified above. The estimates now
 separate the dimension from logarithmic height throughout selection,
 base changes and transport of the observable.
+
+Dilation of tests and unweighted graph extraction
+AffineElliott/DividedOrbits.lean adapts the orbit construction in
+Chowla/Direct/Operations.lean. PlainEnergy.lean, PlainGraph.lean,
+GraphThreshold.lean and UniversalGraph.lean adapt the normalizations and
+selection in Chowla/MarkedGraph/{Cofactor,Phases,Expansion,Graph,Scene}.lean
+by Vlado Vojdanovski (ordinary-chowla revision above, Apache-2.0).
+Cauchy-Schwarz now keeps the entire marked weight with the signal,
+and the resulting graph estimate works for arbitrary supported unit tests.

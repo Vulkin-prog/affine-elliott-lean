@@ -1183,3 +1183,26 @@ The final complexity is at most $T^{M_{s,m}}$ and the retained fraction is at le
 * [Transport](../AffineElliott/FixedModel.lean). The Lipschitz multiplier of the equivalence of models is $2(2d+1)\le e^{6p}$. The norm bound and values are preserved. [BoundedModel](../AffineElliott/BoundedModel.lean) allows the original dimension to vary up to $m$.
 
 [OneGeometry](../AffineElliott/OneGeometry.lean) uses this estimate to reduce the desired power bound to exclusion of a family of large correlations on a single geometry. More precisely, it suffices to exclude `CommonPeak` at logarithmic cost $\beta R_Z$ for some $\beta>0$, uniformly over all admissible common models. The initial selection of separated blocks costs $3p$ in addition to the model cost $M_{s,m}p$. This proves the required dependence on complexity at the model-selection step. The subsequent comparison and dimension descent still have to preserve a power.
+
+## A direct unweighted graph in Section 10
+
+**Location.** Lemma 10.2, the cofactor comparison after the Archimedean estimate, in particular the replacement of $\nu$ by 1 after the displayed square.
+
+**Simplification.** The selected tests need no discrepancy bound in this argument. Put $M=\lceil3X/Q\rceil$ for the integer dyadic base $X$, let $U$ be the outer band of primes, and write $A$ for the aligned test. With $B(m)=\sum_{q\in U}\omega(q)A(qm)$, apply Cauchy–Schwarz directly to the exact identity
+$$
+ V_U\sum_{1\le n<3X} f(n)A(n)=\sum_{1\le m<M}r(m)\nu(m)B(m).
+$$
+Since $|r|\le 1$, the squared modulus is bounded by
+$$
+ \left(\sum_{1\le m<M}\nu(m)^2\right)
+ \left(\sum_{1\le m<M}|B(m)|^2\right).
+$$
+[GlobalMarkMoment](../AffineElliott/GlobalMarkMoment.lean) bounds the first sum by $M K^2$ with $K=((\log\log Z)^5(2+2j))^j$ for fixed $j$. The estimate counts repeated primes as well. It is global and $K$ is smaller than every fixed positive power of $P$ eventually. A lower bound $\eta K X$ on the absolute correlation therefore gives
+$$
+ \eta^2 X |U|^2 \le 16 Q \sum_{1\le m<M}|B(m)|^2 .
+$$
+[PlainEnergy](../AffineElliott/PlainEnergy.lean) proves this normalization. On expansion the factors $\omega(q)\overline{\omega(p)}$ disappear when taking absolute values. [PlainGraph](../AffineElliott/PlainGraph.lean) gives the symmetric graph with parameters $\eta^2/4$ if $4\le \eta^2 |U|$. The proof reuses the zero-mark expansion with identically zero fluctuation.
+
+**Quantitative check.** For $T=\exp(\alpha\log\log Z)$ with $0<16\alpha\le1$, $K\le T$, $T\ge200$ and $T^{16}\le |U|$ eventually. For blocks of density $T^{-3}$ with correlation at least $hT^{-3}$ each, take $\eta=2/T^8$. The lower bound above follows from $\eta K\le 1/(100T^6)$. The retained density and overlap threshold are exactly $T^{-16}$. [UniversalGraph](../AffineElliott/UniversalGraph.lean) proves this simultaneously for all families of supported unit tests. This removes the need for V, (A.73) in the cofactor comparison and any bound for a nilsequence detector at this step. The argument does not remove the later geometric comparison of the retained edges. It leaves the previous formal proof of the inverse theorem unchanged.
+
+**Independent check by dilation.** [UnmarkedWindows](../AffineElliott/UnmarkedWindows.lean) proves a second finite comparison. If $(2P)^j\le\min(Z,h)$, one may remove all small marks with cost $6^j$ at the same nilsequence budget on dyads $Z/d$ and lengths $H$ with $1\le d\le(2P)^j$ and $h\le Hd\le3^jh$. [DividedOrbits](../AffineElliott/DividedOrbits.lean) preserves the geometry on restriction to multiples. Dividing the length by the full tuple need not leave enough room at the last level of the iteration in §10. The unweighted graph proof avoids that restriction.

@@ -102,3 +102,5 @@ public import AffineElliott.FiniteTerminal
 public import AffineElliott.FiniteArrayInverse
 public import AffineElliott.RobustArray
 public import AffineElliott.OneGeometry
+public import AffineElliott.UnmarkedWindows
+public import AffineElliott.UniversalGraph

@@ -9469,6 +9469,119 @@
     "file": "AffineElliott/CircleCost.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LastBlock.div_window": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/UnmarkedWindows.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.dividedLength": {
+    "axioms": [],
+    "file": "AffineElliott/DividedWindows.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.dividedScene": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RemovingMark.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.dividedStart": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DividedWindows.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.divided_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DividedWindows.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.divided_charge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RemovingMark.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.divided_cut": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DividedWindows.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.divided_fibre": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DividedWindows.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.divided_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RemovingMark.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.divided_mem": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DividedWindows.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.divided_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DividedWindows.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.divided_test": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DividedOrbits.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.divided_varies": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DividedOrbits.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.dose": {
     "axioms": [
       "Classical.choice",
@@ -9717,6 +9830,15 @@
     "file": "AffineElliott/ZeroStep.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LastBlock.loglog_power": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/UniversalGraph.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.loss_modes": {
     "axioms": [
       "Classical.choice",
@@ -9744,6 +9866,15 @@
     "file": "AffineElliott/TerminalMass.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LastBlock.many_graph": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/GraphThreshold.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.margin": {
     "axioms": [
       "Classical.choice",
@@ -9751,6 +9882,33 @@
       "propext"
     ],
     "file": "AffineElliott/TerminalMargin.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.markRoot": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/GlobalMarkMoment.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.mark_cheap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/UniversalGraph.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.mark_root": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/GlobalMarkMoment.lean",
     "kind": "theorem"
   },
   "AffineElliott.LastBlock.maximal": {
@@ -9805,6 +9963,15 @@
       "propext"
     ],
     "file": "AffineElliott/PowerMellin.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.mem_divided_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DividedOrbits.lean",
     "kind": "theorem"
   },
   "AffineElliott.LastBlock.mem_starts": {
@@ -9873,6 +10040,15 @@
       "propext"
     ],
     "file": "AffineElliott/TerminalMass.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.no_marks": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/UnmarkedWindows.lean",
     "kind": "theorem"
   },
   "AffineElliott.LastBlock.no_overlap": {
@@ -9974,6 +10150,33 @@
     "file": "AffineElliott/PowerPeak.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LastBlock.peel_maximum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RemovingMark.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.peel_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RemovingMark.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.peel_score": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DividedScore.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.period_le_power": {
     "axioms": [
       "Classical.choice",
@@ -10008,6 +10211,33 @@
       "propext"
     ],
     "file": "AffineElliott/ZeroStep.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.plain_cs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PlainEnergy.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.plain_energy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PlainEnergy.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.plain_graph": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PlainGraph.lean",
     "kind": "theorem"
   },
   "AffineElliott.LastBlock.poly_gowers": {
@@ -10190,6 +10420,15 @@
     "file": "AffineElliott/PowerGraph.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LastBlock.rescale_niltest": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DividedOrbits.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.rows": {
     "axioms": [
       "Classical.choice",
@@ -10332,6 +10571,15 @@
       "propext"
     ],
     "file": "AffineElliott/TerminalMaximum.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.sum_multiples": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DividedScore.lean",
     "kind": "theorem"
   },
   "AffineElliott.LastBlock.sum_peak": {
@@ -10494,6 +10742,15 @@
       "propext"
     ],
     "file": "AffineElliott/FiniteTerminal.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.universal_graph": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/UniversalGraph.lean",
     "kind": "theorem"
   },
   "AffineElliott.LastBlock.valid_poly": {
