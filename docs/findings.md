@@ -1010,3 +1010,28 @@ both the endpoint joint average and the two endpoint marginal means
 exactly. For $0<A<1$ restrict the range obtained with $A=1$.
 The tests ignore both signs throughout. The argument uses no
 nonvanishing conjecture.
+
+## A fixed twist and the cost of exceptional primes
+
+[UniformConductor](../AffineElliott/UniformConductor.lean) strengthens the finite mean conclusion of [the conductor argument](#a-second-scale-for-the-conductor-bound). The order of proof is essential. Lemma 5.1 already has a proof from weak inversion. The following improvement uses Theorem 1.1 **after** that proof. As in the inverse theorem, the Lean statements take the Dirichlet nonvanishing input.
+
+**No upper bound on the support modulus.** In `uniform_conductor` let $M$, the forms and $\delta>0$ be fixed. For each $Q\ge1$ consider completely multiplicative phases $F_j$ agreeing on primes outside $Q$ with characters at levels dividing $Q$. At the primes of $Q$ the unit phases are arbitrary and may be chosen separately. Suppose the modulus of the profinite mean with an arbitrary disk-valued weight of period $M$ is at least $\delta$. If $F_j$ agrees away from $Q$ with a primitive $\chi\bmod q$, then
+$$
+q\le K,\qquad \sup_Y\mathcal D(F_j,\chi;Y)^2\le K
+$$
+with the same $K$ for all $Q$, all the phases, the weight and the site. The second bound includes the sum of the costs of all the exceptional primes. The preliminary proof by weak inversion only controlled $q$ for $q\le Q\le q^d$ at fixed $d$. The new proof does not impose that comparison. The more general `uniform_block_rigidity` only assumes the cap approximation for the functions and the following density condition at the indicated site.
+
+**Rigidity for a fixed twist.** Let $f$ be one-bounded and multiplicative. Suppose that for a fixed primitive character $\chi$ and a real $s$,
+$$
+\mathcal D(f,\chi n^{is};X)^2=o(\log\log X).
+$$
+For each fixed polynomial height bound $X^D$, if $f$ admits primitive fits with conductor and squared distance at most $K$ for arbitrarily large $X$, then
+$$
+\operatorname{cond}(\chi)\le K,\qquad
+\mathcal D(f,\chi n^{is};Y)^2\le K\quad\text{for every }Y.
+$$
+In particular, under the displayed density condition, strong nonpretentiousness is equivalent to unbounded distance from this one fixed twist. Without that condition the equivalence is not asserted.
+
+[Divergence](../AffineElliott/Divergence.lean) gives the proof. The separation estimate identifies the primitive characters. For each fixed $\rho>0$ a frequency gap at least $\rho$ costs at least $c(\rho)\log\log X$. Raise the quotient of the twists to a fixed power $m>400/\rho$ and use the large-gap estimate. The power multiplies the cost by at most $m^2$, including on nonunits. The original cost between the two fits is $o(\log\log X)$ by the triangle bound with a disk-valued center. Thus the heights in the bounded fits approach $s$. At any fixed prime cutoff $Y$ use monotonicity and continuity in the height. Passage to primitive characters for a fixed imprimitive test has bounded cost.
+
+**Application.** Choose a truncation depth so that the two errors, between the limiting mean and the truncated mean and between the truncated mean and a dyadic sample, cost at most $\delta/4$ each. The same depth works on arbitrarily large integer multiples of $M Q^{J+3}$. Apply Theorem 1.1 to those samples with $y_j=X$. The resulting $K$ depends only on the fixed data, and the height is eventually at most $X^k$. For each fixed $Q$ the initial upper bound $2\sum_{p\mid Q}1/p$ is finite, so the density condition holds with $s=0$. The rigidity argument removes that dependence on $Q$.

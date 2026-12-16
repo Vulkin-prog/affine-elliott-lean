@@ -94,3 +94,4 @@ public import AffineElliott.Stretched
 public import AffineElliott.AsymptoticElliott
 public import AffineElliott.CorrectedElliott
 public import AffineElliott.IndependentCuts
+public import AffineElliott.UniformConductor

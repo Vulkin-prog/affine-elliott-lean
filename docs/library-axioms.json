@@ -13786,6 +13786,15 @@
     "file": "AffineElliott/PolynomialSplit.lean",
     "kind": "def"
   },
+  "AffineElliott.ThinDistance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Divergence.lean",
+    "kind": "def"
+  },
   "AffineElliott.TwistSavings": {
     "axioms": [
       "Classical.choice",
@@ -16866,6 +16875,15 @@
     "file": "AffineElliott/CubeCoordinates.lean",
     "kind": "theorem"
   },
+  "AffineElliott.continuous_twist_distance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Divergence.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.conv_at": {
     "axioms": [
       "Classical.choice",
@@ -18882,6 +18900,15 @@
     "file": "AffineElliott/Repel.lean",
     "kind": "theorem"
   },
+  "AffineElliott.dyadic_fit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/UniformConductor.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.dyadic_repulsion": {
     "axioms": [
       "Classical.choice",
@@ -20267,6 +20294,15 @@
     "file": "AffineElliott/DriftScales.lean",
     "kind": "theorem"
   },
+  "AffineElliott.frequent_dyadic": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/UniformConductor.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.fromPrimes": {
     "axioms": [
       "Classical.choice",
@@ -20382,6 +20418,15 @@
       "propext"
     ],
     "file": "AffineElliott/ShiftSquare.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.gap_fraction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Divergence.lean",
     "kind": "theorem"
   },
   "AffineElliott.generalArithmetic": {
@@ -29740,6 +29785,24 @@
     "file": "AffineElliott/Progression.lean",
     "kind": "def"
   },
+  "AffineElliott.rigid_distance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Divergence.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.rigid_fits": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Divergence.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.root_product": {
     "axioms": [
       "Classical.choice",
@@ -33042,6 +33105,15 @@
     "file": "AffineElliott/Cutoff.lean",
     "kind": "theorem"
   },
+  "AffineElliott.strong_iff_unbounded": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Divergence.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.strong_marked_prefix": {
     "axioms": [
       "Classical.choice",
@@ -33488,6 +33560,15 @@
       "propext"
     ],
     "file": "AffineElliott/LogDivisors.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.thin_of_bounded": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Divergence.lean",
     "kind": "theorem"
   },
   "AffineElliott.tile_integrable": {
@@ -34116,6 +34197,15 @@
     "file": "AffineElliott/Halasz.lean",
     "kind": "theorem"
   },
+  "AffineElliott.twist_distance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Divergence.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.twist_inverse": {
     "axioms": [
       "Classical.choice",
@@ -34249,6 +34339,24 @@
       "propext"
     ],
     "file": "AffineElliott/LocalMass.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.uniform_block_rigidity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/UniformConductor.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.uniform_conductor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/UniformConductor.lean",
     "kind": "theorem"
   },
   "AffineElliott.uniform_interval": {
