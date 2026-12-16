@@ -1,4 +1,4 @@
-/- Modified for complex arrays and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
+/- Modified for complex arrays, flexible growth and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
 module
 
 public import Chowla.Terminal.Clean
@@ -13,6 +13,9 @@ import Mathlib.Tactic.Ring
 set_option autoImplicit false
 noncomputable section
 namespace Chowla.Terminal
+set_option linter.concreteInstances false
+variable [Chowla.Terminal.Pace]
+
 open OAI.Erdos3 OAI.Erdos3.RationalFilteredNilmanifold
 open OAI.Erdos3.VectorPolynomial Module Real
 open Direct StepDrop Chowla.Pair
@@ -44,11 +47,11 @@ theorem vertical_drop (hb : 0 < b) (s d k n A : ℕ) (hk : 1 ≤ k) (hn : 1 ≤ 
   obtain ⟨S₁,K₁,h₁⟩ := hel.drop k s r hk
   obtain ⟨S₂,K₂,h₂⟩ := hel.drop k A' k' hk
   refine ⟨max S₁ S₂,max K₁ K₂,?_⟩
-  filter_upwards [log_rad_tendsto.eventually_ge_atTop 1, h₁, h₂, hpro,
+  filter_upwards [tempo_tendsto.eventually_ge_atTop 1, h₁, h₂, hpro,
     clean (a:=a) (B:=B) (C:=C) (j:=j) hb s d (k+2) l A hc] with D hx h₁ h₂ hpro hclean
   intro G hG
   obtain ⟨V,f,T,E,hb',_,hl,ht,_,hg,hc'⟩ := hG.data
-  have hgeom := GeometryComplexityLE.mono G.model hG.geometry (log_le_log (rate_pos ..) (rate_mono hx hkl))
+  have hgeom := GeometryComplexityLE.mono G.model hG.geometry (log_le_log (boost_pos ..) (boost_mono hx hkl))
 
 
   rcases hclean hgeom hG.center hg hc' with ho | ⟨E',hgraph,hlink⟩

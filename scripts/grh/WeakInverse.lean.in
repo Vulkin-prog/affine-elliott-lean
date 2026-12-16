@@ -53,6 +53,7 @@ import AffineElliott.PowerRanges
 import AffineElliott.ZeroStep
 import AffineElliott.PowerPeak
 import AffineElliott.PowerTorus
+import AffineElliott.Stretched
 import New.Main
 
 /-! Compose the two checked proofs outside the default dependency graph. -/
@@ -1354,3 +1355,22 @@ theorem terminal_small_unconditional
 end AffineElliott
 end
 #print axioms AffineElliott.terminal_small_unconditional
+
+section
+-- terminal_stretched_unconditional
+namespace AffineElliott
+open Real LastBlock Chowla.Terminal
+open Chowla (Signal)
+variable {X Z : ℕ → ℝ} {σ : ℕ → Signal} {E a b B C : ℝ}
+
+theorem terminal_stretched_unconditional
+    (hs : ArrayControl X σ) (hn : Near X Z E)
+    (ha : 0 < a) (hb : 1000000 ≤ b) (hB : b ≤ B) (hC : 0 < C)
+    (j s m : ℕ) :
+    ∃ δ : ℝ, 0 < δ ∧ δ ≤ 1/2 ∧
+    ∀ᶠ i in atTop, ∀ P Q h S, Parameters (X i) (Z i) P Q h S a b B C →
+      maximal ⟨σ i,Z i,P,Q,h,S,j⟩ s m ((log P)^δ) ≤ 1/exp ((log P)^δ) :=
+  terminal_stretched nonvanishing hs hn ha hb hB hC j s m
+end AffineElliott
+end
+#print axioms AffineElliott.terminal_stretched_unconditional

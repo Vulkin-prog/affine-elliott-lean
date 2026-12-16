@@ -1,4 +1,4 @@
-/- Modified for complex arrays and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
+/- Modified for complex arrays, flexible growth and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
 module
 
 public import Chowla.Terminal.Vertical
@@ -29,6 +29,10 @@ variable {D : Scene} {V : Finset ℕ} {k l A : ℕ} {ι : Type*}
 
 variable {a b B C : ℝ} {j : ℕ}
 
+section
+set_option linter.concreteInstances false
+variable [Chowla.Terminal.Pace]
+
 /-- The last step of the argument is uniform in the rational geometry
 and in the number of vertices of the labelled graph. -/
 structure Inputs (F : Filter Scene) : Prop where
@@ -50,6 +54,9 @@ theorem Inputs.vertical_drop (h : Inputs (scenes a b B C j))
       (h.elimination s d hs) (h.projection s d hs) hc
   · exact ⟨0,0,Eventually.of_forall (fun _ _ hG => (hs hG.step).elim)⟩
 
+
+
+end
 
 theorem Inputs.descent (h : Inputs (scenes a b B C j))
     (hGRH : ErdosGRH.DirichletLNonvanishingRightOfHalf)

@@ -1,3 +1,4 @@
+/- Modified for complex arrays, flexible growth and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
 module
 
 public import Chowla.Forbidden.Native
@@ -11,6 +12,9 @@ noncomputable section
 open Filter Finset Real OAI.Erdos3
 open scoped TensorProduct
 namespace Chowla.Forbidden
+set_option linter.concreteInstances false
+variable [Chowla.Terminal.Pace]
+
 open Direct Terminal Lift MarkedGraph Ladder Levels
 
 attribute [local instance] Geometry.lie Geometry.algebra Geometry.topology
@@ -18,6 +22,7 @@ attribute [local instance] Geometry.lie Geometry.algebra Geometry.topology
 
 variable {a b B C : ℝ} {j : ℕ} {D : Scene}
 
+omit [Chowla.Terminal.Pace] in
 private lemma long_window {A : ℕ} {T Q h : ℝ}
     (hT : 1 ≤ T) (hq : 32 * Poly.interpolation A < Q) (hh : Q^5*T ≤ h) :
     (2*Q)^4 * max 1 (Poly.interpolation A * (2*T)) < h := by
@@ -28,6 +33,7 @@ private lemma long_window {A : ℕ} {T Q h : ℝ}
   apply lt_of_lt_of_le _ hh
   linarith only [mul_lt_mul_of_pos_right hq (show 0 < Q^4*T by positivity)]
 
+omit [Chowla.Terminal.Pace] in
 private lemma numerical {T T' N : ℝ} (d : ℕ) (hT : 32 ≤ T)
     (hN : T^(3*d+4) ≤ N) (hT' : T^(3*d+4) ≤ T') :
     32*(labelBound d ⌊T⌋₊ : ℝ) ≤ 1/T*N ∧
@@ -56,39 +62,39 @@ private lemma numerical {T T' N : ℝ} (d : ℕ) (hT : 32 ≤ T)
     linarith
 
 /-- The dimension and the polynomial degree are fixed. All label costs,
-the number of forms, and the density loss fit in one additional rate step. -/
+the number of forms, and the density loss fit in one additional boost step. -/
 theorem parameters (hb : 0 < b) (k d A : ℕ) (hk : 1 ≤ k) :
     ∀ᶠ D in scenes a b B C j,
-      (2*(D.Q:ℝ))^4 * max 1 (Poly.interpolation A * (2*rate D.x k)) < D.h ∧
-      32*(labelBound d ⌊rate D.x k⌋₊ : ℝ) ≤ 1/rate D.x k*D.U.card ∧
-      16*(formBound d ⌊rate D.x k⌋₊ : ℝ)*rate D.x k ≤ rate D.x (k+1) ∧
-      1/rate D.x (k+1) ≤ 1/rate D.x k/2 := by
+      (2*(D.Q:ℝ))^4 * max 1 (Poly.interpolation A * (2*boost D.x k)) < D.h ∧
+      32*(labelBound d ⌊boost D.x k⌋₊ : ℝ) ≤ 1/boost D.x k*D.U.card ∧
+      16*(formBound d ⌊boost D.x k⌋₊ : ℝ)*boost D.x k ≤ boost D.x (k+1) ∧
+      1/boost D.x (k+1) ≤ 1/boost D.x k/2 := by
   filter_upwards [Q_five_rate hb k, (Q_tendsto hb).eventually_gt_atTop
-    (32 * Poly.interpolation A), (rate_tendsto hk).eventually_ge_atTop 32,
-    rate_pow_card hb k (3*d+4),log_rad_tendsto.eventually_ge_atTop ((3*d+4:ℕ):ℝ)]
+    (32 * Poly.interpolation A), (boost_tendsto hk).eventually_ge_atTop 32,
+    rate_pow_card hb k (3*d+4),tempo_tendsto.eventually_ge_atTop ((3*d+4:ℕ):ℝ)]
     with D hh hq ht hn hr
   exact ⟨long_window (by linarith) hq hh,
-    numerical d ht hn (rate_nat_pow hr ((Nat.cast_nonneg _).trans hr) k)⟩
+    numerical d ht hn (boost_nat_pow hr ((Nat.cast_nonneg _).trans hr) k)⟩
 
 theorem eventually_native (hb : 0 < b) (s d k A : ℕ) (hk : 1 ≤ k) :
     ∀ᶠ D in scenes a b B C j, ∀ {G : Geometry s d} {ι : Type*} [Fintype ι]
       {E : Edges ι} {z : ι → ℕ} {f : ι → Word} (T : ι → Nil G),
-      Graph E z f D.U D.X D.h D.Q (1 / rate D.x k) →
+      Graph E z f D.U D.X D.h D.Q (1 / boost D.x k) →
       (∃ χ : G.L →ₗ[ℚ] ℚ, χ ≠ 0 ∧ Subdirect.Horizontal χ ∧
-        (∀ i, rationalLogHeight (χ (G.model.basis i)) ≤ log (rate D.x k)) ∧
-        ∃ V : Finset ι, D.Y ≤ rate D.x (k+1) * V.card ∧
-          ∀ i ∈ V, Horizontal.Approx χ (T i) A (z i) D.h (rate D.x k)) ∨
-      (∃ E' : Edges ι, E' ≤ E ∧ Graph E' z f D.U D.X D.h D.Q (1 / rate D.x (k+1)) ∧
-        Safe E' z T A D.h (rate D.x k) D.Q) := by
+        (∀ i, rationalLogHeight (χ (G.model.basis i)) ≤ log (boost D.x k)) ∧
+        ∃ V : Finset ι, D.Y ≤ boost D.x (k+1) * V.card ∧
+          ∀ i ∈ V, Horizontal.Approx χ (T i) A (z i) D.h (boost D.x k)) ∨
+      (∃ E' : Edges ι, E' ≤ E ∧ Graph E' z f D.U D.X D.h D.Q (1 / boost D.x (k+1)) ∧
+        Safe E' z T A D.h (boost D.x k) D.Q) := by
   filter_upwards [parameters hb k d A hk] with D hpar
   intro G ι hι E z f T hg
-  have ht := rate_pos D.x k
+  have ht := boost_pos D.x k
   rcases native hg (by positivity) T ht.le hpar.1 hpar.2.1 with
     ⟨χ,hχ,V,hv,hV⟩ | ⟨E',hs,hg',he⟩
   · obtain ⟨h₁,h₂,h₃⟩ := mem_forms.mp hχ
     refine .inl ⟨χ,h₁,h₂,fun i => Subdirect.logHeight_le (h₃ i)
       (by rw [Real.exp_log ht]; exact Nat.floor_le ht.le),V,?_,hV⟩
-    change 1 / rate D.x k * D.Y < _ at hv
+    change 1 / boost D.x k * D.Y < _ at hv
     rw [one_div,inv_mul_eq_div,div_lt_iff₀ ht] at hv
     exact hv.le.trans (by
       rw [mul_right_comm]

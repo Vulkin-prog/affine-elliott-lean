@@ -1,4 +1,4 @@
-/- Modified for complex arrays and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
+/- Modified for complex arrays, flexible growth and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
 module
 
 public import Chowla.Terminal.Pair
@@ -12,6 +12,9 @@ import Mathlib.Tactic.Ring
 set_option autoImplicit false
 noncomputable section
 namespace Chowla.Terminal
+set_option linter.concreteInstances false
+variable [Chowla.Terminal.Pace]
+
 open OAI.Erdos3 OAI.Erdos3.RationalFilteredNilmanifold
 open OAI.Erdos3.VectorPolynomial Module Real
 open Direct StepDrop Chowla.Pair
@@ -36,6 +39,6 @@ def Links {ι : Type*} (D : Scene) (G : Geometry s d)
     (z : ι → ℕ) (T : ι → Nil G) (E : Lift.Edges ι) (l : ℕ) : Prop :=
   ∀ ⦃i n p q⦄, (p,q) ∈ E i n →
     Linked G D.h (z i) (z n) p q (T i) (T n) (MarkedGraph.width D.h D.Q)
-      (log (rate D.x l))
+      (log (boost D.x l))
 
 end Chowla.Terminal

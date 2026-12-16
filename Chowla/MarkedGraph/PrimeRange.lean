@@ -1,4 +1,4 @@
-/- Modified for complex arrays and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
+/- Modified for complex arrays, flexible growth and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
 module
 
 public import Chowla.MarkedGraph.Scales
@@ -15,12 +15,16 @@ noncomputable section
 open Filter
 open scoped Topology
 namespace Chowla.Terminal
+set_option linter.concreteInstances false
+variable [Chowla.Terminal.Pace]
+
 open Levels Ladder Law MarkedGraph Real
 
 
 variable {a b B C : ℝ} {j : ℕ} {D : Scene}
 
 
+omit [Chowla.Terminal.Pace] in
 theorem Scene.Window.PQ (w : D.Window a b B C) (hb : 4 ≤ b) :
     2 * D.P ≤ D.Q := by
   have hp : 2 ≤ (D.P:ℝ) := by exact_mod_cast w.posP
@@ -34,6 +38,7 @@ theorem Scene.Window.PQ (w : D.Window a b B C) (hb : 4 ≤ b) :
   have hle' : 2*(D.P:ℝ) ≤ D.Q := by nlinarith only [hle,hp]
   exact_mod_cast hle'
 
+omit [Chowla.Terminal.Pace] in
 theorem Scene.Window.card_bound (w : D.Window a b B C) :
     (D.Q:ℝ) ≤ D.U.card * (R D.x)^5 := by
   have hq := w.Q_pos
@@ -48,6 +53,7 @@ theorem Scene.Window.card_bound (w : D.Window a b B C) :
   rw [div_le_div_iff₀ (by positivity) hq,one_mul] at hu
   exact hu
 
+omit [Chowla.Terminal.Pace] in
 theorem Scene.Window.graph_primes (w : D.Window a b B C) (hb : 4 ≤ b) :
     MarkedGraph.Primes D.S D.U D.Q := by
   have hc : 0 < (D.U.card:ℝ) * (R D.x)^5 := w.Q_pos.trans_le w.card_bound
@@ -62,6 +68,7 @@ theorem Scene.Window.graph_primes (w : D.Window a b B C) (hb : 4 ≤ b) :
     exact ⟨by exact_mod_cast hl,by exact_mod_cast hu.le⟩
   · exact Finset.card_pos.mp (Nat.cast_pos.mp (pos_of_mul_pos_left hc (by positivity)))
 
+omit [Chowla.Terminal.Pace] in
 theorem Scene.Window.step_ge (w : D.Window a b B C) (hb : 4 ≤ b) :
     (D.P:ℝ) ≤ step D.h D.Q := by
   have hPQ := w.PQ hb
@@ -77,6 +84,7 @@ theorem Scene.Window.step_ge (w : D.Window a b B C) (hb : 4 ≤ b) :
     _ = (D.Q:ℝ)^20 := by ring
     _ ≤ _ := w.long
 
+omit [Chowla.Terminal.Pace] in
 theorem scene_step : ∀ᶠ D in scenes a b B C j, (step D.h D.Q:ℝ) ≤ exp (log D.h) := by
   filter_upwards [window,scene_scale] with D hw hs
   rw [Real.exp_log (Nat.cast_pos.mpr hw.1.h_pos)]
@@ -84,15 +92,15 @@ theorem scene_step : ∀ᶠ D in scenes a b B C j, (step D.h D.Q:ℝ) ≤ exp (l
     linarith only [hw.1.Q_two])).trans hs.step_le
 
 theorem rate_pow_card (hb : 0 < b) (l K : ℕ) :
-    ∀ᶠ D in scenes a b B C j, (rate D.x l)^K ≤ D.U.card := by
+    ∀ᶠ D in scenes a b B C j, (boost D.x l)^K ≤ D.U.card := by
   filter_upwards [window,rate_pow_Q hb (max l 1) (K+5),
-    log_rad_tendsto.eventually_ge_atTop 1] with D hw hq hr
+    tempo_tendsto.eventually_ge_atTop 1] with D hw hq hr
   have hp := zero_lt_one.trans_le hw.1.scale
-  have h₁ := rate_mono hr (le_max_left l 1)
-  have h₂ := rate_mono hr (le_max_right l 1)
-  rw [rate_one hp] at h₂
+  have h₁ := boost_mono hr (le_max_left l 1)
+  have h₂ := boost_mono hr (le_max_right l 1)
+  have h₂ := (boost_first hp).trans h₂
   refine le_of_mul_le_mul_right (le_trans ?_ (hq.trans hw.1.card_bound)) (by positivity)
   rw [pow_add]
-  exact mul_le_mul (pow_le_pow_left₀ (rate_pos ..).le h₁ _) (pow_le_pow_left₀ hp.le h₂ _)
-    (by positivity) (pow_nonneg (rate_pos ..).le _)
+  exact mul_le_mul (pow_le_pow_left₀ (boost_pos ..).le h₁ _) (pow_le_pow_left₀ hp.le h₂ _)
+    (by positivity) (pow_nonneg (boost_pos ..).le _)
 end Chowla.Terminal

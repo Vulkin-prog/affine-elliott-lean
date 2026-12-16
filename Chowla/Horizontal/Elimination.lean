@@ -1,3 +1,4 @@
+/- Modified for complex arrays, flexible growth and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
 module
 
 public import Chowla.Horizontal.Descent
@@ -10,6 +11,9 @@ set_option autoImplicit false
 
 open Filter
 namespace Chowla.Horizontal
+set_option linter.concreteInstances false
+variable [Chowla.Terminal.Pace]
+
 open Terminal
 
 theorem elimination (a b B C : ℝ) (j s d : ℕ) :

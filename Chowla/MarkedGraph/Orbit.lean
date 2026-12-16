@@ -1,4 +1,4 @@
-/- Modified for complex arrays and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
+/- Modified for complex arrays, flexible growth and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
 module
 
 public import Chowla.MarkedGraph.Piece
@@ -17,6 +17,9 @@ noncomputable section
 open Filter
 open scoped Topology
 namespace Chowla.Terminal
+set_option linter.concreteInstances false
+variable [Chowla.Terminal.Pace]
+
 open Levels Ladder Law MarkedGraph Real
 
 
@@ -29,6 +32,7 @@ open scoped TensorProduct
 attribute [local instance] Geometry.lie Geometry.algebra Geometry.topology
   Geometry.topologicalAdd Geometry.continuousSMul Geometry.hausdorff
 
+omit [Chowla.Terminal.Pace] in
 theorem NativeTest.piece {s d h z : ℕ} {G : Geometry s d} {p : ℝ} {f : Word}
     (ht : NativeTest G h p z f) :
     ∃ u, NativeWord s p u ∧ Piece (exp p) u f := by
@@ -47,10 +51,10 @@ theorem native_graph_of (ha : 0 < a) (hb : 1000000 ≤ b) (hB : b ≤ B) (hC : 0
     (j s k t : ℕ) (hs : 1 ≤ s) (hk : 1 ≤ k) (hdet : NativeDetector s) :
     ∀ᶠ D in scenes a b B C j, ∀ {d : ℕ} {G : Geometry s d}
       (V : Finset ℕ) (f : V → Word),
-      Blocks D.X D.h (fun i : V => i.val) → D.Y ≤ rate D.x k * V.card →
-      (∀ i : V, D.Large (rate D.x k) i.val (f i)) →
-      (∀ i : V, NativeTest G D.h (log (rate D.x t)) i.val (f i)) →
-        ∃ E, Graph E (fun i : V => i.val) f D.U D.X D.h D.Q (1 / rate D.x (k+2)) := by
+      Blocks D.X D.h (fun i : V => i.val) → D.Y ≤ boost D.x k * V.card →
+      (∀ i : V, D.Large (boost D.x k) i.val (f i)) →
+      (∀ i : V, NativeTest G D.h (log (boost D.x t)) i.val (f i)) →
+        ∃ E, Graph E (fun i : V => i.val) f D.U D.X D.h D.Q (1 / boost D.x (k+2)) := by
   obtain ⟨c,A,hA,hword⟩ := hdet
   let l := max (k+3) ((t+2)*A)
   have hA' : 1 ≤ A := by omega
@@ -58,29 +62,29 @@ theorem native_graph_of (ha : 0 < a) (hb : 1000000 ≤ b) (hB : b ≤ B) (hC : 0
     have h₁ := Nat.mul_le_mul_left (t+2) hA'
     omega
   filter_upwards [graph ha hb hB hC j s c k l hs hk (le_max_left _ _),
-    log_rad_tendsto.eventually_ge_atTop 2, large_x.eventually (rate_comp (t+1) A)]
+    tempo_tendsto.eventually_ge_atTop 2, large_x.eventually (boost_comp (t+1) A)]
     with D hgraph hr hc
   intro d G V f hv hy hlarge hmodel
   apply hgraph V f hv hy hlarge
   intro a _ b _ i n x
-  have hr' : 1 ≤ log (R D.x) := by linarith only [hr]
-  have hmon : log (rate D.x t) ≤ log (rate D.x (t+1)) :=
-    Real.log_le_log (rate_pos ..) (rate_mono hr' (by omega))
-  have hlow : 2 ≤ log (rate D.x (t+1)) := by
-    rw [rate,Real.log_exp]
+  have hr' : 1 ≤ tempo D.x := by linarith only [hr]
+  have hmon : log (boost D.x t) ≤ log (boost D.x (t+1)) :=
+    Real.log_le_log (boost_pos ..) (boost_mono hr' (by omega))
+  have hlow : 2 ≤ log (boost D.x (t+1)) := by
+    rw [boost,Real.log_exp]
     exact hr.trans (le_self_pow₀ hr' (by omega))
   obtain ⟨u,hu,he⟩ := (hmodel i).piece
   obtain ⟨v,hv',he'⟩ := (hmodel n).piece
   apply he.allowed he'
   · apply hword hlow _ (hu.mono hmon) (hv'.mono hmon)
     apply hc.trans
-    rw [rate,Real.log_exp]
+    rw [boost,Real.log_exp]
     exact pow_le_pow_right₀ hr' (le_max_right _ _)
   · intro m
     rw [productWord,norm_mul,norm_star]
     exact (mul_le_of_le_one_left (norm_nonneg _) (hu.bound _)).trans (hv'.bound _)
-  · rw [Real.exp_log (rate_pos ..)]
-    exact (rate_nat_pow (by simpa using hr) (zero_le_one.trans hr') t).trans
-      (rate_mono hr' (hle.trans (le_max_right _ _)))
+  · rw [Real.exp_log (boost_pos ..)]
+    exact (boost_nat_pow (by simpa using hr) (zero_le_one.trans hr') t).trans
+      (boost_mono hr' (hle.trans (le_max_right _ _)))
 
 end Chowla.Terminal

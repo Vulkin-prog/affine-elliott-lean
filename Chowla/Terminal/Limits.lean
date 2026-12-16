@@ -1,4 +1,4 @@
-/- Modified for complex arrays and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
+/- Modified for complex arrays, flexible growth and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
 module
 
 public import Chowla.Terminal.Locations
@@ -79,3 +79,105 @@ theorem rate_lt_P (ha : 0 < a) (k : ℕ) :
     ∀ᶠ D in scenes a b B C j, rate D.x k < D.P := by
   filter_upwards [large_x.eventually (rate_lt_exp k ha), lower_exp (a:=a)] with D h h'
   exact h.trans_le h'
+
+/-- A second loss parameter. The default is the one used by the original
+descent. The bound on every fixed power admits a diagonal argument. -/
+class Pace where
+  size : ℝ → ℝ
+  major : ∀ x, log (R x) ≤ size x
+  slow : ∀ n : ℕ, ∀ᶠ x in atTop, size x ^ n < R x
+
+instance (priority := low) basePace : Pace where
+  size x := log (R x)
+  major _ := le_rfl
+  slow n := by
+    filter_upwards [rate_lt_exp n (by norm_num : (0:ℝ) < 1)] with x hx
+    simpa using exp_lt_exp.mp hx
+
+section
+
+set_option linter.concreteInstances false
+variable [Pace]
+
+def tempo (x : ℝ) := Pace.size x
+
+theorem tempo_large : Tendsto tempo atTop atTop :=
+  tendsto_atTop_mono (fun x => Pace.major x) tendsto_log_R
+
+def boost (x : ℝ) (k : ℕ) := exp ((tempo x)^k)
+
+variable {x : ℝ} {k m : ℕ}
+
+@[simp] theorem boost_pos (x : ℝ) (k : ℕ) : 0 < boost x k := exp_pos _
+
+theorem boost_first (hx : 0 < R x) : R x ≤ boost x 1 := by
+  rw [boost,pow_one]
+  exact (log_le_iff_le_exp hx).mp (Pace.major x)
+
+theorem boost_ge_one (hx : 1 ≤ R x) (k : ℕ) : 1 ≤ boost x k :=
+  Real.one_le_exp_iff.mpr (pow_nonneg ((Real.log_nonneg hx).trans (Pace.major x)) _)
+
+theorem boost_mono (hx : 1 ≤ tempo x) (hm : k ≤ m) :
+    boost x k ≤ boost x m :=
+  exp_le_exp.mpr (pow_le_pow_right₀ hx hm)
+
+theorem boost_pow {A : ℝ} (ha : A ≤ tempo x) (hx : 0 ≤ tempo x) (k : ℕ) :
+    boost x k ^ A ≤ boost x (k+1) := by
+  rw [boost, boost, ← exp_mul, exp_le_exp, pow_succ]
+  exact mul_le_mul_of_nonneg_left ha (pow_nonneg hx _)
+
+
+theorem boost_nat_pow {A : ℕ} (ha : (A:ℝ) ≤ tempo x)
+    (hx : 0 ≤ tempo x) (k : ℕ) :
+    boost x k ^ A ≤ boost x (k+1) := by
+  rw [← Real.rpow_natCast]
+  exact boost_pow ha hx k
+
+theorem boost_max_mul (hx : 2 ≤ tempo x) (a b : ℕ) :
+    boost x a * boost x b ≤ boost x (max a b + 1) := by
+  have hx' : 1 ≤ tempo x := by linarith
+  have h₁ := boost_mono hx' (le_max_left a b)
+  have h₂ := boost_mono hx' (le_max_right a b)
+  refine (mul_le_mul h₁ h₂ (boost_pos ..).le (boost_pos ..).le).trans ?_
+  rw [← sq]
+  exact boost_nat_pow (by simpa using hx) (by linarith) _
+
+theorem boost_lt_exp (k : ℕ) {a : ℝ} (ha : 0 < a) :
+    ∀ᶠ x : ℝ in atTop, boost x k < exp (a*R x) := by
+  filter_upwards [Pace.slow (k+1), tempo_large.eventually_ge_atTop (1/a)] with x hx ht
+  change tempo x ^ (k+1) < R x at hx
+  have h₀ := (by positivity : 0 < 1/a).trans_le ht
+  rw [div_le_iff₀ ha] at ht
+  apply exp_lt_exp.mpr
+  rw [pow_succ] at hx
+  linarith only [mul_lt_mul_of_pos_left hx ha,
+    mul_le_mul_of_nonneg_left ht (pow_nonneg h₀.le k)]
+
+theorem boost_atTop (k : ℕ) (hk : 0 < k) :
+    Tendsto (fun x => boost x k) atTop atTop :=
+  Real.tendsto_exp_atTop.comp ((tendsto_pow_atTop hk.ne').comp tempo_large)
+
+theorem boost_comp (k m : ℕ) :
+    ∀ᶠ x : ℝ in atTop, (log (boost x k) + m)^m ≤ log (boost x ((k+1)*m)) := by
+  filter_upwards [tempo_large.eventually_ge_atTop ((m:ℝ)+1)] with x hx
+  simp only [boost,Real.log_exp,pow_mul,pow_succ]
+  have hl : 1 ≤ tempo x := by linarith [Nat.cast_nonneg (α:=ℝ) m]
+  have hl' : 0 ≤ tempo x := by linarith
+  exact pow_le_pow_left₀ (by positivity)
+    (by nlinarith [one_le_pow₀ (n:=k) hl]) _
+
+theorem tempo_tendsto : Tendsto (fun D => tempo D.x) (scenes a b B C j) atTop :=
+  tempo_large.comp large_x
+
+theorem boost_tendsto {k : ℕ} (hk : 0 < k) :
+    Tendsto (fun D => boost D.x k) (scenes a b B C j) atTop :=
+  (boost_atTop k hk).comp large_x
+
+theorem boost_lt_P (ha : 0 < a) (k : ℕ) :
+    ∀ᶠ D in scenes a b B C j, boost D.x k < D.P := by
+  filter_upwards [large_x.eventually (boost_lt_exp k ha), lower_exp] with D h h'
+  exact h.trans_le h'
+
+end
+
+end Chowla.Terminal

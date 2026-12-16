@@ -1,4 +1,4 @@
-/- Modified for complex arrays and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
+/- Modified for complex arrays, flexible growth and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
 module
 
 public import Chowla.Terminal.Linked
@@ -13,6 +13,9 @@ import Mathlib.Tactic.Ring
 set_option autoImplicit false
 noncomputable section
 namespace Chowla.Terminal
+set_option linter.concreteInstances false
+variable [Chowla.Terminal.Pace]
+
 open OAI.Erdos3 OAI.Erdos3.RationalFilteredNilmanifold
 open OAI.Erdos3.VectorPolynomial Module Real
 open Direct StepDrop Chowla.Pair
@@ -32,14 +35,14 @@ variable {D : Scene} {k l n A : ℕ} {ι : Type*}
 /-- A deficient projection produces an approximation in a previously
 excluded cofactor window. The diameter, height, and denominators of the
 approximation all fit in the same enlarged budget. -/
-theorem links_of_safe [Fintype ι] (h₀ : 0 < D.h) (hr : 0 ≤ log (rate D.x l))
-    (hgeom : G.model.GeometryComplexityLE (log (rate D.x l)))
+theorem links_of_safe [Fintype ι] (h₀ : 0 < D.h) (hr : 0 ≤ log (boost D.x l))
+    (hgeom : G.model.GeometryComplexityLE (log (boost D.x l)))
     (hcent : Module.finrank ℚ (LieAlgebra.center ℚ G.L) = 1)
-    (h₁ : (log (rate D.x l)+2)^30 ≤ log (rate D.x k))
-    (h₂ : (log (rate D.x l)+A)^A ≤ log (rate D.x k))
+    (h₁ : (log (boost D.x l)+2)^30 ≤ log (boost D.x k))
+    (h₂ : (log (boost D.x l)+A)^A ≤ log (boost D.x k))
     (hc : AlignedBound s A)
-    (hgraph : Graph E z f D.U D.X D.h D.Q (1 / rate D.x n))
-    (hs : Safe E z T s D.h (rate D.x k) D.Q)
+    (hgraph : Graph E z f D.U D.X D.h D.Q (1 / boost D.x n))
+    (hs : Safe E z T s D.h (boost D.x k) D.Q)
     (h : Comparisons D G z T E l) :
     Links D G z T E l := by
   intro i j p q he
@@ -47,13 +50,13 @@ theorem links_of_safe [Fintype ι] (h₀ : 0 < D.h) (hr : 0 ≤ log (rate D.x l)
   rcases pair_alternatives G hcent hr hgeom hK hE with
     ⟨o,χ,hχ,hhor,hχ',ho⟩ | hg
   · exfalso
-    have hm : χ ∈ forms G.model.basis ⌊rate D.x k⌋₊ := by
-      rw [← exp_log (rate_pos ..),mem_forms_exp]
+    have hm : χ ∈ forms G.model.basis ⌊boost D.x k⌋₊ := by
+      rw [← exp_log (boost_pos ..),mem_forms_exp]
       exact ⟨hχ,hhor,fun j => (hχ' j).trans h₁⟩
 
 
-    have hB : exp ((log (rate D.x l)+A)^A) ≤ rate D.x k :=
-      (exp_le_exp.mpr h₂).trans_eq (exp_log (rate_pos ..))
+    have hB : exp ((log (boost D.x l)+A)^A) ≤ boost D.x k :=
+      (exp_le_exp.mpr h₂).trans_eq (exp_log (boost_pos ..))
     obtain ⟨hp,hq⟩ := hgraph.positions.labels he
     have hq₀ := hgraph.positions.qpos
     cases o
@@ -69,23 +72,24 @@ theorem links_of_safe [Fintype ι] (h₀ : 0 < D.h) (hr : 0 ≤ log (rate D.x l)
 given the input edge density and the log-height exponent. -/
 def reserve (n l A : ℕ) : ℕ := max (n+1) (max ((l+1)*30) ((l+1)*A))
 
+omit [Chowla.Terminal.Pace] in
 theorem reserve_ge (n l A : ℕ) : n+1 ≤ reserve n l A := le_max_left ..
 
 
 theorem reserve_bounds (n l A : ℕ) :
     ∀ᶠ x : ℝ in atTop,
-      (log (rate x l)+2)^30 ≤ log (rate x (reserve n l A)) ∧
-      (log (rate x l)+A)^A ≤ log (rate x (reserve n l A)) := by
-  filter_upwards [rate_comp l 30,rate_comp l A,tendsto_log_R.eventually_ge_atTop 1,
+      (log (boost x l)+2)^30 ≤ log (boost x (reserve n l A)) ∧
+      (log (boost x l)+A)^A ≤ log (boost x (reserve n l A)) := by
+  filter_upwards [boost_comp l 30,boost_comp l A,tempo_large.eventually_ge_atTop 1,
     R_tendsto.eventually_ge_atTop 1] with x ht hu hv hw
-  have hr := log_nonneg (rate_ge_one hw l)
+  have hr := log_nonneg (boost_ge_one hw l)
   constructor
-  · have hx : 0 ≤ log (rate x l)+2 := by linarith
-    have hh : (log (rate x l)+2)^30 ≤ (log (rate x l)+(↑(30:ℕ):ℝ))^30 :=
+  · have hx : 0 ≤ log (boost x l)+2 := by linarith
+    have hh : (log (boost x l)+2)^30 ≤ (log (boost x l)+(↑(30:ℕ):ℝ))^30 :=
       pow_le_pow_left₀ hx (by norm_num) _
-    exact (hh.trans ht).trans (log_le_log (rate_pos ..) (rate_mono hv
+    exact (hh.trans ht).trans (log_le_log (boost_pos ..) (boost_mono hv
       ((le_max_left ..).trans (le_max_right ..))))
-  · exact hu.trans (log_le_log (rate_pos ..) (rate_mono hv
+  · exact hu.trans (log_le_log (boost_pos ..) (boost_mono hv
       ((le_max_right ..).trans (le_max_right ..))))
 
 /-- The vertex set, orbit at each vertex, and the associated test are
@@ -94,29 +98,29 @@ theorem clean (hb : 0 < b) (s d n l A : ℕ) (hc : AlignedBound s A) :
     let k := reserve n l A
     ∀ᶠ D in scenes a b B C j, ∀ {G : Geometry s d} {ι : Type*} [Fintype ι]
       {E : Lift.Edges ι} {z : ι → ℕ} {f : ι → Word} {T : ι → Nil G},
-      G.model.GeometryComplexityLE (log (rate D.x l)) →
+      G.model.GeometryComplexityLE (log (boost D.x l)) →
       Module.finrank ℚ (LieAlgebra.center ℚ G.L) = 1 →
-      Graph E z f D.U D.X D.h D.Q (1 / rate D.x n) → Comparisons D G z T E l →
+      Graph E z f D.U D.X D.h D.Q (1 / boost D.x n) → Comparisons D G z T E l →
       Obstructed D G z T s (k+1) ∨
-        ∃ E' : Lift.Edges ι, Graph E' z f D.U D.X D.h D.Q (1 / rate D.x (k+1)) ∧
+        ∃ E' : Lift.Edges ι, Graph E' z f D.U D.X D.h D.Q (1 / boost D.x (k+1)) ∧
           Links D G z T E' l := by
 
 
   intro k
   have hn : n+1 ≤ k := reserve_ge ..
   have hk : 1 ≤ k := by omega
-  filter_upwards [window, log_rad_tendsto.eventually_ge_atTop 1,
+  filter_upwards [window, tempo_tendsto.eventually_ge_atTop 1,
     large_x.eventually (reserve_bounds n l A), eventually_native hb s d k s hk]
     with D hw hx hbounds hsel
   intro G ι _ E z f T hg hcent hgraph hcomp
-  have hr := rate_mono hx (show n ≤ k by omega)
-  have h₁ := graph_mono hgraph (one_div_le_one_div_of_le (rate_pos ..) hr)
+  have hr := boost_mono hx (show n ≤ k by omega)
+  have h₁ := graph_mono hgraph (one_div_le_one_div_of_le (boost_pos ..) hr)
   rcases hsel T h₁ with ⟨χ,hχ,hhor,hχ',V,hv,hV⟩ | ⟨E',hsub,hG,hSafe⟩
-  · have hR := rate_mono hx (Nat.le_succ k)
-    exact Or.inl ⟨χ,hχ,hhor,fun i => (hχ' i).trans (log_le_log (rate_pos ..) hR),
+  · have hR := boost_mono hx (Nat.le_succ k)
+    exact Or.inl ⟨χ,hχ,hhor,fun i => (hχ' i).trans (log_le_log (boost_pos ..) hR),
       V,hv,fun i hi => (hV i hi).mono hR⟩
   · exact Or.inr ⟨E',hG,links_of_safe hw.1.h_pos
-      (log_nonneg (rate_ge_one hw.1.scale l)) hg hcent hbounds.1 hbounds.2 hc
+      (log_nonneg (boost_ge_one hw.1.scale l)) hg hcent hbounds.1 hbounds.2 hc
       hG hSafe (hcomp.sub hsub)⟩
 
 end Chowla.Terminal

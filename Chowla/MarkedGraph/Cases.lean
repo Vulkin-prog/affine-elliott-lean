@@ -1,4 +1,4 @@
-/- Modified for complex arrays and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
+/- Modified for complex arrays, flexible growth and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
 module
 
 public import Chowla.MarkedGraph.Branches
@@ -16,6 +16,9 @@ noncomputable section
 open Filter
 open scoped Topology
 namespace Chowla.Terminal
+set_option linter.concreteInstances false
+variable [Chowla.Terminal.Pace]
+
 open Levels Ladder Law MarkedGraph Real
 
 
@@ -35,15 +38,15 @@ structure VerticalGraph (D : Scene) (G : Geometry s d) (K A : ℕ) : Prop where
   step : 2 ≤ s
   nonabelian : ¬ ∀ x y : G.L, ⁅x,y⁆ = 0
   center : Module.finrank ℚ (LieAlgebra.center ℚ G.L) = 1
-  geometry : G.model.GeometryComplexityLE (log (rate D.x K))
+  geometry : G.model.GeometryComplexityLE (log (boost D.x K))
   adapted : ∃ w : Fin d → ℕ, ∀ j,
     G.model.filtration.layer j = Submodule.span ℚ (G.model.basis '' {i | j ≤ w i})
   data : ∃ (V : Finset ℕ) (f : V → Word) (T : V → Nil G) (E : Lift.Edges V),
-    Blocks D.X D.h (fun i : V => i.val) ∧ D.Y ≤ rate D.x K * V.card ∧
-    (∀ i : V, D.Large (rate D.x K) i.val (f i)) ∧
-    (∀ i : V, Native G D.h (log (rate D.x K)) i.val (f i) (T i)) ∧
+    Blocks D.X D.h (fun i : V => i.val) ∧ D.Y ≤ boost D.x K * V.card ∧
+    (∀ i : V, D.Large (boost D.x K) i.val (f i)) ∧
+    (∀ i : V, Native G D.h (log (boost D.x K)) i.val (f i) (T i)) ∧
     (∀ i, VerticalTest (T i)) ∧
-    Graph E (fun i : V => i.val) f D.U D.X D.h D.Q (1 / rate D.x (K+2)) ∧
+    Graph E (fun i : V => i.val) f D.U D.X D.h D.Q (1 / boost D.x (K+2)) ∧
     Comparisons D G (fun i : V => i.val) T E ((K+3)*A)
 
 /-- On an adapted geometry the abelian, smaller-dimension and

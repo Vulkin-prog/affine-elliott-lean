@@ -131,3 +131,13 @@ arguments from Chowla/Vertical/{Central,Modes,Selection,Abelian}.lean by
 Vlado Vojdanovski (Apache-2.0, revision above). The frequency bounds
 depend separately on a fixed dimension cap. Blocks may select modes
 independently on their own geometries.
+
+Flexible growth in the terminal proof
+Chowla/Terminal/Limits.lean introduces a second growth parameter. The
+files listed as adapted in docs/array-source.json include changes in
+Adapted, Bipartition, Forbidden, Horizontal, MarkedGraph, PrimeTwist and
+Terminal to carry that parameter through the descent. Across these files,
+and in AffineElliott/FlexibleDescent.lean, the geometric arguments and
+the original descent are adapted from Vlado Vojdanovski's ordinary-chowla
+(Apache-2.0, revision identified above). The fixed exponent extraction
+is specific to the present application.

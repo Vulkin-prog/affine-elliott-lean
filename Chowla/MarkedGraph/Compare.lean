@@ -1,4 +1,4 @@
-/- Modified for complex arrays and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
+/- Modified for complex arrays, flexible growth and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
 module
 
 public import Chowla.MarkedGraph.Orbit
@@ -17,6 +17,9 @@ noncomputable section
 open Filter
 open scoped Topology
 namespace Chowla.Terminal
+set_option linter.concreteInstances false
+variable [Chowla.Terminal.Pace]
+
 open Levels Ladder Law MarkedGraph Real
 
 
@@ -35,7 +38,7 @@ def Comparisons {s d : ℕ} {ι : Type*} (D : Scene) (G : Geometry s d)
     (z : ι → ℕ) (T : ι → Nil G) (E : Lift.Edges ι) (l : ℕ) : Prop :=
   ∀ ⦃i n p q⦄, (p,q) ∈ E i n →
     Pair.Compared G D.h (z i) (z n) p q (T i) (T n) (MarkedGraph.width D.h D.Q)
-      (log (rate D.x l))
+      (log (boost D.x l))
 
 theorem Comparisons.sub {s d l : ℕ} {ι : Type*} {G : Geometry s d}
     {z : ι → ℕ} {T : ι → Nil G} {E E' : Lift.Edges ι}
@@ -48,8 +51,8 @@ theorem graph_comparisons (hb : 0 < b) (j s A k : ℕ) (hk : 1 ≤ k)
     ∀ᶠ D in scenes a b B C j, ∀ {d : ℕ} {G : Geometry s d} {ι : Type*} [Fintype ι]
       {z : ι → ℕ} {f : ι → Word} {E : Lift.Edges ι} (T : ι → Nil G) (w : Fin d → ℕ),
       (∀ j, G.model.filtration.layer j = Submodule.span ℚ (G.model.basis '' {i | j ≤ w i})) →
-      (∀ i, Native G D.h (log (rate D.x k)) (z i) (f i) (T i)) →
-      (∀ i, VerticalTest (T i)) → Graph E z f D.U D.X D.h D.Q (1 / rate D.x k) →
+      (∀ i, Native G D.h (log (boost D.x k)) (z i) (f i) (T i)) →
+      (∀ i, VerticalTest (T i)) → Graph E z f D.U D.X D.h D.Q (1 / boost D.x k) →
         Comparisons D G z T E ((k+1)*A) := by
   filter_upwards [scene_scale,comparison_budget hb A k hk] with D hs hbudget
   obtain ⟨hl,he,hw,ht⟩ := hbudget
@@ -66,18 +69,18 @@ theorem native_comparisons_of (ha : 0 < a) (hb : 1000000 ≤ b) (hB : b ≤ B) (
     ∀ᶠ D in scenes a b B C j, ∀ {d : ℕ} {G : Geometry s d} (V : Finset ℕ)
       (f : V → Word) (T : V → Nil G) (w : Fin d → ℕ),
       (∀ j, G.model.filtration.layer j = Submodule.span ℚ (G.model.basis '' {i | j ≤ w i})) →
-      Blocks D.X D.h (fun i : V => i.val) → D.Y ≤ rate D.x k * V.card →
-      (∀ i : V, D.Large (rate D.x k) i.val (f i)) →
-      (∀ i : V, Native G D.h (log (rate D.x k)) i.val (f i) (T i)) →
+      Blocks D.X D.h (fun i : V => i.val) → D.Y ≤ boost D.x k * V.card →
+      (∀ i : V, D.Large (boost D.x k) i.val (f i)) →
+      (∀ i : V, Native G D.h (log (boost D.x k)) i.val (f i) (T i)) →
       (∀ i, VerticalTest (T i)) →
-        ∃ E, Graph E (fun i : V => i.val) f D.U D.X D.h D.Q (1 / rate D.x (k+2)) ∧
+        ∃ E, Graph E (fun i : V => i.val) f D.U D.X D.h D.Q (1 / boost D.x (k+2)) ∧
           Comparisons D G (fun i : V => i.val) T E ((k+3)*A) := by
   filter_upwards [native_graph_of ha hb hB hC j s k k hs hk hdet,
     graph_comparisons (show 0 < b by linarith only [hb]) j s A (k+2) (by omega) hc,
-    log_rad_tendsto.eventually_ge_atTop 1] with D hg ht hr
+    tempo_tendsto.eventually_ge_atTop 1] with D hg ht hr
   intro d G V f T w hadapt hV hy hl hn hv
   obtain ⟨E,hE⟩ := hg (G:=G) V f hV hy hl (fun i => ⟨T i,hn i⟩)
-  have hmono := Real.log_le_log (rate_pos D.x k) (rate_mono hr (show k ≤ k+2 by omega))
+  have hmono := Real.log_le_log (boost_pos D.x k) (boost_mono hr (show k ≤ k+2 by omega))
   exact ⟨E,hE,ht T w hadapt (fun i => (hn i).mono hmono) hv hE⟩
 
 end Chowla.Terminal

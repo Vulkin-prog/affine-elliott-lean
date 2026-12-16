@@ -1,4 +1,4 @@
-/- Modified for complex arrays and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
+/- Modified for complex arrays, flexible growth and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
 module
 
 public import Chowla.Terminal.Limits
@@ -16,31 +16,41 @@ noncomputable section
 open Filter
 open scoped Topology
 namespace Chowla.Terminal
+set_option linter.concreteInstances false
+variable [Chowla.Terminal.Pace]
+
 open Levels Ladder Law MarkedGraph Real
 
 
 variable {a b B C : ℝ} {j : ℕ} {D : Scene}
 
 
+omit [Chowla.Terminal.Pace] in
 theorem Scene.Window.Q_two (w : D.Window a b B C) : 2 ≤ (D.Q:ℝ) := by
   exact_mod_cast w.posQ
 
+omit [Chowla.Terminal.Pace] in
 theorem Scene.Window.Q_pos (w : D.Window a b B C) : 0 < (D.Q:ℝ) := by linarith [w.Q_two]
 
+omit [Chowla.Terminal.Pace] in
 theorem Scene.Window.long (w : D.Window a b B C) : (D.Q:ℝ)^20 ≤ D.h := by
   exact_mod_cast w.length
 
+omit [Chowla.Terminal.Pace] in
 theorem Scene.Window.h_pos (w : D.Window a b B C) : 0 < D.h :=
   (pow_pos (zero_lt_two.trans_le w.posQ) 20).trans_le w.length
 
+omit [Chowla.Terminal.Pace] in
 theorem Scene.Window.Qh (w : D.Window a b B C) : (D.Q:ℝ) ≤ D.h :=
   (le_self_pow₀ (show 1 ≤ (D.Q:ℝ) by linarith only [w.Q_two])
     (by decide : 20 ≠ 0)).trans w.long
 
+omit [Chowla.Terminal.Pace] in
 theorem scene_long :
     ∀ᶠ D in scenes a b B C j, (D.Q:ℝ)^20 ≤ D.h :=
   window.mono fun _ hw => hw.1.long
 
+omit [Chowla.Terminal.Pace] in
 /-- The terminal height dominates every fixed power of the length,
 even when the upper exponent C depends on the number of slots. -/
 theorem height_power (K : ℕ) :
@@ -63,17 +73,18 @@ theorem height_power (K : ℕ) :
     mul_le_mul_of_nonneg_left w.upper (show 0 ≤ (K:ℝ)+1 by positivity)]
 
 theorem rate_lt_Q (hb : 0 < b) (l : ℕ) :
-    ∀ᶠ D in scenes a b B C j, rate D.x l < D.Q := by
-  filter_upwards [window,large_x.eventually (rate_lt_exp l hb)] with D hw hl
+    ∀ᶠ D in scenes a b B C j, boost D.x l < D.Q := by
+  filter_upwards [window,large_x.eventually (boost_lt_exp l hb)] with D hw hl
   exact hl.trans_le ((Real.exp_le_exp.mpr hw.1.lowerQ).trans_eq
     (Real.exp_log hw.1.Q_pos))
 
 theorem rate_pow_Q (hb : 0 < b) (l K : ℕ) :
-    ∀ᶠ D in scenes a b B C j, (rate D.x l)^K ≤ D.Q := by
-  filter_upwards [rate_lt_Q hb (l+1), log_rad_tendsto.eventually_ge_atTop (K:ℝ)]
+    ∀ᶠ D in scenes a b B C j, (boost D.x l)^K ≤ D.Q := by
+  filter_upwards [rate_lt_Q hb (l+1), tempo_tendsto.eventually_ge_atTop (K:ℝ)]
     with D hl hk
-  exact (rate_nat_pow hk ((Nat.cast_nonneg _).trans hk) l).trans hl.le
+  exact (boost_nat_pow hk ((Nat.cast_nonneg _).trans hk) l).trans hl.le
 
+omit [Chowla.Terminal.Pace] in
 theorem scene_scale :
     ∀ᶠ D in scenes a b B C j, MarkedGraph.Scale D.X D.h D.Q := by
   filter_upwards [window,height_power 1] with D hw hy

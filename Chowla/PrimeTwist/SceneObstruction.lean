@@ -1,3 +1,4 @@
+/- Modified for complex arrays, flexible growth and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
 module
 
 public import Chowla.PrimeTwist.LinksObstruction
@@ -20,6 +21,9 @@ open Filter Topology
 open scoped Classical
 
 namespace Chowla.PrimeTwist.Spectrum
+set_option linter.concreteInstances false
+variable [Chowla.Terminal.Pace]
+
 open Chowla.Terminal Chowla.Direct Chowla.MarkedGraph Chowla.Levels
 open OAI.Erdos3 Real ErdosGRH
 open scoped TensorProduct
@@ -38,8 +42,8 @@ theorem eventually_links_obstructed (hGRH : DirichletLNonvanishingRightOfHalf)
     ∃ A k' : ℕ, ∀ᶠ D in scenes a b B C j,
       ∀ {G : Geometry s d} {ι : Type u} [Fintype ι]
         {E : Chowla.Lift.Edges ι} {z : ι → ℕ} {f : ι → Word} (T : ι → Nil G),
-        (∃ x y : G.L, ⁅x,y⁆ ≠ 0) → G.model.GeometryComplexityLE (log (rate D.x l)) →
-        Graph E z f D.U D.X D.h D.Q (1 / rate D.x k) → Links D G z T E l →
+        (∃ x y : G.L, ⁅x,y⁆ ≠ 0) → G.model.GeometryComplexityLE (log (boost D.x l)) →
+        Graph E z f D.U D.X D.h D.Q (1 / boost D.x k) → Links D G z T E l →
         Obstructed D G z T A k' := by
   refine ⟨2*s,obstructionIndex (projectionCost k (l+1)),?_⟩
   exact eventually_links_obstructed_of.{u} hb s d k l (localProjection s d)

@@ -1,4 +1,4 @@
-/- Modified for complex arrays and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
+/- Modified for complex arrays, flexible growth and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
 module
 
 public import Chowla.MarkedGraph.PrimeRange
@@ -16,6 +16,9 @@ noncomputable section
 open Filter
 open scoped Topology
 namespace Chowla.Terminal
+set_option linter.concreteInstances false
+variable [Chowla.Terminal.Pace]
+
 open Levels Ladder Law MarkedGraph Real
 
 
@@ -24,6 +27,7 @@ variable {a b B C : ℝ} {j : ℕ} {D : Scene}
 
 open Chowla.Lift
 
+omit [Chowla.Terminal.Pace] in
 private theorem graph_numbers {T V U p : ℝ} (ht : 6400000 ≤ T) (hv : T^5 ≤ V)
     (hu : T^5 ≤ U) (hp : T^5 ≤ exp (p/16)) :
     128 * (5*exp (-p/16)) ≤ (1 / T * (1 / T) / 100)^2 ∧
@@ -44,23 +48,24 @@ private theorem graph_numbers {T V U p : ℝ} (ht : 6400000 ≤ T) (hv : T^5 ≤
 
 theorem scene_thresholds (hb : 0 < b) (k l : ℕ) (hk : 1 ≤ k) (hl : k+3 ≤ l) :
     ∀ᶠ D in scenes a b B C j,
-      128 * (5*exp (-(log (R D.x))^l/16)) ≤
-        (1/rate D.x k * (1/rate D.x k) / 100)^2 ∧
-      4 ≤ (1/rate D.x k * (1/rate D.x k) / 100)^2 * D.U.card ∧
-      1 / rate D.x (k+2) ≤ (1/rate D.x k * (1/rate D.x k) / 100)^2 / 4 := by
-  filter_upwards [rate_pow_card hb k 5, (rate_tendsto (k:=k) hk).eventually_ge_atTop 6400000,
-    log_rad_tendsto.eventually_ge_atTop 80] with D hu ht hr
-  have hr' : 1 ≤ log (R D.x) := by linarith
+      128 * (5*exp (-(tempo D.x)^l/16)) ≤
+        (1/boost D.x k * (1/boost D.x k) / 100)^2 ∧
+      4 ≤ (1/boost D.x k * (1/boost D.x k) / 100)^2 * D.U.card ∧
+      1 / boost D.x (k+2) ≤ (1/boost D.x k * (1/boost D.x k) / 100)^2 / 4 := by
+  filter_upwards [rate_pow_card hb k 5, (boost_tendsto (k:=k) hk).eventually_ge_atTop 6400000,
+    tempo_tendsto.eventually_ge_atTop 80] with D hu ht hr
+  have hr' : 1 ≤ tempo D.x := by linarith
   apply graph_numbers ht _ hu
-  · rw [rate,← Real.exp_nat_mul,Real.exp_le_exp]
+  · rw [boost,← Real.exp_natCast_mul,Real.exp_le_exp]
     push_cast
     have ht' := pow_le_pow_right₀ hr' (show k+1 ≤ l by omega)
     rw [pow_succ] at ht'
-    linarith only [ht',mul_le_mul_of_nonneg_left hr (show 0 ≤ (log (R D.x))^k by
+    linarith only [ht',mul_le_mul_of_nonneg_left hr (show 0 ≤ (tempo D.x)^k by
       exact pow_nonneg (zero_le_one.trans hr') _)]
-  · exact (rate_nat_pow (by norm_num; linarith) (zero_le_one.trans hr') k).trans
-      (rate_mono hr' (by omega))
+  · exact (boost_nat_pow (by norm_num; linarith) (zero_le_one.trans hr') k).trans
+      (boost_mono hr' (by omega))
 
+omit [Chowla.Terminal.Pace] in
 theorem graph_mono {ι : Type*} [Fintype ι] {E : Edges ι} {z : ι → ℕ}
     {f : ι → Word} {δ δ' : ℝ} (h : Graph E z f D.U D.X D.h D.Q δ)
     (hle : δ' ≤ δ) : Graph E z f D.U D.X D.h D.Q δ' := by

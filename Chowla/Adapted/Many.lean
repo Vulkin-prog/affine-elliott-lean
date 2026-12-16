@@ -1,3 +1,4 @@
+/- Modified for complex arrays, flexible growth and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
 module
 
 public import Chowla.Adapted.Niltest
@@ -12,6 +13,9 @@ set_option autoImplicit false
 open OAI.Erdos3 Module Real
 open scoped TensorProduct NNReal
 namespace Chowla.Adapted
+set_option linter.concreteInstances false
+variable [Chowla.Terminal.Pace]
+
 
 open Direct Terminal Filter Ladder
 attribute [local instance] Geometry.lie Geometry.algebra Geometry.topology
@@ -22,9 +26,11 @@ variable {s d : ℕ} {G : Geometry s d} {D : Scene} {h u : ℕ} {p q T : ℝ}
 def rebased (G : Geometry s d) (A : Control G.model p d) : Geometry s d :=
   { L := G.L, model := A.model }
 
+omit [Chowla.Terminal.Pace] in
 theorem vertical (A : Control G.model p d) (t : Nil G) :
     VerticalTest (G := rebased G A) (A.rebase t) ↔ VerticalTest (G := G) t := Iff.rfl
 
+omit [Chowla.Terminal.Pace] in
 theorem native (A : Control G.model p d) {t : Nil G} {f : ℕ → ℂ}
     (ht : Native G h p u f t) :
     Native (rebased G A) h ((p+12)^12) u f (A.rebase t) := by
@@ -35,6 +41,7 @@ theorem native (A : Control G.model p d) {t : Nil G} {f : ℕ → ℂ}
   exact ⟨A.rebase_complexity ht.complexity, ht.norm, l,r,m,hl,hr,hu,hm,
     hb.trans (exp_le_exp.mpr hle),hw⟩
 
+omit [Chowla.Terminal.Pace] in
 theorem geometry_of_many (hy : 0 < D.Y) (h : D.Many T (NativeTest G D.h p)) :
     G.model.GeometryComplexityLE p := by
   obtain ⟨V,_,hV,hg⟩ := h.data
@@ -46,6 +53,7 @@ theorem geometry_of_many (hy : 0 < D.Y) (h : D.Many T (NativeTest G D.h p)) :
   obtain ⟨_,⟨t,ht⟩,_⟩ := hg u hu
   exact ht.complexity.1
 
+omit [Chowla.Terminal.Pace] in
 theorem many (hy : 0 < D.Y) (h : D.Many T (NativeTest G D.h p))
     (hp : 0 ≤ p) (hq : (p+12)^12 ≤ q) {R : ℝ} (hR : T ≤ R) :
     ∃ G' : Geometry s d, (∃ w : Fin d → ℕ, ∀ j,
@@ -63,8 +71,8 @@ theorem eventually_bad (a b B C : ℝ) (j s d k : ℕ) :
       ∃ G' : Geometry s d, (∃ w : Fin d → ℕ, ∀ i,
         G'.model.filtration.layer i = Submodule.span ℚ (G'.model.basis '' {r | i ≤ w r})) ∧
         Bad D G' ((k+1)*12) := by
-  filter_upwards [window, large_x.eventually (rate_comp k 12),
-    log_rad_tendsto.eventually_ge_atTop 1] with D hw hq hr
+  filter_upwards [window, large_x.eventually (boost_comp k 12),
+    tempo_tendsto.eventually_ge_atTop 1] with D hw hq hr
   intro G h
   have hy : 0 < D.Y := by
     have hx : 0 < D.X := Nat.ceil_pos.mpr (zero_lt_one.trans hw.1.large)
@@ -72,16 +80,16 @@ theorem eventually_bad (a b B C : ℝ) (j s d k : ℕ) :
     have hh : 0 < D.h := (pow_pos hp 20).trans_le hw.1.length
     unfold Scene.Y MarkedGraph.height MarkedGraph.position
     positivity
-  have he : log (rate D.x k) + 12 = log (rate D.x k) + (↑(12:ℕ):ℝ) := by norm_num
-  exact many hy h (log_nonneg (rate_ge_one hw.1.scale k))
-    (by rw [he]; exact hq) (rate_mono hr (by omega))
+  have he : log (boost D.x k) + 12 = log (boost D.x k) + (↑(12:ℕ):ℝ) := by norm_num
+  exact many hy h (log_nonneg (boost_ge_one hw.1.scale k))
+    (by rw [he]; exact hq) (boost_mono hr (by omega))
 
 theorem eventually_many (a b B C : ℝ) (j s d k : ℕ) :
     ∃ k' : ℕ, ∀ᶠ D in scenes a b B C j, ∀ G : Geometry s d,
-      D.Many (rate D.x k) (NativeTest G D.h (log (rate D.x k))) →
+      D.Many (boost D.x k) (NativeTest G D.h (log (boost D.x k))) →
       ∃ G' : Geometry s d, (∃ w : Fin d → ℕ, ∀ i,
         G'.model.filtration.layer i = Submodule.span ℚ (G'.model.basis '' {r | i ≤ w r})) ∧
-        D.Many (rate D.x k') (NativeTest G' D.h (log (rate D.x k'))) :=
+        D.Many (boost D.x k') (NativeTest G' D.h (log (boost D.x k'))) :=
   ⟨(k+1)*12, eventually_bad a b B C j s d k⟩
 
 end Chowla.Adapted

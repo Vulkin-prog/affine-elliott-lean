@@ -1,4 +1,4 @@
-/- Modified for complex arrays and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
+/- Modified for complex arrays, flexible growth and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
 module
 
 public import Chowla.Terminal.Native
@@ -14,6 +14,9 @@ open scoped Topology
 noncomputable section
 open scoped Classical ComplexConjugate BigOperators
 namespace Chowla.Terminal
+set_option linter.concreteInstances false
+variable [Chowla.Terminal.Pace]
+
 open Levels Levels.Harmonic Ladder Law MarkedGraph
 
 
@@ -28,16 +31,16 @@ variable {s d : ℕ} {G : Geometry s d} {h u : ℕ} {p q : ℝ} {f : Word} {D : 
 /-- A single common geometry, with potentially different orbits, periods,
 cutoffs and observables at different vertices. -/
 def Bad (D : Scene) (G : Geometry s d) (k : ℕ) : Prop :=
-  D.Many (rate D.x k) (NativeTest G D.h (log (rate D.x k)))
+  D.Many (boost D.x k) (NativeTest G D.h (log (boost D.x k)))
 
 variable {k l S K : ℕ} {a b B C : ℝ} {j : ℕ}
 
-theorem Bad.mono (h : Bad D G k) (hx : 1 ≤ log (R D.x)) (hk : k ≤ l) :
+theorem Bad.mono (h : Bad D G k) (hx : 1 ≤ tempo D.x) (hk : k ≤ l) :
     Bad D G l := by
-  have hr := rate_mono hx hk
+  have hr := boost_mono hx hk
   refine Scene.Many.transfer h hr ?_
   rintro u f hl ⟨T,hT⟩
-  exact ⟨f,⟨T,hT.mono (log_le_log (rate_pos ..) hr)⟩,hl.mono hr⟩
+  exact ⟨f,⟨T,hT.mono (log_le_log (boost_pos ..) hr)⟩,hl.mono hr⟩
 
 /-- Each possible new dimension is smaller. The degree and the
 exponent of the loss range over a fixed finite set. -/
@@ -45,7 +48,7 @@ def Drop (D : Scene) (d S K : ℕ) : Prop :=
   ∃ (s' d' : ℕ), s' ≤ S ∧ d' < d ∧ ∃ G' : Geometry s' d', Bad D G' K
 
 theorem Drop.mono (h : Drop D d S K) {S' K' : ℕ}
-    (hx : 1 ≤ log (R D.x)) (hs : S ≤ S') (hk : K ≤ K') :
+    (hx : 1 ≤ tempo D.x) (hs : S ≤ S') (hk : K ≤ K') :
     Drop D d S' K' := by
   obtain ⟨s',d',h₁,h₂,G',hG⟩ := h
   exact ⟨s',d',h₁.trans hs,h₂,G',hG.mono hx hk⟩

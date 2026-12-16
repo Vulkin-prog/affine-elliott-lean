@@ -1,3 +1,4 @@
+/- Modified for complex arrays, flexible growth and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
 module
 
 public import Chowla.PrimeTwist.ObstructionPull
@@ -18,6 +19,9 @@ open Filter Topology
 open scoped Classical
 
 namespace Chowla.PrimeTwist.Spectrum
+set_option linter.concreteInstances false
+variable [Chowla.Terminal.Pace]
+
 open Finset
 
 
@@ -36,8 +40,8 @@ variable {a b B C : ℝ} {j : ℕ}
 def LinksObstruction (s d k l : ℕ) (D : Scene) : Prop :=
   ∀ {G : Geometry s d} {ι : Type u} [Fintype ι]
     {E : Chowla.Lift.Edges ι} {z : ι → ℕ} {f : ι → Word} (T : ι → Nil G),
-    (∃ x y : G.L, ⁅x,y⁆ ≠ 0) → G.model.GeometryComplexityLE (log (rate D.x l)) →
-    Graph E z f D.U D.X D.h D.Q (1 / rate D.x k) → Links D G z T E l →
+    (∃ x y : G.L, ⁅x,y⁆ ≠ 0) → G.model.GeometryComplexityLE (log (boost D.x l)) →
+    Graph E z f D.U D.X D.h D.Q (1 / boost D.x k) → Links D G z T E l →
     Obstructed D G z T (2*s) (obstructionIndex (projectionCost k (l+1)))
 
 theorem eventually_links_obstructed_of (hb : 1000000 ≤ b) (s d k l : ℕ)
@@ -51,14 +55,14 @@ theorem eventually_links_obstructed_of (hb : 1000000 ≤ b) (s d k l : ℕ)
     filter_upwards [projected_of_local.{u} s d k (l+1) hs (by omega) hp,
       eventually_scene_geometries hb d (2*s) n hn' hf,
       large_x.eventually (eventually_frame_rates (l+1) n hn), scene_scale,
-      rate_pow_card hb' 1 1, log_rad_tendsto.eventually_ge_atTop 1,
+      rate_pow_card hb' 1 1, tempo_tendsto.eventually_ge_atTop 1,
       rad_tendsto.eventually_ge_atTop 1] with D hproj hg hr hscale hN hlog hR
     intro G ι _ E z f T hna hgeom graph links
-    have hmono := log_le_log (rate_pos ..) (rate_mono hlog (Nat.le_succ l))
+    have hmono := log_le_log (boost_pos ..) (boost_mono hlog (Nat.le_succ l))
     have hgeom' := GeometryComplexityLE.mono G.model hgeom hmono
     have hwidth : 0 < width D.h D.Q := zero_lt_one.trans_le hscale.wide
-    have hlinks := links_increase links hwidth (log_nonneg (rate_ge_one hR _)) hmono
-    have hu : 0 < D.U.card := Nat.cast_pos.mp ((pow_pos (rate_pos ..) _).trans_le hN)
+    have hlinks := links_increase links hwidth (log_nonneg (boost_ge_one hR _)) hmono
+    have hu : 0 < D.U.card := Nat.cast_pos.mp ((pow_pos (boost_pos ..) _).trans_le hN)
     obtain ⟨F,hF⟩ := Chowla.Subdirect.two_step G.model.filtration.lowerCentralSeries_eq_bot
       hna hr.nonneg hgeom'.1 hgeom'.2.2.1
     have hsym := hproj F hF graph hlinks hu

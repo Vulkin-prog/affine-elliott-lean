@@ -1,3 +1,4 @@
+/- Modified for complex arrays, flexible growth and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
 module
 
 public import Chowla.Horizontal.One
@@ -15,6 +16,9 @@ set_option autoImplicit false
 open OAI.Erdos3 Module Finset Real Filter
 open scoped TensorProduct
 namespace Chowla.Horizontal
+set_option linter.concreteInstances false
+variable [Chowla.Terminal.Pace]
+
 open Direct Terminal
 
 attribute [local instance] Geometry.lie Geometry.algebra Geometry.topology
@@ -22,6 +26,7 @@ attribute [local instance] Geometry.lie Geometry.algebra Geometry.topology
 
 variable {s d a A : ℕ} {D : Scene} {p q : ℝ}
 
+omit [Chowla.Terminal.Pace] in
 theorem geometry_of_many {G : Geometry s d} {χ : G.L →ₗ[ℚ] ℚ}
     (hy : 0 < D.Y)
     (h : D.Many (exp p) (fun u f => ∃ T : Nil G, Native G D.h p u f T ∧
@@ -36,6 +41,7 @@ theorem geometry_of_many {G : Geometry s d} {χ : G.L →ₗ[ℚ] ℚ}
   obtain ⟨_,⟨_,hf,_⟩,_⟩ := hV u hu
   exact hf.complexity.1
 
+omit [Chowla.Terminal.Pace] in
 theorem many (G : Geometry s d) (χ : G.L →ₗ[ℚ] ℚ)
     (hc : Subdirect.Horizontal χ) (hn : χ ≠ 0)
     (hb : ∀ i, rationalLogHeight (χ (G.model.basis i)) ≤ p)
@@ -65,21 +71,21 @@ period, orbit or rational approximation required. -/
 theorem descent (a b B C : ℝ) (j s d k A : ℕ) :
     ∃ k' : ℕ, ∀ᶠ D in scenes a b B C j,
       ∀ (G : Geometry s d) (χ : G.L →ₗ[ℚ] ℚ), Subdirect.Horizontal χ → χ ≠ 0 →
-        (∀ i, rationalLogHeight (χ (G.model.basis i)) ≤ log (rate D.x k)) →
-        D.Many (rate D.x k) (fun u f => ∃ T : Nil G,
-          Native G D.h (log (rate D.x k)) u f T ∧ Approx χ T A u D.h (rate D.x k)) →
+        (∀ i, rationalLogHeight (χ (G.model.basis i)) ≤ log (boost D.x k)) →
+        D.Many (boost D.x k) (fun u f => ∃ T : Nil G,
+          Native G D.h (log (boost D.x k)) u f T ∧ Approx χ T A u D.h (boost D.x k)) →
         ∃ d' : ℕ, d' < d ∧ ∃ G' : Geometry (step s A) d',
-          D.Many (rate D.x k') (NativeTest G' D.h (log (rate D.x k'))) := by
+          D.Many (boost D.x k') (NativeTest G' D.h (log (boost D.x k'))) := by
   obtain ⟨r,hL⟩ := pull_bound s
   obtain ⟨m,_,hm⟩ := uniform_cost r (s+A)
   refine ⟨(k+1)*m,?_⟩
-  filter_upwards [window,large_x.eventually (rate_comp k m)] with D hw hcost
+  filter_upwards [window,large_x.eventually (boost_comp k m)] with D hw hcost
   intro G χ hc hn hb hmany
   have hp := log_nonneg hmany.one
   have hq := (hm _ hp).trans hcost
-  have he := exp_log (rate_pos D.x k)
+  have he := exp_log (boost_pos D.x k)
   have h := many G χ hc hn hb (Scene.y_pos hw.1) hp hq (hL G.model _ hp)
     (by simpa only [he] using hmany)
-  simpa only [exp_log (rate_pos D.x ((k+1)*m))] using h
+  simpa only [exp_log (boost_pos D.x ((k+1)*m))] using h
 
 end Chowla.Horizontal

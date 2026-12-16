@@ -1,4 +1,4 @@
-/- Modified for complex arrays and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
+/- Modified for complex arrays, flexible growth and Lean 4.37.0-rc2 in affine-elliott-lean. See NOTICE. -/
 module
 
 public import Chowla.MarkedGraph.Compare
@@ -15,6 +15,9 @@ noncomputable section
 open Filter
 open scoped Topology
 namespace Chowla.Terminal
+set_option linter.concreteInstances false
+variable [Chowla.Terminal.Pace]
+
 open Levels Ladder Law MarkedGraph Real
 
 
@@ -34,14 +37,14 @@ theorem many_comparisons_of (ha : 0 < a) (hb : 1000000 ≤ b) (hB : b ≤ B) (hC
     ∀ᶠ D in scenes a b B C j, ∀ {d : ℕ} {G : Geometry s d} (w : Fin d → ℕ),
       (∀ j, G.model.filtration.layer j = Submodule.span ℚ (G.model.basis '' {i | j ≤ w i})) →
       ∀ (P : Nil G → Prop), (∀ T, P T → VerticalTest T) →
-      D.Many (rate D.x k)
-        (fun u f => ∃ t : Nil G, Native G D.h (log (rate D.x k)) u f t ∧ P t) →
+      D.Many (boost D.x k)
+        (fun u f => ∃ t : Nil G, Native G D.h (log (boost D.x k)) u f t ∧ P t) →
       ∃ (V : Finset ℕ) (f : V → Word) (T : V → Nil G) (E : Lift.Edges V),
-        Blocks D.X D.h (fun i : V => i.val) ∧ D.Y ≤ rate D.x k * V.card ∧
-        (∀ i : V, D.Large (rate D.x k) i.val (f i)) ∧
-        (∀ i : V, Native G D.h (log (rate D.x k)) i.val (f i) (T i)) ∧
+        Blocks D.X D.h (fun i : V => i.val) ∧ D.Y ≤ boost D.x k * V.card ∧
+        (∀ i : V, D.Large (boost D.x k) i.val (f i)) ∧
+        (∀ i : V, Native G D.h (log (boost D.x k)) i.val (f i) (T i)) ∧
         (∀ i, P (T i)) ∧
-        Graph E (fun i : V => i.val) f D.U D.X D.h D.Q (1 / rate D.x (k+2)) ∧
+        Graph E (fun i : V => i.val) f D.U D.X D.h D.Q (1 / boost D.x (k+2)) ∧
         Comparisons D G (fun i : V => i.val) T E ((k+3)*A) := by
   filter_upwards [native_comparisons_of ha hb hB hC j s A k hs hk hc hdet] with D h
   intro d G w hw P hv hm
