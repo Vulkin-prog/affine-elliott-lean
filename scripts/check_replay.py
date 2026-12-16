@@ -65,9 +65,50 @@ def sources(rows):
             "source_tree_sha256": sha256(body.encode()).hexdigest()}, modules
 
 
-def check_sources(config, record):
+def lean_tree(root):
+    """Hash every repository Lean source, independently of the Lake cache."""
+    files = {}
+    for base, dirs, names in os.walk(root):
+        dirs[:] = [name for name in dirs if name not in {".git", ".lake"}]
+        for name in dirs:
+            directory = Path(base) / name
+            require(not directory.is_symlink(), "Directory link: " + str(directory))
+        for name in names:
+            if name.endswith(".lean"):
+                path = Path(base) / name
+                require(path.is_file() and not path.is_symlink(), "Invalid source: " + str(path))
+                files[path.relative_to(root).as_posix()] = digest(path)
+    body = "".join(f"{h}  {k}\n" for k, h in sorted(files.items()))
+    return {"files": len(files), "source_tree_sha256": sha256(body.encode()).hexdigest()}
+
+
+def check_records(config, record):
     for path, expected in record["inputs"].items():
         require(digest(ROOT / path) == expected, "Changed " + path)
+    tree = lean_tree(ROOT)
+    require(tree == record["lean_tree"], "Changed Lean source list or contents")
+    print(tree["files"], "Lean sources match the recorded tree")
+    isolated = json.loads((ROOT / "docs/isolated-challenge.json").read_text())
+    targets = record["export_targets"]
+    require(len(targets) == len(set(targets)) == isolated["export_targets"] and
+            set(config["theorem_names"]) <= set(targets), "Unexpected target set")
+    for k in KIND:
+        item = record["inventory"][k]
+        info = record["exports"][k]
+        axioms = config["permitted_axioms"] + (["sorryAx"] if k == "Challenge" else [])
+        require(item["requested"] == item["present"] == len(targets) and
+                item["theorems"] == len(config["theorem_names"]), "Target count: " + k)
+        require(item["axioms"] == sorted(axioms), "Axiom inventory: " + k)
+        require(item["sha256"] == info["out_sha256"] and item["bytes"] == info["out_bytes"]
+                and info["exit"] == 0, "Export record: " + k)
+    item = record["inventory"]["Challenge"]
+    require(item["sha256"] == isolated["export_sha256"] and
+            item["bytes"] == isolated["export_bytes"] and
+            record["closure"]["Challenge"]["modules"] == isolated["source_count"],
+            "The two builds of the specification differ")
+
+
+def check_sources(config, record):
     modules = {}
     names = [config[k.lower() + "_module"] for k in KIND]
     with TemporaryDirectory() as d:
@@ -124,18 +165,32 @@ def main():
                         help="Generate two NEW uncompressed JSONL exports")
     parser.add_argument("--compact", action="store_true",
                         help="Omit optional IR in the Solution search path while exporting")
+    parser.add_argument("--records-only", action="store_true",
+                        help="Check recorded sources and reports without running Lean or Lake")
+    parser.add_argument("--exports-only", action="store_true",
+                        help="Inspect the exports without asserting a comparator verdict")
     args = parser.parse_args()
+    require(not args.records_only or not (args.export or args.hash),
+            "--records-only excludes --export and --hash")
     require(not args.compact or args.export, "--compact requires --export")
     config = json.loads((ROOT / "comparator.json").read_text())
     evidence = json.loads((ROOT / "docs/comparison.json").read_text())
-    report = json.loads((ROOT / "docs/comparator-report.json").read_text())
-    require(report["judgement"] == "accepted" and report["sandboxed"], "Comparator failure")
-    detail = report["report"]
-    actual = {key: detail["config"][key] for key in config}
-    require(actual == config and not detail["config"]["definition_names"], "Comparison drift")
-    for check in ("compare_statements", "check_axioms"):
-        require(detail[check]["judgement"] == "success", "Failed " + check)
-    require(detail["kernel_reports"]["Lean default"]["judgement"] == "success", "Kernel failed")
+    if args.exports_only:
+        print("Checking exports only. This does not certify the comparator verdict.")
+    else:
+        require((ROOT / "docs/comparator-report.json").is_file(),
+                "No local comparator verdict recorded. To inspect the exports, use --exports-only.")
+        report = json.loads((ROOT / "docs/comparator-report.json").read_text())
+        require(report["judgement"] == "accepted" and report["sandboxed"], "Comparator failure")
+        detail = report["report"]
+        actual = {key: detail["config"][key] for key in config}
+        require(actual == config and not detail["config"]["definition_names"], "Comparison drift")
+        for check in ("compare_statements", "check_axioms"):
+            require(detail[check]["judgement"] == "success", "Failed " + check)
+        require(detail["kernel_reports"]["Lean default"]["judgement"] == "success", "Kernel failed")
+    check_records(config, evidence)
+    if args.records_only:
+        return
     modules = check_sources(config, evidence)
     if args.export:
         export(args.export.resolve(), config, evidence, modules, args.compact)

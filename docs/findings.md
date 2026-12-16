@@ -43,7 +43,7 @@ Here $D\le a\le b\le2D$. The set of integer points of $J$ must contain all inter
 2. [PrimePole](../AffineElliott/PrimePole.lean) keeps the residue in the translated Perron formula. Its primitive differs from the unit average of the primitive by at most one since the integrand has modulus one. Higher prime powers contribute at most $2\sqrt{x}\log x$. This gives the complex log-weighted prefix bound `sharp_prime_prefix`.
 3. [PrimeIntegral](../AffineElliott/PrimeIntegral.lean) and [PrimeCells](../AffineElliott/PrimeCells.lean) subtract the continuous mass in each cell before Abel summation. Freezing $1/\log v$ at the upper endpoint costs at most its drop across the cell. The errors telescope.
 4. [PrimeEnds](../AffineElliott/PrimeEnds.lean) and [PrimeInterval](../AffineElliott/PrimeInterval.lean) handle the two endpoint choices with an additive error at most two in the sum and $2/\log 2$ in the integral. [PrimeSums](../AffineElliott/PrimeSums.lean) gives `prime_sums` and packages its assertion as `PrimeSumsStatement`.
-5. The default proof uses the explicit half-plane hypothesis in `ErdosGRH.Bridge.Defs`. The [optional application](../scripts/grh/PrimeSums.lean.in) fills precisely that hypothesis with `New.grh`. Lean checked the resulting theorem `prime_sums_unconditional` with no hypothesis about zeros and [only the usual axioms](prime-unconditional.json). The optional verification below also applies it to Proposition 2.1.
+5. The default proof uses the explicit half-plane hypothesis in `ErdosGRH.Bridge.Defs`. The [unconditional application](../ElliottUnconditional.lean) fills precisely that hypothesis with `New.grh`. Lean checked the resulting theorem `prime_sums_unconditional` with no hypothesis about zeros and [only the usual axioms](registration-axioms.json). The same module applies it to Proposition 2.1.
 
 ## A different finite argument for Proposition 2.2
 
@@ -138,7 +138,7 @@ The real observable may take all values in $[-1,1]$. The amended [finite tests](
 
 Apply Proposition 2.2 to each real projection with [one extra site](../AffineElliott/Extend.lean) carrying $\overline{z_i(n+1)}$. That site is allowed to coincide with another auxiliary site. [Recombine](../AffineElliott/Recombine.lean) reconstructs $r_i(n)$ with an error bounded by $|z_i(n+1)-z_i(n)|$. Only the real prefix estimates enter this invocation of sampling. [Translation](../AffineElliott/Translate.lean) and [reindexing](../AffineElliott/MixedArrays.lean) then allow distinct integer shifts and even a separate admissible array at every site.
 
-The default theorem assumes Dirichlet nonvanishing. [The optional composition](../scripts/grh/OneArray.lean.in) specializes it using the independent Lean proof of that input. Its [axiom report](arrays-unconditional.json) concerns this composition. No assertion about Theorem 1.1 follows from Proposition 2.1 alone.
+The default theorem assumes Dirichlet nonvanishing. [The unconditional composition](../ElliottUnconditional.lean) specializes it using the independent Lean proof of that input. Its [axiom report](registration-axioms.json) concerns this composition. No assertion about Theorem 1.1 follows from Proposition 2.1 alone.
 
 ## First simultaneous inverse step
 
@@ -149,7 +149,7 @@ q_j\le(\log X)^A,\qquad |t_j|\le X^A,\qquad
 \mathcal D(f_j,\chi_j n^{it_j};y_j)^2\le \varepsilon\log\log X.
 $$
 
-The sites, tests, interval and weight may vary. The proof uses Proposition 2.1 with the explicit zero hypothesis. The [optional composition](../scripts/grh/WeakInverse.lean.in) fills this hypothesis and gives the same statement, with [the standard axiom set](weak-unconditional.json). At this stage the bounds still depend on the scale. A distance that tends to infinity can still be $o(\log\log X)$.
+The sites, tests, interval and weight may vary. The proof uses Proposition 2.1 with the explicit zero hypothesis. The [unconditional composition](../ElliottUnconditional.lean) fills this hypothesis and gives the same statement, with [the standard axiom set](registration-axioms.json). At this stage the bounds still depend on the scale. A distance that tends to infinity can still be $o(\log\log X)$.
 
 ### A finite inverse criterion at one site
 
@@ -201,7 +201,7 @@ These finite estimates do not use GRH. Their hypotheses on the two convolutions 
 * [Far](../AffineElliott/Far.lean) localizes both tests to one exception. It only needs equality of the original phase and the model through $z$. On the exception the lifted characters agree and $|s+t_0|\le400+(2\log X)^8$. [Near](../AffineElliott/Near.lean) uses primitivity to identify the product exactly with the unit mask times the remaining oscillation. [DriftScales](../AffineElliott/DriftScales.lean) verifies that the preceding estimates cover this frequency.
 * [Replacement](../AffineElliott/Replacement.lean) proves equation (replace) of §4 for completely multiplicative phases, in sequential and uniform forms. A [finite telescoping argument](../AffineElliott/Telescope.lean) needs only the joint moments of one residual at a time and the common dilations at every site. The factors $m_j$ are taken out of the discrete sum exactly.
 
-The [optional composition](../scripts/grh/WeakInverse.lean.in) also checks the second-case estimate and the phase replacement formula with the zero hypothesis discharged. The separation of the discrete model sum into real and finite-prime factors is a further step of Theorem 4.1.
+The [unconditional composition](../ElliottUnconditional.lean) also checks the second-case estimate and the phase replacement formula with the zero hypothesis discharged. The separation of the discrete model sum into real and finite-prime factors is a further step of Theorem 4.1.
 
 ## A second scale for the conductor bound
 
@@ -294,7 +294,7 @@ For $f(n)=w(n)e^{i\phi(n)}$ take $W$ a multiple of the period $P$. Each differen
 
 ## General multiplicative functions and corrected Elliott
 
-[Inverse](../AffineElliott/Inverse.lean) now proves Theorem 1.1 with precisely the quantifiers of `SimultaneousInverse`, as well as Corollaries 1.2 and 1.3. The [proof at the end of the additional build](../scripts/grh/WeakInverse.lean.in) composes each result with the proof of the Dirichlet input. Its [axiom report](weak-unconditional.json) includes both forms of Elliott. All analytic steps between the prime estimate and Elliott are proved in the dependency graph.
+[Inverse](../AffineElliott/Inverse.lean) now proves Theorem 1.1 with precisely the quantifiers of `SimultaneousInverse`, as well as Corollaries 1.2 and 1.3. The [last part of ElliottUnconditional](../ElliottUnconditional.lean) composes each result with the proof of the Dirichlet input. Its [axiom report](registration-axioms.json) includes both forms of Elliott. All analytic steps between the prime estimate and Elliott are proved in the dependency graph.
 
 ### Replacing a probabilistic existence argument by a pointwise bound
 
@@ -758,7 +758,7 @@ Once $p$ lies below each splitting point, the marked function and model at $pL$ 
 
 [ParallelClasses](../AffineElliott/ParallelClasses.lean) groups the sites by direction and allows one arbitrary divergent cutoff in each class. The directions need only separate each other by integral shifts and be positive on the body. A common multiple in a direction causes no problem for these statements. [ClassInverse](../AffineElliott/ClassInverse.lean) rules out unbounded fit costs one class at a time. Taking the maximum over the fixed list gives a common constant, and the individual heights have exponent equal to the class size minus one. The replacement theorem takes **any** classwise fit within the bounds. Both statements use the intrinsic lattice norm in [LatticeNorm](../AffineElliott/LatticeNorm.lean).
 
-When each class is a singleton, `singleton_input` supplies the proof in the default library. For general parallel classes the [additional build](weak-unconditional.json) has checked both specializations with the independent proof of nonvanishing.
+When each class is a singleton, `singleton_input` supplies the proof in the default library. For general parallel classes the [unconditional library](registration-axioms.json) has checked both specializations with the independent proof of nonvanishing.
 
 ### Every nonconstant Liouville component cancels
 

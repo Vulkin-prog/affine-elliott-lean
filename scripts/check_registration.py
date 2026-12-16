@@ -46,10 +46,13 @@ def audit():
            'Stale rendering targets')
     for path, key in [(challenge+'.lean', 'statement_sha256'), ('formalization.yaml', 'formalization_sha256')]:
         verify(render[key] == sha256((ROOT/path).read_bytes()).hexdigest(), 'Stale rendering for '+path)
-    old = json.loads(read('docs/weak-unconditional.json'))
+    base = ['AffineElliott.' + n.removeprefix('AffineElliott.')
+            for n in re.findall(r'^theorem ([\w.]+)', read('ElliottUnconditional.lean'), re.M)]
+    verify(base and base[0] == 'AffineElliott.nonvanishing'
+           and all(n.endswith('_unconditional') for n in base[1:]), 'Missing base proof')
     ext = ['AffineElliott.'+n for n in re.findall(r'^theorem ([\w.]+)', read('ElliottExtensions.lean'), re.M)]
     verify(ext and all(n.endswith('_unconditional') for n in ext), 'Extension proof missing')
-    names = ['New.grh', *old['axioms'], *ext, *targets]
+    names = ['New.grh', *base, *ext, *targets]
     verify(len(set(names)) == len(names), 'Duplicate declaration')
     query = 'module\n\nimport ElliottUnconditional\nimport ElliottExtensions\nimport '+solution+'\n\n'
     query += ''.join('#print axioms '+n+'\n' for n in names)
@@ -66,8 +69,6 @@ def audit():
     for n, text in hits:
         axioms = sorted(s.strip() for s in text.split(',') if s.strip())
         verify(set(axioms) <= ALLOWED, f'{n} has unexpected dependencies {axioms}')
-        if n in old['axioms']:
-            verify(axioms == sorted(old['axioms'][n]), 'Different dependencies for '+n)
         result[n] = axioms
     return json.dumps({
         'lean':read('lean-toolchain').strip(),

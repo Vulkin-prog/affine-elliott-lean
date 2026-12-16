@@ -1,10 +1,10 @@
 # An inverse theorem for affine correlations of multiplicative functions
 
-Lean 4.37.0 development for [Brice Pouly’s paper](https://doi.org/10.5281/zenodo.25210647). [Corrections and strengthenings](docs/revisions.md) · [Research log](docs/findings.md) · [Proof map for all 27 results](docs/proof-map.md) · [Statement index](docs/concordance.md) · [Edition and digests](docs/source.json)
+[Lean 4.37.0](lean-toolchain) · [Mathlib `b19a33db3379`](https://github.com/leanprover-community/mathlib4/tree/b19a33db3379b26e9dd8e640ee93c4f0548fca0a) · Formalization of [Brice Pouly’s paper](https://doi.org/10.5281/zenodo.25210647). [Corrections and strengthenings](docs/revisions.md) · [Research log](docs/findings.md) · [Proof map for all 27 results](docs/proof-map.md) · [Statement index](docs/concordance.md) · [Edition and digests](docs/source.json)
 
 **Theorem 1.1 and the corrected Elliott conjecture.** [Inverse](AffineElliott/Inverse.lean) proves simultaneous inversion for arbitrary multiplicative functions in the closed unit disk, then derives Corollaries 1.2 and 1.3. The [mathematical library](AffineElliott.lean) makes the Dirichlet nonvanishing input explicit. The same Lake build provides [the proof of this input](AffineGRH/New/Reduction/OneSidedBound.lean), [the consequences](ElliottUnconditional.lean) and [the extensions](ElliottExtensions.lean). See [the argument](docs/findings.md#general-multiplicative-functions-and-corrected-elliott) and [the axiom audit](docs/registration-axioms.json).
 
-**Palomar candidate.** One [record](formalization.yaml) covers ten [statements](ElliottChallenge.lean). Their [proofs](ElliottSolution.lean) use the original definitions from the library. The challenge is a separate, Mathlib-only specification. Its ten placeholders occur only there. The solution never imports it. The [local comparison](docs/comparison.md) passed for all ten statements, including replays with con-ron, con-leche and NanoDa. See the [rendering check](docs/rendering.json) and the [comparison target list](comparator.json). The [isolated statement build](docs/isolated-challenge.json) has the same export as the project build. These are local checks. A registry decision requires its own run.
+**Palomar candidate.** One [record](formalization.yaml) covers ten [statements](ElliottChallenge.lean). Their [proofs](ElliottSolution.lean) use the original definitions from the library. The challenge is a separate, Mathlib-only specification. Its ten placeholders occur only there. The solution never imports it. The **Lean 4.37.0 build and axiom checks passed**. The [two exports](docs/comparison.md) have been checked against the target list. A separate kernel replay is in progress. No registration is claimed. The [dependency paths](docs/routes.md) show where the proofs use nonvanishing and how to trace both conclusions of corrected Elliott to the affine inverse theorem. See the [rendering check](docs/rendering.json) and the [comparison target list](comparator.json). The [isolated statement build](docs/isolated-challenge.json) has the same export as the project build. These are local checks. A registry decision requires its own run.
 
 | Result | With the nonvanishing hypothesis | With its proof supplied |
 |---|---|---|
@@ -129,7 +129,8 @@ lake build ElliottChallenge
 python3 scripts/check_challenge.py --hash
 python3 scripts/grh/port.py
 python3 scripts/check_registration.py --check
-python3 scripts/check_replay.py
+python3 scripts/check_routes.py --check
+python3 scripts/check_replay.py --exports-only
 python3 scripts/audit.py --check
 python3 scripts/proof_map.py --check
 python3 scripts/check_sources.py
@@ -153,12 +154,12 @@ This route retrieves the pinned sources for the 802-module dependency closure of
 
 ```sh
 lake env python3 scripts/grh/build.py --jobs 2
-cmp docs/prime-unconditional.json .lake/grh/verified.json
 lake env python3 scripts/grh/build.py --jobs 2 --arrays
-cmp docs/arrays-unconditional.json .lake/grh/verified-arrays.json
 lake env python3 scripts/grh/build.py --jobs 2 --weak
-cmp docs/weak-unconditional.json .lake/grh/verified-weak.json
+python3 scripts/grh/check_results.py
 ```
+
+The last command compares the axiom sets of the 2, 3 and 79 named results in the three runs with the [main build](docs/registration-axioms.json). It checks that the 79 statements and proofs in [the last driver](scripts/grh/WeakInverse.lean.in) have the same source as in [the module](ElliottUnconditional.lean), ignoring blank lines, the printed axiom queries and the extra closing `end` for the public section.
 
 For the last composition the driver links all Mathlib kernel data under a second search root. It omits optional compiled interpreter files for proof modules there to stay within the memory-mapping limit on Linux. It runs Lean at trust level zero, checks the axiom set of each named result and rejects stale dependency objects.
 
