@@ -313,6 +313,8 @@ def main():
         declarations.append('AffineElliott.terminal_zero_unconditional')
         declarations.append('AffineElliott.twisted_power_unconditional')
         declarations.append('AffineElliott.terminal_polynomial_unconditional')
+        declarations.append('AffineElliott.terminal_commutative_unconditional')
+        declarations.append('AffineElliott.terminal_small_unconditional')
     used = {}
     for decl in declarations:
         match = re.search("'"+re.escape(decl)+"' depends on axioms: "+r"\[([^\]]+)\]",output)

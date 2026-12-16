@@ -8145,6 +8145,15 @@
     "file": "AffineElliott/PowerMellin.lean",
     "kind": "structure"
   },
+  "AffineElliott.LastBlock.CommutativeClass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/StrongMode.lean",
+    "kind": "def"
+  },
   "AffineElliott.LastBlock.Compare": {
     "axioms": [
       "Classical.choice",
@@ -8487,6 +8496,29 @@
     "file": "AffineElliott/PowerMellin.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LastBlock.capDegree": {
+    "axioms": [],
+    "file": "AffineElliott/CircleCost.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.card_mode_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CircleCost.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.central_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CircleCost.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.charge": {
     "axioms": [
       "Classical.choice",
@@ -8530,6 +8562,24 @@
       "propext"
     ],
     "file": "AffineElliott/CommonTerminal.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.commute_large": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/StrongMode.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.commute_valid": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/StrongMode.lean",
     "kind": "theorem"
   },
   "AffineElliott.LastBlock.constant_orbit": {
@@ -8591,6 +8641,15 @@
     "file": "AffineElliott/CommonTerminal.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LastBlock.direction_norm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CircleCost.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.exclude_phase": {
     "axioms": [
       "Classical.choice",
@@ -8598,6 +8657,15 @@
       "propext"
     ],
     "file": "AffineElliott/PowerExclude.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.exclude_torus": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PowerTorus.lean",
     "kind": "theorem"
   },
   "AffineElliott.LastBlock.exclude_varying": {
@@ -8668,6 +8736,15 @@
     "file": "AffineElliott/PowerGraph.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LastBlock.height_power_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CircleCost.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.le_maximum": {
     "axioms": [
       "Classical.choice",
@@ -8702,6 +8779,24 @@
       "propext"
     ],
     "file": "AffineElliott/ZeroStep.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.loss_modes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PowerTorus.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.low_geometry": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SmallGeometry.lean",
     "kind": "theorem"
   },
   "AffineElliott.LastBlock.many": {
@@ -8765,6 +8860,20 @@
       "propext"
     ],
     "file": "AffineElliott/PowerWindows.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.modeDegree": {
+    "axioms": [],
+    "file": "AffineElliott/CircleCost.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.mode_phase": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/StrongMode.lean",
     "kind": "theorem"
   },
   "AffineElliott.LastBlock.model_budget": {
@@ -9163,6 +9272,15 @@
     "file": "AffineElliott/PowerWindows.lean",
     "kind": "def"
   },
+  "AffineElliott.LastBlock.strong_mode": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/StrongMode.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.sum_maximum": {
     "axioms": [
       "Classical.choice",
@@ -9190,6 +9308,15 @@
     "file": "AffineElliott/PowerBlocks.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LastBlock.terminal_commutative": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PowerTorus.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.terminal_dyad": {
     "axioms": [
       "Classical.choice",
@@ -9208,6 +9335,15 @@
     "file": "AffineElliott/PowerPeak.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LastBlock.terminal_small": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PowerTorus.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.terminal_zero": {
     "axioms": [
       "Classical.choice",
@@ -9215,6 +9351,24 @@
       "propext"
     ],
     "file": "AffineElliott/ZeroStep.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.three_directions": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SmallGeometry.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.three_of_noncommuting": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SmallGeometry.lean",
     "kind": "theorem"
   },
   "AffineElliott.LastBlock.to_window": {
@@ -9226,6 +9380,15 @@
     "file": "AffineElliott/TerminalRanges.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LastBlock.torus_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PowerTorus.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.twisted_power": {
     "axioms": [
       "Classical.choice",
@@ -9233,6 +9396,15 @@
       "propext"
     ],
     "file": "AffineElliott/ZeroStep.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.uniform_modes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PowerModes.lean",
     "kind": "theorem"
   },
   "AffineElliott.LastBlock.valid_poly": {

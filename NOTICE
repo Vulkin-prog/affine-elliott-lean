@@ -124,3 +124,10 @@ Vlado Vojdanovski (Apache-2.0, revision above).
 They use a direct polynomial cutoff on the occupied half of the cyclic
 group, a fixed moment, independent detection and error parameters, and
 an explicit power budget for graph extraction and synchronization.
+
+Central modes
+AffineElliott/CircleCost.lean, PowerModes.lean and StrongMode.lean adapt
+arguments from Chowla/Vertical/{Central,Modes,Selection,Abelian}.lean by
+Vlado Vojdanovski (Apache-2.0, revision above). The frequency bounds
+depend separately on a fixed dimension cap. Blocks may select modes
+independently on their own geometries.

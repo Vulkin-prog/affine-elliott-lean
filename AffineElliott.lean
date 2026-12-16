@@ -89,3 +89,4 @@ public import AffineElliott.TerminalScale
 public import AffineElliott.TerminalDyad
 public import AffineElliott.ZeroStep
 public import AffineElliott.PowerPeak
+public import AffineElliott.PowerTorus
