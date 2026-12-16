@@ -239,3 +239,6 @@ WeightedTranslationTwistedNiltest and LogCharacterBudget. Adaptations in
 MalcevOrbit use Chowla/Horizontal/Slow and Chowla/OrbitReduction/Integral.
 The triangular coordinate maps and their estimates use the formal-papers
 modules credited above.
+
+The real-band extension uses the divisibility slicing and mark identities
+of Chowla/Swap/Division and Chowla/Levels/Marks by Vlado Vojdanovski.

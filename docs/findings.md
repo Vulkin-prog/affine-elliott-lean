@@ -1,5 +1,7 @@
 # Research log
 
+The [proof map](proof-map.md) reports the current scope. Entries below track individual arguments, intermediate bounds and subsequent improvements. The [real-parameter theorem](#real-band-starts-and-lengths) completes the quantitative statement in Lemma 10.2.
+
 ## Edition under study
 
 [Zenodo 25210647](https://doi.org/10.5281/zenodo.25210647). The [statement index](concordance.md) fixes the source locations. The program in `scripts/check_sources.py` verified the SHA-256 digest of every file in the release and the 27 indexed TeX spans.
@@ -800,7 +802,7 @@ For a period $q$ on the patch index, [PatchResidue](../AffineElliott/PatchResidu
 
 [NilMaximum](../AffineElliott/NilMaximum.lean) bounds the actual supremum over polynomial nilsequences and subintervals, allowing both choices to vary separately for each start. [NilInverse](../AffineElliott/NilInverse.lean) translates and conjugates a witness from the inverse theorem and obtains an averaged estimate for the integer cube seminorm. [LocalArray](../AffineElliott/LocalArray.lean) combines the two conclusions. The base $Y$ may vary between two fixed positive multiples of $X$. This includes the requested $Y=bX$ by `Comparable.scale`.
 
-The proof uses the [alternative terminal estimate](../AffineElliott/MellinTransfer.lean). It leaves the stronger quantitative Lemma 10.2 as a separate question.
+The proof uses the [alternative terminal estimate](../AffineElliott/MellinTransfer.lean). The stronger quantitative Lemma 10.2 is proved [separately](#real-band-starts-and-lengths).
 
 ### The complex limit law after Proposition 2.1
 
@@ -841,7 +843,7 @@ $T_k=\exp((\log R_Z)^k)$. With integer band starts $P,Q$ and block length $h$, t
 * [TerminalMass](../AffineElliott/TerminalMass.lean) controls the absolute error in the marked mass at the loss required to retain separated blocks. The argument includes the empty tuple. [CommonTerminal](../AffineElliott/CommonTerminal.lean) permits varying geometry and dimension up to the fixed bound. It uses OpenAI's common variable-dimension model before applying descent.
 * [TerminalMaximum](../AffineElliott/TerminalMaximum.lean) takes the supremum independently at each start. Its finite-sum argument needs no attaining maximizer. The theorem `one_test` gives the actual interval sum including the periodic multiplier, the ordered marks with repetitions and the native polynomial orbit. Passing from integral to real $Z$ costs at most a factor of two, absorbed by proving the stronger $T_k^{-2}$ bound first.
 
-For every fixed $\eta>0$, $T_k=o(P^\eta)$ in these ranges. Thus this proves an alternative sufficient for the application to local uniformity. The power bound for the full test class in the original Lemma 10.2 is a separate target. The existing descent spends a polynomial in the logarithm of the complexity. At $T=P^\eta$, that polynomial can exceed $\log(h/Q)$ for every choice of $\eta$ when $h=Q^{20}$. Merely decreasing $\eta$ in that descent would leave a gap.
+For every fixed $\eta>0$, $T_k=o(P^\eta)$ in these ranges. Thus this proves an alternative sufficient for the application to local uniformity. The [power bound](#a-power-saving-for-all-filtered-tests) requires a different dimension descent. The existing descent spends a polynomial in the logarithm of the complexity. At $T=P^\eta$, that polynomial can exceed $\log(h/Q)$ for every choice of $\eta$ when $h=Q^{20}$. Merely decreasing $\eta$ in that descent would leave a gap.
 
 ## The power estimate for a common twist
 
@@ -878,7 +880,7 @@ For the commutative application use all basis directions. [StrongMode](../Affine
 $$
 T=\exp((\log P)^\delta).
 $$
-The normalized mean of the suprema at complexity and period at most $T$ is eventually at most $1/T$. The exponent is independent of the block, the geometry, the two prime bands, their admissible subset and the block length on the specified sequence of terminal bases. The additional build proves `terminal_stretched_unconditional`. The assertion with $P^\eta$ for arbitrary noncommutative geometries in the first edition remains open in this formalization.
+The normalized mean of the suprema at complexity and period at most $T$ is eventually at most $1/T$. The exponent is independent of the block, the geometry, the two prime bands, their admissible subset and the block length on the specified sequence of terminal bases. The additional build proves `terminal_stretched_unconditional`. The [later proof](#real-band-starts-and-lengths) gives $P^\eta$ for arbitrary noncommutative geometries in the stated coordinate convention.
 
 **Why the scale can be improved.** Put $R_Z=\log\log Z$. Let $u(Z)$ be any function at least $\log R_Z$ with $u(Z)^k<R_Z$ eventually for every fixed natural $k$. [The growth interface](../Chowla/Terminal/Limits.lean) replaces the original scales at every stage of the induction by $\exp(u(Z)^k)$. Its default recovers the previous descent. The polynomial losses in log complexity are absorbed by increasing $k$. The arithmetic parameter in the detector still uses $\log R_Z$, and [the check of the two budgets](../Chowla/MarkedGraph/Scene.lean) keeps this parameter separate from $u(Z)$.
 
@@ -1182,7 +1184,7 @@ The final complexity is at most $T^{M_{s,m}}$ and the retained fraction is at le
 * [Counting](../AffineElliott/FixedPigeonhole.lean). There are $d^3+(s+1)d^2$ rational entries in the structure constants and layer bases. Keep a common coordinate list, then one common integral grid.
 * [Transport](../AffineElliott/FixedModel.lean). The Lipschitz multiplier of the equivalence of models is $2(2d+1)\le e^{6p}$. The norm bound and values are preserved. [BoundedModel](../AffineElliott/BoundedModel.lean) allows the original dimension to vary up to $m$.
 
-[OneGeometry](../AffineElliott/OneGeometry.lean) uses this estimate to reduce the desired power bound to exclusion of a family of large correlations on a single geometry. More precisely, it suffices to exclude `CommonPeak` at logarithmic cost $\beta R_Z$ for some $\beta>0$, uniformly over all admissible common models. The initial selection of separated blocks costs $3p$ in addition to the model cost $M_{s,m}p$. This proves the required dependence on complexity at the model-selection step. The subsequent comparison and dimension descent still have to preserve a power.
+[OneGeometry](../AffineElliott/OneGeometry.lean) uses this estimate to reduce the desired power bound to exclusion of a family of large correlations on a single geometry. More precisely, it suffices to exclude `CommonPeak` at logarithmic cost $\beta R_Z$ for some $\beta>0$, uniformly over all admissible common models. The initial selection of separated blocks costs $3p$ in addition to the model cost $M_{s,m}p$. This proves the required dependence on complexity at the model-selection step. The subsequent comparison and dimension descent have to preserve a power as well.
 
 ## A direct unweighted graph in Section 10
 
@@ -1235,7 +1237,7 @@ $$
 * [HorizontalStep](../AffineElliott/HorizontalStep.lean) works on the kernel of the rational form. [FixedSubalgebra](../AffineElliott/FixedSubalgebra.lean) controls the induced lattice. [KernelObservable](../AffineElliott/KernelObservable.lean) controls the change of observable, including the translations which can vary with the block. The new dimension is strictly smaller.
 * [GraphDescent](../AffineElliott/GraphDescent.lean) extends the degree-$s$ obstruction by zero coefficients to match the other branch. [GraphInduction](../AffineElliott/GraphInduction.lean) chooses the exponents uniformly over a finite set of dimensions. The step can increase after passing to the kernel. The filter in [PowerCriterion](../AffineElliott/PowerCriterion.lean) allows a separate eventual threshold for each fixed step.
 
-**Scope.** The result concerns the filtered rational BCH tests in this repository. A check of the conventions for the broader coordinate description in the paper is also necessary. The original general power bound is still open in this formalization.
+**Scope.** The result concerns the filtered rational BCH tests in this repository. The [coordinate comparison](#from-malcev-coordinates-to-the-filtered-bound) below handles the broader test description in the paper.
 
 ## The projection estimate in Lemma 10.2
 
@@ -1294,3 +1296,21 @@ The dependence on dimension is essential to this proof. The constants are allowe
 4. [MalcevTransfer](../AffineElliott/MalcevTransfer.lean) pads the upper degree bound in smaller dimensions to get a common filtration length. It takes the maximum of the finitely many comparison constants $A_d\ge1$. A filtered bound at $P^\delta$ therefore gives a Mal’cev bound at $P^{\delta/\max_d A_d}$ with the same window, the same outer normalizing factor and the same values of the test. No approximation by a finite net of observables or trajectories occurs in this comparison.
 
 The three versions `terminal_malcev`, `uniform_malcev` and `finite_malcev` use integral $P,Q,h$. Their proofs with the external nonvanishing theorem supplied are in [ElliottExtensions](../ElliottExtensions.lean).
+
+## Real band starts and lengths
+
+**Source and outcome.** Section 10, Lemma 10.2, p. 40. The ranges leave the integrality of $P,Q,h$ implicit. [RealTerminal](../AffineElliott/RealTerminal.lean) treats all three as real. With the coordinate convention above, this proves the power saving of the first edition. The result includes $j=0$, repeated primes in the ordered tuples, arbitrary subsets in the first band, and all primes in the second. [RealParameters](../AffineElliott/RealRanges.lean) uses $(\log X)^a$, $(\log Z)^2$, $(\log Z)^b$, $(\log X)^B$, $Q^{20}$ and $\exp(C(\log\log Z)^2)$ in the corresponding six inequalities. It takes $b\ge10^6$, $B\ge b$. The constants $a,b,B,C$ and the bound on the displacement of $\log Z$ from $\log X$ are fixed. The exponent is uniform over arrays satisfying the same prime and twist bounds.
+
+**Rounding the two bands.** Replacing a real band by one with an integer start changes both the divisibility conditions and the normalizing mass. A loss of one prime can take the first mass below its required lower bound. [RoundBand](../AffineElliott/RoundBand.lean) rounds $P$ down. Only $2\lfloor P\rfloor+1$ can then disappear, since $2\lfloor P\rfloor$ is composite. If the mass falls below the cutoff, add any unused prime of the rounded band. One exists by the mass bound for the full band. Its reciprocal exceeds that of the lost prime. Rounding $Q$ up adds at most one prime. The symmetric differences have reciprocal masses at most $2/\lfloor P\rfloor$ and $1/\lceil Q\rceil$.
+
+**First moments.** For a prime set $S$ of positive reciprocal mass $V_S$ consider
+$$
+D_S f(n)=V_S^{-1}\sum_{p\in S,\ p\mid n} f(n/p).
+$$
+If $\sum_{n\le N}|f(n)|\le A N$ for every positive integer $N$, the same bound holds for $D_S f$ by summing first over $p$. For $A=1$, replacing $S$ by $S'$ costs at most $2V_{S\triangle S'}/V_S$ in this bound, counting the change of normalization. [MarkContraction](../AffineElliott/MarkContraction.lean) and [MarkStability](../AffineElliott/MarkStability.lean) apply this argument to $D_{\mathcal P}^j D_{\mathcal Q}1$. Disjointness of the two bands gives exactly the product of the two marks, without any squarefree restriction. Telescoping gives a total cost at most $8(j+1)(\log\log Z)^5/P$.
+
+**Sliding windows.** Enlarge the integral comparison length to $\lceil 2^{20}h\rceil$. This exceeds $\lceil Q\rceil^{20}$ and is at most $2^{21}h$. Extend the original test by zero. For each fixed offset the relevant integers are distinct and lie in $[1,3Z]$. Thus [MarkSliding](../AffineElliott/MarkSliding.lean) bounds the whole comparison after taking the separate suprema at every start. [WindowStability](../AffineElliott/WindowStability.lean) keeps $Zh$ in the original denominator. Only the inner sum over integers uses $\lceil h\rceil$.
+
+**Loss in the exponent.** The integral theorem is used with $a/2,b,B+1,C+2^{21}$. If it gives $\delta$, [RoundSaving](../AffineElliott/RoundSaving.lean) takes $\eta=\min(\delta,1)/4$. With $T=P^\eta$ one has $T^2\le \lfloor P\rfloor^\delta$ and $4(\log\log Z)^5/P\le T^{-2}$ eventually. The factor $2^{21}(1+8(j+1))$ is eventually at most $T$. This proves the bound $1/T$ with an explicit choice of exponent relative to the integral estimate.
+
+**Theorem names.** `LastBlock.terminal_real` is the sequence form. `LastBlock.uniform_real` chooses the saving exponent before the sequence. `LastBlock.finite_real` uses one row and one finite twist range. [ElliottExtensions](../ElliottExtensions.lean) supplies the proof of the nonvanishing input for each version. The quantitative refinement is independent of the weaker terminal estimate already sufficient for the main theorem.

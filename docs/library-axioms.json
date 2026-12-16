@@ -10814,6 +10814,24 @@
     "file": "AffineElliott/GraphDescent.lean",
     "kind": "def"
   },
+  "AffineElliott.LastBlock.RealParameters": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RealRanges.lean",
+    "kind": "structure"
+  },
+  "AffineElliott.LastBlock.RealRow": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RealTerminal.lean",
+    "kind": "def"
+  },
   "AffineElliott.LastBlock.ResponseOn": {
     "axioms": [
       "Classical.choice",
@@ -10857,6 +10875,582 @@
       "propext"
     ],
     "file": "AffineElliott/PhaseCut.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.Divide": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkContraction.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.Rounding.Divide.cancel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkContraction.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.Divide.sub": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkContraction.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.Mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkContraction.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.Rounding.Mean.add": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkContraction.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.Mean.change": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkStability.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.Mean.divide": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkContraction.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.Mean.mono": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkContraction.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.Mean.neg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkContraction.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.Mean.nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkContraction.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.Mean.raw": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkContraction.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.Mean.scale": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkContraction.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.Mean.slide": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkSliding.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.Mean.sub": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkContraction.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.PrimeSet": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkContraction.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.Rounding.Room": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RoundingRoom.lean",
+    "kind": "structure"
+  },
+  "AffineElliott.LastBlock.Rounding.Unscaled": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkContraction.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.Rounding.absorb": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RoundSaving.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.band": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RoundBand.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.Rounding.band_diff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RoundBand.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.band_disjoint": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RealRanges.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.data": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RoundData.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.drift": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkStability.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.Rounding.drift_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RoundData.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.drift_nn": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkStability.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.effective": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RoundSaving.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.enlarge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WindowStability.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.exponent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RoundSaving.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.Rounding.exponent_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RoundSaving.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.fill": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RoundBand.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.full_bands": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RoundingRoom.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.joint": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkStability.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.Rounding.joint_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkStability.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.joint_stable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkStability.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.joint_succ": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkStability.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.joint_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkStability.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.left_band": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RoundingRoom.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.length": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RealRanges.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.Rounding.length_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RealRanges.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.length_max": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RealRanges.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.localSup": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WindowStability.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.Rounding.localSup_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WindowStability.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.mark_divide": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkStability.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.mass_change": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkStability.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.mass_nn": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkContraction.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.mass_singleton": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RoundBand.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.mean_const": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkContraction.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.mem_band": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RoundBand.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.mono_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RoundBand.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.raw_change": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkStability.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.right_band": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RoundingRoom.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.room": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RoundingRoom.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.rounded": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RoundSaving.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.rounded_disjoint": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RealRanges.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.score_change": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkSliding.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.score_extend": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkSliding.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.separate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RealRanges.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.sliding": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WindowStability.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.Rounding.sliding_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WindowStability.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.stretch": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RealRanges.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.Rounding.stretch_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RealRanges.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.threshold": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RoundSaving.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.Rounding.upper": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RoundBand.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Rounding.valid": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WindowStability.lean",
     "kind": "theorem"
   },
   "AffineElliott.LastBlock.RowEstimate": {
@@ -11821,6 +12415,15 @@
       "propext"
     ],
     "file": "AffineElliott/PowerPrune.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.finite_real": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RealTerminal.lean",
     "kind": "theorem"
   },
   "AffineElliott.LastBlock.finite_terminal": {
@@ -13415,6 +14018,15 @@
     "file": "AffineElliott/DividedOrbits.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LastBlock.room_uniform": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RealTerminal.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.rows": {
     "axioms": [
       "Classical.choice",
@@ -13767,6 +14379,15 @@
     "file": "AffineElliott/PowerProjection.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LastBlock.terminal_real": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RealTerminal.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.terminal_small": {
     "axioms": [
       "Classical.choice",
@@ -13900,6 +14521,15 @@
       "propext"
     ],
     "file": "AffineElliott/UniformPower.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.uniform_real": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RealTerminal.lean",
     "kind": "theorem"
   },
   "AffineElliott.LastBlock.uniform_terminal": {

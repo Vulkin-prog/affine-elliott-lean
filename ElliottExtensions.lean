@@ -4,7 +4,7 @@ public import AffineElliott.BiasExample
 public import AffineElliott.UniformConductor
 public import AffineElliott.TerminalMargin
 public import AffineElliott.RepeatedShift
-public import AffineElliott.MalcevPower
+public import AffineElliott.RealTerminal
 public import AffineElliott.FiniteArrayInverse
 public import AffineElliott.RobustArray
 public import AffineGRH.New.Main
@@ -202,6 +202,36 @@ theorem LastBlock.finite_malcev_unconditional
       ∀ z : ℝ, 1 < z → |log z - log x| ≤ E * (R x)^2 →
         MalcevRow x z σ a b B C j k m η :=
   finite_malcev New.grh hγ hc ha hb hB hC E j k m
+end
+
+section
+open Chowla Chowla.Ladder LastBlock LastBlock.Rounding
+variable {a b B C : ℝ}
+
+theorem LastBlock.terminal_real_unconditional
+    {X Z : ℕ → ℝ} {σ : ℕ → Signal} (hs : ArrayControl X σ) (hn : Near X Z E)
+    (ha : 0 < a) (hb : 1000000 ≤ b) (hB : b ≤ B) (hC : 0 < C) (j k m : ℕ) :
+    ∃ η : ℝ, 0 < η ∧ ∀ᶠ i in atTop, ∀ (p q h : ℝ) (S : Finset ℕ),
+      RealParameters (X i) (Z i) p q h S a b B C →
+      sliding (σ i) (Z i) S (band q) j k m h (p^η) ≤ 1/p^η :=
+  terminal_real New.grh hs hn ha hb hB hC j k m
+
+theorem LastBlock.uniform_real_unconditional
+    {γ c : ℝ} (hγ : 0 < γ) (hc : 0 < c) (ha : 0 < a) (hb : 1000000 ≤ b)
+    (hB : b ≤ B) (hC : 0 < C) (E : ℝ) (j k m : ℕ) :
+    ∃ η : ℝ, 0 < η ∧ ∀ (X Z : ℕ → ℝ) (σ : ℕ → Signal), Tendsto X atTop atTop →
+      PrimeAction X σ γ → TwistSavings X σ c → Near X Z E →
+      ∀ᶠ i in atTop, RealRow (X i) (Z i) (σ i) a b B C j k m η :=
+  uniform_real New.grh hγ hc ha hb hB hC E j k m
+
+theorem LastBlock.finite_real_unconditional
+    {γ c : ℝ} (hγ : 0 < γ) (hc : 0 < c) (ha : 0 < a) (hb : 1000000 ≤ b)
+    (hB : b ≤ B) (hC : 0 < C) (E : ℝ) (j k m : ℕ) :
+    ∃ A η : ℝ, 2 ≤ A ∧ 0 < η ∧ η ≤ 1/A ∧ ∀ᶠ x : ℝ in atTop, ∀ σ : Signal,
+      RowPrimes x σ γ → RowTwists x σ A c →
+      ∀ z : ℝ, 1 < z → |log z - log x| ≤ E*(R x)^2 →
+        RealRow x z σ a b B C j k m η :=
+  finite_real New.grh hγ hc ha hb hB hC E j k m
 end
 
 end
