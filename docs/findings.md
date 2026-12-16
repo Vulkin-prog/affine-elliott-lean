@@ -1035,3 +1035,39 @@ In particular, under the displayed density condition, strong nonpretentiousness 
 [Divergence](../AffineElliott/Divergence.lean) gives the proof. The separation estimate identifies the primitive characters. For each fixed $\rho>0$ a frequency gap at least $\rho$ costs at least $c(\rho)\log\log X$. Raise the quotient of the twists to a fixed power $m>400/\rho$ and use the large-gap estimate. The power multiplies the cost by at most $m^2$, including on nonunits. The original cost between the two fits is $o(\log\log X)$ by the triangle bound with a disk-valued center. Thus the heights in the bounded fits approach $s$. At any fixed prime cutoff $Y$ use monotonicity and continuity in the height. Passage to primitive characters for a fixed imprimitive test has bounded cost.
 
 **Application.** Choose a truncation depth so that the two errors, between the limiting mean and the truncated mean and between the truncated mean and a dyadic sample, cost at most $\delta/4$ each. The same depth works on arbitrarily large integer multiples of $M Q^{J+3}$. Apply Theorem 1.1 to those samples with $y_j=X$. The resulting $K$ depends only on the fixed data, and the height is eventually at most $X^k$. For each fixed $Q$ the initial upper bound $2\sum_{p\mid Q}1/p$ is finite, so the density condition holds with $s=0$. The rigidity argument removes that dependence on $Q$.
+
+## A single test from a persistent prime bias
+
+The [criterion](../AffineElliott/PersistentBias.lean) in the preceding section can use substantially less information. This extension was obtained during formalization. No priority or optimality claim is intended.
+
+Write $R_X=\log\log X$. Fix a primitive character $\chi$, a real $s$, and $h(n)=\chi(n)n^{is}$. For a one-bounded multiplicative function $f$ put
+$$
+B_f(Y)=\sum_{p\le Y} f(p)\overline{h(p)}/p.
+$$
+Assume that for some $\eta>0$ and **every sufficiently large** $Y$,
+$$
+|B_f(Y)|\ge\eta\sqrt{R_Y}.
+$$
+The argument of the complex sum can vary with $Y$. Then the strong nonpretentiousness condition of Corollary 1.3 is equivalent to $\mathcal D(f,h;X)\to\infty$. In particular, in this class it suffices to check divergence at the one prescribed twist to obtain ordinary and logarithmic cancellation. The density condition above implies this assumption since $\Re B_f(Y)=\sum_{p\le Y}1/p-\mathcal D(f,h;Y)^2$.
+
+**Why several scales matter.** Suppose at arbitrarily large $X$ there is a primitive fit $g(n)=\psi(n)n^{it}$ with $\mathcal D(f,g;X)^2\le K$, conductor at most $K$ and height at most $X^D$. Fix $\rho>0$. Consider the case $\psi\ne\chi$ or $|t-s|\ge\rho$. Then
+$$
+\sup_{0\le Y\le X}|B_g(Y)|=o(\sqrt{R_X}).
+$$
+[PrimeWave](../AffineElliott/PrimeWave.lean) bounds the reciprocal-weighted integral for a principal character at nonzero frequency. On each unit cell replacing $1/v$ by the reciprocal of the upper endpoint costs at most the drop of $1/v$. Those errors telescope. The integral of $v^{it-1}$ on $[a,b]$ has modulus at most $2/|t|$ for $a>0$, and summation by parts removes the remaining logarithm.
+
+[PrimeWaveError](../AffineElliott/PrimeWaveError.lean) subtracts the integral before summing the errors of the prime estimate. For fixed exponent $A$ covering the product modulus and the height difference, the contribution from $a<p\le b\le X$ has error at most
+$$
+4(4+144000((2A+7)\log X)^3)/\sqrt a,\quad a\ge2.
+$$
+Here $a,b$ are integer endpoints and the main term is the sum of the weighted unit cells. [PrimeWaveBound](../AffineElliott/PrimeWaveBound.lean) splits at $\lfloor(\log X)^{10}\rfloor$. The lower primes cost only $\log R_X+O(1)$ and the upper primes cost $O_\rho(1)$.
+
+[PrimeBias](../AffineElliott/PrimeBias.lean) takes $E(Y)=B_f(Y)-B_g(Y)$. For large $Y$ and $0\le Z\le Y$, Cauchy–Schwarz gives
+$$
+|E(Y)-E(Z)|^2\le 4R_Y\big(\mathcal D(f,g;Y)^2-\mathcal D(f,g;Z)^2\big).
+$$
+Choose $0<c<1$ with $4Kc\le(\eta/4)^2$. At any fixed finite number of consecutive scales $R_Y=R_X,cR_X,c^2R_X,\ldots$, the bound on $B_g$ gives $|E(Y)|\ge(\eta/2)\sqrt{R_Y}$. At the next scale $R_Z=cR_Y$, the energy inequality starting at zero gives $|E(Z)|\le(\eta/4)\sqrt{R_Y}$. Each interval therefore consumes at least $\eta^2/64$ of squared distance. [BiasScales](../AffineElliott/BiasScales.lean) iterates the argument for a number of intervals chosen **before** $X$ tends to infinity. Taking more than $64K/\eta^2$ contradicts the bounded fit. Thus its character must be $\chi$ and its height must approach $s$. Restriction to fixed prime prefixes gives the claim.
+
+**Example.** The [explicit unimodular function](../AffineElliott/BiasExample.lean) has $h=1$. At prime $p$ let $T$ and $T'$ be the sums of $1/\ell$ for primes below $p$ and up to $p$, respectively. Give $f(p)$ real part $1/(\sqrt{1+T}+\sqrt{1+T'})$ and choose the sign of its imaginary part to bring the running imaginary sum towards zero. Extend completely multiplicatively. Then $\Re B_f(X)=\sqrt{1+\sum_{p\le X}1/p}-1$ exactly and $|\Im B_f(X)|\le1/2$. The proof checks $\sqrt{R_X}/4\le |B_f(X)|\le2\sqrt{R_X}$ and $\mathcal D(f,1;X)^2\ge R_X/4$ eventually. This shows the difference between the two hypotheses, without asserting a sharp transition.
+
+**Literature check.** [Frantzikinakis, Definition 3 and Proposition 6.1](https://arxiv.org/abs/1606.08420v2) give the definition of strong aperiodicity and a sufficient criterion when almost all prime values are roots of unity of bounded order. The displayed example has infinitely many real parts at the primes. [Klurman, Mangerel and Teräväinen, Lemma 6.1](https://arxiv.org/abs/2304.05344v2) start with small distances on sets of scales of positive lower logarithmic density. Here the lower bound for the prime correlation is imposed at all large cutoffs and even sparse bounded fits are controlled. [Renard, Theorem 1.2](https://arxiv.org/abs/2609.37332v1) treats the case of a nonpretentious function equal to one away from a set of primes of relative density zero.

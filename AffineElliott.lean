@@ -95,3 +95,4 @@ public import AffineElliott.AsymptoticElliott
 public import AffineElliott.CorrectedElliott
 public import AffineElliott.IndependentCuts
 public import AffineElliott.UniformConductor
+public import AffineElliott.BiasExample

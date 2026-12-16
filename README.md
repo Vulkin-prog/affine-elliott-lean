@@ -15,6 +15,8 @@ Lean 4 formalization in progress for [Brice Pouly’s paper](https://doi.org/10.
 
 All six statements use the namespace `AffineElliott`. The [definitions](AffineElliott/Model.lean) specify the quantifiers, including the uniform height range in the strong nonpretentiousness condition. All nine numbered theorems have proofs. The open quantitative case is in Lemma 10.2.
 
+**A further criterion for Corollary 1.3.** [PersistentBias](AffineElliott/PersistentBias.lean) reduces strong nonpretentiousness to divergence from one fixed twist if the modulus of the corresponding prime sum is at least a positive multiple of $\sqrt{\log\log X}$ at every sufficiently large cutoff. [Argument and comparison](docs/findings.md#a-single-test-from-a-persistent-prime-bias) · [Example at this scale](AffineElliott/BiasExample.lean).
+
 **Theorem 1.4.** [Separate](AffineElliott/Separate.lean) proves the product law for arbitrary sign and rough-part tests, including one arbitrarily slow cutoff. See the [proof](docs/findings.md#separate-observations) and [unconditional verification](docs/weak-unconditional.json).
 
 **Two slow thresholds.** [TwoSlow](AffineElliott/TwoSlow.lean) proves the counterexample in §6. For every fixed $A>0$ and $\varepsilon>0$, [IndependentCuts](AffineElliott/IndependentCuts.lean) gives two tests that work for all $1\le y_1,y_2\le (\log N)^A$ simultaneously once $N$ is large. Both marginal means are at most $\varepsilon$ in modulus. The discrepancy is at least $1/\max(1,A)^2-\varepsilon$. The [proof](docs/findings.md#an-inverse-square-lower-bound-with-independent-cutoffs) is unconditional.

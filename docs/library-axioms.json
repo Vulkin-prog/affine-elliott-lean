@@ -197,6 +197,537 @@
     "file": "AffineElliott/Cap.lean",
     "kind": "theorem"
   },
+  "AffineElliott.Bias.Example.balance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/BiasExample.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Bias.Example.balanced": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/BiasExample.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.Example.costs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/BiasExample.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.Example.nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/BiasExample.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.Example.not_thin": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/BiasExample.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.Example.persistent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/BiasExample.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.Example.phase": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/BiasExample.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.Example.prime_value": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/BiasExample.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.Example.principal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/BiasExample.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Bias.Example.signal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/BiasExample.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Bias.Example.strong": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/BiasExample.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.Example.total": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/BiasExample.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Bias.Example.unit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/BiasExample.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Bias.Example.vector": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/BiasExample.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.Example.weight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/BiasExample.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Bias.Example.weight_mem": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/BiasExample.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.Example.x": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/BiasExample.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Bias.Example.x_mem": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/BiasExample.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.Example.x_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/BiasExample.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.Example.y": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/BiasExample.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Bias.ample": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeWaveBound.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.disk_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeBias.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.dyadic_chain": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeWaveError.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.dyadic_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeWaveError.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.earlier": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/BiasScales.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Bias.earlier_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/BiasScales.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.earlier_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/BiasScales.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.earlier_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/BiasScales.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.edge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeWaveBound.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Bias.edge_small": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeWaveBound.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.edge_tendsto": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeWaveBound.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.energy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeBias.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.energy_upper": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeBias.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.error_identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeWaveError.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.expense": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeWaveError.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Bias.expense_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeWaveError.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.full_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeWaveError.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.integral": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeWaveBound.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Bias.log_upper": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeBias.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.loss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/BiasScales.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.nonnegative": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeBias.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.off_twist": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeWaveBound.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.pole_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeWave.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.prime_diff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeWaveBound.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.prime_mass_edge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeWaveBound.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.prime_wave": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeWaveBound.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.reciprocalError": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeWaveError.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Bias.reciprocal_cells": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeWave.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.repeated_loss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/BiasScales.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.residual": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeBias.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Bias.residual_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeBias.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.twist_value": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeBias.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.value": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeBias.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Bias.velocity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeWave.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Bias.velocity_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeWave.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.velocity_cell": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeWave.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.velocity_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeWave.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.velocity_integrable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeWave.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Bias.weightedCell": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeWave.lean",
+    "kind": "def"
+  },
   "AffineElliott.BlockCube": {
     "axioms": [
       "Classical.choice",
@@ -1215,6 +1746,33 @@
       "propext"
     ],
     "file": "AffineElliott/PhaseFactor.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.ConvergesToTwist": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Divergence.lean",
+    "kind": "def"
+  },
+  "AffineElliott.ConvergesToTwist.bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Divergence.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.ConvergesToTwist.strong_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Divergence.lean",
     "kind": "theorem"
   },
   "AffineElliott.Convolves": {
@@ -11901,6 +12459,24 @@
     "file": "AffineElliott/PartialSwitch.lean",
     "kind": "theorem"
   },
+  "AffineElliott.PersistentBias": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PersistentBias.lean",
+    "kind": "def"
+  },
+  "AffineElliott.PersistentBias.convergence": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PersistentBias.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.Phase": {
     "axioms": [
       "Classical.choice",
@@ -13794,6 +14370,15 @@
     ],
     "file": "AffineElliott/Divergence.lean",
     "kind": "def"
+  },
+  "AffineElliott.ThinDistance.persistent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PersistentBias.lean",
+    "kind": "theorem"
   },
   "AffineElliott.TwistSavings": {
     "axioms": [
@@ -27730,6 +28315,15 @@
     "file": "AffineElliott/LocalLoss.lean",
     "kind": "theorem"
   },
+  "AffineElliott.prime_bias_criterion": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PersistentBias.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.prime_card": {
     "axioms": [
       "Classical.choice",
@@ -33105,6 +33699,15 @@
     "file": "AffineElliott/Cutoff.lean",
     "kind": "theorem"
   },
+  "AffineElliott.strong_iff_of_bias": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PersistentBias.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.strong_iff_unbounded": {
     "axioms": [
       "Classical.choice",
@@ -33560,6 +34163,15 @@
       "propext"
     ],
     "file": "AffineElliott/LogDivisors.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.thin_convergence": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/Divergence.lean",
     "kind": "theorem"
   },
   "AffineElliott.thin_of_bounded": {

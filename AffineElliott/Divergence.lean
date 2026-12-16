@@ -124,20 +124,22 @@ theorem rigid_fits (hGRH : DirichletLNonvanishingRightOfHalf)
   rw [dist_primeExtension,dist_primeExtension] at hh
   linarith [mul_le_mul_of_nonneg_right (show u ≤ c/4 from min_le_left ..) hL]
 
-/-- Allow bounded fits at arbitrarily large scales. The original
-character and height then satisfy the same bounds on every prime prefix.
-Neither the threshold for thinness nor the polynomial exponent is used
-in the conclusion. -/
-theorem rigid_distance (hGRH : DirichletLNonvanishingRightOfHalf)
-    (hf : MultiplicativeDisk f) (hq : 0 < q) {χ : DirichletCharacter ℂ q}
-    (hχ : χ.IsPrimitive) {s : ℝ} (hthin : ThinDistance f (twist χ s))
+/-- All polynomial-height fits with a fixed bound converge to one twist.
+The bound on the conductor and the squared distance is preserved. -/
+def ConvergesToTwist (f : ℕ → ℂ) (χ : DirichletCharacter ℂ q) (s : ℝ) :=
+  ∀ ρ : ℝ, 0 < ρ → ∀ K : ℝ, ∀ D : ℕ,
+    ∀ᶠ X : ℝ in atTop, ∀ t : ℝ, |t| ≤ X^D → Close f X K t →
+      (q:ℝ) ≤ K ∧ distSq f (twist χ t) X ≤ K ∧ |t-s| < ρ
+
+theorem ConvergesToTwist.bound {χ : DirichletCharacter ℂ q} {s : ℝ}
+    (ha : ConvergesToTwist f χ s) (hf : MultiplicativeDisk f)
     {K : ℝ} {D : ℕ}
     (h : ∃ᶠ X : ℝ in atTop, ∃ t : ℝ, |t| ≤ X^D ∧ Close f X K t) :
     (q:ℝ) ≤ K ∧ ∀ Y : ℝ, distSq f (twist χ s) Y ≤ K := by
   have hnear (Y ρ : ℝ) (hr : 0 < ρ) :
       (q:ℝ) ≤ K ∧ ∃ t, dist t s < ρ ∧ distSq f (twist χ t) Y ≤ K := by
     obtain ⟨X,⟨t,ht,hc⟩,hu,hl⟩ := (h.and_eventually
-      ((rigid_fits hGRH hf hq hχ hthin hr K D).and (eventually_ge_atTop Y))).exists
+      ((ha ρ hr K D).and (eventually_ge_atTop Y))).exists
     obtain ⟨hq',hd,hg⟩ := hu t ht hc
     exact ⟨hq',t,by rwa [Real.dist_eq],(distance_mono hf χ t hl).trans hd⟩
   refine ⟨(hnear 0 1 one_pos).1,fun Y => ?_⟩
@@ -148,12 +150,8 @@ theorem rigid_distance (hGRH : DirichletLNonvanishingRightOfHalf)
   obtain ⟨t,ht,hd⟩ := (hnear Y ρ hρ).2
   exact hd.not_gt (h ht)
 
-/-- In the presence of a fixed primitive twist agreeing with the function
-in logarithmic prime density, testing strong nonpretentiousness reduces
-to testing unboundedness against that one twist. -/
-theorem strong_iff_unbounded (hGRH : DirichletLNonvanishingRightOfHalf)
-    (hf : MultiplicativeDisk f) (hq : 0 < q) {χ : DirichletCharacter ℂ q}
-    (hχ : χ.IsPrimitive) {s : ℝ} (hthin : ThinDistance f (twist χ s)) :
+theorem ConvergesToTwist.strong_iff {χ : DirichletCharacter ℂ q} {s : ℝ}
+    (ha : ConvergesToTwist f χ s) (hf : MultiplicativeDisk f) (hq : 0 < q) :
     Strong f ↔ ∀ B : ℝ, ∃ Y : ℝ, B < distSq f (twist χ s) Y := by
   constructor
   · intro hs B
@@ -175,7 +173,35 @@ theorem strong_iff_unbounded (hGRH : DirichletLNonvanishingRightOfHalf)
     rw [dist_primeExtension,dist_primeExtension] at hv
     exact (hv.trans (add_le_add_left hd _)).trans (le_max_right ..)
   obtain ⟨Y,hY⟩ := hu K
-  exact hY.not_ge ((rigid_distance hGRH hf hq hχ hthin hp).2 Y)
+  exact hY.not_ge ((ha.bound hf hp).2 Y)
+
+
+theorem thin_convergence (hGRH : DirichletLNonvanishingRightOfHalf)
+    (hf : MultiplicativeDisk f) (hq : 0 < q) {χ : DirichletCharacter ℂ q}
+    (hχ : χ.IsPrimitive) {s : ℝ} (hthin : ThinDistance f (twist χ s)) :
+    ConvergesToTwist f χ s :=
+  fun _ hr => rigid_fits hGRH hf hq hχ hthin hr
+
+/-- Allow bounded fits at arbitrarily large scales. The original
+character and height then satisfy the same bounds on every prime prefix.
+Neither the threshold for thinness nor the polynomial exponent is used
+in the conclusion. -/
+theorem rigid_distance (hGRH : DirichletLNonvanishingRightOfHalf)
+    (hf : MultiplicativeDisk f) (hq : 0 < q) {χ : DirichletCharacter ℂ q}
+    (hχ : χ.IsPrimitive) {s : ℝ} (hthin : ThinDistance f (twist χ s))
+    {K : ℝ} {D : ℕ}
+    (h : ∃ᶠ X : ℝ in atTop, ∃ t : ℝ, |t| ≤ X^D ∧ Close f X K t) :
+    (q:ℝ) ≤ K ∧ ∀ Y : ℝ, distSq f (twist χ s) Y ≤ K :=
+  (thin_convergence hGRH hf hq hχ hthin).bound hf h
+
+/-- In the presence of a fixed primitive twist agreeing with the function
+in logarithmic prime density, testing strong nonpretentiousness reduces
+to testing unboundedness against that one twist. -/
+theorem strong_iff_unbounded (hGRH : DirichletLNonvanishingRightOfHalf)
+    (hf : MultiplicativeDisk f) (hq : 0 < q) {χ : DirichletCharacter ℂ q}
+    (hχ : χ.IsPrimitive) {s : ℝ} (hthin : ThinDistance f (twist χ s)) :
+    Strong f ↔ ∀ B : ℝ, ∃ Y : ℝ, B < distSq f (twist χ s) Y :=
+  (thin_convergence hGRH hf hq hχ hthin).strong_iff hf hq
 
 end
 end AffineElliott
