@@ -15,7 +15,8 @@
     "formalization.yaml": "c697409fb1989fe360c5f3883c5488adf55906781325210dc981d7ad865506c7",
     "docs/library-axioms.json": "5c70a497b0ad9a40b77d6cc935b20eaf2848dfd29f24f1b68e74da498260dc4d",
     "docs/registration-axioms.json": "6560aed9dbc2766e439fd48fc31a288d7caaf0ce318911b72653b2941aab799c",
-    "docs/isolated-challenge.json": "dcdb19b83dcd6b9d79033bde4870ace32091b5f81e66c9c09e7904aa89a02016"
+    "docs/isolated-challenge.json": "dcdb19b83dcd6b9d79033bde4870ace32091b5f81e66c9c09e7904aa89a02016",
+    "docs/comparator-report.json": "e6b870f4f38964ce2bb0b98cbbdd83a64b015207d0923ded75b7813266be7004"
   },
   "binaries_sha256": {
     "lean": "d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490",
@@ -72,7 +73,7 @@
     "semiOutParam",
     "outParam"
   ],
-  "checked_against": "0002e755eb81e6703d4785d8d3e7d008e87686cc",
+  "checked_against": "68101de2452bf9c071d2de07d35d5e58bd544f07",
   "date_utc": "2026-12-16",
   "closure": {
     "Solution": {
@@ -107,6 +108,22 @@
     }
   },
   "replays": {},
+  "comparator": {
+    "exit": 0,
+    "wall": 4518.4,
+    "cpu": 278.8,
+    "max_rss_kib": 10016876,
+    "fifo_copies": [
+      {
+        "sha256": "715a9a1139aab74e17989dac271e8f98ab8a38554d0a94a1480cd23a9f562576",
+        "bytes": 6168478199
+      },
+      {
+        "sha256": "715a9a1139aab74e17989dac271e8f98ab8a38554d0a94a1480cd23a9f562576",
+        "bytes": 6168478199
+      }
+    ]
+  },
   "inventory": {
     "Solution": {
       "axioms": [
@@ -193,6 +210,5 @@
       },
       "theorems": 10
     }
-  },
-  "local_stage": "exports-checked"
+  }
 }

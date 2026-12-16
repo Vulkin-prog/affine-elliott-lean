@@ -4,7 +4,7 @@
 
 **Theorem 1.1 and the corrected Elliott conjecture.** [Inverse](AffineElliott/Inverse.lean) proves simultaneous inversion for arbitrary multiplicative functions in the closed unit disk, then derives Corollaries 1.2 and 1.3. The [mathematical library](AffineElliott.lean) makes the Dirichlet nonvanishing input explicit. The same Lake build provides [the proof of this input](AffineGRH/New/Reduction/OneSidedBound.lean), [the consequences](ElliottUnconditional.lean) and [the extensions](ElliottExtensions.lean). See [the argument](docs/findings.md#general-multiplicative-functions-and-corrected-elliott) and [the axiom audit](docs/registration-axioms.json).
 
-**Palomar candidate.** One [record](formalization.yaml) covers ten [statements](ElliottChallenge.lean). Their [proofs](ElliottSolution.lean) use the original definitions from the library. The challenge is a separate, Mathlib-only specification. Its ten placeholders occur only there. The solution never imports it. The **Lean 4.37.0 build and axiom checks passed**. The [two exports](docs/comparison.md) have been checked against the target list. A separate kernel replay is in progress. No registration is claimed. The [dependency paths](docs/routes.md) show where the proofs use nonvanishing and how to trace both conclusions of corrected Elliott to the affine inverse theorem. See the [rendering check](docs/rendering.json) and the [comparison target list](comparator.json). The [isolated statement build](docs/isolated-challenge.json) has the same export as the project build. These are local checks. A registry decision requires its own run.
+**Palomar candidate.** One [record](formalization.yaml) covers ten [statements](ElliottChallenge.lean). Their [proofs](ElliottSolution.lean) use the original definitions from the library. The challenge is a separate, Mathlib-only specification. Its ten placeholders occur only there. The solution never imports it. The **Lean 4.37.0 build and axiom checks passed**. The [local comparison](docs/comparison.md) accepted all ten statements, including the kernel replay. The [manual Palomar workflow](.github/workflows/palomar.yml) checks a chosen public commit separately. The [dependency paths](docs/routes.md) show where the proofs use nonvanishing and how to trace both conclusions of corrected Elliott to the affine inverse theorem. See the [rendering check](docs/rendering.json) and the [comparison target list](comparator.json). The [isolated statement build](docs/isolated-challenge.json) has the same export as the project build. These are local checks. A registry decision requires its own run.
 
 | Result | With the nonvanishing hypothesis | With its proof supplied |
 |---|---|---|
@@ -120,7 +120,7 @@ The inverse-square obstruction strengthens the first edition. [Pouly, Theorem 7.
 
 ## Check the project
 
-Use [Lean 4.37.0](lean-toolchain) and the pinned [manifest](lake-manifest.json).
+Use the stable release of [Lean 4.37.0](lean-toolchain) and the pinned [manifest](lake-manifest.json). Some imported files retain comments about the release candidate used for the original port. The [port history](NOTICE) explains those comments.
 
 ```sh
 lake exe cache get
@@ -130,17 +130,18 @@ python3 scripts/check_challenge.py --hash
 python3 scripts/grh/port.py
 python3 scripts/check_registration.py --check
 python3 scripts/check_routes.py --check
-python3 scripts/check_replay.py --exports-only
+python3 scripts/check_replay.py
 python3 scripts/audit.py --check
 python3 scripts/proof_map.py --check
 python3 scripts/check_sources.py
 python3 scripts/check_prime_sources.py
 python3 scripts/check_halasz.py
+python3 scripts/check_malcev.py
 ```
 
 To inspect just the specification, run [the challenge check](scripts/check_challenge.py) after fetching the Mathlib cache. It builds a copy of the one source in a temporary directory with Lean and the pinned dependencies. The optional `--hash` checks the export byte for byte against [the isolated run](docs/isolated-challenge.json).
 
-A first build of the full dependency graph can take several hours. For the analytic arguments alone use `lake build AffineElliott`. For the comparison proofs use `lake build ElliottSolution`. Only the separate challenge target emits the ten expected placeholder warnings. The [audit](docs/library-axioms.json) covers the named entries of the library. A conditional theorem can have only standard axioms. Its hypotheses must still be read. The source check uses the public Zenodo edition. To verify downloaded copies offline, give `scripts/check_sources.py` the directory containing `elliott.pdf` and `elliott_sources.zip`. No Palomar submission has been made.
+A first build of the full dependency graph can take several hours. For the analytic arguments alone use `lake build AffineElliott`. For the comparison proofs use `lake build ElliottSolution`. Only the separate challenge target emits the ten expected placeholder warnings. The [audit](docs/library-axioms.json) covers the named entries of the library. A conditional theorem can have only standard axioms. Its hypotheses must still be read. The source check uses the public Zenodo edition. To verify downloaded copies offline, give `scripts/check_sources.py` the directory containing `elliott.pdf` and `elliott_sources.zip`. The [workflow runs](https://github.com/Vulkin-prog/affine-elliott-lean/actions/workflows/palomar.yml) record the separate Palomar preflight. A successful run is only a prerequisite for submission.
 
 The prime source check can also take a local checkout of [ordinary-chowla](https://github.com/Vlado-V/ordinary-chowla/tree/eb022d3b81880c295389e55757edebb56e03eb8d) to check the original and local digests of the vendored proofs. The [array manifest](docs/array-source.json) identifies each adapted file. [NOTICE](NOTICE) records attribution and the scope of changes.
 
