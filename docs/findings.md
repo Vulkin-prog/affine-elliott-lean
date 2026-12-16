@@ -363,7 +363,7 @@ The same assertion holds against any bounded test $v$ with the first term replac
 $$
 \frac14\exp(-192\lceil A\rceil).
 $$
-This deliberately coarse constant is independent of $N$. Both prefix means can still be made arbitrarily small. For $Z<y\le L^A$ the assertion is separation from zero in modulus. The gap between this range of failure and the positive theorem remains open. These results require no Dirichlet hypothesis in the default build. The extension is relative to the Zenodo edition. Priority in the literature is a separate question.
+This deliberately coarse constant is independent of $N$. Both prefix means can still be made arbitrarily small. For $Z<y\le L^A$ the assertion is separation from zero in modulus. The two ranges in this development leave a gap. See the [subsequent work](#related-papers-of-16-december-2026) on global estimates for slower cutoffs. These results require no Dirichlet hypothesis in the default build. The extension is relative to the Zenodo edition. Priority in the literature is a separate question.
 
 ### Derivation
 
@@ -1323,3 +1323,13 @@ If $\sum_{n\le N}|f(n)|\le A N$ for every positive integer $N$, the same bound h
 
 * [LocalMalcev](../AffineElliott/LocalMalcev.lean) uses one inclusion for the whole supremum, then the average estimate of Theorem 10.1. There is no exchange of a limit with a supremum.
 * [MarkedClass](../AffineElliott/MarkedClass.lean) handles even an arbitrary subclass of the native words. The supremum of the normalized absolute correlations, with zero adjoined, is lower semicontinuous in the input word. This follows by fixing one test that witnesses any strict lower bound. It also holds for uncountable subclasses. Composition with the weighted coordinates gives measurability and the native maximum gives an integrable majorant. [MarkedMalcev](../AffineElliott/MarkedMalcev.lean) includes the integrability assertion explicitly. The time interval of the law uses the half-open convention $(2P,5P]$. Its time marginal is absolutely continuous, so adjoining the other endpoint has no effect.
+
+## Related papers of 16 December 2026
+
+Three subsequent papers clarify which parts of the conclusion require bounds on the cutoffs. This comparison uses the public first editions on Zenodo. The following statements are reported as results of those papers. The present code and the ten challenges are for the [14 December paper](https://doi.org/10.5281/zenodo.25210647). No proof depends on any of the three subsequent papers.
+
+1. [A uniform product criterion for weighted affine correlations of multiplicative functions](https://doi.org/10.5281/zenodo.25262839), Theorem 1.1. At every fixed $C>0$, a large correlation forces a bounded-height fit of the product of the multiplicative functions evaluated at the **same prime**. The distance is taken up to $\min(\min_j y_j,(\log X)^C)$. This is an unconditional product criterion. The principal inverse theorem in this repository concerns each function separately.
+2. [Affine correlations with arbitrary weights on large prime factors](https://doi.org/10.5281/zenodo.25264716), Theorems 1.1 and 2.1, §18. Under Dirichlet GRH the inverse theorem there allows $\min_j y_j\to\infty$. Its formula for prescribed parameters assumes $\log y_j/\log\log X\to\infty$ except possibly at one site. Setting the multiplicative functions and twists equal to one in that formula addresses the unsigned observations. Two small cutoffs can spoil the formula. The statements `inverse` and `separate` retain the ranges described in the [README](../README.md).
+3. [When do global twists detect local Gowers norms?](https://doi.org/10.5281/zenodo.25268529), Theorem 1.1. For a single site, detection by global twists at height $O((X/H)^s)$ has the sharp cutoff criterion $\log y/\log\log(10+X/H)\to\infty$ for a universal implication. The positive result there uses Dirichlet GRH, reduced to RH for zeta at order one. The profile in §7 of the present paper concerns a product on several affine forms with the original cutoffs.
+
+The comparison concerns scope and quantifiers. Extending the Lean proofs to the later papers is separate work.
