@@ -1,6 +1,6 @@
 # An inverse theorem for affine correlations of multiplicative functions
 
-Lean 4 formalization in progress for [Brice Pouly’s paper](https://doi.org/10.5281/zenodo.25210647). [Proof status and refinements](docs/findings.md) · [Statement index](docs/concordance.md) · [Edition and digests](docs/source.json)
+Lean 4 formalization in progress for [Brice Pouly’s paper](https://doi.org/10.5281/zenodo.25210647). [Proof status and refinements](docs/findings.md) · [Proof map for all 27 results](docs/proof-map.md) · [Statement index](docs/concordance.md) · [Edition and digests](docs/source.json)
 
 **Theorem 1.1 and the corrected Elliott conjecture.** [Inverse](AffineElliott/Inverse.lean) proves simultaneous inversion for arbitrary multiplicative functions in the closed unit disk, then derives Corollaries 1.2 and 1.3. [The default library](AffineElliott.lean) uses the paper's explicit Dirichlet nonvanishing hypothesis. [The additional build](scripts/grh/WeakInverse.lean.in) discharges it using the separately checked proof of `New.grh`. See the [proof outline](docs/findings.md#general-multiplicative-functions-and-corrected-elliott) and [axiom audit](docs/weak-unconditional.json).
 
@@ -83,6 +83,7 @@ Use [Lean 4.37.0-rc2](lean-toolchain) and the pinned [manifest](lake-manifest.js
 lake exe cache get
 lake build
 python3 scripts/audit.py --check
+python3 scripts/proof_map.py --check
 python3 scripts/check_sources.py
 python3 scripts/check_prime_sources.py
 python3 scripts/check_halasz.py
