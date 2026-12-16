@@ -8937,6 +8937,33 @@
     "file": "AffineElliott/PhaseCut.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LastBlock.RowEstimate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FiniteTerminal.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.RowEstimate.mono": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FiniteTerminal.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.RowPrimes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FiniteTerminal.lean",
+    "kind": "def"
+  },
   "AffineElliott.LastBlock.RowSharp": {
     "axioms": [
       "Classical.choice",
@@ -8945,6 +8972,24 @@
     ],
     "file": "AffineElliott/ArrayRows.lean",
     "kind": "def"
+  },
+  "AffineElliott.LastBlock.RowTwists": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FiniteTerminal.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.RowTwists.mono": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FiniteTerminal.lean",
+    "kind": "theorem"
   },
   "AffineElliott.LastBlock.Sharp": {
     "axioms": [
@@ -9349,6 +9394,15 @@
     ],
     "file": "AffineElliott/PhaseCut.lean",
     "kind": "def"
+  },
+  "AffineElliott.LastBlock.finite_terminal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FiniteTerminal.lean",
+    "kind": "theorem"
   },
   "AffineElliott.LastBlock.fit": {
     "axioms": [
@@ -9920,6 +9974,15 @@
     "file": "AffineElliott/ArrayRows.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LastBlock.rows_of_twistSavings": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FiniteTerminal.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.rows_sharp": {
     "axioms": [
       "Classical.choice",
@@ -10179,6 +10242,15 @@
       "propext"
     ],
     "file": "AffineElliott/PowerModes.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.uniform_terminal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FiniteTerminal.lean",
     "kind": "theorem"
   },
   "AffineElliott.LastBlock.valid_poly": {

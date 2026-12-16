@@ -1119,3 +1119,13 @@ The first comparison of the exported candidate (revision `9e7fc9f51e39`) failed 
 * In `Observation.mean`, the complex numeral two generated different names for an auxiliary proof in the two modules. Both definitions now cast the natural number two. [The dependent calculation](../AffineElliott/WaveMarginal.lean) explicitly simplifies that cast.
 
 The corrected files yield the same expressions for the ten types and for the types and bodies of the 37 shared definitions after erasing binder names. This check diagnoses differences between modules. It is separate from checking the exported proofs with an independent kernel.
+
+## Uniformity over the arrays in the stretched estimate
+
+**Source.** Lemma 10.2, p. 40. Fix the exponents $\gamma,c>0$ in Proposition 2.1, the constants for the scale ranges, the number of marks, the degree and the dimension. For the integer parameters and filtered tests of [the stretched estimate](#stretched-exponential-saving-for-the-full-terminal-class), [FiniteTerminal](../AffineElliott/FiniteTerminal.lean) gives one $A\ge2$ with the following property. At every sufficiently large $X$, take any single row satisfying the prime identities of Proposition 2.1 and the bound
+$$
+\left|\sum_{n\le y}r(n)\chi(n)n^{it}\right| \le y(\log X)^{-c}
+$$
+for $q\le(\log X)^A$, $|t|\le X^A$ and $|\log(y/X)|\le A(\log\log X)^2$, with every character modulo $q$. The terminal bound holds with $T=\exp((\log P)^{1/A})$ throughout the allowed range, including all eligible $Z$. Thus a single range of twists suffices and the exponent is independent of the row.
+
+**Proof.** If this fails for each $A=n+2$, choose a violating row at $X_n\ge n+2$ and a violating base $Z_n$. Every fixed twist range is eventually covered, with constant one. Apply the sequential stretched estimate. Its positive exponent is eventually greater than $1/(n+2)$. The suprema can only decrease, and the required bound can only increase, when the exponent decreases. This contradicts the selected failures. For the original sequence hypothesis with arbitrary implied constants, first choose $A$ for the exponent $c/2$. The factor $(\log X)^{c/2}$ eventually absorbs the single constant at that $A$. Only the threshold for $X$ may then depend on the sequence. The argument does not compute $A$ or give the power of $P$ from the first edition.

@@ -4,6 +4,7 @@ public import AffineElliott.BiasExample
 public import AffineElliott.UniformConductor
 public import AffineElliott.TerminalMargin
 public import AffineElliott.RepeatedShift
+public import AffineElliott.FiniteTerminal
 public import AffineGRH.New.Main
 
 /-! # Uniformity in the modulus and strong nonpretentiousness -/
@@ -90,6 +91,29 @@ theorem repeated_shift_unconditional (A : ℝ) :
         ∀ t : ℝ, |t| ≤ A*N → A < distSq liou (twist χ t) N) ∧
       ∀ h : ℕ, (∑ n ∈ Icc 1 N, liou (n+h) * liou (n+h)) / (N:ℂ) = 1 :=
   repeated_shift New.grh A
+
+section
+open Chowla Chowla.Ladder LastBlock
+variable {γ c a b B C : ℝ}
+
+theorem LastBlock.finite_terminal_unconditional
+    (hγ : 0 < γ) (hc : 0 < c) (ha : 0 < a) (hb : 1000000 ≤ b)
+    (hB : b ≤ B) (hC : 0 < C) (E : ℝ) (j s m : ℕ) :
+    ∃ A : ℝ, 2 ≤ A ∧ ∀ᶠ x : ℝ in atTop, ∀ σ : Signal,
+      RowPrimes x σ γ → RowTwists x σ A c →
+      ∀ z : ℝ, 1 < z → |log z - log x| ≤ E * (R x)^2 →
+      RowEstimate x z σ a b B C j s m (1/A) :=
+  finite_terminal New.grh hγ hc ha hb hB hC E j s m
+
+theorem LastBlock.uniform_terminal_unconditional
+    (hγ : 0 < γ) (hc : 0 < c) (ha : 0 < a) (hb : 1000000 ≤ b)
+    (hB : b ≤ B) (hC : 0 < C) (E : ℝ) (j s m : ℕ) :
+    ∃ δ : ℝ, 0 < δ ∧ δ ≤ 1/2 ∧
+    ∀ (X Z : ℕ → ℝ) (σ : ℕ → Signal), Tendsto X atTop atTop →
+      PrimeAction X σ γ → TwistSavings X σ c → Near X Z E →
+      ∀ᶠ i in atTop, RowEstimate (X i) (Z i) (σ i) a b B C j s m δ :=
+  uniform_terminal New.grh hγ hc ha hb hB hC E j s m
+end
 
 end
 end AffineElliott
