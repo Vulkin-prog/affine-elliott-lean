@@ -104,3 +104,4 @@ public import AffineElliott.RobustArray
 public import AffineElliott.OneGeometry
 public import AffineElliott.UnmarkedWindows
 public import AffineElliott.UniversalGraph
+public import AffineElliott.GraphCriterion

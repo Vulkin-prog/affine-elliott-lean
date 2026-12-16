@@ -163,3 +163,17 @@ selection in Chowla/MarkedGraph/{Cofactor,Phases,Expansion,Graph,Scene}.lean
 by Vlado Vojdanovski (ordinary-chowla revision above, Apache-2.0).
 Cauchy-Schwarz now keeps the entire marked weight with the signal,
 and the resulting graph estimate works for arbitrary supported unit tests.
+
+Fixed-dimensional central reduction
+The files FixedCenter, CommonMode, PowerCenter, PolynomialQuotient,
+PowerDrop, AdaptedGrid, AdaptedMetric and AdaptedFamily in AffineElliott
+adapt Chowla/Terminal/{Center,Line}, Chowla/Vertical/{Modes,Dichotomy,Drop},
+Chowla/LocalLift/QuotientModel and Chowla/Adapted/{Basis,Niltest,Many}
+from Vlado Vojdanovski's ordinary-chowla (Apache-2.0, revision above).
+LieHeights, MetricHeights, FixedReconstruction, QuotientTest and the
+comparison of distances in AdaptedMetric draw on the OpenAI release
+referenced above (Apache-2.0), specifically the rational grid transport,
+BCH constants, Dynamics/ReconstructionBudget, the adapted model metric,
+and Nilpotent/IdealInvariantNiltestBudget in OAI/Combinatorics/Progressions.
+The new estimates keep dimension, step and logarithmic complexity
+separate and use exponents depending on dimension and step.
