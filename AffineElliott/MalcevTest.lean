@@ -26,6 +26,9 @@ variable {u r m : ℕ} {T : ℝ} {f : Word}
 
 /-- Mal'cev coordinates of the second kind for a trajectory with the
 given real polynomial coordinates of the first kind. -/
+def pathInteger (e : Basis (Fin d) ℚ L) (P : Fin d → Polynomial ℝ) (n : ℤ) :=
+  expToMalcev (coeff e) (fun i => (P i).eval (n:ℝ))
+
 def path (e : Basis (Fin d) ℚ L) (P : Fin d → Polynomial ℝ) (n : ℕ) :=
   expToMalcev (coeff e) (fun i => (P i).eval (n:ℝ))
 
@@ -72,13 +75,13 @@ theorem cost_one (k d : ℕ) (ha : 1 ≤ A) : 1 ≤ testCost k d A := by
   unfold testCost
   linarith [coverCost_one k d,lip_one k d ha]
 
-theorem sample (h : Standard D) (hp : 1 ≤ p) (ha : 1 ≤ A) (hl : Localizes d A)
+theorem sample_integer (h : Standard D) (hp : 1 ≤ p) (ha : 1 ≤ A) (hl : Localizes d A)
     (hc : RationalAt D.basis p) (hD : D.GeometryComplexityLE (coverCost k d*p))
     (P : Fin d → Polynomial ℝ) (hP : ∀ i, (P i).natDegree ≤ k)
     (hb : ∀ x, ‖F x‖ ≤ 1) (hF : IsLeftMalcevLip (coeff D.basis) (exp p) F)
     (hr : IsRightIntPeriodic (coeff D.basis) F) :
     ∃ S : D.Niltest Chowla.Horizontal.wt, S.ComplexityLE (testCost k d A*p) ∧ S.normBound ≤ 1 ∧
-      ∀ n : ℕ, S.eval (fun _ => n) = F (path D.basis P n) := by
+      ∀ n : ℤ, S.eval (fun _ => n) = F (pathInteger D.basis P n) := by
   let K : ℝ≥0 := ⟨exp (lipCost k d A*p),(exp_pos _).le⟩
   let S : D.Niltest Chowla.Horizontal.wt :=
     ⟨h.orbit P,descend D F,1,K,fun x => by simpa [descend] using hb (coords D (Quotient.out x)),
@@ -106,8 +109,18 @@ theorem sample (h : Standard D) (hp : 1 ≤ p) (ha : 1 ≤ A) (hl : Localizes d 
   rw [Niltest.eval]
   change descend D F (QuotientGroup.mk (D.filtration.realification.polynomialOrbitEval
     Chowla.Horizontal.wt (fun _ => n) (h.orbit P))) = _
-  rw [h.read hr,coords,h.orbit_log P hP]
+  rw [h.read hr,coords,h.orbit_log_integer P hP]
   rfl
+
+theorem sample (h : Standard D) (hp : 1 ≤ p) (ha : 1 ≤ A) (hl : Localizes d A)
+    (hc : RationalAt D.basis p) (hD : D.GeometryComplexityLE (coverCost k d*p))
+    (P : Fin d → Polynomial ℝ) (hP : ∀ i, (P i).natDegree ≤ k)
+    (hb : ∀ x, ‖F x‖ ≤ 1) (hF : IsLeftMalcevLip (coeff D.basis) (exp p) F)
+    (hr : IsRightIntPeriodic (coeff D.basis) F) :
+    ∃ S : D.Niltest Chowla.Horizontal.wt, S.ComplexityLE (testCost k d A*p) ∧ S.normBound ≤ 1 ∧
+      ∀ n : ℕ, S.eval (fun _ => n) = F (path D.basis P n) := by
+  obtain ⟨S,hS,hn,hev⟩ := h.sample_integer hp ha hl hc hD P hP hb hF hr
+  exact ⟨S,hS,hn,fun n => by simpa only [pathInteger,path,Int.cast_natCast] using hev (n:ℤ)⟩
 
 end Standard
 end Malcev

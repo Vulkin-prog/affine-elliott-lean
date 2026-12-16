@@ -15,8 +15,10 @@ project:
     error, with arbitrarily small marginal means. We also give a one-twist
     criterion for strong nonpretentiousness when the complex prime sum
     has persistent bias of square root size. The analytic arguments use a
-    checked nonvanishing theorem for Dirichlet L-functions. The full power
-    saving of the source's auxiliary Lemma 10.2 is outside these claims.
+    separately checked nonvanishing theorem for Dirichlet L-functions.
+    The accompanying library also proves the power saving of Lemma 10.2
+    for polynomial orbits in rational Mal'cev coordinates, and a weaker
+    estimate that already suffices for the application.
   authors:
     - Brice Pouly
   responsible_maintainers:
@@ -97,6 +99,12 @@ related_formalizations:
       Source for the Dirichlet nonvanishing theorem New.grh from the readable
       edition by Anthropic of Levent Alpöge's proof. The dependency closure
       has been ported to this toolchain. No Goldbach claim is used.
+  - id: https://github.com/google-deepmind/formal-papers/tree/6fbdced1be1cb1154052f19f5ca64052e32dc819
+    relationship: adapts
+    note: >-
+      Mal'cev coordinates and nilpotent Lie theory for the auxiliary
+      terminal estimates. See NOTICE and scripts/check_malcev.py for
+      attribution, file selection and port details.
   - id: https://github.com/Vulkin-prog/quartic-liouville-below-half-lean/tree/97795c32c5525b6291f43518447c4075b584aca2
     relationship: other
     note: Adaptation of earlier port and verification scripts, with upstream attribution in NOTICE.
@@ -140,11 +148,8 @@ scope: >-
   Quot.sound are permitted.
 known_gaps:
   - >-
-    The original auxiliary Lemma 10.2 asks for a power saving for the full
-    class of nilsequences. A stretched exponential estimate and an alternative
-    route suffice here. The power estimate for noncommutative groups in
-    dimension at least three and step at least two remains open in this project.
-  - >-
     The comparison covers the opening claims and the additional criterion.
-    The rest of the development is indexed in the proof map.
+    The proof map indexes all 27 numbered statements and records the precise
+    conventions for the auxiliary estimates, including the class of tests
+    used for Lemma 10.2. These estimates are checked in the library build.
     No claim is made to formalize every argument of the original manuscript.

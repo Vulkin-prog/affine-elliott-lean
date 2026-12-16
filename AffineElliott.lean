@@ -112,3 +112,5 @@ public import AffineElliott.FrameDichotomy
 public import AffineElliott.UniformPower
 public import AffineElliott.MalcevPower
 public import AffineElliott.RealTerminal
+public import AffineElliott.LocalMalcev
+public import AffineElliott.MarkedMalcev

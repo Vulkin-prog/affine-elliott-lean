@@ -46,16 +46,30 @@ theorem adapted : D.filtration.realification.Adapted wt (series D P) := by
 
 def orbit := NilpotentLieFiltration.polynomialOrbitOfLog _ (h.adapted P)
 
-theorem orbit_log (hP : ∀ i, (P i).natDegree ≤ k) (n : ℕ) :
+theorem polynomial_at_integer {M : Type*} [LieRing M] [LieAlgebra ℚ M]
+    (a : ℕ → M) (k : ℕ) (n : ℤ) :
+    VectorPolynomial.eval (fun _ => (n:ℚ)) (polyLog k a) =
+      ∑ i ∈ range (k+1), (n:ℚ)^i • a i := by
+  rw [polyLog,map_sum]
+  exact sum_congr rfl (fun i _ => by
+    rw [VectorPolynomial.eval_monomial,Finsupp.prod_single_index (by simp)])
+
+theorem orbit_log_integer (hP : ∀ i, (P i).natDegree ≤ k) (n : ℤ) :
     logarithm D (D.filtration.realification.polynomialOrbitEval wt (fun _ => n) (h.orbit P)) =
       fun i => (P i).eval (n:ℝ) := by
-  change (D.basis.baseChange ℝ).equivFun (atN (h.orbit P) n).coord = _
-  rw [atN_coord,orbit,NilpotentLieFiltration.polynomialOrbitOfLog_log,series,valAt_polyLog,map_sum]
+  change (D.basis.baseChange ℝ).equivFun (D.filtration.realification.polynomialOrbitEval wt (fun _ => n) (h.orbit P)).coord = _
+  rw [NilpotentLieFiltration.polynomialOrbitEval_coord,orbit,
+    NilpotentLieFiltration.polynomialOrbitOfLog_log,series,polynomial_at_integer,map_sum]
   funext i
   rw [Finset.sum_apply,Polynomial.eval_eq_sum_range' (Nat.lt_succ_of_le (hP i))]
   refine sum_congr rfl fun j _ => ?_
-  rw [←algebraMap_smul ℝ ((n:ℚ)^j),map_pow,map_natCast,map_smul,LinearEquiv.apply_symm_apply,
+  rw [←algebraMap_smul ℝ ((n:ℚ)^j),map_pow,map_intCast,map_smul,LinearEquiv.apply_symm_apply,
     Pi.smul_apply,smul_eq_mul,mul_comm]
+
+theorem orbit_log (hP : ∀ i, (P i).natDegree ≤ k) (n : ℕ) :
+    logarithm D (D.filtration.realification.polynomialOrbitEval wt (fun _ => n) (h.orbit P)) =
+      fun i => (P i).eval (n:ℝ) := by
+  simpa only [Int.cast_natCast] using h.orbit_log_integer P hP (n : ℤ)
 
 end Standard
 end Malcev

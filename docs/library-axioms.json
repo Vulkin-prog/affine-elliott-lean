@@ -15080,6 +15080,24 @@
     "file": "AffineElliott/ExponentialScore.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LimitLaw.classValues": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkedClass.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LimitLaw.class_bdd": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkedClass.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LimitLaw.conditional_zero": {
     "axioms": [
       "Classical.choice",
@@ -15323,6 +15341,42 @@
     "file": "AffineElliott/LogSampling.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LimitLaw.lower_class": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkedClass.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.markedClass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkedClass.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LimitLaw.markedClass_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkedClass.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.markedClass_integrable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkedClass.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LimitLaw.marked_law": {
     "axioms": [
       "Classical.choice",
@@ -15330,6 +15384,24 @@
       "propext"
     ],
     "file": "AffineElliott/MarkedLaw.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.marked_malcev": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkedMalcev.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LimitLaw.marked_subclass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MarkedMalcev.lean",
     "kind": "theorem"
   },
   "AffineElliott.LimitLaw.mask": {
@@ -16246,6 +16318,24 @@
     "file": "AffineElliott/MalcevOrbit.lean",
     "kind": "theorem"
   },
+  "AffineElliott.Malcev.Standard.orbit_log_integer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MalcevOrbit.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Malcev.Standard.polynomial_at_integer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MalcevOrbit.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.Malcev.Standard.read": {
     "axioms": [
       "Classical.choice",
@@ -16256,6 +16346,15 @@
     "kind": "theorem"
   },
   "AffineElliott.Malcev.Standard.sample": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MalcevTest.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Malcev.Standard.sample_integer": {
     "axioms": [
       "Classical.choice",
       "Quot.sound",
@@ -16327,6 +16426,33 @@
     "file": "AffineElliott/MalcevTest.lean",
     "kind": "theorem"
   },
+  "AffineElliott.Malcev.Word": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MalcevWords.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Malcev.WordOn": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MalcevWords.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Malcev.WordOn.degree": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MalcevWords.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.Malcev.base_constants": {
     "axioms": [
       "Classical.choice",
@@ -16390,6 +16516,15 @@
     "file": "AffineElliott/MalcevTransfer.lean",
     "kind": "theorem"
   },
+  "AffineElliott.Malcev.native_fixed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MalcevWords.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.Malcev.pad": {
     "axioms": [
       "Classical.choice",
@@ -16400,6 +16535,15 @@
     "kind": "theorem"
   },
   "AffineElliott.Malcev.path": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MalcevTest.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Malcev.pathInteger": {
     "axioms": [
       "Classical.choice",
       "Quot.sound",
@@ -16433,6 +16577,15 @@
     "file": "AffineElliott/MalcevTransfer.lean",
     "kind": "theorem"
   },
+  "AffineElliott.Malcev.uniform_word": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MalcevWords.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.Malcev.weight": {
     "axioms": [
       "propext"
@@ -16456,6 +16609,15 @@
       "propext"
     ],
     "file": "AffineElliott/MalcevFiltration.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Malcev.word_embedding": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/MalcevWords.lean",
     "kind": "theorem"
   },
   "AffineElliott.MassBound": {
@@ -29841,6 +30003,15 @@
     "file": "AffineElliott/PureBlocks.lean",
     "kind": "theorem"
   },
+  "AffineElliott.local_malcev": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalMalcev.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.local_missing": {
     "axioms": [
       "Classical.choice",
@@ -30722,6 +30893,33 @@
       "propext"
     ],
     "file": "AffineElliott/GeometricBudget.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.malcevAverage": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalMalcev.lean",
+    "kind": "def"
+  },
+  "AffineElliott.malcevValues": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalMalcev.lean",
+    "kind": "def"
+  },
+  "AffineElliott.malcev_compare": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LocalMalcev.lean",
     "kind": "theorem"
   },
   "AffineElliott.many_returns": {

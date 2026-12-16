@@ -54,16 +54,16 @@ INDEX = {
         "Includes both the varying neighbours and their fixed special case."),
     "Theorem 9.1": ("class_inverse class_replacement multi_observation multi_formula multi_inverse",
         "One slow threshold per parallel class. The nonvanishing input is needed in this route only for nonsingleton classes."),
-    "Theorem 10.1": ("local_array",
-        "The suprema over the native nilsequence class and subintervals and the Gowers conclusion are both included."),
+    "Theorem 10.1": ("local_array local_malcev",
+        "Joint supremum over subintervals and nilsequences, plus the Gowers estimate. The second proof also allows arbitrary bounded-degree logarithms in Mal’cev coordinates."),
     "Lemma 10.2": ("terminal_real uniform_real finite_real terminal_malcev uniform_malcev finite_malcev terminal_power finite_power uniform_power terminal_stretched finite_terminal uniform_terminal polynomial_selection power_of_common terminal_budget terminal_commutative terminal_small terminal_polynomial",
         "Power saving for the Mal’cev class with arbitrary polynomial logarithmic coordinates, including varying noncommutative geometry. The main version allows real band starts and lengths. The exponents are uniform over the arrays for fixed auxiliary parameters."),
     "Lemma 11.1": ("exterior_means",
         "For the actual limit laws the simultaneous zero version of the exterior means works."),
     "Lemma 11.2": ("recovery recovery_band",
         "The zero version gives a singleton dictionary. The second declaration checks the half-open prime band."),
-    "Lemma 11.3": ("marked_law",
-        "The weighted integral uses the actual prime mark. The prime scale ranges over sufficiently large integers."),
+    "Lemma 11.3": ("marked_law marked_malcev",
+        "The weighted integral uses the actual prime mark. The prime scale ranges over sufficiently large integers. The second proof gives integrability for the Mal’cev supremum."),
 }
 
 def read(path):

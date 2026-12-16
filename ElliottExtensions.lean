@@ -5,11 +5,13 @@ public import AffineElliott.UniformConductor
 public import AffineElliott.TerminalMargin
 public import AffineElliott.RepeatedShift
 public import AffineElliott.RealTerminal
+public import AffineElliott.LocalMalcev
+public import AffineElliott.MarkedMalcev
 public import AffineElliott.FiniteArrayInverse
 public import AffineElliott.RobustArray
 public import AffineGRH.New.Main
 
-/-! # Uniformity in the modulus and strong nonpretentiousness -/
+/-! # Unconditional forms of the additional criteria and terminal estimates -/
 
 open Finset Real Filter
 open scoped Classical Topology ComplexConjugate
@@ -232,6 +234,28 @@ theorem LastBlock.finite_real_unconditional
       ∀ z : ℝ, 1 < z → |log z - log x| ≤ E*(R x)^2 →
         RealRow x z σ a b B C j k m η :=
   finite_real New.grh hγ hc ha hb hB hC E j k m
+end
+
+section
+open Chowla MeasureTheory LimitLaw
+variable {X Y : ℕ → ℝ} {s : ℕ → Signal} {H : ℕ → ℕ} {T ε : ℝ}
+
+theorem local_malcev_unconditional
+    (hs : ArrayControl X s) (hy : Comparable X Y)
+    (hh : Tendsto H atTop atTop) (hle : ∀ᶠ i in atTop, (H i:ℝ) ≤ Y i)
+    (k m : ℕ) (ht : exp 1 ≤ T) :
+    Tendsto (fun i => malcevAverage (s i) k m T (Y i) (H i)) atTop (𝓝 0) :=
+  local_malcev New.grh hs hy hh hle k m ht
+
+theorem LimitLaw.marked_malcev_unconditional
+    (k m : ℕ) {B : ℝ} (hB : exp 1 ≤ B) (hε : 0 < ε) :
+    ∀ᶠ P : ℕ in atTop, ∀ {Ω : Type*} [MeasurableSpace Ω] {μ : Measure Ω}
+      [IsFiniteMeasure μ] {T : Slice Ω} {X : ℕ → ℝ} {s : ℕ → Signal} {d : ℕ → ℕ → ℂ},
+      ArrayControl X s → (∀ i n, 0 < n → ‖d i n‖ = 1) →
+      IsLimit μ T X s d → 2*T.hi ≤ 5*T.lo →
+      Integrable (markedClass (Malcev.Word k m B) T P) μ ∧
+        |∫ y, markedClass (Malcev.Word k m B) T P y ∂μ| < ε :=
+  marked_malcev New.grh k m hB hε
 end
 
 end

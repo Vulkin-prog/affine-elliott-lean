@@ -1,0 +1,130 @@
+{
+  "source_baseline": "a1f6efa4ad16974815c5cfdedf44cd600025dc45",
+  "checked_against": "56a983e6dcacffe6e54d1ebd0c7a5dd91dac127b",
+  "date_utc": "2026-12-16",
+  "inputs": {
+    "comparator.json": "50a36f1041dbf5458942ba1215a390444d0c90f47ad301853f4fae92c4bbad75",
+    "lean-toolchain": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+    "lake-manifest.json": "f79b6ec538ce8c416d5beb8c0377ab7839b289a41124c48f32eed4c23ca5f2f9",
+    "ElliottChallenge.lean": "f099f5532a3e529c08dba9d45b7ee5fc0d5b6076358fd018b6911d4d58bff0ec",
+    "ElliottSolution.lean": "7bf27cc6bdf4697a9998e4f859fbe4cf03ea5d5d7bad70360931a5092f47c6fb",
+    "docs/comparator-report.json": "e6b870f4f38964ce2bb0b98cbbdd83a64b015207d0923ded75b7813266be7004"
+  },
+  "binaries_sha256": {
+    "lean": "d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490",
+    "leanexport": "4f5226680a15811444273975284fcb78cf7f8e6af7afa6312ab41a5b945b8542",
+    "lake": "2242a9c340f63af2aab8b8475030e2fcffaa3f24a46ce6851747a797e9e6b429",
+    "leanchecker": "437c52be453b0bd769f2c9f852f4a8f1668888a8e7c50b063722e534c5993dd0",
+    "con-ron": "ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de",
+    "con-leche": "4f427da707e247bb9fc63e67ec92fdde3dd73a172d3945af84bec56485324f06",
+    "nanoda_bin": "5c34d6124b19dfd23c7d0377b520893cf8adec5c23fa0c809dde9e38eb201ffe"
+  },
+  "submission_tools": "e54accd4d2753bddebc7a485cad6f6ca73ec6df5",
+  "closure": {
+    "Solution": {
+      "modules": 15733,
+      "local_modules": 4513,
+      "source_tree_sha256": "28f831ed586e2e54d201c5b364a27c58cc15b00b8b932d9ef17ba641dd3a4d5f"
+    },
+    "Challenge": {
+      "modules": 4500,
+      "local_modules": 1,
+      "source_tree_sha256": "8b4014749b10d5a1df8e35edb79488b3075560ca629871cfa435ad1f12ca0dc2"
+    }
+  },
+  "export_targets": [
+    "Quot",
+    "Quot.mk",
+    "Quot.lift",
+    "Quot.ind",
+    "AffineElliott.Registration.inverse",
+    "AffineElliott.Registration.heights",
+    "AffineElliott.Registration.varying",
+    "AffineElliott.Registration.asymptotic",
+    "AffineElliott.Registration.corrected",
+    "AffineElliott.Registration.ordinary",
+    "AffineElliott.Registration.logarithmic",
+    "AffineElliott.Registration.separate",
+    "AffineElliott.Registration.two_slow",
+    "AffineElliott.Registration.prime_bias",
+    "propext",
+    "Quot.sound",
+    "Classical.choice",
+    "Nat.add",
+    "Nat.sub",
+    "Nat.mul",
+    "Nat.pow",
+    "Nat.gcd",
+    "Nat.div",
+    "Nat.mod",
+    "Nat.beq",
+    "Nat.ble",
+    "Nat.land",
+    "Nat.lor",
+    "Nat.xor",
+    "Nat.shiftLeft",
+    "Nat.shiftRight",
+    "String.ofList",
+    "Char.ofNat",
+    "List",
+    "eagerReduce",
+    "Nat",
+    "String",
+    "String.mk",
+    "Char",
+    "optParam",
+    "autoParam",
+    "semiOutParam",
+    "outParam"
+  ],
+  "exports": {
+    "Solution": {
+      "exit": 0,
+      "wall": 819.0,
+      "cpu": 664.8,
+      "max_rss_kib": 14123360,
+      "out_bytes": 6167806733,
+      "out_sha256": "674a714f024f153f12580a4035ef9cb32cc04669181470b7b31cceabd2dd3976",
+      "err_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "Challenge": {
+      "exit": 0,
+      "wall": 7.0,
+      "cpu": 6.1,
+      "max_rss_kib": 3238888,
+      "out_bytes": 81484897,
+      "out_sha256": "d29bab981d7208489dafbb205a0fc30908d51946e544cc72578ccb2130f7bcd8",
+      "err_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "replays": {
+    "Lean default": {
+      "exit": 0,
+      "wall": 3529.3,
+      "max_rss_kib": 9933092
+    },
+    "con-leche --compare": {
+      "exit": 0,
+      "wall": 572.1,
+      "max_rss_kib": 4974532,
+      "challenge_declarations": 17443,
+      "solution_declarations": 257347,
+      "justified": 10
+    },
+    "con-ron": {
+      "status": "accepted",
+      "reason": "complete",
+      "code": 0,
+      "wall": 808.6,
+      "budget": 3600,
+      "solution_declarations": 257347
+    },
+    "nanoda_bin": {
+      "status": "accepted",
+      "reason": "complete",
+      "code": 0,
+      "wall": 1084.2,
+      "budget": 1800
+    }
+  }
+}
