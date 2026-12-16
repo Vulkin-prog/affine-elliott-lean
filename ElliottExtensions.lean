@@ -3,6 +3,7 @@ module
 public import AffineElliott.BiasExample
 public import AffineElliott.UniformConductor
 public import AffineElliott.TerminalMargin
+public import AffineElliott.RepeatedShift
 public import AffineGRH.New.Main
 
 /-! # Uniformity in the modulus and strong nonpretentiousness -/
@@ -82,6 +83,13 @@ theorem LastBlock.terminal_budget_unconditional
         ≤ ε * δ^(2*J) :=
   terminal_budget New.grh hs hn ha hb hB hC j s m d
 end
+
+theorem repeated_shift_unconditional (A : ℝ) :
+    ∀ᶠ N : ℕ in atTop,
+      (∀ q : ℕ, 0 < q → ∀ χ : DirichletCharacter ℂ q, (χ.conductor:ℝ) ≤ A →
+        ∀ t : ℝ, |t| ≤ A*N → A < distSq liou (twist χ t) N) ∧
+      ∀ h : ℕ, (∑ n ∈ Icc 1 N, liou (n+h) * liou (n+h)) / (N:ℂ) = 1 :=
+  repeated_shift New.grh A
 
 end
 end AffineElliott

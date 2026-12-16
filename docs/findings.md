@@ -1091,4 +1091,22 @@ This is eventually at most $(\log P)^\eta/2$ for each $\eta>0$. Thus after multi
 
 The [module port](../AffineGRH) places the entire dependency closure of the upstream theorem in Lake. To reproduce the port compare [the first manifest](../scripts/grh/grh.json) and [the additional edits](../scripts/grh/modules.json) with the pinned source. All 802 modules were reconstructed from that source. Beyond the common changes to imports, whitespace and headers, 41 files needed additional edits for visibility or elaboration. The theorem used here is [New.grh](../AffineGRH/New/Reduction/OneSidedBound.lean#L244). The [specializations](../ElliottUnconditional.lean) share their statements with the earlier separate build.
 
-[The ten comparison targets](../ElliottSolution.lean) import the proofs directly. The [challenge](../ElliottChallenge.lean) only imports Mathlib and gives the definitions needed to read the targets. [The registration audit](registration-axioms.json) checks the ten targets, the nonvanishing theorem, the 79 declarations from the earlier composition and eight further specializations, including the uniform conductor bound and the prime bias criterion. All use only the standard permitted axioms. Sources, compiler and dependency pins are given in the repository. This is a local audit.
+[The ten comparison targets](../ElliottSolution.lean) import the proofs directly. The [challenge](../ElliottChallenge.lean) only imports Mathlib and gives the definitions needed to read the targets. [The registration audit](registration-axioms.json) checks the ten targets, the nonvanishing theorem, the 79 declarations from the earlier composition and nine further specializations, including the uniform conductor bound and the prime bias criterion. All use only the standard permitted axioms. Sources, compiler and dependency pins are given in the repository. This is a local audit.
+
+## A conductor bound with no bound on the modulus
+
+**Source.** Corollaries 1.2 and 1.3, pp. 2–3, and the reductions to primitive characters. This elementary identity records exactly the loss at the primes removed by inducing to a new level.
+
+For a primitive character $\chi$ of conductor $q$, write $\chi_b$ for its lift to a positive multiple $b$ of $q$. Set $u_p=\Re(f(p)\overline{\chi(p)}p^{-it})$. Then
+
+$$
+\min_{q\mid b} \mathcal D(f,\chi_b n^{it};X)^2
+=\sum_{p\le X}\frac{1-\max(0,u_p)}p
+\ \ge\ \tfrac12\mathcal D(f,\chi n^{it};X)^2.
+$$
+
+Every prime with $u_p<0$ can be included in the modulus. At a prime already dividing $q$ the two choices coincide. The inequality follows term by term from $-1\le u_p\le1$. The [minimum](../AffineElliott/InducedDistance.lean) is proved for any starting character. The factor two is attained at every $X\ge2$ by Liouville, the primitive principal character and height zero.
+
+[StrongConductor](../AffineElliott/StrongConductor.lean) consequently allows the level to depend on $X$ without any size restriction. Strong nonpretentiousness is equivalent to uniform divergence at cutoff $X$, over all characters of conductor at most $A$ and all $|t|\le X^d$, for every fixed $A$ and every positive integer $d$. For primitive characters, apply the original condition at $X^d$ and use the bound for changing the cutoff. The passage to all levels then uses the inequality just proved. No assumption on Dirichlet zeros enters these equivalences.
+
+**Why the shifts must be distinct.** In [Conjecture 1 in Tao's 2015 note](https://terrytao.wordpress.com/2015/10/30/a-small-remark-on-the-elliott-conjecture/) the displayed formulation says “integers” while the preceding discussion specifies distinct integers. We use the latter condition and one-bounded functions. [RepeatedShift](../AffineElliott/RepeatedShift.lean) checks the boundary. For every fixed $A$ and all sufficiently large $N$, the Liouville function has squared distance greater than $A$ at cutoff $N$ from every twist of conductor at most $A$ and height at most $AN$. Yet duplicating the shift gives an ordinary mean exactly equal to one. The [proof](../ElliottExtensions.lean) supplies the nonvanishing input in the distance estimate. This example also distinguishes the repeated case from the distinct shifts in the Tao–Teräväinen formulation.

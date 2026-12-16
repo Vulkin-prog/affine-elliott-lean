@@ -375,6 +375,11 @@
       "Quot.sound",
       "propext"
     ],
+    "AffineElliott.repeated_shift_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
     "AffineElliott.rigid_distance_unconditional": [
       "Classical.choice",
       "Quot.sound",
@@ -495,7 +500,7 @@
   "mathlib": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
   "sources": {
     "ElliottChallenge.lean": "5b249ae26a916cc9df7bdeb6ac01162c8b2d926209254e568a1f046174bf7a89",
-    "ElliottExtensions.lean": "0125e0a8c4e399c8738e1c123f93cd3efc206a18716431dc90d4006f62241b02",
+    "ElliottExtensions.lean": "eae3297a164fd8690f429b09aa80a8b23ab31233ac8940b22b92d8db8b59cb97",
     "ElliottSolution.lean": "7bf27cc6bdf4697a9998e4f859fbe4cf03ea5d5d7bad70360931a5092f47c6fb",
     "ElliottUnconditional.lean": "92b967b9ee1e6383c774d266bbbb0f8af305813d58cb95fbdfcc4bbc9f7908f7",
     "comparator.json": "50a36f1041dbf5458942ba1215a390444d0c90f47ad301853f4fae92c4bbad75",

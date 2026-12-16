@@ -1748,6 +1748,15 @@
     "file": "AffineElliott/PhaseFactor.lean",
     "kind": "theorem"
   },
+  "AffineElliott.ConductorDivergence": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/StrongConductor.lean",
+    "kind": "def"
+  },
   "AffineElliott.ConvergesToTwist": {
     "axioms": [
       "Classical.choice",
@@ -13008,6 +13017,15 @@
     "file": "AffineElliott/Missing.lean",
     "kind": "def"
   },
+  "AffineElliott.PositiveDivergence": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/StrongConductor.lean",
+    "kind": "def"
+  },
   "AffineElliott.PrefixMoments": {
     "axioms": [
       "Classical.choice",
@@ -17388,6 +17406,15 @@
     "file": "AffineElliott/FiniteMean.lean",
     "kind": "theorem"
   },
+  "AffineElliott.conductor_iff_positive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/StrongConductor.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.conductor_polynomial": {
     "axioms": [
       "Classical.choice",
@@ -19081,6 +19108,15 @@
     "file": "AffineElliott/Model.lean",
     "kind": "def"
   },
+  "AffineElliott.dist_le_double_positiveCost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/InducedDistance.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.dist_primeExtension": {
     "axioms": [
       "Classical.choice",
@@ -19996,6 +20032,15 @@
       "propext"
     ],
     "file": "AffineElliott/SmallPart.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.factor_two_sharp": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RepeatedShift.lean",
     "kind": "theorem"
   },
   "AffineElliott.factorial_charge": {
@@ -21768,6 +21813,15 @@
       "propext"
     ],
     "file": "AffineElliott/IndependentCycles.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.induced_minimum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/InducedDistance.lean",
     "kind": "theorem"
   },
   "AffineElliott.ink": {
@@ -27756,6 +27810,33 @@
     "file": "AffineElliott/PolynomialProfile.lean",
     "kind": "theorem"
   },
+  "AffineElliott.positiveCost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/InducedDistance.lean",
+    "kind": "def"
+  },
+  "AffineElliott.positiveCost_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/InducedDistance.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.positiveCost_minimum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/InducedDistance.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.positivePart": {
     "axioms": [
       "Classical.choice",
@@ -28646,6 +28727,15 @@
       "propext"
     ],
     "file": "AffineElliott/SlowDetection.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.primitive_double": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/InducedDistance.lean",
     "kind": "theorem"
   },
   "AffineElliott.primitive_fit": {
@@ -29897,6 +29987,15 @@
       "propext"
     ],
     "file": "AffineElliott/PrimePole.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.repeated_shift": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RepeatedShift.lean",
     "kind": "theorem"
   },
   "AffineElliott.replace_fast": {
@@ -33735,6 +33834,15 @@
     "file": "AffineElliott/Cutoff.lean",
     "kind": "theorem"
   },
+  "AffineElliott.strong_iff_conductor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/StrongConductor.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.strong_iff_of_bias": {
     "axioms": [
       "Classical.choice",
@@ -33742,6 +33850,15 @@
       "propext"
     ],
     "file": "AffineElliott/PersistentBias.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.strong_iff_positive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/StrongConductor.lean",
     "kind": "theorem"
   },
   "AffineElliott.strong_iff_unbounded": {
@@ -34915,6 +35032,15 @@
       "propext"
     ],
     "file": "AffineElliott/Windows.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.twist_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/InducedDistance.lean",
     "kind": "theorem"
   },
   "AffineElliott.twoStep": {

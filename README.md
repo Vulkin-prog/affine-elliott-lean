@@ -17,6 +17,8 @@ Lean 4.37.0-rc2 development for [Brice Pouly’s paper](https://doi.org/10.5281/
 
 All six statements use the namespace `AffineElliott`. The [definitions](AffineElliott/Model.lean) specify the quantifiers, including the uniform height range in the strong nonpretentiousness condition. All nine numbered theorems have proofs. The open quantitative case is in Lemma 10.2.
 
+**Character levels.** At [bounded conductor](docs/findings.md#a-conductor-bound-with-no-bound-on-the-modulus), one may test strong nonpretentiousness uniformly over characters of arbitrarily large level. [InducedDistance](AffineElliott/InducedDistance.lean) gives the exact minimum and [RepeatedShift](AffineElliott/RepeatedShift.lean) illustrates the sharp factor of two and the need for distinct shifts.
+
 **A further criterion for Corollary 1.3.** [PersistentBias](AffineElliott/PersistentBias.lean) reduces strong nonpretentiousness to divergence from one fixed twist if the modulus of the corresponding prime sum is at least a positive multiple of $\sqrt{\log\log X}$ at every sufficiently large cutoff. [Argument and comparison](docs/findings.md#a-single-test-from-a-persistent-prime-bias) · [Example at this scale](AffineElliott/BiasExample.lean).
 
 **Theorem 1.4.** [Separate](AffineElliott/Separate.lean) proves the product law for arbitrary sign and rough-part tests, including one arbitrarily slow cutoff. See the [proof](docs/findings.md#separate-observations) and [unconditional verification](docs/registration-axioms.json).
