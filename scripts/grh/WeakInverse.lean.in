@@ -54,6 +54,7 @@ import AffineElliott.ZeroStep
 import AffineElliott.PowerPeak
 import AffineElliott.PowerTorus
 import AffineElliott.Stretched
+import AffineElliott.AsymptoticElliott
 import New.Main
 
 /-! Compose the two checked proofs outside the default dependency graph. -/
@@ -1374,3 +1375,41 @@ theorem terminal_stretched_unconditional
 end AffineElliott
 end
 #print axioms AffineElliott.terminal_stretched_unconditional
+
+section
+-- varying_cutoff_unconditional
+namespace AffineElliott
+open Real
+variable {k M : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ}
+
+theorem varying_cutoff_unconditional
+    (ha : Forms a b) (hM : 0 < M) {η : ℝ} (hη : 0 < η) :
+    ∃ A₀ : ℝ, 2 ≤ A₀ ∧ ∀ᶠ X : ℝ in atTop, ∀ A : ℝ, A₀ ≤ A →
+      ∀ (f : Fin k → ℕ → ℂ) (w : ℕ → ℂ),
+      (∀ j, MultiplicativeDisk (f j)) → Weight M w →
+      (∃ j, ∀ q : ℕ, 0 < q → (q:ℝ) ≤ A → ∀ (χ : DirichletCharacter ℂ q) (t : ℝ),
+        |t| ≤ A*X^(k-1) → A ≤ √(distSq (f j) (twist χ t) X)) →
+      ‖partialSum (entry a b f w) ⌊X⌋₊‖ ≤ η*X :=
+  varying_cutoff nonvanishing ha hM hη
+end AffineElliott
+end
+#print axioms AffineElliott.varying_cutoff_unconditional
+
+section
+-- asymptotic_elliott_unconditional
+namespace AffineElliott
+open Real
+variable {k M : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ}
+
+theorem asymptotic_elliott_unconditional
+    (ha : Forms a b) (hM : 0 < M) {η : ℝ} (hη : 0 < η) :
+    ∃ A₀ : ℝ, 2 ≤ A₀ ∧ ∀ A X : ℝ, A₀ ≤ A → A ≤ X →
+      ∀ (f : Fin k → ℕ → ℂ) (w : ℕ → ℂ),
+      (∀ j, MultiplicativeDisk (f j)) → Weight M w →
+      (∃ j, ∀ q : ℕ, 0 < q → (q:ℝ) ≤ A → ∀ (χ : DirichletCharacter ℂ q) (t : ℝ),
+        |t| ≤ A*X^(k-1) → A ≤ √(distSq (f j) (twist χ t) X)) →
+      ‖partialSum (entry a b f w) ⌊X⌋₊ / (X:ℂ)‖ ≤ η :=
+  asymptotic_elliott nonvanishing ha hM hη
+end AffineElliott
+end
+#print axioms AffineElliott.asymptotic_elliott_unconditional

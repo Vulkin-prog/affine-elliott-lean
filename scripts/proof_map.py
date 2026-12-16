@@ -12,8 +12,8 @@ DOC = ROOT / "docs"
 INDEX = {
     "Theorem 1.1": ("simultaneous_inverse height_bound",
         "Primitive conductors, separate marks, all moments through degree k−1, then individual heights."),
-    "Corollary 1.2": ("varying_functions",
-        "First fix the accuracy, then A, then take the cutoff large. A bounded periodic weight is allowed."),
+    "Corollary 1.2": ("varying_functions varying_cutoff asymptotic_elliott",
+        "First fix the accuracy, then A, then take the cutoff large. A bounded periodic weight is allowed. The last two links also give the different cutoffs of KMT, Conjecture 2.12."),
     "Corollary 1.3": ("elliott_ordinary elliott_log",
         "A single fixed strongly nonpretentious site. The other sites may vary even in the harmonic windows."),
     "Theorem 1.4": ("separate_observations product_failure",

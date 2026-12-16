@@ -14236,6 +14236,15 @@
     "file": "AffineElliott/BlockTransfer.lean",
     "kind": "theorem"
   },
+  "AffineElliott.asymptotic_elliott": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AsymptoticElliott.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.asymptotic_formula": {
     "axioms": [
       "Classical.choice",
@@ -34366,6 +34375,15 @@
       "propext"
     ],
     "file": "AffineElliott/Prefix.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.varying_cutoff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AsymptoticElliott.lean",
     "kind": "theorem"
   },
   "AffineElliott.varying_functions": {

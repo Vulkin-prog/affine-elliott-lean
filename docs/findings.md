@@ -887,3 +887,27 @@ The normalized mean of the suprema at complexity and period at most $T$ is event
 **Extracting an exponent.** Suppose every choice $u(Z)=R_Z^{1/(n+1)}$ fails arbitrarily far out, starting at $n=0$. Choose a failing row $i_n\ge n$ for each $n$. On the selected bases set $u$ equal to the maximum of $\log R_Z$ and $R_Z^{1/(n+1)}$, using the *first* occurrence of a repeated base. Elsewhere take $u=\log R_Z$. For each $k$, the bases coming from $n<k$ form a finite set. Outside it, the required $k$th power bound holds eventually. But increasing $u$ enlarges the test class and decreases the target upper bound. The failures persist on the chosen rows, a contradiction. [PaceDiagonal](../AffineElliott/PaceDiagonal.lean) proves this monotonicity argument for general decreasing predicates. Finally $\log P\le 2R_Z\le R_Z^2$ eventually, so halving the exponent yields the stated estimate.
 
 For each fixed $k$ this improves the earlier bound with $T_k$. Indeed $\log P\ge (a/2)R_Z$ eventually, and $(\log R_Z)^k=o(R_Z^\delta)$. The argument supplies no effective lower bound on $\delta$.
+
+## Asymptotic Elliott with two cutoffs
+
+Klurman, Mangerel and Teräväinen state [Conjecture 2.12](https://arxiv.org/pdf/2304.05344v2)
+with the distance at $X$, height $A X^{k-1}$, and lower bound $A$ on
+the distance. This differs from the condition in Corollary 1.2, where
+the sum over primes goes up to the height and the lower bound is on
+the squared distance. There is also a uniformity issue. A threshold
+for $X$ depending on $A$ does not directly give a bound along all
+sequences $X \ge A \to \infty$.
+
+[AsymptoticElliott](../AffineElliott/AsymptoticElliott.lean) returns to the
+inverse estimate. For a fixed error tolerance, apply `prefix_capture`
+with exponent two at $N=\lfloor X\rfloor$. Once $X\ge 2$,
+$X\le N^2$. The character has modulus at most $K$, the frequency
+has size at most $K N^{k-1}$ and the squared distance at $X$ is at most
+$K$, where $K\ge 1$ is independent of $A$. Taking $A\ge K+1$
+therefore gives a contradiction. The lower bound on $X$ is independent
+of $A$, and can be absorbed into the lower bound on $A$ when $X\ge A$.
+
+The statement `asymptotic_elliott` also allows a bounded periodic weight,
+positive integer slopes and any distinguished site. To recover Conjecture
+2.12 take unit slopes, distinct positive shifts and the constant weight
+one of period one. The result includes $k=1$.
