@@ -1129,3 +1129,20 @@ $$
 for $q\le(\log X)^A$, $|t|\le X^A$ and $|\log(y/X)|\le A(\log\log X)^2$, with every character modulo $q$. The terminal bound holds with $T=\exp((\log P)^{1/A})$ throughout the allowed range, including all eligible $Z$. Thus a single range of twists suffices and the exponent is independent of the row.
 
 **Proof.** If this fails for each $A=n+2$, choose a violating row at $X_n\ge n+2$ and a violating base $Z_n$. Every fixed twist range is eventually covered, with constant one. Apply the sequential stretched estimate. Its positive exponent is eventually greater than $1/(n+2)$. The suprema can only decrease, and the required bound can only increase, when the exponent decreases. This contradicts the selected failures. For the original sequence hypothesis with arbitrary implied constants, first choose $A$ for the exponent $c/2$. The factor $(\log X)^{c/2}$ eventually absorbs the single constant at that $A$. Only the threshold for $X$ may then depend on the sequence. The argument does not compute $A$ or give the power of $P$ from the first edition.
+
+## A finite inverse criterion for a single array
+
+**Source.** Propositions 2.1 and 2.2, p. 5. The analytic estimate and the sampling step give a finite consequence for which the sizes of the prime ranges at the sites are quite different.
+
+Fix the forms $a_jn+b_j$, with positive slopes, and distinguish site zero. Assume $a_0b_j\ne a_jb_0$ for each $j>0$. Fix $M\ge1$ and $\delta>0$. [FiniteArrayInverse](../AffineElliott/FiniteArrayInverse.lean) gives an integer $A\ge1$ such that at every sufficiently large $X$ the following holds. Write $L=\log X$, $R=\log L$. Use arbitrary disk-valued functions $r_j$ with exact prime dilations by unit phases at
+$$
+p\le L^A \quad(j=0),\qquad p\le A \quad(j>0).
+$$
+If the absolute weighted correlation sum on any interval in $[X,2X]$ is at least $\delta X$ for any one-bounded $M$-periodic weight, there is a character $\chi$ modulo $q\le L^A$, a real $|t|\le X^A$ and $X/L^A\le y\le XL^A$ such that
+$$
+\frac{1}{y}\left|\sum_{n\le y}r_0(n)\chi(n)n^{it}\right| >
+\exp(-(\log R)^A).
+$$
+The other forms may coincide with each other. The row need not be multiplicative away from the specified small primes. This is a detection statement. Its lower bound tends to zero and its cutoff is ineffective. The pretentious-distance conclusion of Theorem 1.1 uses additional arguments.
+
+**Why a single range suffices.** Otherwise choose a failing example with $A=i+1$ and $X_i\ge i+1$. The [short-window estimates](../AffineElliott/ShortWindows.lean) for the distinguished row give convergence in the filter of arrays used in the proof of Proposition 2.1. Indeed, for a fixed test of order $a$, changes of base cost at most $3aR$ in logarithmic distance. The saving on the chosen sequence absorbs the required factors since $(\log R_x)^k\le(\log R)^{2k}$ when $|\log(x/X)|\le aR$ and $X$ is sufficiently large. Apply the prefix moment theorem to this row. Each other site eventually has the requisite phases for every fixed dilation, by prime factorization. The distinguished sampling theorem makes the normalized sum tend to zero, contradicting $\delta>0$.

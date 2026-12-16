@@ -1,4 +1,13 @@
 {
+  "AffineElliott.ActsTo": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ShortWindows.lean",
+    "kind": "def"
+  },
   "AffineElliott.AdmissibleBlock": {
     "axioms": [
       "Classical.choice",
@@ -8694,6 +8703,15 @@
     "file": "AffineElliott/FixedPrimeInverse.lean",
     "kind": "def"
   },
+  "AffineElliott.LargeTwistAt": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ShortWindows.lean",
+    "kind": "def"
+  },
   "AffineElliott.LastBlock.AllCuts": {
     "axioms": [
       "Classical.choice",
@@ -13896,6 +13914,15 @@
     "file": "AffineElliott/RealWave.lean",
     "kind": "def"
   },
+  "AffineElliott.ShortTestAt": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ShortWindows.lean",
+    "kind": "def"
+  },
   "AffineElliott.SignedProfile": {
     "axioms": [
       "Classical.choice",
@@ -14828,6 +14855,15 @@
       "propext"
     ],
     "file": "AffineElliott/Deficit.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.acts_to_fixed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ShortWindows.lean",
     "kind": "theorem"
   },
   "AffineElliott.add_site": {
@@ -20403,6 +20439,15 @@
     "file": "AffineElliott/ResidueApprox.lean",
     "kind": "theorem"
   },
+  "AffineElliott.finite_array_inverse": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FiniteArrayInverse.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.finite_inverse": {
     "axioms": [
       "Classical.choice",
@@ -22826,6 +22871,15 @@
       "propext"
     ],
     "file": "AffineElliott/Hyperbola.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.large_iff_not_short": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ShortWindows.lean",
     "kind": "theorem"
   },
   "AffineElliott.large_mass": {
@@ -28143,6 +28197,15 @@
     "file": "AffineElliott/PrimeRecursion.lean",
     "kind": "theorem"
   },
+  "AffineElliott.prefixTwist": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ShortWindows.lean",
+    "kind": "def"
+  },
   "AffineElliott.prefix_capture": {
     "axioms": [
       "Classical.choice",
@@ -32034,6 +32097,15 @@
     "file": "AffineElliott/ShortTransfer.lean",
     "kind": "theorem"
   },
+  "AffineElliott.short_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ShortWindows.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.short_mass": {
     "axioms": [
       "Classical.choice",
@@ -32050,6 +32122,15 @@
       "propext"
     ],
     "file": "AffineElliott/DriftScales.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.short_rate_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ShortWindows.lean",
     "kind": "theorem"
   },
   "AffineElliott.short_transfer": {
@@ -32077,6 +32158,15 @@
       "propext"
     ],
     "file": "AffineElliott/LocalTests.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.short_zone": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ShortWindows.lean",
     "kind": "theorem"
   },
   "AffineElliott.signBit": {

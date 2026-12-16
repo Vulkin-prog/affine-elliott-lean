@@ -99,3 +99,4 @@ public import AffineElliott.BiasExample
 public import AffineElliott.TerminalMargin
 public import AffineElliott.RepeatedShift
 public import AffineElliott.FiniteTerminal
+public import AffineElliott.FiniteArrayInverse

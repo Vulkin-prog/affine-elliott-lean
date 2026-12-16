@@ -5,6 +5,7 @@ public import AffineElliott.UniformConductor
 public import AffineElliott.TerminalMargin
 public import AffineElliott.RepeatedShift
 public import AffineElliott.FiniteTerminal
+public import AffineElliott.FiniteArrayInverse
 public import AffineGRH.New.Main
 
 /-! # Uniformity in the modulus and strong nonpretentiousness -/
@@ -113,6 +114,21 @@ theorem LastBlock.uniform_terminal_unconditional
       PrimeAction X σ γ → TwistSavings X σ c → Near X Z E →
       ∀ᶠ i in atTop, RowEstimate (X i) (Z i) (σ i) a b B C j s m δ :=
   uniform_terminal New.grh hγ hc ha hb hB hC E j s m
+end
+
+section
+open Chowla
+variable {s a₀ M : ℕ} {a : Fin s → ℕ} {b₀ : ℤ} {b : Fin s → ℤ} {δ : ℝ}
+
+theorem finite_array_inverse_unconditional
+    (h₀ : 0 < a₀) (ha : ∀ j, 0 < a j) (hsep : ∀ j, (a₀:ℤ)*b j ≠ a j*b₀)
+    (hM : 0 < M) (hδ : 0 < δ) :
+    ∃ A : ℕ, 1 ≤ A ∧ ∀ᶠ x : ℝ in atTop, ∀ (σ : Signal) (F : Fin s → Signal)
+      (w : ℕ → ℂ) (I : Finset ℕ), InScale x I → Weight M w →
+      ActsTo σ ((log x)^A) → (∀ j, ActsTo (F j) A) →
+      δ*x ≤ ‖anchoredSum a₀ b₀ a b σ.value (fun j => (F j).value) w I‖ →
+      LargeTwistAt x σ A :=
+  finite_array_inverse New.grh h₀ ha hsep hM hδ
 end
 
 end

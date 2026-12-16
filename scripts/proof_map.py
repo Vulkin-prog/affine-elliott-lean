@@ -18,7 +18,7 @@ INDEX = {
         "A single fixed strongly nonpretentious site. The other sites may vary even in the harmonic windows. Equivalent test with bounded conductor and unbounded level."),
     "Theorem 1.4": ("separate_observations product_failure inverse_square_failure independent_cutoffs",
         "One arbitrarily slow threshold is allowed. Two independently varying cutoffs up to (log N)^A admit a discrepancy of at least 1/max(1,A)^2 − ε with both means small."),
-    "Proposition 2.1": ("one_array",
+    "Proposition 2.1": ("one_array finite_array_inverse",
         "The tuple of shifts is injective. An arbitrary subset specifies the conjugations."),
     "Proposition 2.2": ("distinguished_sampling",
         "Only the distinguished site must be separated from the rest. The proof uses finite samples."),
@@ -100,14 +100,16 @@ def generate():
             line = src[:m.start()].count('\n')+1
             ref = key.removeprefix('AffineElliott.')
             item = f"[`{ref}`](../{file}#L{line})"
-            long = name+'_unconditional'
-            link = main
-            if key + '_unconditional' in closed and 'AffineElliott.' + long not in closed:
-                link = extensions
+            long = name + '_unconditional'
+            if 'AffineElliott.' + long not in closed:
                 long = ref + '_unconditional'
-            if 'AffineElliott.'+long in closed:
-                aux = link.read_text()
-                at = re.search(r"^theorem (?:AffineElliott\.)?"+re.escape(long)+r"\b",aux,re.M).start()
+            if 'AffineElliott.' + long in closed:
+                pattern = re.compile(r"^theorem (?:AffineElliott\.)?" + re.escape(long) + r"\b", re.M)
+                matches = [(path, text, hit.start()) for path in (main, extensions)
+                           for text in [path.read_text()] for hit in pattern.finditer(text)]
+                if len(matches) != 1:
+                    raise ValueError("Expected one specialization for " + key)
+                link, aux, at = matches[0]
                 ln = aux[:at].count('\n')+1
                 item += f" ([Closed](../{link.relative_to(ROOT)}#L{ln}))"
             elif re.search(r'DirichletLNonvanishing|FreeAssumption|\(hG : Input ',src[m.start():].split(' :=',1)[0]):
