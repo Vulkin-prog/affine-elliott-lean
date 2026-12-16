@@ -5,12 +5,27 @@
       "Quot.sound",
       "propext"
     ],
+    "AffineElliott.LastBlock.finite_power_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
     "AffineElliott.LastBlock.finite_terminal_unconditional": [
       "Classical.choice",
       "Quot.sound",
       "propext"
     ],
     "AffineElliott.LastBlock.terminal_budget_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineElliott.LastBlock.terminal_power_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineElliott.LastBlock.uniform_power_unconditional": [
       "Classical.choice",
       "Quot.sound",
       "propext"
@@ -520,7 +535,7 @@
   "mathlib": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
   "sources": {
     "ElliottChallenge.lean": "f099f5532a3e529c08dba9d45b7ee5fc0d5b6076358fd018b6911d4d58bff0ec",
-    "ElliottExtensions.lean": "772bbbcb9ce28c4df27a22334175d332588201082a972a6badb2876b84de6a6a",
+    "ElliottExtensions.lean": "e4f46a003693735352c83ee46e268c10d53696edda7998733c70aebf7df3f62b",
     "ElliottSolution.lean": "7bf27cc6bdf4697a9998e4f859fbe4cf03ea5d5d7bad70360931a5092f47c6fb",
     "ElliottUnconditional.lean": "92b967b9ee1e6383c774d266bbbb0f8af305813d58cb95fbdfcc4bbc9f7908f7",
     "comparator.json": "50a36f1041dbf5458942ba1215a390444d0c90f47ad301853f4fae92c4bbad75",

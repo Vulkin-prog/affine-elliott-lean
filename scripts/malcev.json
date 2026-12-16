@@ -1,0 +1,325 @@
+{
+  "commit": "6fbdced1be1cb1154052f19f5ca64052e32dc819",
+  "files": {
+    "BracketEquidistribution.lean": {
+      "blob": "b15ddfb9a42b36bf4f378aa41bf8c84a9a218b14",
+      "source": "d17dfadba883636770227acc1fac5ddb2261fdc9cb7e035fd624f91d8ad911c0",
+      "port": "87e3ce18ef70012a87bae5ca79601878b1085e928acfd36d10ba7f53cea2074b",
+      "edits": [
+        [
+          0,
+          0,
+          "/- Adapted from google-deepmind/formal-papers 6fbdced1 (Apache-2.0) for Lean 4.37.0-rc2. See NOTICE. -/\n"
+        ]
+      ]
+    },
+    "BracketKernel.lean": {
+      "blob": "e40f475f783b5da5b10eb2ec585925e9250ad3e0",
+      "source": "48851c9c5d859e2403b69406da7d1cfe628ca556c253903af54a2b68968f40c0",
+      "port": "1b328d43a58e1b205bcfcb0fb07f60454f1a8465be5f298a33dadd8010c9a73d",
+      "edits": [
+        [
+          0,
+          0,
+          "/- Adapted from google-deepmind/formal-papers 6fbdced1 (Apache-2.0) for Lean 4.37.0-rc2. See NOTICE. -/\n"
+        ]
+      ]
+    },
+    "MalcevBasis.lean": {
+      "blob": "0837d2eb5c64a127b00dab5d9a4ec12a3773934e",
+      "source": "3f2591bbe9b9fa29ae6cae27557b7c6e4e39d04a045deddee3f905b52b40adca",
+      "port": "8cb61af6ac62500a6da255b6a3a325a2634ec4f63e096a4bee5f31aff9d0551c",
+      "edits": [
+        [
+          0,
+          0,
+          "/- Adapted from google-deepmind/formal-papers 6fbdced1 (Apache-2.0) for Lean 4.37.0-rc2. See NOTICE. -/\n"
+        ]
+      ]
+    },
+    "MalcevBounds.lean": {
+      "blob": "faa2b776bd4b891db474bc742938db3ceb9c846a",
+      "source": "d82bb3d5de094b3174809644284bbbf91aacbd47bc776aa64bb124f7c081b3c9",
+      "port": "03ef840e9a908e55cdaf76e377b9c202c0a8e98bbccdde8e95fca296d6a4cbb3",
+      "edits": [
+        [
+          0,
+          0,
+          "/- Adapted from google-deepmind/formal-papers 6fbdced1 (Apache-2.0) for Lean 4.37.0-rc2. See NOTICE. -/\n"
+        ]
+      ]
+    },
+    "MalcevCoords.lean": {
+      "blob": "6cacd226d184e9fa8d55680ed9e309fe299d03a4",
+      "source": "96f871ae93957cbfcd80b18d7e46f6dd5c1c7c7eae178495dfaf2652da6852cc",
+      "port": "cd26ca9a4ef64b3c3de890b8a14accf110252af74a9906ee74846411ae43e30b",
+      "edits": [
+        [
+          0,
+          0,
+          "/- Adapted from google-deepmind/formal-papers 6fbdced1 (Apache-2.0) for Lean 4.37.0-rc2. See NOTICE. -/\n"
+        ]
+      ]
+    },
+    "MalcevCorput.lean": {
+      "blob": "498b12357d9fbe72c6a3216715a36f28f9c57a46",
+      "source": "66a715a5b5ec13714afeba71e2d34cd08f6d06aa9b8568b424e2f7df92fc922e",
+      "port": "8807a52e735ae15a79e85760ce2baebf0167053513db9522cdea6793488565f4",
+      "edits": [
+        [
+          0,
+          0,
+          "/- Adapted from google-deepmind/formal-papers 6fbdced1 (Apache-2.0) for Lean 4.37.0-rc2. See NOTICE. -/\n"
+        ]
+      ]
+    },
+    "MalcevEquidistribution.lean": {
+      "blob": "440df3c5a196154ebeb5159ba481387f3dad0389",
+      "source": "d6f0dfeacc9473184541927c1aba177d8daf7649ded01ea4785da82dd0d3b2d9",
+      "port": "70196783ebcf67fbba257ef15dee6b20991e9924bddee01460c7836a0b71d1ec",
+      "edits": [
+        [
+          0,
+          0,
+          "/- Adapted from google-deepmind/formal-papers 6fbdced1 (Apache-2.0) for Lean 4.37.0-rc2. See NOTICE. -/\n"
+        ],
+        [
+          2,
+          3,
+          ""
+        ],
+        [
+          4,
+          6,
+          "public import Mathlib.Analysis.Normed.Group.AddCircle\n"
+        ],
+        [
+          8,
+          10,
+          "public import Mathlib.NumberTheory.DiophantineApproximation.Basic\npublic import Mathlib.MeasureTheory.Integral.Bochner.Basic\npublic import Mathlib.Analysis.SpecialFunctions.Pow.Real\npublic import Mathlib.Tactic.Ring\npublic import Mathlib.Tactic.Positivity\npublic import Mathlib.Tactic.Linarith\n"
+        ],
+        [
+          11,
+          50,
+          "/-! # Circle phase polynomials and smoothness norms -/\n"
+        ],
+        [
+          51,
+          52,
+          ""
+        ],
+        [
+          53,
+          240,
+          ""
+        ],
+        [
+          384,
+          1089,
+          ""
+        ]
+      ]
+    },
+    "MalcevFactor.lean": {
+      "blob": "b30e9f2005a4888121f8e617f7aeb640ae8a8522",
+      "source": "2dca586fae2446e2816f838b3e50abd9bff2d45d4dbbccc7b24a0cf50deaa23b",
+      "port": "36770551a7d270c3db9e547124cffb18e685ac7198363d67f7b5c65aebe56cee",
+      "edits": [
+        [
+          0,
+          0,
+          "/- Adapted from google-deepmind/formal-papers 6fbdced1 (Apache-2.0) for Lean 4.37.0-rc2. See NOTICE. -/\n"
+        ]
+      ]
+    },
+    "MalcevFactorStep.lean": {
+      "blob": "b97f99cbe7bef3597aee92c2821283cd63966c39",
+      "source": "bd7fd91446f77eec5e5e8b2ff44270918386925f45fb5f83aca26af3b2c4aa15",
+      "port": "55108591332b0211279f36a65490df94a28c9ee17ce92954d633a58f26029fd7",
+      "edits": [
+        [
+          0,
+          0,
+          "/- Adapted from google-deepmind/formal-papers 6fbdced1 (Apache-2.0) for Lean 4.37.0-rc2. See NOTICE. -/\n"
+        ]
+      ]
+    },
+    "MalcevGraded.lean": {
+      "blob": "c8604167f43d99c4ebb06ae64cad9c4d67a4025d",
+      "source": "04ff7f233d14df4e68421420137b38eaf72a790a80951b3fff56185ca807d594",
+      "port": "687ec75129e3a937da0fcc833a5fea70586b305e11221d347670d76d5fe6fb80",
+      "edits": [
+        [
+          0,
+          0,
+          "/- Adapted from google-deepmind/formal-papers 6fbdced1 (Apache-2.0) for Lean 4.37.0-rc2. See NOTICE. -/\n"
+        ],
+        [
+          1007,
+          1009,
+          "      Polynomial.derivative_X, Polynomial.derivative_C, mul_zero, add_zero, zero_sub]\n    exact (neg_one_mul (Polynomial.C (U i))).trans (map_neg Polynomial.C (U i)).symm\n"
+        ]
+      ]
+    },
+    "MalcevHaar.lean": {
+      "blob": "bcd5c1108ed0037c20c321e28cb9327ec1c2ac23",
+      "source": "8d794ab22c5eab4a96d346ef4deaa60121793a759f5f471972bad96a86c2374a",
+      "port": "cb60f214ff6d15bc940e637b94cd0239cd0de223dcbf9df1624222813a9d0a7e",
+      "edits": [
+        [
+          0,
+          0,
+          "/- Adapted from google-deepmind/formal-papers 6fbdced1 (Apache-2.0) for Lean 4.37.0-rc2. See NOTICE. -/\n"
+        ]
+      ]
+    },
+    "MalcevInduction.lean": {
+      "blob": "0ba73e8f39c3b668353475e8aa6b173063171804",
+      "source": "1af34a1930fe3163715f816ee450cc9268094cc7dc2e52bfd53bc3687e8789e1",
+      "port": "4caa9621d73e12498f8e19deb46d6c74663155e5c02a7983f9791594a3a0aaaa",
+      "edits": [
+        [
+          0,
+          0,
+          "/- Adapted from google-deepmind/formal-papers 6fbdced1 (Apache-2.0) for Lean 4.37.0-rc2. See NOTICE. -/\n"
+        ]
+      ]
+    },
+    "MalcevJoining.lean": {
+      "blob": "7bfd6576b3cd7a6ad9f72e8d00222a25d81bfff6",
+      "source": "f6bcfbb86ad41ebab1515710671f0b6a25b95c4adad54e67036e9781e92b5ba7",
+      "port": "7251303e7b2ccaa30517d71c4d09f88a7fe85171d672210929545032786ef20b",
+      "edits": [
+        [
+          0,
+          0,
+          "/- Adapted from google-deepmind/formal-papers 6fbdced1 (Apache-2.0) for Lean 4.37.0-rc2. See NOTICE. -/\n"
+        ]
+      ]
+    },
+    "MalcevPoly.lean": {
+      "blob": "164082bbaad4ad711bb816db2a00d339758fde87",
+      "source": "f7416dc07ed8ac49700e6ef1f9f401d2209c2e6463c2a030bcc9596c7bc2648d",
+      "port": "054fbfeaded13b952a3fe72c68ab210997ec8f2b274dacdcb49015a09a1bf6f1",
+      "edits": [
+        [
+          0,
+          0,
+          "/- Adapted from google-deepmind/formal-papers 6fbdced1 (Apache-2.0) for Lean 4.37.0-rc2. See NOTICE. -/\n"
+        ],
+        [
+          3,
+          3,
+          "public import PaperLib.Dynamics.NilfactorGowers.Nilmanifold\n"
+        ]
+      ]
+    },
+    "MalcevQuotient.lean": {
+      "blob": "8b3484d36a4f1127e6f9062785ec3d5eee7f0c05",
+      "source": "d4f253abf4ce431e80783e00226c486668ca2d9ebde0c99423cf3c2af7797845",
+      "port": "5388abf3f82bf77ae9b9176ad81a7e7da994e87fbacde1c0b3ef481893fb987e",
+      "edits": [
+        [
+          0,
+          0,
+          "/- Adapted from google-deepmind/formal-papers 6fbdced1 (Apache-2.0) for Lean 4.37.0-rc2. See NOTICE. -/\n"
+        ]
+      ]
+    },
+    "MalcevVinogradov.lean": {
+      "blob": "240e9d03155d449f2d9302585fa0de430b2317a1",
+      "source": "d5d25fef16213c5356ff1428da86f1b384b3a7f33c2778dd6f7e9a15092d54f9",
+      "port": "a1e748ec6fd139d54f1f019cf5fbe04a0bb3b80ef30e279c6b74ebb7286d2154",
+      "edits": [
+        [
+          0,
+          0,
+          "/- Adapted from google-deepmind/formal-papers 6fbdced1 (Apache-2.0) for Lean 4.37.0-rc2. See NOTICE. -/\n"
+        ]
+      ]
+    },
+    "Nilmanifold.lean": {
+      "blob": "3a13f5e9704ff740d7e0e2f37a8cbcf723bf70ac",
+      "source": "f66dfe945c1bf23df60666527cf7e7dde43f4786f29a854e6e9288cc1d60153f",
+      "port": "09bb8166fb6750b3d5d79dd50b84a0e70e512259d2ac921dc7e4cb7517db38c5",
+      "edits": [
+        [
+          0,
+          0,
+          "/- Adapted from google-deepmind/formal-papers 6fbdced1 (Apache-2.0) for Lean 4.37.0-rc2. See NOTICE. -/\n"
+        ],
+        [
+          1,
+          35,
+          "public import Mathlib.GroupTheory.Commutator.Basic\nimport Mathlib.Tactic.Group\n@[expose] public section\nopen Subgroup\n"
+        ],
+        [
+          36,
+          37,
+          ""
+        ],
+        [
+          59,
+          148,
+          ""
+        ],
+        [
+          433,
+          456,
+          ""
+        ],
+        [
+          458,
+          790,
+          ""
+        ]
+      ]
+    },
+    "TorusEquidistribution.lean": {
+      "blob": "d2e63a30e50ed343588eb1aa068b157f3319cfe3",
+      "source": "f1a60078ee3b48eec62611bb75f3ca4bcfafafa624be3135f2d4a8b29e365877",
+      "port": "53b69822bd8556eea7ace12d53bbf956dacb4a9e36ac320119eb286d6b05b237",
+      "edits": [
+        [
+          0,
+          0,
+          "/- Adapted from google-deepmind/formal-papers 6fbdced1 (Apache-2.0) for Lean 4.37.0-rc2. See NOTICE. -/\n"
+        ],
+        [
+          2,
+          2,
+          "public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic\npublic import Mathlib.MeasureTheory.Measure.Haar.Unique\n"
+        ]
+      ]
+    },
+    "WeylDichotomy.lean": {
+      "blob": "b5b0ce87a808cb842f78fc8a08ac5990b4cf328c",
+      "source": "bc63b3a58a4e4576535e80518ca18b52daa2a2638b591e47df70753b51fb2cee",
+      "port": "cfcbc86954b2f0c0d884f3b405907e24eaea09f9d9ba2ae07502540a579c740a",
+      "edits": [
+        [
+          0,
+          0,
+          "/- Adapted from google-deepmind/formal-papers 6fbdced1 (Apache-2.0) for Lean 4.37.0-rc2. See NOTICE. -/\n"
+        ]
+      ]
+    },
+    "WeylEquidistribution.lean": {
+      "blob": "a09e7b7c9d85768fd79983e176c8cfaafd7675f0",
+      "source": "da0da8d751019610d34b952668a9e88f5fdcc9025444e4e0bcb467d134c7d117",
+      "port": "8458ee4cf8b8e71a3c94df4667f6be706f1b4667f794d0ea6cdba63dd73fc286",
+      "edits": [
+        [
+          0,
+          0,
+          "/- Adapted from google-deepmind/formal-papers 6fbdced1 (Apache-2.0) for Lean 4.37.0-rc2. See NOTICE. -/\n"
+        ],
+        [
+          87,
+          88,
+          "  rw [← QuotientAddGroup.mk_zsmul, charExp_mk, charExp_mk, ← Complex.exp_intCast_mul]\n"
+        ]
+      ]
+    }
+  }
+}

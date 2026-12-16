@@ -46,3 +46,7 @@ name = "ElliottUnconditional"
 
 [[lean_lib]]
 name = "ElliottExtensions"
+
+[[lean_lib]]
+name = "PaperLib"
+globs = ["PaperLib.+"]

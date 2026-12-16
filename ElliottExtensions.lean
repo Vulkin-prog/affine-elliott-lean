@@ -4,7 +4,7 @@ public import AffineElliott.BiasExample
 public import AffineElliott.UniformConductor
 public import AffineElliott.TerminalMargin
 public import AffineElliott.RepeatedShift
-public import AffineElliott.FiniteTerminal
+public import AffineElliott.UniformPower
 public import AffineElliott.FiniteArrayInverse
 public import AffineElliott.RobustArray
 public import AffineGRH.New.Main
@@ -115,6 +115,33 @@ theorem LastBlock.uniform_terminal_unconditional
       PrimeAction X σ γ → TwistSavings X σ c → Near X Z E →
       ∀ᶠ i in atTop, RowEstimate (X i) (Z i) (σ i) a b B C j s m δ :=
   uniform_terminal New.grh hγ hc ha hb hB hC E j s m
+
+theorem LastBlock.finite_power_unconditional
+    (hγ : 0 < γ) (hc : 0 < c) (ha : 0 < a) (hb : 1000000 ≤ b)
+    (hB : b ≤ B) (hC : 0 < C) (E : ℝ) (j s m : ℕ) :
+    ∃ A : ℝ, 2 ≤ A ∧ ∀ᶠ x : ℝ in atTop, ∀ σ : Signal,
+      RowPrimes x σ γ → RowTwists x σ A c →
+      ∀ z : ℝ, 1 < z → |log z - log x| ≤ E * (R x)^2 →
+      PowerRow x z σ a b B C j s m (1/A) :=
+  finite_power New.grh hγ hc ha hb hB hC E j s m
+
+theorem LastBlock.uniform_power_unconditional
+    (hγ : 0 < γ) (hc : 0 < c) (ha : 0 < a) (hb : 1000000 ≤ b)
+    (hB : b ≤ B) (hC : 0 < C) (E : ℝ) (j s m : ℕ) :
+    ∃ δ : ℝ, 0 < δ ∧ δ ≤ 1/2 ∧
+    ∀ (X Z : ℕ → ℝ) (σ : ℕ → Signal), Tendsto X atTop atTop →
+      PrimeAction X σ γ → TwistSavings X σ c → Near X Z E →
+      ∀ᶠ i in atTop, PowerRow (X i) (Z i) (σ i) a b B C j s m δ :=
+  uniform_power New.grh hγ hc ha hb hB hC E j s m
+
+theorem LastBlock.terminal_power_unconditional
+    {X Z : ℕ → ℝ} {σ : ℕ → Signal} {E : ℝ}
+    (hs : ArrayControl X σ) (hn : Near X Z E)
+    (ha : 0 < a) (hb : 1000000 ≤ b) (hB : b ≤ B) (hC : 0 < C)
+    (j s m : ℕ) :
+    ∃ η : ℝ, 0 < η ∧ ∀ᶠ i in atTop, ∀ P Q h S, Parameters (X i) (Z i) P Q h S a b B C →
+      maximal ⟨σ i,Z i,P,Q,h,S,j⟩ s m (log ((P:ℝ)^η)) ≤ 1/(P:ℝ)^η :=
+  terminal_power New.grh hs hn ha hb hB hC j s m
 end
 
 section

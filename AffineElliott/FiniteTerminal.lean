@@ -52,16 +52,18 @@ theorem RowEstimate.mono {j s m : ℕ} {δ ε : ℝ}
     ((w P Q h S d).trans (one_div_le_one_div_of_le (exp_pos _) (exp_le_exp.mpr hp)))
 
 
-/-- Fix the prime and twist exponents. One cutoff, chosen before the row,
-controls every admissible scale. Its reciprocal is a valid saving exponent.
-The theorem does not give a numerical value for this cutoff. -/
-theorem finite_terminal (hGRH : DirichletLNonvanishingRightOfHalf)
-    (hγ : 0 < γ) (hc : 0 < c) (ha : 0 < a) (hb : 1000000 ≤ b)
-    (hB : b ≤ B) (hC : 0 < C) (E : ℝ) (j s m : ℕ) :
+/-- Turn an asymptotic result for all controlled sequences into a single
+twist test, uniform over rows, scales and the auxiliary data in F. -/
+theorem finite_family (hγ : 0 < γ) (hc : 0 < c) (E : ℝ)
+    (F : ℝ → ℝ → Signal → ℝ → Prop)
+    (hmono : ∀ᶠ x : ℝ in atTop, ∀ (z : ℝ) (σ : Signal), 1 < z →
+      ∀ {δ ε : ℝ}, ε ≤ δ → F x z σ δ → F x z σ ε)
+    (hall : ∀ {X Z : ℕ → ℝ} {σ : ℕ → Signal}, ArrayControl X σ → Near X Z E →
+      ∃ δ : ℝ, 0 < δ ∧ ∀ᶠ i in atTop, F (X i) (Z i) (σ i) δ) :
     ∃ A : ℝ, 2 ≤ A ∧ ∀ᶠ x : ℝ in atTop, ∀ σ : Signal,
       RowPrimes x σ γ → RowTwists x σ A c →
       ∀ z : ℝ, 1 < z → |log z - log x| ≤ E * (R x)^2 →
-      RowEstimate x z σ a b B C j s m (1/A) := by
+      F x z σ (1/A) := by
   let K (i : ℕ) : ℝ := (i:ℝ) + 2
   have hk : Tendsto K atTop atTop := tendsto_atTop_mono
     (fun i => le_add_of_nonneg_right (by norm_num : (0:ℝ) ≤ 2)) tendsto_natCast_atTop_atTop
@@ -69,7 +71,7 @@ theorem finite_terminal (hGRH : DirichletLNonvanishingRightOfHalf)
   have bad (i : ℕ) : ∃ (x : ℝ) (σ : Signal) (z : ℝ),
       K i ≤ x ∧ RowPrimes x σ γ ∧ RowTwists x σ (K i) c ∧
       1 < z ∧ |log z - log x| ≤ E * (R x)^2 ∧
-      ¬ RowEstimate x z σ a b B C j s m (1/K i) := by
+      ¬ F x z σ (1/K i) := by
     obtain ⟨x,⟨σ,hp,ht,z,hz,hn,hw⟩,hx⟩ := ((fail (K i) (by dsimp [K]; simp)).and_eventually
       (eventually_ge_atTop (K i))).exists
     exact ⟨x,σ,z,hx,hp,ht,hz,hn,hw⟩
@@ -86,15 +88,30 @@ theorem finite_terminal (hGRH : DirichletLNonvanishingRightOfHalf)
     intro q _ hq χ t ht y hy hr
     rw [one_mul]
     exact ((rows i).2.2.1.mono h₁ h₂ h₃) q hq χ t ht y hy hr
-  obtain ⟨δ,hδ,_,hw⟩ := terminal_stretched hGRH hs hn ha hb hB hC j s m
+  obtain ⟨δ,hδ,hw⟩ := hall hs hn
   have he : Tendsto (fun i => 1 / K i) atTop (𝓝 0) := by
     simpa only [one_div, Pi.inv_def] using hk.inv_tendsto_atTop
-  have hp := (tendsto_rpow_atTop ha).comp (tendsto_log_atTop.comp hx)
-  obtain ⟨i,hi,hp',he'⟩ := (hw.and ((hp.eventually_ge_atTop (exp 1)).and
+  obtain ⟨i,hi,hmono',he'⟩ := (hw.and ((hx.eventually hmono).and
     (he.eventually (ge_mem_nhds hδ)))).exists
-  exact (rows i).2.2.2.2.2 (RowEstimate.mono hi
-    (zero_le_one.trans (rows i).2.2.2.1.le) hp' he')
+  exact (rows i).2.2.2.2.2 (hmono' (Z i) (σ i) (rows i).2.2.2.1 he' hi)
 
+/-- Fix the prime and twist exponents. One cutoff, chosen before the row,
+controls every admissible scale. Its reciprocal is a valid saving exponent.
+The theorem does not give a numerical value for this cutoff. -/
+theorem finite_terminal (hGRH : DirichletLNonvanishingRightOfHalf)
+    (hγ : 0 < γ) (hc : 0 < c) (ha : 0 < a) (hb : 1000000 ≤ b)
+    (hB : b ≤ B) (hC : 0 < C) (E : ℝ) (j s m : ℕ) :
+    ∃ A : ℝ, 2 ≤ A ∧ ∀ᶠ x : ℝ in atTop, ∀ σ : Signal,
+      RowPrimes x σ γ → RowTwists x σ A c →
+      ∀ z : ℝ, 1 < z → |log z - log x| ≤ E * (R x)^2 →
+      RowEstimate x z σ a b B C j s m (1/A) := by
+  apply finite_family hγ hc E (fun x z σ => RowEstimate x z σ a b B C j s m)
+  · filter_upwards [((tendsto_rpow_atTop ha).comp tendsto_log_atTop).eventually_ge_atTop
+      (exp 1)] with x hx
+    exact fun z σ hz _ _ he hi => RowEstimate.mono hi (zero_le_one.trans hz.le) hx he
+  · intro X Z σ hs hn
+    obtain ⟨δ,hδ,_,hw⟩ := terminal_stretched hGRH hs hn ha hb hB hC j s m
+    exact ⟨δ,hδ,hw⟩
 
 /-- The unspecified constant in the asymptotic hypothesis is absorbed at
 one fixed range. No control on its growth as a function of the range is needed. -/

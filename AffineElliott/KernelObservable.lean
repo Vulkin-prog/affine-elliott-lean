@@ -55,7 +55,7 @@ theorem fixed_observable {x y A B : ℝ} (hp : 1 ≤ p) (hy : 0 ≤ y)
       unfold observableLoss q r
       linarith
 
-theorem fixed_pull (ι : K →ₗ⁅ℚ⁆ L) (hp : 1 ≤ p)
+theorem fixed_pull_observable (ι : K →ₗ⁅ℚ⁆ L) (hp : 1 ≤ p)
     (hφ : E.lattice ≤ D.lattice.comap (mapOfSteps ι))
     (hE : E.GeometryComplexityLE (kernelLoss d*p)) (he : e ≤ d)
     (hb : ∀ i j, rationalLogHeight (D.basis.repr (ι (E.basis i)) j) ≤ 4*(p+1)+1)
@@ -64,9 +64,10 @@ theorem fixed_pull (ι : K →ₗ⁅ℚ⁆ L) (hp : 1 ≤ p)
     (hg : ∀ i, |(D.basis.baseChange ℝ).repr g.coord i| ≤ exp (6*(p+1)))
     (v : E.filtration.realification.PolynomialOrbit wt) :
     ∃ S : E.Niltest wt, S.ComplexityLE (observableLoss s d*p) ∧ S.normBound = T.normBound ∧
-      ∀ n : ℕ, S.eval (fun _ => n) = T.observable
-        (QuotientGroup.mk (g * realificationMap (hnil := E.filtration.lowerCentralSeries_eq_bot)
-          (hM := D.filtration.lowerCentralSeries_eq_bot) ι (atN v n))) := by
+      S.orbit = v ∧ ∀ x : E.RealGroup, S.observable (QuotientGroup.mk x) =
+        T.observable (QuotientGroup.mk (g * realificationMap
+          (hnil := E.filtration.lowerCentralSeries_eq_bot)
+          (hM := D.filtration.lowerCentralSeries_eq_bot) ι x)) := by
   let := E.metricSpace
   let := D.metricSpace
   obtain ⟨A,hA,hleft⟩ := left_lip (a:=12) hp hT.1 g (fun i =>
@@ -91,7 +92,7 @@ theorem fixed_pull (ι : K →ₗ⁅ℚ⁆ L) (hp : 1 ≤ p)
     lipBound := T.lipBound * (A*B)
     norm_le := fun _ => T.norm_le _
     lipschitz := T.lipschitz.comp (hleft.comp hmap) }
-  refine ⟨S,⟨hE.mono E ?_,?_⟩,rfl,fun _ => rfl⟩
+  refine ⟨S,⟨hE.mono E ?_,?_⟩,rfl,rfl,fun _ => rfl⟩
   · unfold observableLoss
     exact mul_le_mul_of_nonneg_right (le_add_of_nonneg_left (by positivity))
       (zero_le_one.trans hp)
@@ -100,6 +101,23 @@ theorem fixed_pull (ι : K →ₗ⁅ℚ⁆ L) (hp : 1 ≤ p)
     rw [NNReal.coe_mul,NNReal.coe_mul]
     exact fixed_observable hp T.lipBound.coe_nonneg B.coe_nonneg
       (Niltest.observable_budget hT) (by positivity) hA hB
+
+theorem fixed_pull (ι : K →ₗ⁅ℚ⁆ L) (hp : 1 ≤ p)
+    (hφ : E.lattice ≤ D.lattice.comap (mapOfSteps ι))
+    (hE : E.GeometryComplexityLE (kernelLoss d*p)) (he : e ≤ d)
+    (hb : ∀ i j, rationalLogHeight (D.basis.repr (ι (E.basis i)) j) ≤ 4*(p+1)+1)
+    (T : D.Niltest wt) (hT : T.ComplexityLE p)
+    (g : D.RealGroup)
+    (hg : ∀ i, |(D.basis.baseChange ℝ).repr g.coord i| ≤ exp (6*(p+1)))
+    (v : E.filtration.realification.PolynomialOrbit wt) :
+    ∃ S : E.Niltest wt, S.ComplexityLE (observableLoss s d*p) ∧ S.normBound = T.normBound ∧
+      ∀ n : ℕ, S.eval (fun _ => n) = T.observable
+        (QuotientGroup.mk (g * realificationMap (hnil := E.filtration.lowerCentralSeries_eq_bot)
+          (hM := D.filtration.lowerCentralSeries_eq_bot) ι (atN v n))) := by
+  obtain ⟨S,hS,hs,hv,hf⟩ := fixed_pull_observable ι hp hφ hE he hb T hT g hg v
+  refine ⟨S,hS,hs,fun n => ?_⟩
+  rw [Niltest.eval,hv,hf]
+  rfl
 
 end LastBlock
 

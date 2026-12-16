@@ -161,6 +161,1271 @@
     "file": "AffineElliott/Translate.lean",
     "kind": "theorem"
   },
+  "AffineElliott.BCHCoordinates.ClosedGrid": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/IntegerLattice.lean",
+    "kind": "def"
+  },
+  "AffineElliott.BCHCoordinates.ClosedGrid.fromExp": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/IntegerLattice.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.ClosedGrid.fromExpAux": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/IntegerLattice.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.ClosedGrid.lattice": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/IntegerLattice.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.ClosedGrid.toExp": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/IntegerLattice.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.ClosedGrid.toExpAux": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/IntegerLattice.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.ClosedUnderLie": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/JetRules.lean",
+    "kind": "structure"
+  },
+  "AffineElliott.BCHCoordinates.ClosedUnderLie.bch": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/JetRules.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.ClosedUnderLie.sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/JetRules.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.ClosedUnderLie.word": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/JetRules.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CoordinateFrame.lean",
+    "kind": "structure"
+  },
+  "AffineElliott.BCHCoordinates.Frame.E": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CoordinateFrame.lean",
+    "kind": "def"
+  },
+  "AffineElliott.BCHCoordinates.Frame.Q_two": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameHeight.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.average": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameBias.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.axis": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameMetric.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.axisPoly": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FramePath.lean",
+    "kind": "def"
+  },
+  "AffineElliott.BCHCoordinates.Frame.axisPoly_deg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FramePath.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.axisPoly_eval": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FramePath.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.axis_control": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameMetric.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.axis_length": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameMetric.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.b": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CoordinateFrame.lean",
+    "kind": "def"
+  },
+  "AffineElliott.BCHCoordinates.Frame.b_apply": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CoordinateFrame.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.budget": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameBias.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.c": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CoordinateFrame.lean",
+    "kind": "def"
+  },
+  "AffineElliott.BCHCoordinates.Frame.character": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameDichotomy.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.closed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CoordinateFrame.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.const_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CoordinateFrame.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.continuous_obs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameAction.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.coord_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CoordinateFrame.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.coord_grid": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CoordinateFrame.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.coords": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameAction.lean",
+    "kind": "def"
+  },
+  "AffineElliott.BCHCoordinates.Frame.cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameHeight.lean",
+    "kind": "def"
+  },
+  "AffineElliott.BCHCoordinates.Frame.deg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CoordinateFrame.lean",
+    "kind": "def"
+  },
+  "AffineElliott.BCHCoordinates.Frame.deg_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameLayers.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.delta": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameBias.lean",
+    "kind": "def"
+  },
+  "AffineElliott.BCHCoordinates.Frame.delta_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameBias.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.discrepancy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameBias.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.e": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CoordinateFrame.lean",
+    "kind": "def"
+  },
+  "AffineElliott.BCHCoordinates.Frame.e_apply": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CoordinateFrame.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.evalAt": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FramePath.lean",
+    "kind": "def"
+  },
+  "AffineElliott.BCHCoordinates.Frame.form": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameCharacter.lean",
+    "kind": "def"
+  },
+  "AffineElliott.BCHCoordinates.Frame.form_b": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameCharacter.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.form_basis": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameCharacter.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.form_coords": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameCharacter.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.form_horizontal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameCharacter.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.form_ne": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameCharacter.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.form_real": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameCharacter.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.found": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameDichotomy.lean",
+    "kind": "def"
+  },
+  "AffineElliott.BCHCoordinates.Frame.frameCost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameHeight.lean",
+    "kind": "def"
+  },
+  "AffineElliott.BCHCoordinates.Frame.get_frame": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameHeight.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.graded": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameLayers.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.gridCost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameHeight.lean",
+    "kind": "def"
+  },
+  "AffineElliott.BCHCoordinates.Frame.lattice": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameLayers.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.layer_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FramePath.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.layers_e": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FramePath.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.lift_integral": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CoordinateFrame.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.lip": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameMetric.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.logPoint": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameAction.lean",
+    "kind": "def"
+  },
+  "AffineElliott.BCHCoordinates.Frame.logPoint_mem": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameAction.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.logPoint_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameAction.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.logPoint_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameAction.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.malcev": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameHeight.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.mono": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameLayers.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.obs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameAction.lean",
+    "kind": "def"
+  },
+  "AffineElliott.BCHCoordinates.Frame.obstruction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameDichotomy.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.path": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameBias.lean",
+    "kind": "def"
+  },
+  "AffineElliott.BCHCoordinates.Frame.path_poly": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameBias.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.periodic": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameAction.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.phase_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FramePhase.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.point": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameAction.lean",
+    "kind": "def"
+  },
+  "AffineElliott.BCHCoordinates.Frame.point_coords": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameAction.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.point_mem": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameAction.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.point_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameAction.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.polySeq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FramePath.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.powerRow": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FramePhase.lean",
+    "kind": "def"
+  },
+  "AffineElliott.BCHCoordinates.Frame.powerRow_eval": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FramePhase.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.prefix_control": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameMetric.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.rate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameDichotomy.lean",
+    "kind": "def"
+  },
+  "AffineElliott.BCHCoordinates.Frame.ratio": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameDichotomy.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.repr_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CoordinateFrame.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.skew": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameLayers.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.term": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FramePath.lean",
+    "kind": "def"
+  },
+  "AffineElliott.BCHCoordinates.Frame.term_mem": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FramePath.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.tracePhase": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FramePhase.lean",
+    "kind": "def"
+  },
+  "AffineElliott.BCHCoordinates.Frame.triangular": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameLayers.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.weight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameLayers.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Frame.zero_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FrameMean.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.IntegralVec": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/IntegerLattice.lean",
+    "kind": "def"
+  },
+  "AffineElliott.BCHCoordinates.Rules": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DualJets.lean",
+    "kind": "structure"
+  },
+  "AffineElliott.BCHCoordinates.Rules.bch": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/JetRules.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Rules.closed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/JetRules.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Rules.dual": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DualJets.lean",
+    "kind": "def"
+  },
+  "AffineElliott.BCHCoordinates.Rules.jet_tracked": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DualFlow.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Rules.speed_deriv": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DualFlow.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.Rules.tracks": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/JetRules.lean",
+    "kind": "def"
+  },
+  "AffineElliott.BCHCoordinates.Triangular": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/JetCoordinates.lean",
+    "kind": "def"
+  },
+  "AffineElliott.BCHCoordinates.Weak": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeakCalculus.lean",
+    "kind": "def"
+  },
+  "AffineElliott.BCHCoordinates.ad_matrix": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/JetCoordinates.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.base_bch": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DualJets.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.base_jet": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DualJets.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.bch_assoc": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CoordinateBCH.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.bch_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CoordinateBCH.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.bracket_components": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeakCalculus.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.const_component": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/IntegrateFlow.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.constants": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/JetCoordinates.lean",
+    "kind": "def"
+  },
+  "AffineElliott.BCHCoordinates.derivative_equality": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SpeedSeries.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.double_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DualFlow.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.integral_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/IntegerLattice.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.integrate_left": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/IntegrateFlow.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.jet": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DualJets.lean",
+    "kind": "def"
+  },
+  "AffineElliott.BCHCoordinates.jet_add": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DualJets.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.jet_cancel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/IntegrateFlow.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.jet_lie": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DualJets.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.jet_line": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DualFlow.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.jet_neg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DualJets.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.jet_parts": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DualJets.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.jet_smul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DualJets.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.jet_sub": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DualJets.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.jet_variation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/IntegrateFlow.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.jet_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DualJets.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.poly_weak": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CoordinateBCH.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.primitive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SpeedSeries.lean",
+    "kind": "def"
+  },
+  "AffineElliott.BCHCoordinates.primitive_deriv": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SpeedSeries.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.primitive_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SpeedSeries.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.repeatedRight": {
+    "axioms": [],
+    "file": "AffineElliott/SpeedSeries.lean",
+    "kind": "def"
+  },
+  "AffineElliott.BCHCoordinates.repeated_coords": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/JetCoordinates.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.repeated_end": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/JetCoordinates.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.rules": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeakCalculus.lean",
+    "kind": "def"
+  },
+  "AffineElliott.BCHCoordinates.speed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DualFlow.lean",
+    "kind": "def"
+  },
+  "AffineElliott.BCHCoordinates.speed_derivative": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeakCalculus.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.speed_expansion": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SpeedSeries.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.speed_shift": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DualFlow.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.speed_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DualFlow.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.tangent_jet": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DualJets.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.tangent_lie": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DualJets.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.translated": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeakCalculus.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.variation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DualFlow.lean",
+    "kind": "def"
+  },
+  "AffineElliott.BCHCoordinates.variation_coords": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/JetCoordinates.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.variation_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/DualFlow.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.weak_bracket": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeakCalculus.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.BCHCoordinates.weak_line": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WeakCalculus.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.BasedOn": {
     "axioms": [
       "Classical.choice",
@@ -9000,6 +10265,15 @@
     "file": "AffineElliott/PowerProjection.lean",
     "kind": "def"
   },
+  "AffineElliott.LastBlock.FixedSubgroups": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairCriterion.lean",
+    "kind": "def"
+  },
   "AffineElliott.LastBlock.FrameSize": {
     "axioms": [
       "Classical.choice",
@@ -9233,6 +10507,15 @@
     ],
     "file": "AffineElliott/KernelComponent.lean",
     "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.LinearCriterion": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LinearCriterion.lean",
+    "kind": "def"
   },
   "AffineElliott.LastBlock.LinearLink": {
     "axioms": [
@@ -9476,6 +10759,24 @@
     ],
     "file": "AffineElliott/PowerGeometry.lean",
     "kind": "def"
+  },
+  "AffineElliott.LastBlock.PowerRow": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/UniformPower.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.PowerRow.mono": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/UniformPower.lean",
+    "kind": "theorem"
   },
   "AffineElliott.LastBlock.PowerTest": {
     "axioms": [
@@ -9844,6 +11145,15 @@
     "file": "AffineElliott/ProductCoordinates.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LastBlock.bch_product_card": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ProductCoordinates.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.boost_mass": {
     "axioms": [
       "Classical.choice",
@@ -9899,6 +11209,15 @@
       "propext"
     ],
     "file": "AffineElliott/CircleCost.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.card_pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairGeometry.lean",
     "kind": "theorem"
   },
   "AffineElliott.LastBlock.central_bound": {
@@ -10170,6 +11489,15 @@
       "propext"
     ],
     "file": "AffineElliott/FixedCover.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.cross_lip": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ProductLip.lean",
     "kind": "theorem"
   },
   "AffineElliott.LastBlock.cut_price": {
@@ -10450,6 +11778,24 @@
     "file": "AffineElliott/PhaseCut.lean",
     "kind": "def"
   },
+  "AffineElliott.LastBlock.finite_family": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FiniteTerminal.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.finite_power": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/UniformPower.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.finite_prune": {
     "axioms": [
       "Classical.choice",
@@ -10574,7 +11920,25 @@
     "file": "AffineElliott/FixedAlternatives.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LastBlock.fixed_pairs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SubgroupCriterion.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.fixed_pull": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/KernelObservable.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.fixed_pull_observable": {
     "axioms": [
       "Classical.choice",
       "Quot.sound",
@@ -10608,6 +11972,24 @@
       "propext"
     ],
     "file": "AffineElliott/FixedSubalgebra.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.fixed_subalgebra_selected": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FixedSubalgebra.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.fixed_subgroups": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SubgroupCriterion.lean",
     "kind": "theorem"
   },
   "AffineElliott.LastBlock.fixed_transport": {
@@ -11395,6 +12777,24 @@
     "file": "AffineElliott/PowerWindows.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LastBlock.pairLip": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairGeometry.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.pairLip_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairGeometry.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.pair_cuts": {
     "axioms": [
       "Classical.choice",
@@ -11402,6 +12802,42 @@
       "propext"
     ],
     "file": "AffineElliott/PhasePair.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.pair_observable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ProductLip.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.pair_of_criterion": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairCriterion.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.paired_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LinearCriterion.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.pairs_of_subgroups": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairCriterion.lean",
     "kind": "theorem"
   },
   "AffineElliott.LastBlock.paletteLoss": {
@@ -12024,6 +13460,15 @@
     "file": "AffineElliott/PowerRanges.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LastBlock.shrink_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ProductLip.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.slide": {
     "axioms": [
       "Classical.choice",
@@ -12099,6 +13544,15 @@
       "propext"
     ],
     "file": "AffineElliott/PowerCenter.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.square_geometry": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairGeometry.lean",
     "kind": "theorem"
   },
   "AffineElliott.LastBlock.starts": {
@@ -12250,6 +13704,15 @@
     "file": "AffineElliott/PowerPeak.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LastBlock.terminal_power": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TerminalPower.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.terminal_power_of_inputs": {
     "axioms": [
       "Classical.choice",
@@ -12358,6 +13821,15 @@
     "file": "AffineElliott/CentralPeak.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LastBlock.twist_of_center": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairGeometry.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.twisted_power": {
     "axioms": [
       "Classical.choice",
@@ -12374,6 +13846,15 @@
       "propext"
     ],
     "file": "AffineElliott/PowerModes.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.uniform_power": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/UniformPower.lean",
     "kind": "theorem"
   },
   "AffineElliott.LastBlock.uniform_terminal": {
@@ -15266,6 +16747,121 @@
     "file": "AffineElliott/StrongConductor.lean",
     "kind": "def"
   },
+  "AffineElliott.PowerPhase.CircleOne": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PowerDifference.lean",
+    "kind": "abbrev"
+  },
+  "AffineElliott.PowerPhase.back_substitution": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PowerBackSubstitution.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.PowerPhase.bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PowerBackSubstitution.lean",
+    "kind": "def"
+  },
+  "AffineElliott.PowerPhase.diagonal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PowerDifference.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.PowerPhase.entry": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "AffineElliott/PowerDifference.lean",
+    "kind": "def"
+  },
+  "AffineElliott.PowerPhase.entry_self": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PowerDifference.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.PowerPhase.entry_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PowerDifference.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.PowerPhase.first_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PowerBackSubstitution.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.PowerPhase.loss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PowerBackSubstitution.lean",
+    "kind": "def"
+  },
+  "AffineElliott.PowerPhase.phase": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PowerDifference.lean",
+    "kind": "def"
+  },
+  "AffineElliott.PowerPhase.phase_diff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PowerDifference.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.PowerPhase.row_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PowerBackSubstitution.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.PowerPhase.tail_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PowerBackSubstitution.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.PrefixMoments": {
     "axioms": [
       "Classical.choice",
@@ -16152,6 +17748,1175 @@
       "propext"
     ],
     "file": "AffineElliott/OneResidues.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FilteredAxis.lean",
+    "kind": "structure"
+  },
+  "AffineElliott.Slicing.Axis.F": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisKernel.lean",
+    "kind": "abbrev"
+  },
+  "AffineElliott.Slicing.Axis.K": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisKernel.lean",
+    "kind": "abbrev"
+  },
+  "AffineElliott.Slicing.Axis.Model": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisModel.lean",
+    "kind": "structure"
+  },
+  "AffineElliott.Slicing.Axis.Model.Realizes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/KernelSampling.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Slicing.Axis.Model.avoid": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/KernelSampling.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.Model.incl": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisModel.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.Model.inner": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisModel.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Slicing.Axis.Model.liftRate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/KernelReturn.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Slicing.Axis.Model.liftRate_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/KernelReturn.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.Model.orbit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/KernelSampling.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Slicing.Axis.Model.orbit_value": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/KernelSampling.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.Model.phi": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/KernelSampling.lean",
+    "kind": "abbrev"
+  },
+  "AffineElliott.Slicing.Axis.Model.project": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisModel.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.Model.push_inner": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisModel.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.Model.rebuild": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/KernelReturn.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.Model.reduce": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/KernelInduction.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.Model.sample": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/KernelSampling.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.Model.sampleCost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/KernelSampling.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Slicing.Axis.Model.sample_eval": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/KernelSampling.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.Model.sample_ge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/KernelSampling.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.Model.stepRate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/KernelInduction.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Slicing.Axis.Model.stepRate_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/KernelInduction.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.P": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisKernel.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Slicing.Axis.P_apply": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisKernel.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.P_basis_filtered": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisKernel.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.P_coord": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisKernel.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.P_filtered": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisKernel.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.P_pivot": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisKernel.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.U": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisKernel.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Slicing.Axis.big_window": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SliceProgression.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.combine": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisSplit.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.degree": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisLine.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.dir": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisLine.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Slicing.Axis.dir_coeff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisLine.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.dir_length": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisPeriod.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.dir_mem": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisLine.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.early": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisSplit.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Slicing.Axis.eval_split": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisPeriod.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.first": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisSplit.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Slicing.Axis.first_vanish": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisSplit.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.frozen": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreezeAxis.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Slicing.Axis.frozenEval": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreezeAxis.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Slicing.Axis.frozen_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreezeAxis.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.frozen_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreezeAxis.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.grid": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisSplit.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.horizontal_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisSplit.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.incl_filtered": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisKernel.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.induced_layers": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisKernel.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.initial_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisSplit.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.lastInt": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisSplit.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Slicing.Axis.lastReal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisSplit.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Slicing.Axis.last_vanish": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisSplit.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.late": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisSplit.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Slicing.Axis.late_period": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisPeriod.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.line": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisLine.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Slicing.Axis.line_coeff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisLine.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.line_value": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisLine.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.middle": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisSplit.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Slicing.Axis.model": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisModel.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.near_frozen": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreezeAxis.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.osc": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisVariation.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Slicing.Axis.osc_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisVariation.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.osc_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisVariation.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.period": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisPeriod.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Slicing.Axis.period_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisPeriod.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.period_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisPeriod.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.residue": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisPeriod.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Slicing.Axis.residue_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisPeriod.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.ret_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SliceProgression.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.scalarLog": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisLine.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Slicing.Axis.scalar_coeff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisLine.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.scaled_size": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisVariation.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.selectCost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SliceProgression.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Slicing.Axis.select_ge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SliceProgression.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.select_progression": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SliceProgression.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.short_length": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SliceProgression.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.slow": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisSplit.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.together": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisSplit.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.translate_diff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FreezeAxis.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.two_exp": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SliceProgression.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.unit_form": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisKernel.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.unit_height": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisModel.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.value": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisLine.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Slicing.Axis.value_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisVariation.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.value_diff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisVariation.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.value_late": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisPeriod.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Axis.value_scaled": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisVariation.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Interval": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FixedProgression.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Slicing.Progress": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FixedProgression.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Slicing.Progress.linear": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FixedProgression.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.Progress.mono": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FixedProgression.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.above_pivot": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FilteredAxis.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.approx_coordinate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisApproximation.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.axisCost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SelectAxis.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Slicing.axisCost_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SelectAxis.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.axis_of_bias": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SelectAxis.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.axis_of_found": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SelectAxis.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.degree_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FilteredAxis.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.denomDegree": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ProductDenominator.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Slicing.denom_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ProductDenominator.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.dimBound": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "AffineElliott/SlowProduct.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Slicing.form_coeff_bch": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/HorizontalPolynomial.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.form_coeff_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/HorizontalPolynomial.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.full_space": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FixedProgression.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.grid_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ProductDenominator.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.grid_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RationalProduct.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.height_prod": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ProductDenominator.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.image_split": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PushSplit.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.int_height": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FilteredAxis.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.interval_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FixedProgression.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.liftCost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisApproximation.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Slicing.liftCost_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FilteredAxis.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.middle_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/HorizontalPolynomial.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.mult": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "AffineElliott/AxisApproximation.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Slicing.multDev": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ProductDenominator.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Slicing.mult_pos": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "AffineElliott/AxisApproximation.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.outerDegree": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SlowProduct.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Slicing.outer_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RationalProduct.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.pivot": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FilteredAxis.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.progress_interval": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FixedProgression.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.pushDegree": {
+    "axioms": [],
+    "file": "AffineElliott/PushHeight.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Slicing.push_three": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PushHeight.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.recenter": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisApproximation.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.scaled_norm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AxisApproximation.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.slow_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SlowProduct.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.small_map": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PushHeight.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.succ_interval": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SubgroupCriterion.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.surrounding": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PushSplit.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.transport_den": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PushHeight.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Slicing.uniform_progress": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/SubgroupCriterion.lean",
     "kind": "theorem"
   },
   "AffineElliott.SlowOn": {

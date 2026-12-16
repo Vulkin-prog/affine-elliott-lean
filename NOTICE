@@ -200,3 +200,35 @@ Pull,Samples,Factors,Window,Linked,Projected}, Chowla/Bipartition/{Budget,
 Projected,Symmetric} and Chowla/PrimeTwist/{SceneGeometry,ObstructionPull,
 LinksObstruction,SceneObstruction} by Vlado Vojdanovski (Apache-2.0).
 Dimension-dependent exponents allow polynomially growing input parameters.
+
+Pair comparison and coordinate equidistribution
+The modules PairGeometry, ProductLip, LinearCriterion and PairCriterion
+adapt parts of Chowla/Pair/{Comparison,Statement,Reduction,Cofactor},
+Chowla/Direct/{Cross,Joint}, Chowla/Vertical/Combination and
+Chowla/StepDrop/Statement by Vlado Vojdanovski (Apache-2.0). The product
+metric arguments also use the OpenAI results cited above.
+
+The twenty modules in PaperLib/Dynamics/NilfactorGowers are derived from
+google-deepmind/formal-papers at 6fbdced1be1cb1154052f19f5ca64052e32dc819
+under the Apache License, Version 2.0. The paths use the original names.
+The port extracts the circle calculations in MalcevEquidistribution
+and the group filtration and polynomial sequence closure in Nilmanifold.
+It adjusts imports and Lean 4.37 compatibility. The source hashes and
+line changes are recorded in scripts/malcev.json. No endorsement by
+upstream authors or their employers is implied.
+
+FramePath, FrameBias and FrameCharacter use coordinate and sampling
+arguments from Chowla/OrbitNet, Chowla/OrbitReduction and Chowla/Subdirect.
+CoordinateBCH uses the polynomial evaluation identity in the proof of
+the group law in MalcevBridge from the same formal-papers revision.
+The comparison through Lie algebra jets uses the OpenAI BCH library.
+
+Polynomial bounds for the factorization
+The modules on the horizontal axis, sampling and the return map in
+AffineElliott adapt the arguments of Chowla/Horizontal/{Kernel,Period,
+Factor,Slow,Variation}, Chowla/Freeze, and Chowla/StepDrop/{Statement,
+Progression,Small,TransportCost,Through,Lift,Outer,Zero,Sample} by
+Vlado Vojdanovski (Apache-2.0). They retain the original filtration and
+give fixed-dimensional costs. The rational and height calculations also
+adapt OpenAI's RationalLieSubalgebra, ScaledPolynomialDualBounds and
+BCHDenominatorBudget (Apache-2.0).

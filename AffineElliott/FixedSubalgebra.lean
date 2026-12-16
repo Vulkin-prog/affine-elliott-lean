@@ -24,7 +24,7 @@ theorem subDegree_one (d : ℕ) : 1 ≤ (subDegree d:ℝ) := by
 /- Adapted from Chowla.Freeze.Model, Vlado Vojdanovski, Apache-2.0. -/
 variable {L ι : Type*} [LieRing L] [LieAlgebra ℚ L] {s d : ℕ}
 
-theorem fixed_subalgebra (D : RationalFilteredNilmanifold L s d)
+theorem fixed_subalgebra_selected (D : RationalFilteredNilmanifold L s d)
     (K : LieSubalgebra ℚ L) (v : ι → L)
     (hspan : Submodule.span ℚ (Set.range v) = K.toSubmodule)
     {p : ℝ} (hp : 1 ≤ p) (hD : D.GeometryComplexityLE p)
@@ -35,7 +35,8 @@ theorem fixed_subalgebra (D : RationalFilteredNilmanifold L s d)
         (hnil := (D.filtration.restrictLieSubalgebra K).lowerCentralSeries_eq_bot)
         K.incl) ∧
       E.GeometryComplexityLE ((subDegree d:ℝ)*p) ∧
-      ∀ i k, rationalLogHeight (D.basis.repr (E.basis i : L) k) ≤ p+1 := by
+      (∀ i k, rationalLogHeight (D.basis.repr (E.basis i : L) k) ≤ p+1) ∧
+      ∀ i, ∃ j, (E.basis i : L) = v j := by
   classical
   let u : ι → K := fun i => ⟨v i, show v i ∈ K.toSubmodule by
     rw [← hspan]
@@ -53,8 +54,19 @@ theorem fixed_subalgebra (D : RationalFilteredNilmanifold L s d)
   have hm := (lie_subalgebra_finrank_le D.basis K).trans hd
   have hn : Fintype.card (Fin (finrank ℚ K)) ≤ d := by simpa using hm
   have ht := Height.ceil hp
-  obtain ⟨b,hb⟩ := exists_bounded_lie_subalgebra_basis D.basis K u hu
-    (fun i k => rationalHeightLE_ceil_exp (hv i k))
+  let : FiniteDimensional ℚ L := D.basis.finiteDimensional_of_finite
+  have hex := Submodule.exists_fun_fin_finrank_span_eq ℚ (Set.range u)
+  rw [hu,finrank_top] at hex
+  obtain ⟨v',hv',hspan',hli⟩ := hex
+  let b : Basis (Fin (finrank ℚ K)) ℚ K := Basis.mk hli (by rw [hspan'])
+  have hsel (j) : ∃ i, (b j : L) = v i := by
+    obtain ⟨i,hi⟩ := hv' j
+    rw [show b j = v' j from Basis.mk_apply _ _ _,←hi]
+    exact ⟨i,rfl⟩
+  have hb (j k) : RationalHeightLE (D.basis.repr (b j : L) k) H := by
+    obtain ⟨i,hi⟩ := hsel j
+    rw [hi]
+    exact rationalHeightLE_ceil_exp (hv i k)
   have hmat (i j) :
       RationalHeightLE (LinearMap.toMatrix b D.basis K.incl.toLinearMap i j) H := by
     rw [LinearMap.toMatrix_apply]
@@ -102,7 +114,22 @@ theorem fixed_subalgebra (D : RationalFilteredNilmanifold L s d)
     fun i j k => rationalLogHeight_le_of_height (hc i j k)
       (hstruct.mono hp' (by unfold subDegree;omega)),
     fun i j k => (hc' i j k).trans hh⟩,
-    fun i k => rationalLogHeight_le_of_height (hb i k) hHp⟩
+    fun i k => rationalLogHeight_le_of_height (hb i k) hHp,hsel⟩
+
+theorem fixed_subalgebra (D : RationalFilteredNilmanifold L s d)
+    (K : LieSubalgebra ℚ L) (v : ι → L)
+    (hspan : Submodule.span ℚ (Set.range v) = K.toSubmodule)
+    {p : ℝ} (hp : 1 ≤ p) (hD : D.GeometryComplexityLE p)
+    (hv : ∀ i k, rationalLogHeight (D.basis.repr (v i) k) ≤ p) :
+    ∃ E : RationalFilteredNilmanifold K s (finrank ℚ K),
+      E.filtration = D.filtration.restrictLieSubalgebra K ∧
+      E.lattice = D.lattice.comap (NilpotentLieBCHGroup.map
+        (hnil := (D.filtration.restrictLieSubalgebra K).lowerCentralSeries_eq_bot)
+        K.incl) ∧
+      E.GeometryComplexityLE ((subDegree d:ℝ)*p) ∧
+      ∀ i k, rationalLogHeight (D.basis.repr (E.basis i : L) k) ≤ p+1 := by
+  obtain ⟨E,hF,hL,he,hb,_⟩ := fixed_subalgebra_selected D K v hspan hp hD hv
+  exact ⟨E,hF,hL,he,hb⟩
 
 end LastBlock
 
