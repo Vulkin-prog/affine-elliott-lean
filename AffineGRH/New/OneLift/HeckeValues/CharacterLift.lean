@@ -421,7 +421,7 @@ lemma kernelForm_of_rowLength_eq_zero (X : LValueData E n) (g : Gf E Unit) (h : 
   -- row sums to `1`.
   apply C_injective ((Σ _ : InfinitePlace E, Unit) × ℕ)
   simpa [← hom_eval₂, nablaBasis_eq_one, schurDetExp, h_rowLength, smul_eq_C_mul, columnCount, mixedWeight,
-    detPow] using sum_schur_smul_nablaBasis X.isLiftWeight.1 (R := MvPolynomial _ ℂ) (fun τ ↦ Matrix.of fun b c ↦ MvPolynomial.X (τ,b,c)) i
+    detPow, MvPolynomial.aeval_X_left_apply] using sum_schur_smul_nablaBasis X.isLiftWeight.1 (R := MvPolynomial _ ℂ) (fun τ ↦ Matrix.of fun b c ↦ MvPolynomial.X (τ,b,c)) i
 
 /-- The form `X.kernelForm g` is the kernel `New.DescentPair.vectorKernelForm` of the pair
 `X.descentPair` at the point `(x, g)` of `U(1)`, for every real component `x`. -/

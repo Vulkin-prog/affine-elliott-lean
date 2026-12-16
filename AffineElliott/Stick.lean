@@ -22,7 +22,7 @@ instance profileSeparable : SeparableSpace Profile := by
     apply Set.eq_univ_of_forall
     intro f
     apply mem_closure_of_tendsto (lp.hasSum_single (by simp) f)
-    exact Eventually.of_forall fun s => Set.mem_iUnion.mpr ⟨s, f.val, rfl⟩
+    exact Eventually.of_forall fun s => Set.mem_iUnion.mpr ⟨s, ⇑f, rfl⟩
   rw [← isSeparable_univ_iff, ← hd]
   exact (IsSeparable.iUnion (fun s => isSeparable_range (hc s))).closure
 

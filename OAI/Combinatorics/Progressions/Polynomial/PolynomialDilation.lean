@@ -1,3 +1,4 @@
+/- Modified for Mathlib 4.37.0 compatibility. See NOTICE. -/
 /-
 Derived from OpenAI, math/lean at 0a7d702ba75db81ba09de7600adeefcd637588c1.
 Apache-2.0. Adapted for Lean 4.35 and the module system.
@@ -27,7 +28,7 @@ theorem dilateMvPolynomial_coeff {ι : Type*} (R : ℝ) (p : MvPolynomial ι ℝ
       p.coeff m * ∏ i ∈ m.support, R ^ m i := by
   classical
   rw [dilateMvPolynomial, MvPolynomial.coeff_sum]
-  simp only [MvPolynomial.coeff_monomial, Finset.sum_ite_eq']
+  simp only [MvPolynomial.coeff_monomial, Finset.sum_ite_eq]
   split_ifs with h
   · rfl
   · simp only [MvPolynomial.notMem_support_iff.mp h, zero_mul]

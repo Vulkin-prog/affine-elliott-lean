@@ -857,8 +857,8 @@ lemma coeff_mergedCoeff_aeval_mainSubst {T : FrobeniusCycle N W R} {D : T.RootAt
         monomial (mapDomain D.merge β) (monomial (single () (weight D.poleOrder β)) r) := by
       simp [mainSubst, aeval_monomial, X, C_mul_monomial, monomial_pow, Finsupp.prod,
         ← monomial_sum_prod, mapDomain, weight_apply, Finsupp.sum, single_finsetSum]
-    have h_iff : mapDomain D.merge β = mapDomain D.merge α ∧
-        weight D.poleOrder β = weight D.poleOrder α ↔ β = α :=
+    have h_iff : mapDomain D.merge α = mapDomain D.merge β ∧
+        weight D.poleOrder α = weight D.poleOrder β ↔ α = β :=
       ⟨fun h ↦ eq_of_mapDomain_merge_eq h.left h.right, fun h ↦ by simp [h]⟩
     rw [h_image, mergedCoeff, coeff_uniqueAlgEquiv, coeff_monomial, coeff_monomial]
     split_ifs <;> simp_all [coeff_monomial]

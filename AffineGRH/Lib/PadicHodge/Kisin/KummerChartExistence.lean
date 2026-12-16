@@ -61,8 +61,10 @@ lemma coe_wittToQpBar : wittToQpBar c = (theta (algebraMap (WittFq 𝔣) Ainf c)
 /-- The map from Λ = W(F_{p^f}) to Q̄_p given by θ is injective. -/
 lemma wittToQpBar_injective : Function.Injective (wittToQpBar (p := p) (𝔣 := 𝔣)) :=
   -- `WittFq 𝔣` is integral over `ℤ_[p]`, and the kernel lies over `⊥`, so it is `⊥`
-  (injective_iff_map_eq_zero _).mpr (Ideal.eq_bot_of_liesOver_bot ℤ_[p]
-    ((⊥ : Ideal _).comap (wittToQpBar (p := p) (𝔣 := 𝔣)))).le
+  (injective_iff_map_eq_zero _).mpr fun x hx ↦
+    (Ideal.eq_bot_of_liesOver_bot ℤ_[p]
+      ((⊥ : Ideal _).comap (RingHomClass.toRingHom (wittToQpBar (p := p) (𝔣 := 𝔣))))).le
+        (show x ∈ _ from hx)
 
 /-- An element g of G_p fixes the image in A_inf of c ∈ Λ if and only if g fixes the image of c
 in Q̄_p under `New.Lift.wittToQpBar`. -/

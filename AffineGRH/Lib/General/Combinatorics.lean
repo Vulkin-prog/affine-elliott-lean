@@ -86,7 +86,7 @@ lemma New.sum_inf_eq_sum_of_covBy {k V : Type*} [Field k] [AddCommGroup V] [Modu
     ∑ U : Submodule k V with v ∈ U ∧ U ≤ W, f (U ⊓ H) = ∑ U : Submodule k V with U ≤ H, f U := by
   refine sum_nbij' (fun U ↦ U ⊓ H) (fun U ↦ U ⊔ k ∙ v) ?_ ?_ ?_ ?_ fun U _ ↦ rfl
   · simp
-  · simp +contextual [hvW, hHW.le.trans', mem_sup_right]
+  · simp +contextual [hvW, hHW.le.trans', Submodule.mem_sup_right]
   · simp +contextual [inf_sup_span_singleton_of_covBy hHW, hvH]
   · simp +contextual [sup_inf_assoc_of_le, (disjoint_span_singleton_of_notMem hvH).symm.eq_bot]
 

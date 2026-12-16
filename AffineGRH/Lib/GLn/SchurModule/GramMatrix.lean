@@ -347,7 +347,7 @@ lemma toPoly_mem_span_multinomialMonomial_iff (h_card : ∀ τ : Φ, 1 < rankAt 
       obtain ⟨β, -, rfl⟩ := hf
       rw [multinomialMonomial, coeff_monomial]
       split_ifs with hβ
-      · simp only [firstColumnExponent_injective hβ, w, div_self hw_ne, A.one_mem]
+      · simp only [firstColumnExponent_injective hβ.symm, w, div_self hw_ne, A.one_mem]
       · simp
     | zero => simp
     | add f g _ _ hf hg => simpa [add_div] using A.add_mem hf hg

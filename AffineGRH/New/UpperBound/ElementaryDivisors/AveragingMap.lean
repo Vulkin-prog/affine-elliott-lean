@@ -179,7 +179,7 @@ lemma exists_of_not_dvd_coeff_tensorDualExcept {l : ι → Dual R (MvPolynomial 
     · obtain ⟨i, hi, h_zero⟩ := h_all ν h_part h_dvd
       rw [prod_eq_zero (mem_erase.2 ⟨hi, mem_univ i⟩) h_zero]
       simp
-  · simp [h_part]
+  · simp [Ne.symm h_part]
 
 /-- The polynomial in the block `j` that remains of `f` after the forms `l i` are applied in the
 blocks `i ≠ j` has at most the degree of `f` in the block `j`. -/

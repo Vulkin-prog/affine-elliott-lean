@@ -1,3 +1,4 @@
+/- Modified for Mathlib 4.37.0 compatibility. See NOTICE. -/
 /-
 Derived from OpenAI, math/lean at 0a7d702ba75db81ba09de7600adeefcd637588c1.
 Apache-2.0. Adapted for Lean 4.35 and the module system.
@@ -202,7 +203,7 @@ theorem associatedGradedPieceMap_basis (j : ℕ) (i : ι) (hi : j ≤ ω i) (he 
   by_cases h : i = k
   · subst k
     simp only [he, ite_true]
-  · simp only [h, ite_false, ite_self]
+  · simp only [Ne.symm h, ite_false, ite_self]
 
 theorem associatedGradedPieceMap_range (j : ℕ) :
     LinearMap.range (F.associatedGradedPieceMap j) =

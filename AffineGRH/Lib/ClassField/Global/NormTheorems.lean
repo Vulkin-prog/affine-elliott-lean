@@ -52,7 +52,7 @@ lemma isClosed_range_artinMap : IsClosed (artinMap (K := K) Γ).range.carrier :=
   let H : Subgroup (𝔸f K)ˣ := idelesUnitOff ∅ ⊔ (artinMap Γ).ker
   have hH_fin : H.FiniteIndex :=
     finiteIndex_idele_subgroup_of_isOpen H (isOpen_mono le_sup_left (isOpen_idelesUnitOff _))
-      fun x hx ↦ mem_sup_right (artinMap_principalIdele_eq_one_of_isTotallyPositive hx)
+      fun x hx ↦ Subgroup.mem_sup_right (artinMap_principalIdele_eq_one_of_isTotallyPositive hx)
   let C : Set (TopologicalAbelianization Γ) := artinMap Γ '' idelesUnitOff (K := K) ∅
   have h_compact : IsCompact C := isCompact_idelesUnitOff_empty.image (by fun_prop)
   have h_range : (artinMap (K := K) Γ).range.carrier = ⋃ q : (𝔸f K)ˣ ⧸ H, artinMap Γ q.out • C := by
@@ -194,7 +194,7 @@ lemma abelianLift_artinMap_eq_one_iff (a : (𝔸f K)ˣ) :
     (isCompact_idelesUnitOff_empty.image (by fun_prop)).isClosed
   have hW_open : IsOpen (W : Set (𝔸f K)ˣ) := by
     refine isOpen_of_mem_nhds _
-      ((eventually_artinAt_eq_one χ).mono fun b ⟨hb_unit, hb_loc⟩ ↦ mem_sup_right ?_)
+      ((eventually_artinAt_eq_one χ).mono fun b ⟨hb_unit, hb_loc⟩ ↦ Subgroup.mem_sup_right ?_)
     -- The norms of the unit ideles form a closed group, so it suffices to treat the ideles with a
     -- single component of `b` (`mem_of_locIdele_mem`). Such a component, killed by `χ`, is the
     -- local norm of some `y` (`exists_localNorm_of_abelianLift_artinAt`), and `y` is a unit
@@ -215,8 +215,8 @@ lemma abelianLift_artinMap_eq_one_iff (a : (𝔸f K)ˣ) :
     rw [← hy_norm]
     exact adeleNorm_locIdele w y
   have hW_pos (x : Kˣ) (hx : IsTotallyPositive x.val) : principalIdele x ∈ W :=
-    mem_sup_left ⟨x, (h_mem_P x).mpr hx, rfl⟩
-  have hW_norm (y : (𝔸f L)ˣ) : Units.map (adeleNorm K L) y ∈ W := mem_sup_right ⟨y, rfl⟩
+    Subgroup.mem_sup_left ⟨x, (h_mem_P x).mpr hx, rfl⟩
+  have hW_norm (y : (𝔸f L)ˣ) : Units.map (adeleNorm K L) y ∈ W := Subgroup.mem_sup_right ⟨y, rfl⟩
   -- `hW_fin` is used below as an instance, by `index_strictAnti`.
   obtain ⟨(hW_fin : W.FiniteIndex), (hW_index : W.index ≤ finrank K L), -⟩ :=
     second_inequality L hW_open hW_pos hW_norm

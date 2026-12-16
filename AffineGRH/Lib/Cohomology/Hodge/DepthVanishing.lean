@@ -340,7 +340,7 @@ lemma hasZariskiDescent_hodgeCoeff :
   -- preimage of `U`.
   have h_dense : IsCohomDense hodgeCoeff (someUnitLocus fun i : s ↦ X.baseProj i) := by
     refine fun _ g ↦ isCohomEquiv_someUnitLocus_of_span_eq_top ?_
-    rw [← map_top (X.baseProj ≫ g.1.1).1, ← hs_span, Ideal.map_span, Set.image_eq_range]
+    rw [← map_top (RingHomClass.toRingHom (X.baseProj ≫ g.1.1).1), ← hs_span, Ideal.map_span, Set.image_eq_range]
     rfl
   exact (h_dense.mono fun X' g ⟨i, h_unit⟩ ↦
     hs_sub i.prop _ _ (isUnit_iff_isUnit_fst.2 h_unit)).isCohomEquiv

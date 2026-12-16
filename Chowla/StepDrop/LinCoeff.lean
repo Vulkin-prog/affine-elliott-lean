@@ -1,3 +1,4 @@
+/- Modified for Mathlib 4.37.0 compatibility. See NOTICE. -/
 module
 
 public import Chowla.StepDrop.Affine
@@ -34,6 +35,7 @@ theorem lin_coeff (a b : ℚ) (n : ℕ) (α : Unit →₀ ℕ) :
        C (b^k * a^(n-k) * (n.choose k : ℚ)) * X () ^ k by
          rw [mul_pow, map_mul, map_mul, map_pow, map_pow, map_natCast]; ring,
       coeff_C_mul, coeff_X_pow]
+    simp only [eq_comm]
   rw [lin, add_comm, add_pow, coeff_sum, Finset.sum_eq_single (α ())]
   · rw [h, ite_eq_left (unit_single α), mul_one]
   · intro k _ hk

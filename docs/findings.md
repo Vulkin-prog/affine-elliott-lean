@@ -1331,5 +1331,54 @@ Three subsequent papers clarify which parts of the conclusion require bounds on 
 1. [A uniform product criterion for weighted affine correlations of multiplicative functions](https://doi.org/10.5281/zenodo.25262839), Theorem 1.1. At every fixed $C>0$, a large correlation forces a bounded-height fit of the product of the multiplicative functions evaluated at the **same prime**. The distance is taken up to $\min(\min_j y_j,(\log X)^C)$. This is an unconditional product criterion. The principal inverse theorem in this repository concerns each function separately.
 2. [Affine correlations with arbitrary weights on large prime factors](https://doi.org/10.5281/zenodo.25264716), Theorems 1.1 and 2.1, §18. Under Dirichlet GRH the inverse theorem there allows $\min_j y_j\to\infty$. Its formula for prescribed parameters assumes $\log y_j/\log\log X\to\infty$ except possibly at one site. Setting the multiplicative functions and twists equal to one in that formula addresses the unsigned observations. Two small cutoffs can spoil the formula. The statements `inverse` and `separate` retain the ranges described in the [README](../README.md).
 3. [When do global twists detect local Gowers norms?](https://doi.org/10.5281/zenodo.25268529), Theorem 1.1. For a single site, detection by global twists at height $O((X/H)^s)$ has the sharp cutoff criterion $\log y/\log\log(10+X/H)\to\infty$ for a universal implication. The positive result there uses Dirichlet GRH, reduced to RH for zeta at order one. The profile in §7 of the present paper concerns a product on several affine forms with the original cutoffs.
+4. [An inverse theorem for local affine correlations at arbitrary prime thresholds](https://doi.org/10.5281/zenodo.25276288), Theorems 1.1 and 2.2. Under Dirichlet GRH the implication from a large local norm to the simultaneous height bounds holds with just $\min_j y_j\to\infty$. The criterion there allows a choice of the cofactor weights. Theorem 7.2 here also evaluates the limiting profile with the given weights in the original range.
 
 The comparison concerns scope and quantifiers. Extending the Lean proofs to the later papers is separate work.
+
+## The sharp cost of changing the prime cutoff
+
+**Source.** Corollary 1.2 and §5 of the first edition. With $L=\log X$, the cost of primes in $(X,Z]$ in squared distance is bounded trivially by twice their reciprocal mass. The leading coefficient can be reduced to one with bounded additive error. This reduction is uniform in $Z$ for a single choice of the approximating twist.
+
+**Method.** Change the original height $t$ by at most $1/L$. The cost below $X$ stays bounded. Split larger primes into shells according to $\log p/L$. An integrated square bound and summation give one shift for which the oscillatory contributions are bounded at all endpoints. Partial shells cost a bounded amount in absolute value. [FrequencyBudget](../AffineElliott/FrequencyBudget.lean) makes the change separately at each $y_j$ in Theorem 1.1 and checks the moments. [MovingCutoff](../AffineElliott/MovingCutoff.lean) works directly with prefixes and one common $X$.
+
+**Sharpness.** Set the function to zero above $X^2$ and on a fixed prime band. This enforces a distance test against every character and height while leaving a progression of positive density on which all factors equal one. [The proof](cutoffs.md) gives the exact condition, including the case of a bounded gap and the original choice $Z=AX^{k-1}$. The standalone registration statements keep their original ranges.
+
+## Changing the interval in the marked inverse theorem
+
+**Source.** End of §1, and the change of scale used in §8. [MarkedIntervals](../AffineElliott/MarkedIntervals.lean) derives `interval_inverse` on any interval of positive integers up to $CX$ for fixed $C\ge1$. The large sum is measured in units of $X$. The prime cutoffs and all the moments refer to the original $X$. No lower bound on the first integer is needed.
+
+Apply the dyadic extraction to the summand multiplied by the indicator of the interval. Its intersection with the extracted piece is an interval at a scale $Y$ comparable with $X$ in terms of $C$ and $\delta$. The cutoffs $z_j=\min(y_j,Y)$ satisfy the bounds at $Y$ with exponent $\alpha/2$. Every marked value $F_j(n)$ agrees exactly with $f_j(S_{z_j}(n))F_j(R_{z_j}(n))$, including the zero convention. This keeps the row unchanged regardless of the values at prime powers. A conductor fit at $z_j$ gives a fit at $y_j$ with the same frequency since, when $z_j<y_j$, we have $y_j\le X\le Y^2$. The [transfer lemma](../AffineElliott/Cutoff.lean) adds at most eight to the squared distance. The written proof can use the smaller Mertens error. The inequalities $Y\le(C+1)X$ and $\ell<k$ allow the common new constant $\max(K+8,K(C+1)^k)$.
+
+This argument concerns the simultaneous inverse implication only. In §8 the large quantity is a local norm. There the same identity for the new cofactor is used together with [local detection](../AffineElliott/PairCapture.lean), as detailed in the [revision notes](revisions.md).
+
+## The two Haar errors have the same inverse-cutoff bound
+
+The truncation in the proof of Theorem 7.2 requires two estimates. Write $P=UT$, where $U$ contains the periodic weight and the local factors up to $W$, and $T$ is the product over $W<p\le z$. Let $a$ be the product of the local means in that band. For $s\ge1$, write $D=2^s$ and let $M_s$ denote the normalized Haar cube moment of order $s$. The two conclusions are
+
+$$
+\left|M_s(P)-|a|^D M_s(U)\right| \le \frac{C_{s,k}}{W}
+\qquad\text{and}\qquad
+\left|M_s(P-aU)\right| \le \frac{C_{s,k}}{W}.
+$$
+
+The second bound controls the error of the row itself. The first only compares two numbers. Subtracting these numbers does not give the moment of the difference.
+
+Here is the argument in the [finite group lemma](../AffineElliott/FibreCubes.lean). Keep the old variables $x$ and separate one coordinate $y$ by the Chinese remainder theorem. Suppose $|F(x,y)|,|G(x)|\le B$ and $\mathbb E_y|F(x,y)-G(x)|\le\delta$ for every $x$. A useful error term for induction on $s$ is
+
+$$
+e(F,G)=\mathbb E_x\big|\mathbb E_y F(x,y)-G(x)\big|.
+$$
+
+The cost of replacing $F$ by $G$ in the moment is at most $c_s(B)(\delta^2+e(F,G))$, with $c_0(B)=1$ and $c_{s+1}(B)=c_s(B^2)((2B)^2+1+2B)$. After one multiplicative difference the new uniform error is at most $2B\delta$. Average the new mean error over all shifts. The two linear terms cost at most $2B e(F,G)$. The product of two errors costs at most $\delta^2$ because $y$ and $y+h$ are independent uniform when $y,h$ are. When $G$ is the mean on each fibre, the original $e(F,G)$ vanishes.
+
+[Prime by prime](../AffineElliott/ProductCubes.lean), apply the estimate with $B=2$ to $V(x)+B_1(x)T_p(y)$, with $|V|,|B_1|\le1$. This permits $V=0$ for the first bound and $V=-aU$ for the second. Each prime changes at most $k$ residue classes modulo $p$. Repeated roots are allowed. When $p$ does not divide any slope this gives $\delta\le4k/p$. [Summing the squares](../AffineElliott/HaarRate.lean) gives the common constant $C_{s,k}=16k^2 c_s(2)$. The last two rows are $aU$ and zero.
+
+[ArithmeticReading](../AffineElliott/ArithmeticReading.lean) implements this split at every valuation cap. The period has all its prime factors at most $W$, each conductor is at most $W$ and $W\ge1$. [HaarBandRate](../AffineElliott/HaarBandRate.lean) then removes the cap for each fixed pair of cutoffs. Both `Fibre.Split.rate` and `Fibre.Split.centred_rate` use $s=d+1$. For the centred row the proof also identifies the limit of the complete quotient moments with the limit of the dyadic sample moments. The estimate is uniform in the upper cutoff. It concerns the complete Haar cube in the profile formula. The local maximal estimate still requires its own interval argument.
+
+## Rebuilding on the stable Lean 4.37.0 release
+
+The compiler revision is [8ace68f](https://github.com/leanprover/lean4/commit/8ace68f13a4e75a6379035dc8cb6366221ca8c1d) and the Mathlib revision is [b19a33d](https://github.com/leanprover-community/mathlib4/commit/b19a33db3379b26e9dd8e640ee93c4f0548fca0a). Starting without the previous project objects, we rebuilt the library, both sides of the comparison and both sets of unconditional statements. The final incremental run completed all five targets with no source changes during the run. See the [library inventory](library-axioms.json) and the [composition inventory](registration-axioms.json). The latter checks `New.grh` itself in addition to every unconditional wrapper and the ten targets.
+
+The release changes the orientation of several coefficient and single-coordinate tests. This affected the elementary grid arguments as well as the imported proofs. Several kernel and image constructions on ideals now need the underlying ring map explicitly. In the cohomological proof of linear independence the two maps for passing a homogeneous solution through a kernel inclusion are specified at the point of use. For the additivity of a killing polynomial, [the proof](../AffineGRH/Lib/GaloisRep/Main/AllRanks.lean) uses additivity of evaluation, separately for the matrix and period conditions. These are changes to the proofs. The compared statements, permitted axioms and specification file are unchanged from the last release candidate.
+
+[The isolated check](isolated-challenge.json) rebuilds the specification using the six direct Mathlib imports and Lean's initialization module, without importing any project proof. Its export agrees byte for byte with the one from the stable project. The [portable reproduction](../scripts/check_challenge.py) verifies the complete source list against the pinned revisions of the nine packages and the local toolchain sources. It assumes a trusted installation.

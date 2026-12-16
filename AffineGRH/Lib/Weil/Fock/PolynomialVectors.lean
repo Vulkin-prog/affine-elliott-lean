@@ -228,10 +228,10 @@ lemma fockInner_polyVector_monomial {ι : Type} [Fintype ι] [DecidableEq ι] (�
     fockInner (polyVector ε (monomial μ 1)) (polyVector ε (monomial μ' 1))
         = fockPairing ℂ (monomial μ (1 : ℂ)) (monomial μ' (1 : ℂ)) := by
       rw [fockInner_polyVector, map_monomial, map_one]
-    _ = (∏ i ∈ μ.support, ((μ i)! : ℂ)) * if μ' = μ then 1 else 0 := by
+    _ = (∏ i ∈ μ.support, ((μ i)! : ℂ)) * if μ = μ' then 1 else 0 := by
       rw [fockPairing_monomial, one_mul, coeff_monomial, Finsupp.prod, Nat.cast_prod]
     _ = if μ = μ' then ∏ i ∈ μ.support, ((μ i)! : ℂ) else 0 := by
-      simp only [mul_ite, mul_one, mul_zero, eq_comm]
+      simp only [mul_ite, mul_one, mul_zero]
 
 /-- The Fock vectors v_P of the polynomials P are dense in the Fock space with signs ε. -/
 lemma denseRange_polyVector : DenseRange (polyVector ε) := by

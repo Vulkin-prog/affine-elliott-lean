@@ -1,0 +1,52 @@
+{
+  "artifacts": {
+    "ElliottChallenge.ir": "a8de1db6c134eb2a819f92d917d80665b28feca84d79e7b7c9669ad1d9cb7fc6",
+    "ElliottChallenge.olean": "02b72a7608f2dce102a16bf6c347e492af1204f276b25d0aaa8af5e1b3720f2a",
+    "ElliottChallenge.olean.private": "67a540baf6031b21cf01c386e8f92ee4c30e0fd190428e1b34065de812133dde",
+    "ElliottChallenge.olean.server": "da758118099693faee57ee9627079102d9bb8726319c989d36c66266c1b5c97d"
+  },
+  "direct": {
+    "Lean": 1,
+    "mathlib": 6
+  },
+  "export_bytes": 81862240,
+  "export_sha256": "87ab3b76ad046d65be1443ba09457160dbcfd93f0588f2b525fe93b06b315cd6",
+  "export_targets": 43,
+  "inputs": {
+    "ElliottChallenge.lean": "f099f5532a3e529c08dba9d45b7ee5fc0d5b6076358fd018b6911d4d58bff0ec",
+    "comparator.json": "50a36f1041dbf5458942ba1215a390444d0c90f47ad301853f4fae92c4bbad75",
+    "lake-manifest.json": "d370a49ccbff5fa1b17b27c1b70e560e801eb7cebcee62377079597709176171",
+    "lean-toolchain": "32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e"
+  },
+  "local_check": "Separate read-only input with the single challenge source, Lean and its nine pinned package paths. No network. No solution files. No candidate Lake execution. The local Bubblewrap runs use the Palomar command builder. This is not a registry run.",
+  "source_count": 4552,
+  "source_tree_sha256": "08760939d2d14d1eade56f62c3ce657c9381a6536894c83e79a586210352e2a0",
+  "sources_by_package": {
+    "Challenge": 1,
+    "Lean": 1804,
+    "LeanSearchClient": 4,
+    "Qq": 14,
+    "aesop": 132,
+    "batteries": 75,
+    "importGraph": 42,
+    "mathlib": 2454,
+    "plausible": 13,
+    "proofwidgets": 13
+  },
+  "submission_tools": "371b10270cd842146ac1d535cfa756092da526ff",
+  "tools": {
+    "lean": "d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490",
+    "leanexport": "4f5226680a15811444273975284fcb78cf7f8e6af7afa6312ab41a5b945b8542"
+  },
+  "versions": {
+    "Cli": "34f029c3662d55f9d83b8231c636030769aaa555",
+    "LeanSearchClient": "bb1df0f7eae8bd95584b37b5f6bd33c6440d2e3c",
+    "Qq": "18f91fdfbd847b5caa9f53cab0431d61a070bb7e",
+    "aesop": "ca855b22e68cfea2e5c1c10cc7df40ed293e1cc2",
+    "batteries": "18769424d1fbdc9c879be31a1c59d2f3aa5622b1",
+    "importGraph": "f0ec96a5dd1e6b3bc30b24b8d4a8654f44400fb4",
+    "mathlib": "b19a33db3379b26e9dd8e640ee93c4f0548fca0a",
+    "plausible": "a8bf4891aaf66ddc65658bd750547a9bf92d24e9",
+    "proofwidgets": "b73b2425e20b658d63cd5ae2ed30be6348834470"
+  }
+}

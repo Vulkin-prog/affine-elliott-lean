@@ -100,7 +100,7 @@ lemma exists_elementary_divisors_mod_summand {O E : Type*} [CommRing O] [IsDomai
     let η : E → O := (R * P⁻¹.val) *ᵥ Pi.single j 1
     have h_diff : t j • U.val.col j = A *ᵥ η - Q *ᵥ (R * A) *ᵥ η := by
       simp only [h_col, h_left, η, mulVec_mulVec, Matrix.sub_mul, sub_mulVec, Matrix.mul_assoc]
-    exact Set.mem_of_eq_of_mem h_diff (sub_mem (mem_sup_right ⟨η, rfl⟩) (mem_sup_left ⟨_, rfl⟩))
+    exact Set.mem_of_eq_of_mem h_diff (sub_mem (Submodule.mem_sup_right ⟨η, rfl⟩) (Submodule.mem_sup_left ⟨_, rfl⟩))
 
 section LinearAlgebra
 
@@ -194,7 +194,7 @@ lemma exists_finset_card_le_smul_top_le_sup_span [Fintype X] [Fintype I] [Decida
     have hU_col (j : X × I) (hj : j ∈ J) : u • U.val.col j ∈ valuedIn X C := by
       obtain ⟨⟨v, hv : u = t j * v⟩, -⟩ := hJ.1 hj
       have h_mem : t j • U.val.col j ∈ valuedIn X C :=
-        (h_span.ge.trans (sup_le hQ hB)) (mem_sup_right (subset_span ⟨j, rfl⟩))
+        (h_span.ge.trans (sup_le hQ hB)) (Submodule.mem_sup_right (subset_span ⟨j, rfl⟩))
       rw [hv, mul_comm, mul_smul]
       exact smul_mem _ v h_mem
     have h_count : Fintype.card E + #J ≤ Fintype.card X * finrank (ResidueField O) S :=
@@ -212,10 +212,10 @@ lemma exists_finset_card_le_smul_top_le_sup_span [Fintype X] [Fintype I] [Decida
       rintro _ ⟨_, ⟨j, rfl⟩, rfl⟩
       rw [SetLike.mem_coe, map_smul, mulVecLin_apply]
       by_cases hj : j ∈ J
-      · exact mem_sup_left (smul_mem _ _ (mem_sup_right (subset_span (mem_image_of_mem _ hj))))
+      · exact Submodule.mem_sup_left (smul_mem _ _ (Submodule.mem_sup_right (subset_span (mem_image_of_mem _ hj))))
       · obtain ⟨v, hv : t j = u * v⟩ := h_dvd j hj
         rw [hv, mul_smul]
-        exact mem_sup_right (smul_mem_pointwise_smul _ u ⊤ mem_top)
+        exact Submodule.mem_sup_right (smul_mem_pointwise_smul _ u ⊤ mem_top)
     have h_mod : a • (⊤ : Submodule O (E → O)) ≤ G ⊔ u • ⊤ := by
       rintro _ ⟨η, -, rfl⟩
       choose Y hY using h_near
@@ -227,8 +227,8 @@ lemma exists_finset_card_le_smul_top_le_sup_span [Fintype X] [Fintype I] [Decida
       change a • η ∈ G ⊔ u • ⊤
       rw [h_eq]
       have h_image : A *ᵥ B *ᵥ η ∈ G ⊔ u • ⊤ :=
-        h_map (mem_map_of_mem (mem_sup_right (LinearMap.mem_range_self _ η)))
-      exact sub_mem h_image (mem_sup_right (smul_mem_pointwise_smul _ u ⊤ mem_top))
+        h_map (mem_map_of_mem (Submodule.mem_sup_right (LinearMap.mem_range_self _ η)))
+      exact sub_mem h_image (Submodule.mem_sup_right (smul_mem_pointwise_smul _ u ⊤ mem_top))
     exact smul_top_le_of_le_sup_smul_top hw hu h_mod
 
 /-- The colengths add along a product. If `a • O ^ E` lies in the span of the image of `A` and of a

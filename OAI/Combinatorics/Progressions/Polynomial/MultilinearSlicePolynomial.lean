@@ -39,7 +39,7 @@ theorem squarefree_polynomial_expansion {ι R : Type*} [Fintype ι] [DecidableEq
         apply hS
         have hs := congrArg Finsupp.support h
         rwa [SquarefreeIndex.support_ofFinset] at hs
-      simp [hne]
+      simp [Ne.symm hne]
     · simp
   · have hz : P.coeff d = 0 := by
       by_contra h
@@ -51,7 +51,7 @@ theorem squarefree_polynomial_expansion {ι R : Type*} [Fintype ι] [DecidableEq
     have hne : (SquarefreeIndex.ofFinset S).val ≠ d := by
       intro h
       exact hd (h ▸ (SquarefreeIndex.ofFinset S).property)
-    simp [hne]
+    simp [Ne.symm hne]
 
 theorem squarefree_polynomial_eval {ι R : Type*} [Fintype ι] [DecidableEq ι]
     [CommRing R] (P : MvPolynomial ι R)
@@ -102,7 +102,7 @@ theorem subsetPolynomial_coefficient {I R : Type*} [Fintype I] [CommRing R]
       intro h
       apply hT
       simpa only [SquarefreeIndex.support_ofFinset] using congrArg Finsupp.support h
-    simp [hne]
+    simp [Ne.symm hne]
   · simp
 
 theorem subsetPolynomial_degree {I R : Type*} [Fintype I] [CommRing R]

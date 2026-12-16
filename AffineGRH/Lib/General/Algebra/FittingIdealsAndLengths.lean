@@ -569,7 +569,7 @@ lemma fittingIdeal.exists_ge_mul_prod_mem {J : Type*} [LinearOrder J] {I : Finse
       hsK ((Finset.mem_insert.1 hi).resolve_left (ne_of_lt hie))
     refine ⟨K ⊔ R ∙ v e, le_sup_of_le_left hNK, ?_, fun d hd ↦ ?_⟩
     · rw [Finset.coe_insert, Set.insert_subset_iff]
-      exact ⟨mem_sup_right (mem_span_singleton_self (v e)), fun i hi ↦ mem_sup_left (hsK hi)⟩
+      exact ⟨Submodule.mem_sup_right (mem_span_singleton_self (v e)), fun i hi ↦ Submodule.mem_sup_left (hsK hi)⟩
     · rw [Finset.prod_insert fun he_mem ↦ (h_max e he_mem).false, ← mul_assoc, mul_comm d]
       exact hK (r e * d) (mul_mem_of_smul_mem he d hd)
 
@@ -707,12 +707,12 @@ lemma fittingIdeal.exists_addVal_le_relLength [Fintype n] (hp : p ≠ 0)
   obtain ⟨k, hk, hk_succ⟩ := exists_pow_smul_notMem_and_succ_mem hm hN hvN
   let N' : Submodule R (ι → R) := N ⊔ R ∙ Φ (ϖ ^ k • v)
   obtain ⟨c, K, hK, h_len, h_mem, h_fitting⟩ :=
-    ih N' (lt_sup_iff_notMem.2 hk) fun w ↦ mem_sup_left (hN w)
+    ih N' (lt_sup_iff_notMem.2 hk) fun w ↦ Submodule.mem_sup_left (hN w)
   refine ⟨c * ϖ, K, le_sup_left.trans hK, ?_, h_mem, fun d hd ↦ ?_⟩
   · -- The image of `formsMod` modulo `V` is strictly smaller for `N'` than for `N`, so the length
     -- for `N` exceeds that for `N'` by at least 1, the valuation of `ϖ`.
     have h_drop : map V.mkQ (formsMod Φ z N' p) < map V.mkQ (formsMod Φ z N p) :=
-      map_mkQ_formsMod_lt z hp hN le_sup_left hv hk (mem_sup_right (mem_span_singleton_self _))
+      map_mkQ_formsMod_lt z hp hN le_sup_left hv hk (Submodule.mem_sup_right (mem_span_singleton_self _))
     grw [addVal_mul, addVal_uniformizer hϖ, h_len]
     simpa only [relLength_eq_length_map_mkQ, length_submodule] using Order.height_add_one_le h_drop
   · have h_smul : (ϖ • 1 : R) • Φ (ϖ ^ k • v) ∈ N := by simpa [pow_succ', mul_smul] using hk_succ

@@ -805,8 +805,8 @@ lemma IsProperOver.isTestCohomEquiv_field_extension (hs : IsProperOver s) (hℓ 
     -- whose maximal ideal contains the kernel of `β t`.
     obtain ⟨t, x, rfl⟩ : ∃ t x, map ⟨ZMod ℓ⟩ (inc t) n x = y := h_comes y
     obtain ⟨V, hV, h_ker⟩ : ∃ V : ValuationSubring T, (A t).toSubring ≤ V.toSubring ∧
-        (A t).toSubring.subtype '' RingHom.ker (β t) ⊆ V.nonunits :=
-      image_subset_nonunits_valuationSubring _ (RingHom.ker_ne_top (β t))
+        (A t).toSubring.subtype '' RingHom.ker (RingHomClass.toRingHom (β t)) ⊆ V.nonunits :=
+      image_subset_nonunits_valuationSubring _ (RingHom.ker_ne_top (RingHomClass.toRingHom (β t)))
     let i : of (A t) ⟶ of V := ofHom (Subring.inclusion hV)
     let toA : fib (a ≫ α t ≫ i) ⟶ fib (a ≫ α t) := baseChangeTransition s i rfl
     let toS : fib (a ≫ α t ≫ i) ⟶ fib a := baseChangeTransition s (α t ≫ i) rfl
@@ -820,7 +820,7 @@ lemma IsProperOver.isTestCohomEquiv_field_extension (hs : IsProperOver s) (hℓ 
       ext
       refine baseChangeOf.ext rfl fun c ↦
         congrArg _ (Ideal.Quotient.eq.mpr (V.coe_mem_nonunits_iff.mp ?_))
-      exact h_ker ⟨_, (RingHom.sub_mem_ker_iff _).mpr ((β t).commutes _), rfl⟩
+      exact h_ker ⟨_, (RingHom.sub_mem_ker_iff (RingHomClass.toRingHom (β t))).mpr ((β t).commutes _), rfl⟩
     -- Pull this equality back to the generic fibre `W_T` of `W_V`.
     let gen : fib (a ≫ φ) ⟶ fib (a ≫ α t ≫ i) := baseChangeTransition s (ofHom V.subtype) rfl
     refine ⟨map _ (sec t) n x, ?_⟩

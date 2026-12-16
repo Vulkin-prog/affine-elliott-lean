@@ -174,7 +174,7 @@ lemma exists_isQuotientByElem (e : c.ProdRing) (he : IsIdempotentElem e) (he_ne 
   have hf_surj : Surjective f := Subtype.surjective_restrict fun i ↦ e i ≠ 1
   have hf_zero : f e = 0 :=
     funext fun i ↦ eq_zero_of_mul_eq_self_left i.property (congrFun he i.val)
-  have hf_ker : ker f ≤ span {e} := by
+  have hf_ker : ker (RingHomClass.toRingHom f) ≤ span {e} := by
     -- `x ∈ ker f` vanishes on the cells where `e` is not `1`, so `x = x * e`
     refine fun x hx ↦ mem_span_singleton'.mpr ⟨x, ?_⟩
     have hx_zero (i : c.Index) (hi : e i ≠ 1) : x i = 0 := congrFun hx ⟨i, hi⟩
@@ -537,7 +537,7 @@ lemma isAffinelyCovered_cech {X : CommAlg A ⥤ Type 1} (hX : IsSeparatedFunctor
   choose J hJ_raw using fun i j ↦ hX.exists_ideal _ (X.map (η ≫ e i) y) (X.map (η ≫ e j) y)
   have hJ : ∀ (i j : Fin (m + 1)) (B' : CommAlg A) (φ : (∐ fun _ ↦ T) ⟶ B'),
       X.map (η ≫ Sigma.ι (fun _ ↦ T) i ≫ φ) y = X.map (η ≫ Sigma.ι (fun _ ↦ T) j ≫ φ) y ↔
-        J i j ≤ RingHom.ker φ.hom := by
+        J i j ≤ RingHom.ker (RingHomClass.toRingHom φ.hom) := by
     simpa [e, ← X.map_comp_apply, -Functor.map_comp] using hJ_raw
   -- so the universal tuple over the quotient by all `J i j` lies in the fibre power
   let π : (∐ fun _ : Fin (m + 1) ↦ T) ⟶ of A ((↑(∐ fun _ ↦ T) : Type) ⧸ iSup (uncurry J)) :=
@@ -550,10 +550,10 @@ lemma isAffinelyCovered_cech {X : CommAlg A ⥤ Type 1} (hX : IsSeparatedFunctor
       X.map (η ≫ Sigma.ι (fun _ ↦ T) i ≫ σ) y = X.map (η ≫ Sigma.ι (fun _ ↦ T) j ≫ σ) y := by
     -- `using!`: the maps `pointMap y` and `reprMap η` unfold to `X.map` only by definition.
     simpa [σ, -Functor.map_comp] using! x.prop i j
-  have h_kill : iSup J.uncurry ≤ RingHom.ker σ.hom :=
+  have h_kill : iSup J.uncurry ≤ RingHom.ker (RingHomClass.toRingHom σ.hom) :=
     iSup_le fun ⟨i, j⟩ ↦ (hJ i j (ι.obj d) σ).mp (h_agree i j)
   -- coordinate `i` of the factored tuple is `Sigma.ι i ≫ σ`, which is `x.val i`
-  exact ⟨⟨ofHom (liftₐ _ _ h_kill)⟩, Subtype.ext <| funext fun i ↦
+  exact ⟨⟨ofHom (liftₐ _ σ.hom h_kill)⟩, Subtype.ext <| funext fun i ↦
     congrArg ULift.up (Sigma.ι_comp_desc (fun i ↦ (x.val i).down) i)⟩
 
 /-- Let ι from C to A-algebras be fully faithful, and suppose that each A-algebra B with a point in

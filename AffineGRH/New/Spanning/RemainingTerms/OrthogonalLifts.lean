@@ -342,7 +342,7 @@ lemma submoduleIndex_colLattice_dvd_preimageLattice {μ : Type} [Fintype μ] [De
         (intVectors (Ô E) μ ⊓ (colSpan P).restrictScalars (Ô E)) ∣
       submoduleIndex (intVectors (Ô E) α) (preimageLattice (Ô E) M) := by
   refine submoduleIndex_dvd_of_le (M.mulVecLin.restrictScalars (Ô E))
-    (fun x hx ↦ ⟨x, hx, rfl⟩) fun x ⟨hx_int, hx_span⟩ ↦ mem_sup_left ?_
+    (fun x hx ↦ ⟨x, hx, rfl⟩) fun x ⟨hx_int, hx_span⟩ ↦ Submodule.mem_sup_left ?_
   obtain ⟨y, rfl⟩ : x ∈ colSpan M := by
     choose w hw using h_span
     have h_eq : M * (of w)ᵀ = P := ext_col hw
@@ -413,8 +413,8 @@ lemma torsionIndex_dvd_submoduleIndex
     exact sub_mem ⟨y, hy, rfl⟩ (h_correction (hk.mulVec hy))
   · rintro _ ⟨hx, y, rfl⟩
     rw [mulVecLin_apply, h_class y]
-    refine add_mem (mem_sup_right (h_correction hx))
-      (mem_sup_left ⟨P *ᵥ y, ⟨?_, y, rfl⟩, rfl⟩)
+    refine add_mem (Submodule.mem_sup_right (h_correction hx))
+      (Submodule.mem_sup_left ⟨P *ᵥ y, ⟨?_, y, rfl⟩, rfl⟩)
     rw [← mulVec_mulVec]
     exact hq.isIntMatrix_coord.mulVec hx
 
@@ -463,7 +463,7 @@ lemma isotropicRowsIndex_mul_dvd_submoduleIndex
         (fromCols (isotropicRows ((S.latticeMiddle (𝔸f E)).frameGram k))ᴴ 0).col x :=
       congrArg (Matrix.col · x) h_image
     refine submoduleIndex_dvd_of_le (mulVecBilin ℕ _ φ) (colLattice_le ?_)
-      (colLattice_le fun a ↦ mem_sup_left ⟨_, col_mem_colLattice (inl a), h_col (inl a)⟩)
+      (colLattice_le fun a ↦ Submodule.mem_sup_left ⟨_, col_mem_colLattice (inl a), h_col (inl a)⟩)
     rintro (a | a)
     · change φ *ᵥ P.col (inl a.1) ∈ colLattice (Ô E) _
       rw [h_col]
@@ -480,7 +480,7 @@ lemma isotropicRowsIndex_mul_dvd_submoduleIndex
         (fromCols 0 (isotropicRows ((S.latticeMiddle (𝔸f E)).frameGram k⁻¹.val.val))ᴴ).col x :=
       congrArg (Matrix.col · x) h_frame
     refine submoduleIndex_dvd_of_le (mulVecBilin ℕ _ φ) (colLattice_le ?_)
-      (colLattice_le fun a ↦ mem_sup_left ⟨_, col_mem_colLattice (inr a), h_col (inr a)⟩)
+      (colLattice_le fun a ↦ Submodule.mem_sup_left ⟨_, col_mem_colLattice (inr a), h_col (inr a)⟩)
     rintro (a | a)
     · change φ *ᵥ P.col (inl a) ∈ colLattice (Ô E) _
       rw [h_col]

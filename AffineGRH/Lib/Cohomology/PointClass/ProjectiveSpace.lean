@@ -361,7 +361,7 @@ lemma New.Variety.CutsOutLocus.exists_lift_near_prime {k A B σ : Type} [Field k
     rw [aeval_unique π]
     rfl
   replace h_surj : Surjective q := fun b ↦ (h_surj b).imp fun x hx ↦ (h_q x).trans hx
-  replace h_ker : span (rel : Set _) = RingHom.ker q := by simp [h_ker, Ideal.ext_iff, h_q]
+  replace h_ker : span (rel : Set _) = RingHom.ker (RingHomClass.toRingHom q) := by simp [h_ker, Ideal.ext_iff, h_q]
   -- `y i` is integral over `k[X]`, so `φ (y i)` is integral over the image of `φ ∘ f = κ ∘ aeval w`
   have h_int (i : Fin N) : κ.toRingHom.IsIntegralElem (φ (y i)) := by
     have h_comp : (φ.comp f).toRingHom.IsIntegralElem (φ (y i)) :=
@@ -377,11 +377,13 @@ lemma New.Variety.CutsOutLocus.exists_lift_near_prime {k A B σ : Type} [Field k
     · simp [θ, q, ← φ.comp_apply, hφ]
     · simpa [θ, q] using hr i
   have h_rel (x : rel) : κ (θ x) = κ 0 := by
-    simpa [RingHom.mem_ker.mp (h_ker.le (subset_span x.prop))] using DFunLike.congr_fun h_comm x.val
+    have hx : q x.val = 0 := RingHom.mem_ker.mp (h_ker.le (subset_span x.prop))
+    simpa [hx] using DFunLike.congr_fun h_comm x.val
   obtain ⟨a, ha, h_mul⟩ : ∃ a ∉ m, ∀ l : rel, a * θ l = a * 0 := h_near h_rel
   refine ⟨a, ha, θ ∘ surjInv h_surj, fun C ψ hψ ↦ ?_⟩
   -- `ψ ∘ θ` kills the relations, since `ψ a` is a unit, and so factors through `q`
-  have h_kill : RingHom.ker q ≤ RingHom.ker (ψ.comp θ) := by
+  have h_kill : RingHom.ker (RingHomClass.toRingHom q) ≤
+      RingHom.ker (RingHomClass.toRingHom (ψ.comp θ)) := by
     rw [← h_ker, span_le]
     intro x hx
     have h_ax : ψ a * ψ (θ x) = 0 := by simpa using congrArg ψ (h_mul ⟨x, hx⟩)

@@ -119,7 +119,7 @@ automation:
     - method: agent
       framework: Codex
       models: [OpenAI GPT-6]
-      tool_setup: Lean v4.37.0-rc2 with Mathlib at 0c200c9b54fe785fbaeea52be8f47c60245788bc.
+      tool_setup: Lean v4.37.0 with Mathlib at b19a33db3379b26e9dd8e640ee93c4f0548fca0a.
       prompting_notes: >-
         The author selected this paper, requested public Lean proofs and
         a trace of corrections, and permitted reuse and alternative proofs.

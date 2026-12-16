@@ -264,14 +264,16 @@ lemma eq_zero_of_mem_fixed_invariant {G : Type*} [Group G] [TopologicalSpace G]
     induction m with
     | zero =>
       intro v
-      simp only [pow_zero, ContinuousLinearMap.one_apply, Function.iterate_zero_apply]
+      rw [pow_zero, Function.iterate_zero_apply]
+      rfl
     | succ m ih =>
       intro v
       rw [pow_succ, Function.iterate_succ_apply]
       change (S ^ m) (S v) = _
       exact ih (S v)
   apply h_inj.iterate n
-  simp only [← h_pow, h_nil, ContinuousLinearMap.zero_apply]
+  simp only [← h_pow, h_nil]
+  rfl
 
 /-- Vanishing of constant terms. Let `G` be a second countable locally compact group with left Haar
 measure and let `e` be a minimal idempotent kernel (continuous, integrable, self-adjoint, with

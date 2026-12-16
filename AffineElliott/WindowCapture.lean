@@ -1,7 +1,7 @@
 module
 
 public import AffineElliott.LocalCapture
-public import AffineElliott.Splice
+public import AffineElliott.MarkedIntervals
 public import AffineElliott.CriticalBlocks
 
 /-! # Moving the inversion scale without changing the marked function -/
@@ -15,51 +15,6 @@ namespace AffineElliott
 open ErdosGRH
 
 variable {k M : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ} {X Y α δ : ℝ}
-
-def GeneralSite.trim (s : GeneralSite) (Y : ℝ) : GeneralSite :=
-  ⟨min s.cutoff Y,s.f,s.value,s.mult,fun n _ => s.bound n⟩
-
-theorem GeneralSite.trim_value (s : GeneralSite) (Y : ℝ) : (s.trim Y).value = s.value := by
-  funext n
-  by_cases hn : n = 0
-  · simp [GeneralSite.value,marked,positivePart,hn]
-  have hn' := Nat.pos_of_ne_zero hn
-  let z := min s.cutoff Y
-  have hz : z ≤ s.cutoff := min_le_left _ _
-  have hd := parts_pos z hn'
-  have he : smooth s.cutoff n = smooth z n * smooth s.cutoff (rough z n) := by
-    simpa only [splice,parts_mul _ hn'] using smooth_splice hz hn' hn'
-  have hc := (parts_coprime z n).of_dvd_right (smooth_dvd hd.2 s.cutoff)
-  change marked z s.f (marked s.cutoff s.f s.B) n = marked s.cutoff s.f s.B n
-  simp only [marked,positivePart,ite_eq_right hn,ite_eq_right hd.2.ne']
-  rw [rough_nested hz hn',he,s.mult.2.2 _ _ hd.1 (parts_pos _ hd.2).1 hc,mul_assoc]
-
-theorem trim_range (hα : 0 < α) (hu : α ≤ 1) (hX : 2 ≤ log X)
-    (hy' : 0 < Y) (hY : 1 ≤ log Y) (hy : Y ≤ X^2) {s : GeneralSite} (hs : s.admissible X α) :
-    (s.trim Y).admissible Y (α/2) := by
-  refine ⟨le_min (le_trans ?_ hs.1) ?_,min_le_right _ _⟩
-  · apply exp_le_exp.mpr
-    have he : log Y ≤ (log X)^2 := by
-      have h := Real.log_le_log hy' hy
-      rw [Real.log_pow] at h
-      norm_num at h
-      nlinarith
-    refine (rpow_le_rpow (by linarith : 0 ≤ log Y) he (by positivity : 0 ≤ α/2)).trans_eq ?_
-    rw [← rpow_natCast_mul (by linarith : 0 ≤ log X)]
-    norm_num
-    ring_nf
-  apply le_trans _ (exp_log hy').le
-  exact exp_le_exp.mpr ((rpow_le_rpow_of_exponent_le hY
-    (by linarith : α/2 ≤ 1)).trans_eq (rpow_one _))
-
-theorem trim_close {s : GeneralSite} {t K : ℝ} (hy : 1 < Y) (h : s.cutoff ≤ Y^2)
-    (hc : Close s.f (min s.cutoff Y) K t) : Close s.f s.cutoff (K+4*(2:ℕ)) t := by
-  rcases le_total s.cutoff Y with h'|h'
-  · rw [min_eq_left h'] at hc
-    obtain ⟨q,hq,hq',χ,hχ,hd⟩ := hc
-    exact ⟨q,hq,by linarith,χ,hχ,by linarith⟩
-  rw [min_eq_right h'] at hc
-  exact close_move s.mult hy h hc
 
 /-- The height range only needs to be polynomial in X. This window is
 large enough to handle all fixed endpoint multiples and all prefixes. -/

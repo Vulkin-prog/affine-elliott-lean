@@ -976,7 +976,7 @@ lemma exists_equiv_schur_one_row_eq_symPowMatrix {a : ℕ} {m σ : Type} [Fintyp
       rw [h_sum]
     have h_ne : ∀ i, (φ i : σ →₀ ℕ) ≠ d := fun i h_eq ↦ h_miss ⟨i, Subtype.ext h_eq⟩
     -- With the coefficients computed, `h_coeff` reads `0 = 1`.
-    simp [hφ, MvPolynomial.bind₁, rename_aeval, aeval_X_left, h_ne] at h_coeff
+    simp [hφ, MvPolynomial.bind₁, rename_aeval, aeval_X_left, fun i ↦ (h_ne i).symm] at h_coeff
   have h_bij : Function.Bijective φ := ⟨h_inj, h_surj⟩
   refine ⟨.ofBijective φ h_bij, ?_⟩
   intro c z i j

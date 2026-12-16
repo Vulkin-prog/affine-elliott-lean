@@ -3542,7 +3542,7 @@
       "status": "unchanged"
     },
     "Chowla.PrimeTwist.ChartInterpolation": {
-      "lean_sha256": "ea4f1fb4976a8e3895acd2b1e12e265205946b9e81567f5c5b142448d8c2b433",
+      "lean_sha256": "364f3dd4e28bcf07be111bd0d41a9f4488c9666fa5cedb0173ed835af6cadf8b",
       "original_sha256": "a45ea34b93f7628d5d83da8400a9c6cc83436785e1b0c870d4203519fac254d6",
       "status": "compatibility"
     },
@@ -4587,9 +4587,9 @@
       "status": "unchanged"
     },
     "Chowla.StepDrop.LinCoeff": {
-      "lean_sha256": "f5c8cb3368745a1264e9deb8728680f0c95a89f82d2b3843c41988d0c2033fca",
+      "lean_sha256": "92aef78bd741e818723f9217a414b056416f0c21f56e86f370ac0e9fbc716fc2",
       "original_sha256": "f5c8cb3368745a1264e9deb8728680f0c95a89f82d2b3843c41988d0c2033fca",
-      "status": "unchanged"
+      "status": "compatibility"
     },
     "Chowla.StepDrop.Model": {
       "lean_sha256": "c605654ab94cf1df65615c330a61035f2fab0983289cc51854b1fb47d0391a20",
@@ -6202,7 +6202,7 @@
       "status": "unchanged"
     },
     "OAI.Combinatorics.Progressions.Estimates.BooleanCubeModeWitness": {
-      "lean_sha256": "93e8258d594e9ff437c3443a1c2ef35bd1a67ace4e0b61b40aa01ae6bbfad1a8",
+      "lean_sha256": "0f205627ed6d86a1df9c0b287e7d0710d0ee149f94c20bd379294f224c79cac7",
       "original_sha256": "4571ec5567370704148ea1999284c74c90ae0df61998fa1a7d288da070f8380e",
       "status": "compatibility"
     },
@@ -7257,9 +7257,9 @@
       "status": "unchanged"
     },
     "OAI.Combinatorics.Progressions.Estimates.GradedUnitEvaluation": {
-      "lean_sha256": "d5d36858978d39a936b1ec8e69a85ca7b5029ba00bce014375f3e632478be8bb",
+      "lean_sha256": "f28470e1bf78940c83c93d6b010d2eaa1bebfea7c5bf76f57218479d71c71266",
       "original_sha256": "d5d36858978d39a936b1ec8e69a85ca7b5029ba00bce014375f3e632478be8bb",
-      "status": "unchanged"
+      "status": "compatibility"
     },
     "OAI.Combinatorics.Progressions.Estimates.GramCovolume": {
       "lean_sha256": "8319d92fa1a0bbbbaf8d2aa717fd769842a58bcc8f56788b383670fe8d1f6f95",
@@ -7887,7 +7887,7 @@
       "status": "unchanged"
     },
     "OAI.Combinatorics.Progressions.Estimates.NativeGraphSmallDifference": {
-      "lean_sha256": "0d7a17fe147c85405cd7bfe075f9221e4847623f2b52ce7c6cbfd74a13c87dab",
+      "lean_sha256": "b4a562692a427684e23ea374b9b7f329e23529201874b627514cd8eb6a097e76",
       "original_sha256": "2ae223ee17469e0f3111bb1f12e523bc10a44c8cb0a0b6321ff7c15ca1acac60",
       "status": "compatibility"
     },
@@ -8267,7 +8267,7 @@
       "status": "unchanged"
     },
     "OAI.Combinatorics.Progressions.Estimates.PairedDiagonalApproximation": {
-      "lean_sha256": "8b2acf9c6723a5808b9f7ec74ca34d990168bc86f7ec546cda66122eaa602313",
+      "lean_sha256": "51cb0f997270c509642d4eff6c64527a92df63aa06fa02ecd3da1e024ea7c894",
       "original_sha256": "69e6ee0c1389321e707fba542df3dcbbf65c9f465e0c8b18c1d1ab666fd25873",
       "status": "compatibility"
     },
@@ -9277,9 +9277,9 @@
       "status": "unchanged"
     },
     "OAI.Combinatorics.Progressions.Estimates.SquareGradedRelative": {
-      "lean_sha256": "a89e0f33956f6e2e7157943c53799403d3567f1410e24038dfb819b2401aa8c9",
+      "lean_sha256": "d32e7818d8a65be3749d82802802d1d720710f0806109e4cecf8b8dae57bf9ba",
       "original_sha256": "a89e0f33956f6e2e7157943c53799403d3567f1410e24038dfb819b2401aa8c9",
-      "status": "unchanged"
+      "status": "compatibility"
     },
     "OAI.Combinatorics.Progressions.Estimates.SquareRationalModel": {
       "lean_sha256": "8fa273beca89443e3de25655424ac671f8640ab3d4575263a93e02dde873388f",
@@ -9717,9 +9717,9 @@
       "status": "unchanged"
     },
     "OAI.Combinatorics.Progressions.Estimates.WeightedTranslationStructureConstants": {
-      "lean_sha256": "9ac1488e889711b02c00588a996188372b2675cf447682d871dac9716b1f4aba",
+      "lean_sha256": "7a0d05073491bab10ac2d702d8019f4ea5a1b8c3cf03dfd01b9bfab3a94f6893",
       "original_sha256": "9ac1488e889711b02c00588a996188372b2675cf447682d871dac9716b1f4aba",
-      "status": "unchanged"
+      "status": "compatibility"
     },
     "OAI.Combinatorics.Progressions.Estimates.WeightedTwistedTranslationLipschitz": {
       "lean_sha256": "e8f7a4497fc8b2c40349c621c6f98fd343abaf22feaf1037ede932071cf2cf25",
@@ -9997,9 +9997,9 @@
       "status": "unchanged"
     },
     "OAI.Combinatorics.Progressions.Fourier.JoinedFrequencyQuotientInjectivity": {
-      "lean_sha256": "b48c2b5d63e4107b39395a88d3549db358ec0c84c31748b55efbef56a41c4041",
+      "lean_sha256": "fcaf7c9648746783b8634dc8f69c0fed0d2b9718b075fcfd4945c5461d89ccc1",
       "original_sha256": "b48c2b5d63e4107b39395a88d3549db358ec0c84c31748b55efbef56a41c4041",
-      "status": "unchanged"
+      "status": "compatibility"
     },
     "OAI.Combinatorics.Progressions.Fourier.JoinedFrequencyRefilteredTop": {
       "lean_sha256": "b1c78574b60bbf543afec19c3e1d38575a18373fba6669de42cf2b8f1201aa70",
@@ -11417,9 +11417,9 @@
       "status": "unchanged"
     },
     "OAI.Combinatorics.Progressions.Geometry.WeightedTranslationBufferedCoordinates": {
-      "lean_sha256": "01e958c94990b28110308ff3e09bff7d1f03ac6179a44845cca742a3a101cd97",
+      "lean_sha256": "28b93496ba91db45a272c8faf88d2178fc41334c771f01344a852d737d51add4",
       "original_sha256": "01e958c94990b28110308ff3e09bff7d1f03ac6179a44845cca742a3a101cd97",
-      "status": "unchanged"
+      "status": "compatibility"
     },
     "OAI.Combinatorics.Progressions.Geometry.WeightedTranslationIntegralCoordinates": {
       "lean_sha256": "67c41fa3aea1d586429743840955cfd5ac409dee2b6586267e8896f96632aeba",
@@ -11527,9 +11527,9 @@
       "status": "unchanged"
     },
     "OAI.Combinatorics.Progressions.Lattices.AlgebraicMajorWeightedAffineTopPullback": {
-      "lean_sha256": "24d1f1edec287f9075425b3d0ff9c3426e7b1eba3d534eda99a4d05d4873da55",
+      "lean_sha256": "42e66b9973fa2ab3e0bb381a2ec12134f35cfe38e571bfacc6764fe132ea0ddb",
       "original_sha256": "24d1f1edec287f9075425b3d0ff9c3426e7b1eba3d534eda99a4d05d4873da55",
-      "status": "unchanged"
+      "status": "compatibility"
     },
     "OAI.Combinatorics.Progressions.Lattices.AnchoredCoefficientResidueAmbient": {
       "lean_sha256": "abfad2a00a13303755cb136bc6abde8c82b4f5397c36bfd982c02f4515830f10",
@@ -12812,9 +12812,9 @@
       "status": "unchanged"
     },
     "OAI.Combinatorics.Progressions.Linear.HomogeneousLieSpan": {
-      "lean_sha256": "283b6884edb618b674080a5f0a4749e04562375ba983ec40affa001d78e68e39",
+      "lean_sha256": "2b867ef12904457eb7ea7deb36807a9ea66c3dffb42c63e9d3ee8eae9e5c662a",
       "original_sha256": "283b6884edb618b674080a5f0a4749e04562375ba983ec40affa001d78e68e39",
-      "status": "unchanged"
+      "status": "compatibility"
     },
     "OAI.Combinatorics.Progressions.Linear.ImageDefiningMatrix": {
       "lean_sha256": "4501f4e89aa3bf249f42379992afe384df0bd48041406fb240997546e9b75b4b",
@@ -13082,9 +13082,9 @@
       "status": "unchanged"
     },
     "OAI.Combinatorics.Progressions.Linear.ProperCyclicKernelBasis": {
-      "lean_sha256": "5b76a78ebc1046f7d58bafc81c2724a13ce9c0b3525787c5468951021b7f714d",
+      "lean_sha256": "8bb6893e301168ca9962fe0178288d85b4373916545591e04fe9cfc717fbc8d0",
       "original_sha256": "5b76a78ebc1046f7d58bafc81c2724a13ce9c0b3525787c5468951021b7f714d",
-      "status": "unchanged"
+      "status": "compatibility"
     },
     "OAI.Combinatorics.Progressions.Linear.QuarticKernelCorrelation": {
       "lean_sha256": "0ca6dccc5cb83bcd016d6e0574f185e5ac53cc2b4ab8c9c73389e5ccc111ba6b",
@@ -13297,9 +13297,9 @@
       "status": "unchanged"
     },
     "OAI.Combinatorics.Progressions.Linear.ReducedProjectionBounds": {
-      "lean_sha256": "edfda1c5df718f30d069c7e847c76e07089866e39e361c7b3a84bc800c2bec84",
+      "lean_sha256": "324ea15ca63782af5e6dbaff0ef5e2089b0688a5c364176f8a54d70fd8e2f35e",
       "original_sha256": "edfda1c5df718f30d069c7e847c76e07089866e39e361c7b3a84bc800c2bec84",
-      "status": "unchanged"
+      "status": "compatibility"
     },
     "OAI.Combinatorics.Progressions.Linear.ReducedSquareFastKernel": {
       "lean_sha256": "5ab42635fb9bbe82a374a3120ce0c3f610dd2219af2bae5f76da48fdd65e0462",
@@ -13507,9 +13507,9 @@
       "status": "unchanged"
     },
     "OAI.Combinatorics.Progressions.Linear.WeightedTranslationBasisHeight": {
-      "lean_sha256": "eab910c2dabdfa8185faa244835efd93a709a142bf2725ec3e66c822839b1c44",
+      "lean_sha256": "ff421e30f0ceb2b6f207bca13c4e2ef3c7f4dedf56be19a7192c1c8985af4842",
       "original_sha256": "eab910c2dabdfa8185faa244835efd93a709a142bf2725ec3e66c822839b1c44",
-      "status": "unchanged"
+      "status": "compatibility"
     },
     "OAI.Combinatorics.Progressions.Linear.WeightedTranslationOrderedBasis": {
       "lean_sha256": "8f3d06ba486c789caca72303b1858ac12e7d7004dabe829e0881da25a9f071d1",
@@ -13687,7 +13687,7 @@
       "status": "unchanged"
     },
     "OAI.Combinatorics.Progressions.Nilpotent.CurrentBracketInductionStep": {
-      "lean_sha256": "f3cc1359ea406574f24dcad7588542a138a4a095c3b33524afd3e6eda37800f7",
+      "lean_sha256": "0497182015ffc8c90d5d712360080d2514c227076464f0bc0ea34c61a156d2c4",
       "original_sha256": "9760526206258b903b48ec0735014f8dce1489ef83229406e4f2cd83854a6daf",
       "status": "compatibility"
     },
@@ -14132,9 +14132,9 @@
       "status": "unchanged"
     },
     "OAI.Combinatorics.Progressions.Polynomial.BoundedRealPolynomialBasis": {
-      "lean_sha256": "c90499bfc4dcd199a195c1970f72114950c960a967bde93596437e6867f5ab21",
+      "lean_sha256": "a9bb71b48ddbc361fd2a44f9ff44c65fe3760434e6b942ed10a39be402a48e32",
       "original_sha256": "c90499bfc4dcd199a195c1970f72114950c960a967bde93596437e6867f5ab21",
-      "status": "unchanged"
+      "status": "compatibility"
     },
     "OAI.Combinatorics.Progressions.Polynomial.BoundedRootDegreeEquivalence": {
       "lean_sha256": "28670366cb27d283ccb97c776047b860e1382fa7287ae0414516ac2f5ce8824b",
@@ -14142,7 +14142,7 @@
       "status": "compatibility"
     },
     "OAI.Combinatorics.Progressions.Polynomial.CRTPolynomialChargeBound": {
-      "lean_sha256": "66bf46d16a47b247329dbd449d2dd6338214e0acf05bd2d0928070cd7d6a794f",
+      "lean_sha256": "afdcd4ea1f1cf4dd7ae2faa04395bb430376b76acc666a4284c2c2e7c153a9cf",
       "original_sha256": "c6fb8fb4027e876cafb5f5c4284b79b0c3b121fab7578778b0925b3b531f1642",
       "status": "compatibility"
     },
@@ -14372,9 +14372,9 @@
       "status": "unchanged"
     },
     "OAI.Combinatorics.Progressions.Polynomial.JointPolynomialDilationGrid": {
-      "lean_sha256": "988cc43b21881fd29ce8d0a14c53528e67af2a4202356aed8a3f9d9f11f5eb8d",
+      "lean_sha256": "d276cf93ed8e8f7def314e915dda9bd3358c142dec5b1c8d8821e7e963b56d31",
       "original_sha256": "988cc43b21881fd29ce8d0a14c53528e67af2a4202356aed8a3f9d9f11f5eb8d",
-      "status": "unchanged"
+      "status": "compatibility"
     },
     "OAI.Combinatorics.Progressions.Polynomial.LayerTailDegree": {
       "lean_sha256": "c099df18f690611e65797ab2207e31e7b623d18d02a6fdd987e8110b46fa397b",
@@ -14402,9 +14402,9 @@
       "status": "unchanged"
     },
     "OAI.Combinatorics.Progressions.Polynomial.MajorTranslationPolynomialSymbolDegree": {
-      "lean_sha256": "3f47b3ccfd938c5acda89df7c28ec2a0d25b5223e7d65c9a5a60478e17010498",
+      "lean_sha256": "c76638c607fe60094317d2a0dba83de6b23c7092c925e675c1bd59c253c5b290",
       "original_sha256": "3f47b3ccfd938c5acda89df7c28ec2a0d25b5223e7d65c9a5a60478e17010498",
-      "status": "unchanged"
+      "status": "compatibility"
     },
     "OAI.Combinatorics.Progressions.Polynomial.MajorWeightedDegreeTools": {
       "lean_sha256": "5db6d5fb309aa3eaf35998114a9fc01fcd7ba9132ce8a2de959d70b7ede80b2c",
@@ -14442,9 +14442,9 @@
       "status": "unchanged"
     },
     "OAI.Combinatorics.Progressions.Polynomial.MonomialArrayJet": {
-      "lean_sha256": "94e77ae9a98803dca70826ca385698781b8cabfd32eb27269d7d69b74185b261",
+      "lean_sha256": "126c2003f6a0438b7dfe54c6ccd37de0cda95f290007dac367fa5c5925e63f97",
       "original_sha256": "94e77ae9a98803dca70826ca385698781b8cabfd32eb27269d7d69b74185b261",
-      "status": "unchanged"
+      "status": "compatibility"
     },
     "OAI.Combinatorics.Progressions.Polynomial.MonomialCoordinateRows": {
       "lean_sha256": "86396a27d784dd23042f719fade926f19401558898d0f5f454d636e714f415a4",
@@ -14472,7 +14472,7 @@
       "status": "unchanged"
     },
     "OAI.Combinatorics.Progressions.Polynomial.MultilinearSlicePolynomial": {
-      "lean_sha256": "e2cada7ae0efed67801c8e8343a11dbfafecb2ad8f736cd9d6f36d77807ae761",
+      "lean_sha256": "250889c8a3925767b8873933a62e64ecb7e367552432d4a97bf369b81e9a86f4",
       "original_sha256": "6b9d61ec146e87d39b74e83c7fcea1b8f6cfcedf8f6dd1e531c7d76620896044",
       "status": "compatibility"
     },
@@ -14632,9 +14632,9 @@
       "status": "unchanged"
     },
     "OAI.Combinatorics.Progressions.Polynomial.PolynomialDilation": {
-      "lean_sha256": "e171c6a27a77a37a3b12d67695b08ebe465ec3ca6e7334d1a9badcc233bfa048",
+      "lean_sha256": "f5a9298dc4581f5cf0df8596f8c889e7c835941815b4ece1135e916cb35777f0",
       "original_sha256": "e171c6a27a77a37a3b12d67695b08ebe465ec3ca6e7334d1a9badcc233bfa048",
-      "status": "unchanged"
+      "status": "compatibility"
     },
     "OAI.Combinatorics.Progressions.Polynomial.PolynomialDownsetQuotients": {
       "lean_sha256": "7d1c60635dfc764c5eab78dec7ab36a62c6bec4a22cedfac2fe6b2ee53b54b60",
@@ -14697,7 +14697,7 @@
       "status": "unchanged"
     },
     "OAI.Combinatorics.Progressions.Polynomial.PolynomialPatchShearOrbit": {
-      "lean_sha256": "991514331d5450ba67d97d865bde435356337e7203cc7e801a4099aa9be5fa70",
+      "lean_sha256": "5306fbc0a727d05e600260bfcbf487d3f3dda0cdc7edf8a9fe88adc4cc129fe9",
       "original_sha256": "8886ab4829e2e5a0c722a78bd2fa20d23839e3b9a65abd7a19c6180f43b82921",
       "status": "compatibility"
     },
@@ -14732,9 +14732,9 @@
       "status": "unchanged"
     },
     "OAI.Combinatorics.Progressions.Polynomial.PolynomialShearAffineExponential": {
-      "lean_sha256": "f412359bde21aeb1650add7a8ed7d1da3de7f32445849da58a4371f9eacfcda0",
+      "lean_sha256": "71927f3abdc9c7790de9db11b18095d0356a2d2893d9988051b930d51b0a3930",
       "original_sha256": "f412359bde21aeb1650add7a8ed7d1da3de7f32445849da58a4371f9eacfcda0",
-      "status": "unchanged"
+      "status": "compatibility"
     },
     "OAI.Combinatorics.Progressions.Polynomial.PolynomialShearFactorialIntegrality": {
       "lean_sha256": "7a1828ebfd7cf5a6e372f84d8b45733e3a7e98eb9aa75427416142269917578d",
@@ -14762,9 +14762,9 @@
       "status": "unchanged"
     },
     "OAI.Combinatorics.Progressions.Polynomial.PolynomialShiftStructure": {
-      "lean_sha256": "f45ebaa5dd180496b7400bd16f5de4995e6ac96704a5b18699103fd288a9c6e4",
+      "lean_sha256": "db65e73d5388a2cea84b6b45a23524a01c8e68484b18fc0089a48505f9c37e8f",
       "original_sha256": "f45ebaa5dd180496b7400bd16f5de4995e6ac96704a5b18699103fd288a9c6e4",
-      "status": "unchanged"
+      "status": "compatibility"
     },
     "OAI.Combinatorics.Progressions.Polynomial.PolynomialSiteAbsorption": {
       "lean_sha256": "a6ada823436efd52353691471c9de9cc7343c805152ead0d9cea87d7d6052785",
@@ -14837,7 +14837,7 @@
       "status": "unchanged"
     },
     "OAI.Combinatorics.Progressions.Polynomial.PositivePolynomialLayerBases": {
-      "lean_sha256": "39d5ebb1b174cd2dfc4b9c5b9f1a8b9c3daea1634a2948bda3962d3cd2eda720",
+      "lean_sha256": "0defaa337a6fe6f4d3425ffc66ee59696bffaecd8009dbed10dd43fe33edc54d",
       "original_sha256": "d8bb4e147ed60693004d39a7b1e27d8cc2fd9dd3124d5d396a7723fa715bb1fb",
       "status": "compatibility"
     },
@@ -15512,9 +15512,9 @@
       "status": "unchanged"
     },
     "OAI.Combinatorics.Progressions.Probability.PairedProductDensity": {
-      "lean_sha256": "e42b9772bf07d93bcd393f3e19c76ec0da71a257ae1b75a101fd65f487ee054f",
+      "lean_sha256": "7ab168b8a1fe0d6815633a0a3c403c347e47f793cb0cd62ed7773288718a1513",
       "original_sha256": "e42b9772bf07d93bcd393f3e19c76ec0da71a257ae1b75a101fd65f487ee054f",
-      "status": "unchanged"
+      "status": "compatibility"
     },
     "OAI.Combinatorics.Progressions.Probability.PairedProductLaw": {
       "lean_sha256": "e276c70b992c12b49ccb65381455b39bea98c8523c618988981913b16635935e",

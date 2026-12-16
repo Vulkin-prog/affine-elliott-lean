@@ -44,6 +44,8 @@ public import AffineElliott.PolynomialInverse
 public import AffineElliott.CandidateSeparation
 public import AffineElliott.CubeFactor
 public import AffineElliott.HaarTail
+public import AffineElliott.HaarRate
+public import AffineElliott.HaarBandRate
 public import AffineElliott.RealMaximal
 public import AffineElliott.GowersProfile
 public import AffineElliott.Sharpness
@@ -92,6 +94,9 @@ public import AffineElliott.PowerPeak
 public import AffineElliott.PowerTorus
 public import AffineElliott.Stretched
 public import AffineElliott.AsymptoticElliott
+public import AffineElliott.MovingCriterion
+public import AffineElliott.FrequencyBudget
+public import AffineElliott.MarkedIntervals
 public import AffineElliott.CorrectedElliott
 public import AffineElliott.IndependentCuts
 public import AffineElliott.UniformConductor

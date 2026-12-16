@@ -141,7 +141,7 @@ variable {σ : Type*} [Fintype σ]
     have hne : a.val ≠ t := by
       intro he
       exact ht (he ▸ a.property)
-    simp [hne]
+    simp [Ne.symm hne]
 
 private theorem single_direction_derivative [DecidableEq σ] (i : σ)
     (P : MvPolynomial σ ℚ) : scalarDirectionalDerivative (Pi.single i 1) P = pderiv i P := by
@@ -161,7 +161,7 @@ private theorem coeff_pderiv_monomial_grade (w : σ → ℕ) (d : ℕ)
     have ha : Finsupp.weight w a.val < d := a.property
     have hc : Finsupp.weight w c.val < d := c.property
     omega
-  rw [coeff_pderiv, coeff_monomial, ite_eq_right hne, zero_mul]
+  rw [coeff_pderiv, coeff_monomial, ite_eq_right (Ne.symm hne), zero_mul]
 
 theorem weightedBasis_homogeneous_brackets (w : σ → ℕ) (d : ℕ)
     (hw : ∀ i, 0 < w i) :

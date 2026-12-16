@@ -1,3 +1,4 @@
+/- Modified for Mathlib 4.37.0 compatibility. See NOTICE. -/
 /-
 Derived from OpenAI, math/lean at 0a7d702ba75db81ba09de7600adeefcd637588c1.
 Apache-2.0. Adapted for Lean 4.35 and the module system.
@@ -417,7 +418,7 @@ theorem polynomialShearMonomial_repr (w : σ → ℕ) (a : PolynomialShearIndex 
     · subst b
       simp
     · have hval : a.val ≠ b.val := fun h => hab (Subtype.ext h)
-      simp [hab, hval]
+      simp [hab, hval, Ne.symm hval]
   · simp [hij]
 
 theorem polynomialShearBasis_eq_monomial (w : σ → ℕ) (a : PolynomialShearIndex w) :

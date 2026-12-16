@@ -333,7 +333,7 @@ lemma exists_mk_divStar_eq (q : unitary (𝔸 E) ⧸ rationalU1 ⊔ integralU1 S
   -- By Hilbert 90, every `u` has the finite part of some `y / ȳ`.
   obtain ⟨u, rfl⟩ := mk_surjective q
   obtain ⟨y, hy⟩ := exists_snd_div_divStar_finIdeleIncl_eq_one u
-  exact ⟨y, (eq_iff_div_mem.2 (mem_sup_right (mem_integralU1_of_snd_eq_one _ hy))).symm⟩
+  exact ⟨y, (eq_iff_div_mem.2 (Subgroup.mem_sup_right (mem_integralU1_of_snd_eq_one _ hy))).symm⟩
 
 /-- The class group of `U(1)` of tame level `S` is finite.
 
@@ -371,7 +371,7 @@ lemma card_u1_classGroup_dvd_classNumber :
     · rintro _ ⟨x, rfl⟩
       exact (eq_one_iff _).2 (divStar_principalIdele_mem_sup ∅ x)
     · intro y hy
-      exact (eq_one_iff _).2 (mem_sup_right (divStar_mem_integralU1_empty hy))
+      exact (eq_one_iff _).2 (Subgroup.mem_sup_right (divStar_mem_integralU1_empty hy))
   calc Nat.card (unitary (𝔸 E) ⧸ N)
       = g.ker.index := (Nat.card_congr (quotientKerEquivOfSurjective g hg_surj).toEquiv).symm
     _ ∣ c.ker.index := index_dvd_of_le h_ker
@@ -658,7 +658,7 @@ lemma exists_mem_tameChars (χ : unitary (𝔸 E) ⧸ (rationalU1 ⊔ integralU1
     -- `u` reduces to 1 at every place of `S`, so it lies in `integralU1 S`, which χ kills.
     have h_mem : (u : unitary (𝔸 E)) ∈ integralU1 S := ⟨snd_mem_Ô_of_mem_integralU1 u.2,
       fun w hw ↦ congrArg Units.val (congrFun (Subgroup.mem_bot.1 hu) ⟨w, hw⟩)⟩
-    exact ext (le_comap_mk' _ χ.ker (mem_sup_right h_mem))
+    exact ext (le_comap_mk' _ χ.ker (Subgroup.mem_sup_right h_mem))
   let e_pi := Pi.monoidHomMulEquiv (fun w : S ↦ (ResField (w : FinPlace E))ˣ) ℂˣ
   obtain ⟨φ, rfl⟩ := e_pi.symm.surjective θ
   -- The tame part is φ on `S` and trivial elsewhere.

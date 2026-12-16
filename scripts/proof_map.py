@@ -10,10 +10,10 @@ DOC = ROOT / "docs"
 
 # A list of formal endpoints, followed by the point to check in reading them.
 INDEX = {
-    "Theorem 1.1": ("simultaneous_inverse height_bound",
-        "Primitive conductors, separate marks, all moments through degree k−1, then individual heights."),
-    "Corollary 1.2": ("varying_functions varying_primitive varying_cutoff asymptotic_elliott kmt_elliott",
-        "First fix the accuracy, then A, then take the cutoff large. A bounded periodic weight is allowed. Includes the cutoff of Tao (2015) and Conjecture 2.12 of Klurman–Mangerel–Teräväinen."),
+    "Theorem 1.1": ("simultaneous_inverse height_bound interval_inverse inverse_tracks",
+        "Primitive conductors, separate marks, all moments through degree k−1, then individual heights. One list of fits also tracks the distances at every prime cutoff."),
+    "Corollary 1.2": ("varying_functions varying_primitive varying_cutoff asymptotic_elliott kmt_elliott prefix_tracks adaptive uniform_varying criterion",
+        "The original fixed-A bound, the extension uniform in A, and the [exact criterion](cutoffs.md) for varying the prime cutoff. The weight may have a fixed period. Includes the cutoff of Tao (2015) and Conjecture 2.12 of Klurman–Mangerel–Teräväinen."),
     "Corollary 1.3": ("elliott_ordinary elliott_log corrected_elliott strong_iff_conductor",
         "A single fixed strongly nonpretentious site. The other sites may vary even in the harmonic windows. Equivalent test with bounded conductor and unbounded level."),
     "Theorem 1.4": ("separate_observations product_failure inverse_square_failure independent_cutoffs",
@@ -36,8 +36,8 @@ INDEX = {
         "The word and Gowers tests are treated together, followed by the three applications."),
     "Theorem 7.1": ("gowers_inverse global_model global_sharp",
         "Joint fit, progression detection, replacement and the matching height example."),
-    "Theorem 7.2": ("local_inverse profile_supplied profile_limit local_sharp",
-        "Local heights and the averaged profile, including varying choices of interval and the matching scale."),
+    "Theorem 7.2": ("local_inverse profile_supplied profile_limit local_sharp rate centred_rate",
+        "Local heights and the averaged profile, including varying choices of interval and the matching scale. The last two entries give quantitative estimates for the full Haar cube."),
     "Corollary 7.3": ("polynomial_inverse",
         "Includes localization of polynomial coefficients and detection on a progression."),
     "Corollary 7.4": ("polynomial_supplied polynomial_profile",

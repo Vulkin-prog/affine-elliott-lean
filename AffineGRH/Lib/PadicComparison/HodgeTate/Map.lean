@@ -185,7 +185,7 @@ lemma map_base_add_mulMu_mul {X Y : HodgeTatePair} (f : X ⟶ Y) (x y : X.PairRi
     rw [← mulMu_proj_mul, proj_mulMu, zero_mul, map_zero]
   rw [h_cross, PairRing.base, MulMemClass.coe_mul, Prod.fst_mul, map_mul, add_mul, mul_add, mul_add,
     h_mulMu_mul_mulMu]
-  ring
+  rw [add_zero, add_assoc, mul_comm (mulMu _ _)]
 
 seal PadicTest.genericAlg in
 /-- Let `f : X ⟶ Y` be a morphism of pairs with `moduleMap f = (φ₀, φ₁)`. The map from

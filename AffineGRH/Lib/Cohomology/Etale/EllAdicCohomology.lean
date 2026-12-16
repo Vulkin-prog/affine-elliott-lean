@@ -125,7 +125,7 @@ lemma exists_ellAdicCoeff_modShortExact_pow (k : ℕ) :
   let tr (A : TestRing) : WittVector ℓ (C A) →+
       LocallyConstant (PrimeSpectrum (testIncl.obj A)) (TruncatedWittVector ℓ k (ZMod ℓ)) :=
     .mk' (fun x ↦ unflip (truncate k x)) fun x y ↦ LocallyConstant.ext fun a ↦
-      ((truncate k).comp (map (evalRingHom a : C A →+* ZMod ℓ))).map_add x y
+      ((truncate k).comp (map (FunLike.evalRingHom (C A) a : C A →+* ZMod ℓ))).map_add x y
   refine ⟨_,
     modShortExact_of_isReductionMod (q := .mk fun A ↦ AddCommGrpCat.ofHom (tr A)) fun A ↦ ?_⟩
   -- `W(C A)` has no `ℓ`-torsion (`h_torsion_free`), and the first `k` coordinates of a Witt vector

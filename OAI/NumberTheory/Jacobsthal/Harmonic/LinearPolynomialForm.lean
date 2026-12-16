@@ -68,7 +68,7 @@ theorem linear_polynomial_form (F : MV ℂ) (hdeg : F.totalDegree ≤ 1) :
       by_contra hn
       exact hm ((MvPolynomial.le_totalDegree (MvPolynomial.mem_support_iff.mpr hn)).trans hdeg)
     simp [MvPolynomial.coeff_C_mul,MvPolynomial.coeff_C,
-      MvPolynomial.coeff_X,Ne.symm hm0,Ne.symm hm1,Ne.symm hm2,hc]
+      MvPolynomial.coeff_X,hm0,hm1,hm2,hc]
 
 theorem linear_polynomial_eval (F : MV ℂ) (hdeg : F.totalDegree ≤ 1) (x y : ℂ) :
     MvPolynomial.eval ![x,y] F = F.coeff 0+F.coeff (Finsupp.single 0 1)*x+

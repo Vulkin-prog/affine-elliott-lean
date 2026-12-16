@@ -180,6 +180,7 @@ lemma ofGalPlus_mul_eq_or (g h : Gal(Ω/maximalRealSubfield E)) :
   · refine .inr (isOpenEmbedding_toGalPlus.injective ?_)
     simp [-MonoidHom.mem_range, toGalPlus_conjGal, toGalPlus_ofGalPlus, h_mem, hg, mul_assoc,
       h_cancel, conjPlus_mul_self]
+    simp only [← not_exists, ite_not]
 
 /-- Let `E` be a CM field in the algebraic closure `Ω` of `ℚ` that contains a primitive `5040`-th
 root of unity, and let `F` be its maximal real subfield. Then `E / F` is unramified at the finite

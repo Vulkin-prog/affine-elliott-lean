@@ -326,8 +326,19 @@ lemma card_kummer_cocycles [hLocal : IsLocalGalois Γ k A] (n : ℕ) [NeZero n] 
   replace h_mul : (1 : ℚ) / n = n * Nat.card (valRingBelow k A ⧸ span {(n : valRingBelow k A)}) *
       (1 / Nat.card (n : Module.End ℤ (Z1 (unitsModule Γ).ρ)).ker) := by
     simpa [Nat.card_unique] using h_mul
-  qify
-  grind
+  suffices ∀ c d : ℕ, (1 : ℚ) / n = n * d * (1 / c) → 0 < c ∧ c = n ^ 2 * d from
+    this _ _ h_mul
+  intro c d h
+  have hn : (n : ℚ) ≠ 0 := by exact_mod_cast NeZero.ne n
+  have hc : c ≠ 0 := by
+    rintro rfl
+    simp [hn] at h
+  refine ⟨Nat.pos_of_ne_zero hc, ?_⟩
+  have hc' : (c : ℚ) ≠ 0 := by exact_mod_cast hc
+  have he : (c : ℚ) = (n : ℚ)^2 * d := by
+    field_simp at h
+    linarith only [h]
+  exact_mod_cast he
 
 /-- Let `k` be a local field with absolute Galois group `Γ` (`New.IsLocalGalois Γ k A`) and let
 `n ≠ 0`. The continuous 1-cocycles `Γ → Ωˣ` killed by `n` form a finite group. -/

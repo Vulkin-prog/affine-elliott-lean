@@ -396,6 +396,7 @@ lemma pos_of_mem_spectrum_add_star (h_near : ‖X - 1‖ < 1) {x : ℝ}
   rw [spectrum.mem_iff, h_eq] at hx
   exact hx ((isUnit_one_sub_of_norm_lt_one hW).smul (Units.mk0 (x - 2) (by linarith)))
 
+open scoped ComplexOrder in
 /-- A matrix `X` at Hilbert–Schmidt distance less than `1` from the identity is accretive, that is,
 `X + Xᴴ` is positive definite. -/
 lemma isAccretive_of_norm_sub_one_lt (h_near : ‖X - 1‖ < 1) : X.IsAccretive := by

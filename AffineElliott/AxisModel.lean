@@ -40,7 +40,7 @@ theorem unit_height (i : Fin d) :
     exact ⟨he ▸ h.2,(Rat.den_inv_of_ne_zero A.nz).trans_le h.1⟩
   by_cases h : A.i = i
   · simpa [U,h] using hq
-  · simpa [U,Finsupp.single_apply,h] using rationalHeightLE_zero (one_le_ceil_exp p)
+  · simpa [U,Finsupp.single_apply,Ne.symm h] using rationalHeightLE_zero (one_le_ceil_exp p)
 
 theorem model (hD : D.GeometryComplexityLE p) (hp : 1 ≤ p) : Nonempty A.Model := by
   have hp' := zero_le_one.trans hp

@@ -389,13 +389,13 @@ private lemma exists_isCompletionBijective_witt_tensor (G : Type) [AddCommMonoid
   let coeff₀ : WittVector p b →ₐ[W] b :=
     { toRingHom := constantCoeff, commutes' := fun a ↦ RingHom.congr_fun h_constantCoeff_comp a }
   obtain ⟨h_constantCoeff_surj, -⟩ := h_mod
-  let e : (WittVector p b ⧸ ker coeff₀) ≃ₐ[W] b :=
-    quotientKerAlgEquivOfSurjective h_constantCoeff_surj
-  have h_complete : IsAdicComplete (ker coeff₀) (WittVector p b) := by
-    rw [show ker coeff₀ = span {(p : WittVector p b)} from h_ker]
+  let e : (WittVector p b ⧸ ker (RingHomClass.toRingHom coeff₀)) ≃ₐ[W] b :=
+    quotientKerAlgEquivOfSurjective (f := coeff₀) h_constantCoeff_surj
+  have h_complete : IsAdicComplete (ker (RingHomClass.toRingHom coeff₀)) (WittVector p b) := by
+    rw [show ker (RingHomClass.toRingHom coeff₀) = span {(p : WittVector p b)} from h_ker]
     exact h_ct.complete
   obtain ⟨κ, hκ⟩ : ∃ κ : T →ₐ[W] WittVector p b,
-      (Ideal.Quotient.mkₐ W (ker coeff₀)).comp κ = e.symm.toAlgHom.comp includeRight :=
+      (Ideal.Quotient.mkₐ W (ker (RingHomClass.toRingHom coeff₀))).comp κ = e.symm.toAlgHom.comp includeRight :=
     FormallySmooth.exists_mkₐ_comp_eq_of_isAdicComplete (e.symm.toAlgHom.comp includeRight)
   have hκ_coeff (t : T) : constantCoeff (κ t) = (1 ⊗ₜ t : b) :=
     e.eq_symm_apply.mp (AlgHom.congr_fun hκ t)

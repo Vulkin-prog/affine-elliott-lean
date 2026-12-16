@@ -78,7 +78,7 @@ lemma New.Variety.cancels_moebius_of_factorsThrough_sup {E n : Type} {X : Type*}
     simpa using moebius_inversion_bot F 0 sum_F B
   -- `F B` is the coefficient of `B` in the formal sum of the `μ A • [A ⊔ W]`
   refine .mono ((FreeAddCommGroup.equivFinsupp _).injective (ext fun B ↦ ?_)) hv
-  simpa [sum_ite, single_apply, filter_filter, -zsmul_eq_mul] using F_eq_zero B
+  simpa [F, μ, sum_ite, single_apply, filter_filter, -zsmul_eq_mul, eq_comm] using F_eq_zero B
 
 /-- Suppose `D.β` is the image of (1 + √−d₀)/2, and `c` sends the complex point of each `a` in the
 closure `C` to `U.datumPoint 1 a`. Let `w` be a split finite place that is safe for `D.level` and at

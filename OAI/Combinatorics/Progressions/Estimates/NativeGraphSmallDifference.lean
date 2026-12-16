@@ -393,7 +393,7 @@ lemma lemma_one {c K : ℝ} (hc : 0 < c) (hK : 0 < K) (hE : K⁻¹ * (A.dens ^ 2
     norm_num
   rw [one_sub_mul, sub_le_comm]
   refine ((le_add_of_nonneg_left (by positivity)).trans hx).trans' ?_
-  rw [sq, ← NNRat.cast_mul, ← dens_product, ← cast_dens_sdiff (filter_subset _ _), ← filter_not,
+  rw [sq, ← NNRat.cast_mul, ← _root_.Finset.dens_product, ← cast_dens_sdiff (filter_subset _ _), ← filter_not,
     ← filter_mem_eq_inter]
   gcongr ↑(dens ?_)
   rintro ⟨a, b⟩

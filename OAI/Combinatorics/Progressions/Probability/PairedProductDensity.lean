@@ -1,3 +1,4 @@
+/- Modified for Mathlib 4.37.0 compatibility. See NOTICE. -/
 /-
 Derived from OpenAI, math/lean at 0a7d702ba75db81ba09de7600adeefcd637588c1.
 Apache-2.0. Adapted for Lean 4.35 and the module system.
@@ -196,7 +197,8 @@ theorem densityMixture_uniform_bound {T X : Type*} [MeasurableSpace T] [PseudoMe
   · have h := densityMixture_lipschitz μ F (fun _ => L) (integrable_const _) hi
       (hF.mono (fun _ ht => ht.2))
     have heq : (⟨∫ _ : T, (L : ℝ) ∂μ, integral_nonneg (fun _ => L.coe_nonneg)⟩ : ℝ≥0) = L := by
-      apply Subtype.ext
+      apply Nonneg.ext
+      change (∫ _ : T, (L : ℝ) ∂μ) = (L : ℝ)
       simp
     rw [heq] at h
     exact h

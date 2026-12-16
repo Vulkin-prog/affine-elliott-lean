@@ -1,3 +1,4 @@
+/- Modified for Mathlib 4.37.0 compatibility. See NOTICE. -/
 /-
 Derived from OpenAI, math/lean at 0a7d702ba75db81ba09de7600adeefcd637588c1.
 Apache-2.0. Adapted for Lean 4.35 and the module system.
@@ -243,7 +244,7 @@ theorem weightedBasis_top_projection_polynomial (w : σ → ℕ) (d : ℕ)
       subst a
       simp only [map_zero] at ha
       omega
-    rw [coeff_C, ite_eq_right (Ne.symm ha0)]
+    rw [coeff_C, ite_eq_right ha0]
     by_contra hne
     have hh := (basisGradeProjection (weightedBasis w d hw) (weightedBasisGrade w d) d x).property.2
       (MvPolynomial.mem_support_iff.mpr hne)

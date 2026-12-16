@@ -258,7 +258,7 @@ lemma exists_bordering (h : J → ℕ) (hγ : γ ∈ interlacing ((columnWeight 
   -- one. A filling `I` of the shortened columns is lifted by putting `x` back at the end.
   let taller (i : ℕ) : Finset J := {j ∈ {j | τ j = c x} | i < h j}
   have h_weight (i : ℕ) : (columnWeight τ h).curry (c x) i = #(taller i) := by
-    simp [columnWeight, taller, Finsupp.single_apply, sum_ite, ite_and]
+    simp [columnWeight, taller, Finsupp.single_apply, sum_ite, ite_and, eq_comm]
   -- interlacing says that at least `γ i` columns of this colour have height exactly `i + 1`
   have h_count (i : ℕ) : γ i ≤ #(taller i) - #(taller (i + 1)) := by
     simpa only [h_weight] using (mem_interlacing_iff _).mp hγ i
@@ -384,6 +384,10 @@ Throughout, `f` is a Borel semi-invariant and `G * X_x ^ γ` is its leading term
 
 section Interlacing
 
+private lemma minor_single {α N : Type} [Zero N] [DecidableEq α] (a : α) (b : N)
+    (x : α) : Finsupp.single a b x = if a = x then b else 0 := by
+  simp [Finsupp.single_apply, eq_comm]
+
 open MvPolynomial Finset Finsupp Algebra MonomialOrder
 
 /-- The map `aevalTower g y` is `eval₂` with the coefficient map `g`. -/
@@ -473,10 +477,10 @@ lemma degree_rowExpansion_mem_interlacing (hf : f ∈ nabla R c l) :
     -- Casework on the row `y` and on the column `j` against `i` and `i + 1`; each case is a ring
     -- identity.
     by_cases hy : y = x
-    · simp +zetaDelta [rowExpansion, ite_and, mul_sub, hy, single_apply, algHom, mul_assoc,
+    · simp +zetaDelta [rowExpansion, ite_and, mul_sub, hy, minor_single, algHom, mul_assoc,
         borelMul]
       split_ifs <;> subst_vars <;> simp_all [sub_eq_zero, mul_assoc] <;> ring
-    · simp +zetaDelta [rowExpansion, ite_and, mul_sub, hy, single_apply, algHom, mul_assoc,
+    · simp +zetaDelta [rowExpansion, ite_and, mul_sub, hy, minor_single, algHom, mul_assoc,
         borelMul]
       split_ifs <;> subst_vars <;> simp_all
       ring
@@ -520,7 +524,7 @@ lemma degree_rowExpansion_mem_interlacing (hf : f ∈ nabla R c l) :
             (if i + 1 = a then γ i else 0) + ((if i = a then γ (i + 1) else 0) + γ a)) →
           n i ≤ γ i → ((θ ((rowExpansion x f).coeff n)).coeff (γ i - n i)).coeff 0 = 0 by
         simpa [P, δ, X_pow_eq_monomial, Polynomial.coeff_mul_X_pow', Finsupp.ext_iff,
-          apply_ite, DFunLike.ite_apply, single_apply, ite_apply] using h_vanish
+          apply_ite, DFunLike.ite_apply, single_apply, ite_apply, eq_comm] using h_vanish
       intro h_shape h_le
       exact absurd (columnOrder_lt_of_forall_add_ite_eq h_shape h_le hne) h_not_lt
     · intro hγ
@@ -761,7 +765,7 @@ lemma antitone_columnWeight_curry {Φ J : Type} [Fintype J] (τ : J → Φ) (h :
     Antitone ((columnWeight τ h).curry t) := by
   classical
   have h_count (k : ℕ) : (columnWeight τ h).curry t k = #{j : J | τ j = t ∧ k < h j} := by
-    simp [columnWeight, card_filter, ite_and, single_apply]
+    simp [columnWeight, card_filter, ite_and, single_apply, eq_comm]
   intro a b hab
   rw [h_count, h_count]
   -- A column of height above `b` also has height above any `a ≤ b`.

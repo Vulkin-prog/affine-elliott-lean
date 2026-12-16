@@ -1,3 +1,4 @@
+/- Modified for Mathlib 4.37.0 compatibility. See NOTICE. -/
 /-
 Derived from OpenAI, math/lean at 0a7d702ba75db81ba09de7600adeefcd637588c1.
 Apache-2.0. Adapted for Lean 4.35 and the module system.
@@ -76,7 +77,7 @@ theorem polynomialSlotCoefficient_monomial [DecidableEq τ] (α : σ →₀ ℕ)
       ext i
       exact congrArg (fun a : σ ⊕ τ →₀ ℕ => a (Sum.inr i)) h
     simp only [hγ, ite_false, AddMonoidAlgebra.coeff_zero, Finsupp.zero_apply,
-      coeff_monomial, hne]
+      coeff_monomial, Ne.symm hne]
 
 theorem polynomialParameterEval_monomial (t : σ → R)
     (α : σ →₀ ℕ) (β : τ →₀ ℕ) (c : R) :
@@ -100,7 +101,10 @@ theorem polynomialSlotCoefficient_eval (t : σ → R) (β : τ →₀ ℕ)
     obtain ⟨⟨α, γ⟩, hm⟩ := e.symm.surjective m
     change α.sumElim γ = m at hm
     rw [← hm, polynomialSlotCoefficient_monomial, polynomialParameterEval_monomial]
-    by_cases h : γ = β <;> simp [h, coeff_monomial]
+    by_cases h : γ = β
+    · subst γ
+      simp [coeff_monomial]
+    · simp [h, Ne.symm h, coeff_monomial]
   | add P Q hP hQ =>
     simp only [map_add, AddMonoidAlgebra.coeff_add, Finsupp.add_apply, hP, hQ]
 

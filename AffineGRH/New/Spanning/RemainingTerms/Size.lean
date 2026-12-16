@@ -96,7 +96,7 @@ lemma amplitudeSum_eq_inter_compl_add_inter [HasPrimitiveRoot5040 E] [S.IsAdmiss
   have h_union : T ∩ S.termsOver c s c' =
       (T ∩ Uᶜ ∩ S.termsOver c s c') ∪ (T ∩ U ∩ S.termsOver c s c') := by grind
   simp only [Pi.add_apply, amplitudeSum, tsum_congr_set_coe _ h_union]
-  exact (summable_amplitude ..).tsum_union_disjoint (by grind) (summable_amplitude ..)
+  exact (summable_amplitude ..).tsum_union_of_disjoint (by grind) (summable_amplitude ..)
 
 lemma secondMoment_nonneg {A : S.Classes → S.ResidueGL → S.Classes → V} {Ω : Set S.ResidueGL} :
     0 ≤ secondMoment A Ω := by
@@ -700,7 +700,7 @@ lemma enorm_amplitudeSum_le_orbitBound (hT : S.IsStable T) {j : Fin (𝔰.ϱ + 2
   calc
     _ ≤ ∑' γ : ↥(T ∩ Kᶜ ∩ S.termsOver c s c' ∪ T ∩ K ∩ S.termsOver c s c'), bound γ := by
       rw [amplitudeSum_eq_inter_compl_add_inter T K,
-        ENNReal.summable.tsum_union_disjoint (by grind) ENNReal.summable]
+        ENNReal.summable.tsum_union_of_disjoint (by grind) ENNReal.summable]
       exact (enorm_add_le ..).trans (add_le_add off_K on_K)
     _ ≤ ∑' γ : ↥(T ∩ S.termsOver c s c'), bound γ := tsum_mono_subtype bound (by grind)
     _ = _ := by

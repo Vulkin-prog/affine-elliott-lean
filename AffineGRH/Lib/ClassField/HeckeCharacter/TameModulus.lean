@@ -84,7 +84,7 @@ lemma apply_det_eq_prod (h : μ.HasWeight e ψ) {ι : Type*} [Fintype ι] {w : �
 
 /-- A character `μ` with trivial tame part (`μ.HasWeight e 1`) is trivial on the determinant
 `detFin s k` of every `k` in the stabiliser `stdLevel E n` of the standard lattice. -/
-lemma apply_det_eq_one (h : μ.HasWeight e 1) {k : Gf E n} (hk : k ∈ stdLevel E n) :
+lemma apply_det_eq_one (h : μ.HasWeight e (fun _ ↦ 1)) {k : Gf E n} (hk : k ∈ stdLevel E n) :
     μ.val (detFin s k) = 1 := by
   -- The archimedean part of `det (1, k)` is `1`, and the tame part is trivial at every place.
   ext

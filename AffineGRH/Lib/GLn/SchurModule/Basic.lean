@@ -460,7 +460,7 @@ lemma fockPairing_linSubst {σ m R : Type} [CommRing R] [Fintype m] (z : Matrix 
   -- A factor `X i` of `f` moves across the Fock form as `pderiv i` (`fockPairing_mul_X`), and
   -- both sides then agree by the chain rule; for constants only the constant terms matter.
   induction f using MvPolynomial.induction_on generalizing g with
-  | C c => simp [linSubst, fockPairing_C, hom_bind₁, -fockPairing]
+  | C c => simp [linSubst, fockPairing_C, MvPolynomial.map_aeval, MvPolynomial.algebraMap_eq, -fockPairing]
   | add p q hp hq => simp [hp, hq, -fockPairing]
   | mul_X p i hp =>
     have h_subst : linSubst zᵀ (p * X i) = ∑ a : σ, z i a • (linSubst zᵀ p * X a) := by
@@ -721,7 +721,7 @@ lemma fockPairing_rowSubst [∀ τ : Φ, DecidableEq (n τ)] (p : MatrixPoly ((�
       aesop (add simp ite_and)
   -- Induction on `p`: multiplication by a variable is adjoint to the partial derivative.
   induction p using MvPolynomial.induction_on with
-  | C a => simp [w, fockPairing_C, hom_bind₁, rowSubst]
+  | C a => simp [w, fockPairing_C, MvPolynomial.map_aeval, MvPolynomial.algebraMap_eq, rowSubst]
   | add p₁ p₂ h₁ h₂ => simp [h₁, h₂]
   | mul_X p j h_p =>
     intro q

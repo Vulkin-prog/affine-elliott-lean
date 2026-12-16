@@ -94,10 +94,23 @@ noncomputable def hyperbolicSpace : Space E (p ⊕ p) (hyperbolicSigns p) :=
           inv := fromBlocks (star ϵ • 1) 1 ((star c * ϵ) • 1) (-star c • 1)
           val_inv := by
             simp [fromBlocks_multiply, ← ext_iff, Matrix.one_apply, ← mul_assoc]
-            grind [star_normNegOne_mul_self]
+            have hc : star c * c = -1 := star_normNegOne_mul_self
+            have he : ϵ + star ϵ = 1 := traceOneAdele_add_star
+            have he' : star ϵ + ϵ = 1 := (add_comm _ _).trans he
+            refine ⟨fun _ ↦ ⟨fun _ ↦ ?_, fun _ ↦ ?_⟩, fun _ ↦ ⟨fun _ ↦ ?_, fun _ ↦ ?_⟩⟩
+            all_goals
+              split_ifs <;> simp [mul_right_comm (star c) ϵ c, hc, he, he',
+                mul_comm (star ϵ) ϵ]
           inv_val := by
             simp [fromBlocks_multiply, ← ext_iff, Matrix.one_apply, ← mul_assoc]
-            grind [star_normNegOne_mul_self] })
+            have hc : star c * c = -1 := star_normNegOne_mul_self
+            have hc' : c * star c = -1 := (mul_comm _ _).trans hc
+            have he : ϵ + star ϵ = 1 := traceOneAdele_add_star
+            have he' : star ϵ + ϵ = 1 := (add_comm _ _).trans he
+            refine ⟨fun _ _ ↦ ?_, fun _ ↦ ⟨fun _ ↦ ?_, fun _ ↦ ?_⟩⟩
+            all_goals
+              split_ifs <;> simp [mul_right_comm c (star ϵ) (star c), hc', he, he',
+                mul_comm (star c) ϵ] })
     gram_point := by
       refine gram_mkAdelicGL ?_ ?_
       · simp [signMatrix, fromBlocks_conjTranspose, fromBlocks_map, fromBlocks_multiply, ← ext_iff,
@@ -105,7 +118,14 @@ noncomputable def hyperbolicSpace : Space E (p ⊕ p) (hyperbolicSigns p) :=
         grind
       · simp [fromBlocks_conjTranspose, fromBlocks_map, fromBlocks_multiply, ← ext_iff,
           Matrix.one_apply, ← mul_assoc]
-        grind [star_normNegOne_mul_self] }
+        have hc : star c * c = -1 := star_normNegOne_mul_self
+        have hc' : c * star c = -1 := (mul_comm _ _).trans hc
+        have he : ϵ + star ϵ = 1 := traceOneAdele_add_star
+        have he' : star ϵ + ϵ = 1 := (add_comm _ _).trans he
+        refine ⟨fun _ _ ↦ ?_, fun _ ↦ ⟨fun _ ↦ ?_, fun _ ↦ ?_⟩⟩
+        all_goals
+          split_ifs <;> simp [mul_right_comm c (star ϵ) (star c), hc', he, he',
+            mul_comm (star c) ϵ] }
 
 variable {E p}
 

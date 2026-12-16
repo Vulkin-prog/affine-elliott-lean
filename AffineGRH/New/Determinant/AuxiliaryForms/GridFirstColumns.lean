@@ -146,6 +146,7 @@ lemma diagonalPeriodForm_formRep (D : Data P) (ϑ : D.MFoldTwist) {j : ℕ} {hj 
     have hγ' : γ' ∈ (gridSpace 0 true j j).Γ := by
       simp_all [γ', gridSpace_diag hj, mem_Gamma_iff_range, Space.reindex, Space.sum, ← map_inv,
         reindex_equiv (D.gridDiagEquiv j), -coe_units_inv, -RingHom.mem_range, fromBlocks_multiply]
+      exact ⟨1, by simp⟩
     have h_mul : ι (γ * x) = γ' * ι x := by simp [ι, γ', ← map_mul]
     simp only [F, h_mul, mul_assoc, y.2.rat_mul _ hγ, φ.2.rat_mul _ hγ']
   have h_cont : Continuous F := y.2.continuous.mul (φ.2.continuous.comp (by fun_prop))

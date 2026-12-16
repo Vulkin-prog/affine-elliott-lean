@@ -1,3 +1,4 @@
+/- Modified for Mathlib 4.37.0 compatibility. See NOTICE. -/
 /-
 Derived from OpenAI, math/lean at 0a7d702ba75db81ba09de7600adeefcd637588c1.
 Apache-2.0. Adapted for Lean 4.35 and the module system.
@@ -213,7 +214,7 @@ theorem gradedPieceProjection_basis (j : ℕ) (i : ι) :
   apply (F.associatedGradedBasis e ω hF).repr.injective
   ext k
   rw [F.gradedPieceProjection_coordinate]
-  by_cases hi : i = k <;> by_cases hj : ω i = j <;>
+  by_cases hi : k = i <;> by_cases hj : ω i = j <;>
     simp_all only [Basis.repr_self, Finsupp.single_apply, ite_true, ite_false,
       map_zero, Finsupp.zero_apply, ite_self]
 

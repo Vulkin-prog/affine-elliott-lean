@@ -1,3 +1,4 @@
+/- Modified for Mathlib 4.37.0 compatibility. See NOTICE. -/
 /-
 Derived from OpenAI, math/lean at 0a7d702ba75db81ba09de7600adeefcd637588c1.
 Apache-2.0. Adapted for Lean 4.35 and the module system.
@@ -217,14 +218,14 @@ theorem coeff_polynomial_dilation (a : R) (P : MvPolynomial U R) (α : U →₀ 
   · rw [Finset.sum_eq_single α]
     · simp
     · intro β hβ hβα
-      simp [hβα]
+      simp [hβα, Ne.symm hβα]
     · exact fun h => (h hα).elim
   · rw [Finset.sum_eq_zero]
     · have hz : P.coeff α = 0 := not_ne_iff.mp (fun h => hα (mem_support_iff.mpr h))
       simp only [hz, mul_zero]
     · intro β hβ
       have hβα : β ≠ α := by rintro rfl; exact hα hβ
-      simp [hβα]
+      simp [hβα, Ne.symm hβα]
 
 theorem homogeneousComponent_polynomial_dilation (h : ℕ) (a : R)
     (P : MvPolynomial U R) :

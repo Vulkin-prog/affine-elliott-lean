@@ -271,7 +271,7 @@ lemma coeff_powerPacking {n m : ℕ} {a : Fin k}
   simp only [powerPacking_apply, expand_polyOfCoeffs, Finset.sum_mul, monomial_mul_monomial,
     mul_one, coeff_sum, coeff_monomial]
   rw [Fintype.sum_eq_single u fun v hv ↦
-    sum_eq_zero fun δ _ ↦ ite_eq_right fun h_eq ↦ hv (h_class v δ h_eq)]
+    sum_eq_zero fun δ _ ↦ ite_eq_right fun h_eq ↦ hv (h_class v δ h_eq.symm)]
   simp [(u (a, 0)).pos.ne']
 
 /-- Let `T` be a Frobenius cycle from the local ring `W` to the field `K` of characteristic `T.p`:

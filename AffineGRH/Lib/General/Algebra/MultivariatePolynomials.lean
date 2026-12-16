@@ -92,11 +92,11 @@ lemma New.coeff_translate_eq_zero_of_mem_vanishingIdeal_pow {K ι : Type} [Field
     {w : ι → K} {d : ℕ} {p : MvPolynomial ι K} (hp : p ∈ vanishingIdeal K {w} ^ d) {γ : ι →₀ ℕ}
     (hγ : γ.degree < d) : (bind₁ (X + C ∘ w) p).coeff γ = 0 := by
   let T : MvPolynomial ι K →ₐ[K] MvPolynomial ι K := bind₁ (X + C ∘ w)
-  have h_origin : vanishingIdeal K {w} ≤ (idealOfVars ι K).comap T := fun q hq ↦ by
+  have h_origin : vanishingIdeal K {w} ≤ (idealOfVars ι K).comap T.toRingHom := fun q hq ↦ by
     have h_const : constantCoeff (T q) = 0 := by simpa [T, hom_bind₁] using hq
     rw [Ideal.mem_comap, ← pow_one (idealOfVars ι K), mem_pow_idealOfVars_iff']
     simpa [degree_eq_zero_iff, ← constantCoeff_eq] using h_const
-  have h_mem : T p ∈ idealOfVars ι K ^ d := le_comap_pow T d (pow_right_mono h_origin d hp)
+  have h_mem : T p ∈ idealOfVars ι K ^ d := le_comap_pow T.toRingHom d (pow_right_mono h_origin d hp)
   exact (mem_pow_idealOfVars_iff' d _).1 h_mem γ hγ
 
 /-- If the polynomials `φ u` vanish at the point `w`, the product `∏ φ u ^ γ u` vanishes at `w` to
@@ -227,8 +227,8 @@ theorem New.exists_le_weight_of_mem_vanishingIdeal_pow {K ι S : Type} [Field K]
     suffices b α 0 ∈ span K (Set.range v) ⊔ J.ker by simpa [b]
     refine New.monomial_mul_bind₁_mem_of_weight_le hκ hg_cost (fun β γ hβ _ ↦ ?_) α 0 le_rfl
     obtain hγ | hγ := lt_or_ge γ.degree d
-    · exact mem_sup_left (b_span β γ hβ hγ)
-    · exact mem_sup_right (b_ker β γ hγ)
+    · exact Submodule.mem_sup_left (b_span β γ hβ hγ)
+    · exact Submodule.mem_sup_right (b_ker β γ hγ)
   have h_span : ⊤ ≤ span K (Set.range (J ∘ v)) := fun y _ ↦ by
     obtain ⟨p, rfl⟩ := J_surj y
     simpa only [Set.range_comp, span_image, ← Submodule.mem_comap, Submodule.comap_map_eq]
@@ -298,7 +298,7 @@ open Algebra Ideal Quotient
 every proper ideal lies in the kernel of some `k`-algebra homomorphism `A → k`. -/
 lemma New.nullstellensatz_exists_le_ker {k A : Type*} [Field k] [IsAlgClosed k] [CommRing A]
     [Algebra k A] [FiniteType k A] {J : Ideal A} (hJ : J ≠ ⊤) :
-    ∃ φ : A →ₐ[k] k, J ≤ RingHom.ker φ := by
+    ∃ φ : A →ₐ[k] k, J ≤ RingHom.ker φ.toRingHom := by
   -- The quotient by a maximal ideal `m ⊇ J` is a field, finite over `k` (Zariski's lemma), so it
   -- embeds into the algebraically closed field `k`.
   obtain ⟨m, hm : m.IsMaximal, hJm : J ≤ m⟩ := J.exists_le_maximal hJ
@@ -321,22 +321,22 @@ vector along the fibre kills `I`), then `I` generates `ker x` near `o`: some `b`
 has `b * ker x ⊆ I`. -/
 lemma New.exists_mem_colon_of_tangent {V S k : Type*} [CommRing V] [CommRing S] [Algebra V S]
     [FiniteType V S] [Field k] [Algebra V k] {x : S →ₐ[V] V} {o : S →ₐ[V] k}
-    (ho : (ofId V k).comp x = o) {I : Ideal S} (hI : I ≤ ker x)
-    (h_tan : ∀ w : S →ₐ[V] k[ε], (∀ s : S, (w s).fst = o s) → I ≤ ker w → ∀ s : S, (w s).snd = 0) :
-    ∃ b ∈ I.colon (ker x), o b ≠ 0 := by
+    (ho : (ofId V k).comp x = o) {I : Ideal S} (hI : I ≤ ker x.toRingHom)
+    (h_tan : ∀ w : S →ₐ[V] k[ε], (∀ s : S, (w s).fst = o s) → I ≤ ker w.toRingHom → ∀ s : S, (w s).snd = 0) :
+    ∃ b ∈ I.colon (ker x.toRingHom), o b ≠ 0 := by
   -- Otherwise the point `P` under `o` is in the support of the finite module `M = ker x / I`, so
   -- `M` has a non-zero functional `l` with values in the residue field of `P`. Composed with the
   -- projection `a ↦ a - x a` onto `ker x`, it is a tangent vector at `o` that kills `I`; by
   -- `h_tan` it vanishes, so `l = 0`.
   algebraize [x.toRingHom]
   let P : PrimeSpectrum S := PrimeSpectrum.comap o.toRingHom ⊥
-  let M : Submodule S (S ⧸ I) := Submodule.map I.mkQ (ker x)
+  let M : Submodule S (S ⧸ I) := Submodule.map I.mkQ (ker x.toRingHom)
   -- `V` is finitely presented over `S` via `x`, so `ker x` is finitely generated
   have : Algebra.FinitePresentation S V := of_restrict_scalars_finitePresentation V S V
-  have : Module.Finite S (ker x) :=
+  have : Module.Finite S (ker x.toRingHom) :=
     .of_fg (ker_fG_of_surjective (ofId S V) fun v ↦ ⟨algebraMap V S v, x.commutes v⟩)
   by_contra! h_colon
-  have h_le : I.colon (ker x) ≤ P.asIdeal := h_colon
+  have h_le : I.colon (ker x.toRingHom) ≤ P.asIdeal := h_colon
   have hP : P ∈ support S M :=
     mem_support_iff_of_finite.2 (I.annihilator_map_mkQ_eq_colon.trans_le h_le)
   obtain ⟨l, hl⟩ : ∃ l : M →ₗ[S] P.asIdeal.ResidueField, l ≠ 0 := by
@@ -373,13 +373,13 @@ lemma New.exists_mem_colon_of_tangent {V S k : Type*} [CommRing V] [CommRing S] 
       map_zero' := by simp [D, ϖ, ← ZeroMemClass.zero_def]
       map_add' s t := by simp [D, ϖ_add, TrivSqZeroExt.ext_iff]
       commutes' r := by simp [D, ϖ_const, algebraMap_eq_inl'] }
-  have w_ker : I ≤ ker w := fun s hs ↦ by
-    simp [w, D, ϖ, ← ho, mem_ker.1 (hI hs), eq_zero_iff_mem.2 hs, ← ZeroMemClass.zero_def]
+  have w_ker : I ≤ ker w.toRingHom := fun s hs ↦ by
+    simp [w, D, ϖ, ← ho, (show x s = 0 from mem_ker.1 (hI hs)), eq_zero_iff_mem.2 hs, ← ZeroMemClass.zero_def]
   have D_zero (s : S) : D s = 0 := by simpa [w] using h_tan w (by simp [w]) w_ker s
   -- on `ker x` the map `ϖ` is the projection onto `M`, and `κ` is injective
   refine hl (LinearMap.ext ?_)
   rintro ⟨_, q, hq, rfl⟩
-  simpa [D, ϖ, mem_ker.1 hq] using D_zero q
+  simpa [D, ϖ, (show x q = 0 from mem_ker.1 hq)] using D_zero q
 
 end TangentNakayama
 
@@ -411,7 +411,7 @@ lemma New.Variety.IsAbsIntegrallyClosedLocal.multivariate_hensel {A : Type*} [Co
   let origin : MvPolynomial ι A →ₐ[A] ResidueField A := aeval 0
   have origin_eq_zero {q : MvPolynomial ι A} (hq : q.coeff 0 ∈ maximalIdeal A) : origin q = 0 := by
     simpa [origin, constantCoeff_eq] using hq
-  have hker : Ideal.span (Set.range (X - p)) ≤ RingHom.ker origin :=
+  have hker : Ideal.span (Set.range (X - p)) ≤ RingHom.ker origin.toRingHom :=
     Ideal.span_le.2 (Set.range_subset_iff.2 fun i ↦ origin_eq_zero (by simpa using hp i 0))
   have hjac : origin.mapMatrix Z.jacobiMatrix = 1 := by
     ext i j
@@ -426,7 +426,7 @@ lemma New.Variety.IsAbsIntegrallyClosedLocal.multivariate_hensel {A : Type*} [Co
   let π : Away Z.jacobian →ₐ[A] ResidueField A := liftAlgHom Z.jacobian hunit
   -- Near that point the algebra is standard étale, given by a monic `P.f` and a `P.g` to invert.
   obtain ⟨f, hf : π f ≠ 0, ⟨⟨P : StandardEtalePresentation A (Away f)⟩⟩⟩ :=
-    IsEtaleAt.exists_isStandardEtale (R := A) (.comap π ⊥)
+    IsEtaleAt.exists_isStandardEtale (R := A) (.comap π.toRingHom ⊥)
   -- As `π f ≠ 0`, `π` extends to `Away f`; the image of `P.x` is a root of `P.f` with `P.g` a unit.
   let π' : Away f →ₐ[A] ResidueField A := liftAlgHom f (.mk0 (π f) hf)
   obtain ⟨hroot, hg⟩ : P.HasMap (π' P.x) := P.hasMap.map π'

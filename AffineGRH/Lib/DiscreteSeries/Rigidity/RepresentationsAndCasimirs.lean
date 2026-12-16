@@ -283,7 +283,7 @@ theorem self_mem_filtration : x ∈ ρ.filtration ε x s :=
 @[local simp]
 theorem E_mem_filtration_succ (hy : y ∈ ρ.filtration ε x s) :
     ρ.E a b y ∈ ρ.filtration ε x (s + 1) :=
-  mem_sup_right (mem_iSup_of_mem a (mem_iSup_of_mem b (mem_map_of_mem hy)))
+  Submodule.mem_sup_right (mem_iSup_of_mem a (mem_iSup_of_mem b (mem_map_of_mem hy)))
 
 /-- For ε_a = ε_b, every step M_s of the filtration is stable under E_ab. -/
 theorem E_mem_filtration (hy : y ∈ ρ.filtration ε x s) (h_sign : ε a = ε b) :

@@ -514,9 +514,10 @@ lemma locallyConstant_mem_of_indicator {Λ : Type*} [AddCommGroup Λ]
       indicator (const (PrimeSpectrum A) a) (h_clopen a) := by
     ext x
     -- at `x` only the term of `a = y x` is non-zero
-    change evalAddMonoidHom x y = evalAddMonoidHom x _
+    let ev := FunLike.evalAddMonoidHom (LocallyConstant (PrimeSpectrum A) Λ) x
+    change ev y = ev _
     rw [map_sum]
-    simp [Set.indicator, ← h_fiber_eq]
+    simp [ev, Set.indicator, ← h_fiber_eq]
   rw [h_sum]
   exact sum_mem fun a _ ↦ h a (e a) (he_idem a)
 

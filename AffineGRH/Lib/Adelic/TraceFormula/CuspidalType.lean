@@ -195,7 +195,7 @@ lemma convIndicator_mapDomain_liftResidue [hw : IsConjApart w]
     have h_iff : (liftResidue s).1⁻¹ * k.1 ∈ levelOf w ⊥ ↔ s = stdLevel.reduceFamily w k := by
       rw [← Subgroup.coe_inv, ← Subgroup.coe_mul, coe_mem_levelOf_bot, map_mul, map_inv,
         reduceFamily_liftResidue, inv_mul_eq_one]
-    simp [convIndicator_single, Finsupp.single_apply, h_iff]
+    simp [convIndicator_single, Finsupp.single_apply, h_iff, eq_comm]
 
 /-- For places `w i`, none conjugate to another or to itself, the test function `convIndicator` of
 an element of the group algebra of their finite groups, lifted by the section `liftResidue` of

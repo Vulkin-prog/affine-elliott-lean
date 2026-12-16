@@ -146,7 +146,7 @@ lemma MonoidHom.IsGeneratorModKer.exists_mul_eq {Γ A : Type*} [Group Γ] [Topol
   have h_closed : IsClosed (↑(κ.ker ⊔ (zpowers γ).topologicalClosure) : Set Γ) := by
     simpa [normal_mul] using h_ker.mul_right_of_isCompact (isClosed_topologicalClosure _).isCompact
   have h_top : κ.ker ⊔ (zpowers γ).topologicalClosure = ⊤ :=
-    hγ _ h_closed le_sup_left (mem_sup_right (le_topologicalClosure _ (mem_zpowers γ)))
+    hγ _ h_closed le_sup_left (Subgroup.mem_sup_right (le_topologicalClosure _ (mem_zpowers γ)))
   exact mem_sup_of_normal_left.1 (h_top.ge (mem_top g))
 
 /-- If γ generates Γ modulo the kernel of a continuous character κ with values in ℤ_ℓ^×, then

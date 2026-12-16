@@ -1,5 +1,5 @@
 {
-  "ordinary_sha256": "7b6126175e964cc9cd966ff9009baecddb49ec28442af18ada70512543851c00",
+  "ordinary_sha256": "4d783e2ec09eb89d83205470f40b7b2752c210bae8f8ad94a968ace94c02e3cb",
   "modules": {
     "Lib.Adelic.Adeles.AdditiveCharacter": {
       "sha256": "c4c3e069fb9f8c8f67f7d1f3e67c841f91eff895efa56ac687ecb2d9c7a27d27"
@@ -99,7 +99,7 @@
       "sha256": "a2c4b3cd8f90fd9ae5c99e42b54530510715660d753da52875c33dfa96e79af9"
     },
     "Lib.Adelic.TraceFormula.CuspidalType": {
-      "sha256": "d2238d5c9f3830433f8964d9b6158657a8c8bf4df64ec9e475e8781f2fb39c5c"
+      "sha256": "6bd73d0db018437e23bf2acff92f27a3d21a93b84ff8b041d5923721e7d82153"
     },
     "Lib.Adelic.TraceFormula.FibreIntegral": {
       "sha256": "8fd1480d0fe340d20c818017bb263cd291a27c1950cf9f9a4960a071ca66768c"
@@ -168,7 +168,7 @@
       "sha256": "433263ec7a4d4cc04a0e35f20992ed650277ead85424d0861616aa233d1477cb"
     },
     "Lib.Adelic.Witt.WittTheorem": {
-      "sha256": "6deda562942228fdaa4172e6cc549417efc61229eeb335006317eba7aa39a6e4"
+      "sha256": "88f298ee600a7bbf556fe2f55813875cb4eeb3b278b6608861b70fd203c6f7b7"
     },
     "Lib.Analytic.DirichletTheta": {
       "sha256": "6ef90a70eed52def972fb9a05178ee4772e48de911c756b8231682c734875461"
@@ -312,10 +312,10 @@
       "sha256": "928c8feea38d7477f129909b7c360db379f83f04d4625093ffa702d345a341b4"
     },
     "Lib.ClassField.Global.AlbertBrauerHasseNoether": {
-      "sha256": "ebf73a8e40284df71fd08b3228cd63c15a0eb3ed8a9a555df119cc67a0a0501b",
+      "sha256": "e9d6bb9fa2bb51ed8c26d12ca333fb7e17d17a28ca6baec411c5f973ec2ff446",
       "replace_lines": [
         [
-          716,
+          719,
           1,
           "        (pairMapH2 (.mk (inclusion U.normalCore_le) (continuous_subtype_val.subtype_mk _)) .id (fun _ _ ↦ rfl)) ((unitsModule Γ).resH2 U α) := by\n"
         ]
@@ -328,16 +328,16 @@
       "sha256": "1015e51bdbe3fbbfe6cbb0ad0a1762a1b803eb2fb5350ef448b626f19af849f8"
     },
     "Lib.ClassField.Global.CMSplittingCharacters": {
-      "sha256": "812a02c84e2faa612e8972b245a9244c2ba477b03896f01a12133df38d4b3b29"
+      "sha256": "3e5dcd6e7082f777d095472ebb5d407c5ff2a236af664ec8215323d16dfc1120"
     },
     "Lib.ClassField.Global.Chebotarev": {
-      "sha256": "7141ff2eea04b8edb0e4deee9b6ff2f68de284ced326739a106aaaa9df05e75d"
+      "sha256": "e32cf409cf03b6486d410ea8b8feb96462d5203a0cb2316ea03d8b88745bcb68"
     },
     "Lib.ClassField.Global.ExistenceTheorem": {
       "sha256": "2165df414bcc04cf524e5ee2f846201d2a86a87b3750dcb47b144392fa2b4be9"
     },
     "Lib.ClassField.Global.NormTheorems": {
-      "sha256": "314f499bc9a3c5077b5f8175a29ec3e801b94dd046b2e304924e13ee78f18408"
+      "sha256": "e7b1594ea583f1cc356ea5feaa05ed1d9b4c3725ab9ea9de5dab361b1af8b731"
     },
     "Lib.ClassField.GreenbergWiles.CocycleCounts": {
       "sha256": "8f6b4b435409611c35a0d8f4513948c3cba010d9c78b22c41f9df376022e429a"
@@ -364,7 +364,7 @@
       "sha256": "05e5ec1fbaf6fb743494603904202fad5ced884ba461c6ca9e28f16f2ac43c13"
     },
     "Lib.ClassField.HeckeCharacter.Basic": {
-      "sha256": "59f8d7125c7b5e52a9d83fae84ae78297bd4edcdbf4be0ebff06d7eda3deb65e"
+      "sha256": "4e84d17c704cf5dc0cf5b01245c3ca8da969bc82b153315991aa53b0e974a362"
     },
     "Lib.ClassField.HeckeCharacter.SplitTameCharacters": {
       "sha256": "1f53c2ac96b4dd3fe3bb8a27f6d31bbd99b3cc1dfde4467618fff920b538028c"
@@ -373,7 +373,7 @@
       "sha256": "79674690c09a12db427afec5a3f85b5a64d9b09c73a6f6856b4b684b43de10e6"
     },
     "Lib.ClassField.HeckeCharacter.TameModulus": {
-      "sha256": "a2bb50a5f23399141047bf38dab6c701c703cfb4cf1925c657dfa6107f4e6057"
+      "sha256": "24a84f0d19dc9464d5b7b78cc05053a3a6859baff00eb079696eb98b26bc8bc5"
     },
     "Lib.ClassField.HeckeL.ContinuationAtOne": {
       "sha256": "f9af9b88fe3a54129024a38d98a906141d0c23c4663e22da832266bc0c8a0803"
@@ -414,7 +414,7 @@
       "sha256": "00774db9232efabc86a9e7ecdf22b136443445854d6c06c8dca330989d912756"
     },
     "Lib.ClassField.LocalDuality.KummerFiniteness": {
-      "sha256": "791c6e4fb2e69f2549223eb075d34921b632442a606f106766b7135fa98a2e95"
+      "sha256": "cc91760022c2a17fbdc5c8873e8317812df7ec0cac3242c4a896df10705fd2d2"
     },
     "Lib.ClassField.Places.DecompositionCompletion": {
       "sha256": "1929da83873d290c33865307bda6e52d30988f8ced9799994f6d85f15f07cd50"
@@ -448,7 +448,7 @@
       ]
     },
     "Lib.Cohomology.Etale.Basic": {
-      "sha256": "5c1e64f11ebd053a515b75c8417230b61e729506607998fe7eff6cc4bdbbd2ef"
+      "sha256": "986751c6e84705058192ffdab564e246fe37961837759c01e64ebc67744449b8"
     },
     "Lib.Cohomology.Etale.BijectiveComparisons": {
       "sha256": "18474dfdb20e8f04702b84a53d7227ace4a929afe0b7c2310ed95d79943e204a"
@@ -457,7 +457,7 @@
       "sha256": "5b921731752cbd9c1d97f6571ecea4d7262992c4af0e8f25f7914eece25eef37"
     },
     "Lib.Cohomology.Etale.EllAdicCohomology": {
-      "sha256": "2c733af505b37a325e6f0616785fc2ee0b5417ccee2bd95eec4b371688a3d3b3"
+      "sha256": "7cbbeb59e112b907631e75c50e5078164076e3ee20ad419b406e547b45628726"
     },
     "Lib.Cohomology.Etale.FilteredLimits": {
       "sha256": "8676bca6dfa3ce23b7b9ed293d7bd01b241f3eacec449aa2cd00e9715e26093c"
@@ -472,16 +472,16 @@
       "sha256": "c453f38b2c921d2a80f1e97412fac24a39a49246d11e3915a95cd28223346d8c"
     },
     "Lib.Cohomology.Hodge.DepthVanishing": {
-      "sha256": "62e9966acd360d00f64f8c029b9ffcfcc1f09fe0d7fe07eca9d4d2eaeaa3a0f7"
+      "sha256": "521cd810afa04cecb5c80cb28ca64171fa5faed448223897c4b1a4b586799caa"
     },
     "Lib.Cohomology.Hodge.DiagonalClass": {
       "sha256": "b4fe42d21107d7bebe5b2ffbe416e9833cde6eef394a176673ff0eab16674151"
     },
     "Lib.Cohomology.Hodge.FixedPointFormula": {
-      "sha256": "5ba7e63ba6a75b875eee797927f4d9529383e5b5acea3241a7662afd5a694907"
+      "sha256": "f8ed4ce41e103249931d6d9ab7285189f81b9501c68e8d78f58deb928359c636"
     },
     "Lib.Cohomology.Hodge.GrothendieckSymbol": {
-      "sha256": "fb71149781995671b9042a130ae805260a9e8a7c90807c6bda741ffbc83f2a38"
+      "sha256": "5da98ecb148deb82b0388acc539a0902e9694319973b98086b2ec1b425149606"
     },
     "Lib.Cohomology.Hodge.Kunneth": {
       "sha256": "446794a82213a4f4b5b8383500bdb054b367ad49ca1ec63248b9e06c06fe4fbc"
@@ -500,7 +500,7 @@
       "sha256": "acc3480665ce54d97208ce94db3331dc14eb86286b5ef06e6ae4001098abd42d"
     },
     "Lib.Cohomology.PointClass.LinearIndependence": {
-      "sha256": "86c0487c812b29e59d759cda62322ed47e4c8522377ea4d64da9ef688ec84601",
+      "sha256": "65e84134827d50017742db6bcc74e876410c1459d52c2ab2df3af0e29978b25d",
       "replace_lines": [
         [
           305,
@@ -510,13 +510,13 @@
       ]
     },
     "Lib.Cohomology.PointClass.NoetherNormalization": {
-      "sha256": "79d9fb1e00fa1262475499a6416ebb7f0abf9f03657b55eab8e1e9763efbbc2e"
+      "sha256": "671ac7aa84cef9ebb0099dddd637cab979ecfa54d2757f015ade8487ffbe0a57"
     },
     "Lib.Cohomology.PointClass.ProjectiveNonvanishing": {
       "sha256": "e50e95051638fc99b67541475f2b961171e87874216a965556b6ef7f421229c3"
     },
     "Lib.Cohomology.PointClass.ProjectiveSpace": {
-      "sha256": "9ce01ae68b96f9580ae7cb4d50ad21370cd5e0b7fd3672619d650e582eb419cf",
+      "sha256": "0c4448f3ffc744027f88d263233d7825ec23f99f47affd6eb31858ce84d2bf17",
       "replace_lines": [
         [
           64,
@@ -554,7 +554,7 @@
       "sha256": "e6c766049780a7f731b93e450eb73d2d7103ab8fb473bf4c6fa55ea438bc66af"
     },
     "Lib.Cohomology.ProperBaseChange.Theorem": {
-      "sha256": "7f8417dbd6e59aeef1793714ac43f49702f412d0e06b50e1e2a8147ff3f53c18",
+      "sha256": "63f90e0e92460592f41667e840b0e955f9b6d1c6fd6be0eddb4e376f47267072",
       "replace_lines": [
         [
           148,
@@ -572,7 +572,7 @@
       "sha256": "e47ac4b1ac23757c2f55079e27a283a30dcef85592a41bc0e269a40549985100"
     },
     "Lib.Cohomology.TorsionTheories": {
-      "sha256": "e53531bf2ab5cb96fdf01ac043eeb3dcd653461a532d61b71c222a2b83069383",
+      "sha256": "38274f06f199f6e88454048a5921a161e1d7cae532ec4732157bbd1dfa8caa2d",
       "replace_lines": [
         [
           455,
@@ -664,10 +664,10 @@
       "sha256": "d8850878cdb90dace57dbd85741ab1e016ad36fb070a7bda19efbe3a55cb891d"
     },
     "Lib.DiscreteSeries.Character.WeylCharacterFormula": {
-      "sha256": "b111a34cb8e4060fb277b8dcdcad258151129cb231f78ce5d0eaf7be4c9ce544"
+      "sha256": "f830ef22c427403c75078178230b19d64162bfb32fb6d4047496239b345f8ee5"
     },
     "Lib.DiscreteSeries.CuspKernel": {
-      "sha256": "970dc34273cafb0172d644e7e70b61947afee6cc216c6f54418394fe0f56f9d1"
+      "sha256": "7f8245d00830df8f3ddf95956f8fa82ce9c3b50432b7decf6e46781fd90c5a85"
     },
     "Lib.DiscreteSeries.FlenstedJensen.CasimirEigenfunction": {
       "sha256": "6c6f25bdc1dac459dad4cc913d8a5d6a0a94b5417cf9f257c8c6eeeeff91c068"
@@ -685,7 +685,7 @@
       "sha256": "b9047b714200f7525c5dcd2c227d855cecfde9e1f37a623b96ec0a0a4b1a3ded"
     },
     "Lib.DiscreteSeries.FlenstedJensen.SquareIntegrability": {
-      "sha256": "c169a97e4c8865fc4552a502b7ec927ec00f595d8a7aa1d409996384b001c204"
+      "sha256": "a42c579278ca6bb8b891b08b80026751bd9bf0e13da1b05d73a72eb9a5bb8929"
     },
     "Lib.DiscreteSeries.Haar.CayleyChart": {
       "sha256": "2fbc2deeffc9b86065d5506b6f8058b4c768a2bed185450928d6640c805eb405",
@@ -733,7 +733,7 @@
       "sha256": "3087124ffcbc8102d8d70d3c9f061fbd2a6b0030ad96eb4c820276a3ac1a0c13"
     },
     "Lib.DiscreteSeries.Rigidity.RepresentationsAndCasimirs": {
-      "sha256": "267df24d5ec6a847f97002b494643f0b65da2a48df58d6d3cc51527252c0e875"
+      "sha256": "bc45d8794078752bbeff8057640776b8b55406cdbedc2bebd1d00383a0b90a23"
     },
     "Lib.DiscreteSeries.Theta.BlockRule": {
       "sha256": "f25f4cdcaea7b8cae191062c4532e695e8372bd4ddda802f8659b4a931994680"
@@ -760,22 +760,22 @@
       "sha256": "2476fdfe845346c30f81caa4f5971e937adef5c4948d1a1cf4aebe4d8683e793"
     },
     "Lib.GLn.SchurModule.Basic": {
-      "sha256": "bc0f200066354f10a57af1d84df9defa67d677673fdc0bd401c07ab981ecd7af"
+      "sha256": "0b47ecbd041d37394c6442b826bb51c6ddcba41030ac74bef918c26a19004a93"
     },
     "Lib.GLn.SchurModule.GramMatrix": {
-      "sha256": "7b1e7d731738457232fa26df61bf00e833fe2e53a79fab83b7846422b3236a77"
+      "sha256": "6c98d87733172cfa27c72d9b9ee1b42d3c513c842ab08d4370bd94c34d4a4789"
     },
     "Lib.GLn.SchurModule.LeadingRows": {
       "sha256": "764055bc4c2489782623c1116c2586cca7fc11abf032cc1c2ca3f6449b8a239f"
     },
     "Lib.GLn.SchurModule.MinorBasis": {
-      "sha256": "6032b7039cc289c0bac02e28c09a983f78c2bf9eacbff3801224a144d670d29d"
+      "sha256": "e3facd5fad27dd4581722353047fc98280a16f552a9fff33834a5309de8402be"
     },
     "Lib.GLn.SchurModule.Polarisation": {
-      "sha256": "e0a399c2b794bab48abf95cd2d38767ad3cc6232e740f7891a14bc40860d0046"
+      "sha256": "d167fc53e2ef1b8fcb78b4480a31f4b168d90fe6a35b8dd7cd63cecd18b11ac3"
     },
     "Lib.GLn.SchurModule.SchurMatrix": {
-      "sha256": "d739ab39bff7d7be6ab63f4d913ccd5b48f4ebf5464e191c91beb26eb3af56fe"
+      "sha256": "a1743e021be561cb1586197eca255e957d306671a269bd036c647abb7eb9e4fe"
     },
     "Lib.GLn.SchurModule.SchurNorm": {
       "sha256": "3046fb8c89cfeb15ff8c848716a4c011a03ffe1ddf16922579a03a5fe9b8c6b3"
@@ -835,7 +835,7 @@
       "sha256": "8a9f43af32e38f1470cbbe943a769b1224316c97cf167cb7654a7a0a1f97dfd9"
     },
     "Lib.GaloisRep.Main.AllRanks": {
-      "sha256": "b84a7ecb1f924bf9bce0e9edebdbd16203032974e1b1b607ca355b6acb598e52"
+      "sha256": "739dc07f3a12940a4c44cd1cd0dc14347799b808ae2ff90b0b83872eb84a7522"
     },
     "Lib.GaloisRep.Main.AttachedRepresentations": {
       "sha256": "b9ecf240249785fe5866919885f81ad75e005c2593c520cd34805e2ee9279436"
@@ -880,7 +880,7 @@
       "sha256": "0a286101a43562885cfbc063d0e3d03a264d6baaa2960e1959fdc51709b3cb0f"
     },
     "Lib.GaloisRep.WeightCongruence": {
-      "sha256": "71fbf4d7d6bb12675c96e48f533d173559d041de8f6d9454fdce0c175ec3b338"
+      "sha256": "4c46a4a197efda1bb22f94b1a50d86a4bf31bfa883c7bfbc5bf624c044d48285"
     },
     "Lib.General.Algebra.AbsIntegrallyClosed": {
       "sha256": "10d54686c6df5a04fd5559eede05658c3465d8ba3efffa64b9c5dc4e09a05dd8"
@@ -896,7 +896,7 @@
       ]
     },
     "Lib.General.Algebra.BlockFittingBound": {
-      "sha256": "08177426900196b08ed43e46bf04d3553e283efc3f7cf0bdf8f81e946b632ebb"
+      "sha256": "85fbdb23776ba2337c6fbd43c5e511db9f61e65f7c85edf7c38b39672334db90"
     },
     "Lib.General.Algebra.CartanMap": {
       "sha256": "ff7afb2b99a93fcb13a3bf3b1cfff8a587f2d414b36bdb140501fd73ae09b1a4"
@@ -905,7 +905,7 @@
       "sha256": "9966a022b8c902464e77c704db0ba56b0088dc9ae4b6a4780066f45efe3b1f1f"
     },
     "Lib.General.Algebra.FittingIdealsAndLengths": {
-      "sha256": "c3b3e8878f5dbdd1eea0411b16ed62684cce5f308a2bee767821e355d9c3eb9b"
+      "sha256": "bddbd0b8100f224c0d07c0364ad78cd439defc7b1b13acf3f1d2be0a0d6a82ec"
     },
     "Lib.General.Algebra.IntegralPowerSeries": {
       "sha256": "8203eee2274ad7342e4940daecd00ee527057d13797c52f97679f582aabe2cb2"
@@ -917,10 +917,10 @@
       "sha256": "11e9cbc78aaefd74eb3c578c15c11da3cb165cdfadfcc6eab361fe64b01f4d34"
     },
     "Lib.General.Algebra.MultivariatePolynomials": {
-      "sha256": "631353f136d7485e4421563e9a605d7d91839e5abeaaba59c0d929195ea52d89"
+      "sha256": "8638979947665723f8940fb66cb73744c885b0d1b63cfb8b547676f147a33d78"
     },
     "Lib.General.Algebra.PerfectAlgebras": {
-      "sha256": "762eefe4bf2acfaf98aff36bfd75e58969c0bbce501027a0dc20b3829f56e19d"
+      "sha256": "a711f5c325cf4f149b1a5cd16784fa7402f2a20608fef12c344735f73fd9f86e"
     },
     "Lib.General.Algebra.ResidueSums": {
       "sha256": "1d77008f7718ecda89599f525483bfb72a30eecb50bac85cc47264da35fbf844"
@@ -960,16 +960,16 @@
       "sha256": "fffd491629afe0b90698b9462eb9e2cd4f9eb60fafaf6781cb26ed75cac1c94d"
     },
     "Lib.General.Combinatorics": {
-      "sha256": "cc70d6244327af6d4a1a4b1674180f6979d64bcedfe85aca0633225313dcee83"
+      "sha256": "a34388f6559bdcd127a34c5a89eb0d98f6b047f560bbad4de0c70fa167768adb"
     },
     "Lib.General.Geometry.DenseComplexPoints": {
-      "sha256": "590b9de2b2976182481131c3f29b237f371cff190a1995dad6305304dec3bc39"
+      "sha256": "563f9eed13cd3defb5d064b4f68ad4f27b22067046e6fbd397a89a4d1c4b7fde"
     },
     "Lib.General.Geometry.EtaleCharts": {
-      "sha256": "674180b001b7c59ea8f4f9adf708c53f09bcf882d29faf4b670ca290794987ca"
+      "sha256": "09275015ffd8ccc700557b0786ed91e7652397cee3ec5e64f4a4a31508526f5e"
     },
     "Lib.General.Geometry.GaloisCovers": {
-      "sha256": "1c97b0c4fbe1c5cf2d5625e952d388b631faf0ab0ecc3bf38e96ca580536bc05"
+      "sha256": "deff4c4631a7ab7a85e36af3c5befeae4d5936aee3b1a75e15ec5f2bb9534b56"
     },
     "Lib.General.Geometry.GeometricPoints": {
       "sha256": "c0a504079ab1d961ac0bc032008f0c508a9679b3cbac795b4c79d1f6936a6f09"
@@ -978,7 +978,7 @@
       "sha256": "d6fe1e43b89547e8261012961fa13302fb42f0a46211baeebc7fa5ff40d7a580"
     },
     "Lib.General.Geometry.PointsOfProperSchemes": {
-      "sha256": "331ad051ddcafb67ac96e791729e325dae98de8579dc39dfd8565b4b6af8e526"
+      "sha256": "720b35e00ee245540d9941a51992f39385035dd85892efff0dd18e111a7bec87"
     },
     "Lib.General.Geometry.ProjectiveSpace": {
       "sha256": "0da162ba5d5cb896893636c41f3b4a003c1fcb69d61217d476e8192ff46e0d0f"
@@ -1033,7 +1033,7 @@
       "sha256": "c1dca25efc3eee28c07441de42de0aea777487c398123a5017796cbc8c9232a4"
     },
     "Lib.General.LinearAlgebra.MatricesNearIdentity": {
-      "sha256": "d660dffe3d9481f0e928402f0a592af2bbed46d2017fa9c031c3b7d37c271a5c"
+      "sha256": "7905adbe9dd5569b8b340ee9c4dd087128184fb45667bc9299f9bc93305b0ba0"
     },
     "Lib.General.LinearAlgebra.MatrixNormBounds": {
       "sha256": "464fcd688fbd67a6547cb977f3788edf064e99cf107d26cc1f56dfae1fe24074"
@@ -1119,10 +1119,10 @@
       "sha256": "edbf32244b0326ab31434f85873f7f91fd453411bdebc6592b0ec99124588a33"
     },
     "Lib.General.Topology": {
-      "sha256": "e307c15dfe474056764cb47f3882141725049cab6a93614fbc75e88946b53b6b"
+      "sha256": "562116ad6998ba29d68761dc3913d9c4d45806c34a17c1b2acdccac47e0c53ef"
     },
     "Lib.LocalGL.Green.CuspidalFunctions": {
-      "sha256": "7097830ecb91cb69b10ca96dc62af9e4c50b3b264230d31da8880f0b5f1231f9"
+      "sha256": "cff4dc17f86bd3db6e57f2a6a760631d8b3cc223d3d06adff96e6612b529b849"
     },
     "Lib.LocalGL.Green.HallAlgebra": {
       "sha256": "c0cfb88c29ceae28ef05e9ad7a0bd99ba86514160006e8528d7d048345fe24b9",
@@ -1135,7 +1135,7 @@
       ]
     },
     "Lib.LocalGL.Green.LabelCharacters": {
-      "sha256": "42301c82332801c1b9abfa1ef1bc0a24b0c04030232f739512dfe990fb7a88b3"
+      "sha256": "3aa82e9f0a6f78f8b7d2ddb013039bb8ef19d422878ce8d8fad807e1fcf556c8"
     },
     "Lib.LocalGL.Green.TauFunctions": {
       "sha256": "0b76582fadefb0cfd66ff7d8cbabe33d709b38f2c9346c88c6672eb26d930f0a"
@@ -1178,7 +1178,7 @@
       "sha256": "2e83e588a97a9995d6ffd35d490aa8ba6f59fa0ae790bdd0f5d84d9ae23d8acd"
     },
     "Lib.PadicComparison.Crystalline.ComparisonMap": {
-      "sha256": "a91f39c5348b9a8688c2ba9fb4b74dfcd14d552ccd63dc247dcef298794b74e1"
+      "sha256": "396ba81b2f41d7d1d99c17119a29219489f628c20c41b999a2f0ecc6d944c898"
     },
     "Lib.PadicComparison.Crystalline.DividedPowerEnvelope": {
       "sha256": "dba906e24a4bf7c93a8035bc9a72df3256bd32aa3e7ba5cb4737c70d3e80db6b"
@@ -1187,7 +1187,7 @@
       "sha256": "341468e45b65a6454ca8518eeb256450b8f082b129a9d987c5297cf574d6fe1b"
     },
     "Lib.PadicComparison.Descent.AlmostDescent": {
-      "sha256": "9b9e86c5b225a8606cd8f26bba544294db6b1ff1624c6ac4c19ee50c6137ace1",
+      "sha256": "ebb1176f3317aa6e485d07b686dea437be7a6ac166e3ff25cbd7206a180d09a5",
       "replace_lines": [
         [
           297,
@@ -1197,10 +1197,10 @@
       ]
     },
     "Lib.PadicComparison.Descent.TestCategory": {
-      "sha256": "8d0a5309165926759d556a95abc54806286a6fdd0702ace209325e7bd3c0c59b"
+      "sha256": "1205dcf114017460cab7c4b3186e6a13815471ee2fe64807ea4175dfe023245d"
     },
     "Lib.PadicComparison.Descent.TestCovers": {
-      "sha256": "d6adb7a1f7dc4f7b1e0024fcb9a38e9e1af5cc7c3e75ab4af06c5b59b2534ee5"
+      "sha256": "2f73b5da30d6d3c3569ae0386f7b5adb7e0249b231d9f1cfdbcb48066f8682ca"
     },
     "Lib.PadicComparison.Duality.GoodPairs": {
       "sha256": "4276183b7b7e87aef2f7ea6cc120bbf665495bc527c6fa2602908f2f39128a6f",
@@ -1213,7 +1213,7 @@
       ]
     },
     "Lib.PadicComparison.Duality.LineIntegration": {
-      "sha256": "a6a4f7d7b4607bcfa7d463ffa3021f8733d08c858d7015c1c00f431bf7f7e963"
+      "sha256": "3a4455c3cf87c2573ba6f56c8ad03b3fa41b333e25bcc1c07ed373d50f74c915"
     },
     "Lib.PadicComparison.HodgeTate.ExtCocycles": {
       "sha256": "6e108845caf1bffea66068677a8f05b6dd2dcb14f2a1cb09b4df49210ea563c7"
@@ -1222,10 +1222,10 @@
       "sha256": "5c81b2c425327f725c97a3877c895d452e45d69399b7ac5bd228596085381280"
     },
     "Lib.PadicComparison.HodgeTate.GenericFibre": {
-      "sha256": "a2786cfc43a5c7d7b23bee95e28a0d529130bf0b68084ab388659998ab32d009"
+      "sha256": "61971f29a20c32ebdbd5f15cebd55fe6801694f5d618ff12f43350dae50e042e"
     },
     "Lib.PadicComparison.HodgeTate.Map": {
-      "sha256": "86bfefb6eed705ed53c4dc10be8f72d3722410321f8fa9dcaa1518f8ac6ac6c3"
+      "sha256": "eca0885ffed4cc7770053329cab02a195bbe6cd4cde9e56dc88c564b8dac2272"
     },
     "Lib.PadicComparison.HodgeTate.PeriodMap": {
       "sha256": "eb926200845c4987697f55d871c5315e1c0316ee4e4adf0b7bba94248b32c772"
@@ -1234,10 +1234,10 @@
       "sha256": "8c620ac46abe55c0158bd5d03cbb61557c691fb6d31b697003ceb3ef98ee30f5"
     },
     "Lib.PadicComparison.Primitive.PeriodCoefficients": {
-      "sha256": "a14402d0e6f70bad203ac7233bffee5a71de04af7c4cf64651e75e2ea46a7303",
+      "sha256": "ff1b0ae4f0b94382dfd46e5878186ccf6d50024479126deafba5104849114bc1",
       "replace_lines": [
         [
-          645,
+          647,
           1,
           "def tiltTheory_support {p : ℕ} [ThePrime p] (Ω : Type) [CommRing Ω]\n"
         ]
@@ -1257,7 +1257,7 @@
       ]
     },
     "Lib.PadicHodge.ArtinSchreierSequence": {
-      "sha256": "ccfb319ea23791a4e8e5c609437c569b71cd2e3dab600a8068a94b6c8212e889"
+      "sha256": "e90bd453f737c96c87b2b13060f942a6e8b9116b42d7b9baded9e0879054ea01"
     },
     "Lib.PadicHodge.BlochKato": {
       "sha256": "6480d94053aa6fed31a0e84b7e81726475ed200baa21c3d5fad4cca8dee5e21c"
@@ -1291,16 +1291,16 @@
       "sha256": "f12b02d2e00c7dbcf7f1aa7abc69e9bcae5f2027e4ecd354b86b6fd2f4686330"
     },
     "Lib.PadicHodge.Kisin.Charts": {
-      "sha256": "96db34ae65a87f928de542d12029542807d835e5f88f419e726822bcbf978de4"
+      "sha256": "be3779ff3ef6f8b50e009395ee0980f7eb179e861c3bece9a5fa0873d16bc6c0"
     },
     "Lib.PadicHodge.Kisin.FrameTheorem": {
-      "sha256": "dd51e37636d550fa75cf5f83660568e23fb951f5a3a5576369fe2cf4c776d092"
+      "sha256": "e2d46728d39a8d4dc02cbfd39e399be58c9ec10d064e65c54db64609fcc9ed16"
     },
     "Lib.PadicHodge.Kisin.KummerChartDeRham": {
       "sha256": "27cf29a977e22b835e693fe7307010b55877752ca02bee20bb1f3cd1604bf1c6"
     },
     "Lib.PadicHodge.Kisin.KummerChartExistence": {
-      "sha256": "652427b2f714bc2bfbf1f6267d84f35c33b3ec61c8397bc2e1890f560cc89d3e"
+      "sha256": "3ad3bbf0ba8751e9fb756e5dbd768d2048ec13bcb31e1d9f984d2af85b9ef673"
     },
     "Lib.PadicHodge.Kisin.Modules": {
       "sha256": "0253d314048d28d9f579918ccf92c12169364e07454a10699fc0484d27c9383f"
@@ -1374,16 +1374,16 @@
       "sha256": "c1d4a6fd7fb25b6f60f432411522a113b20c49a04bbf695fb514ac89b46dda8e"
     },
     "Lib.Shimura.CongruenceRelation.HeckeNeighbours": {
-      "sha256": "b19f8fa90bc2c150183c413d764da4b965be5c9b2fec87e5bc7a6ad9c5736670"
+      "sha256": "f0bad5487e548a4f62bb59b113760afebdeb25aff9292e05e68f3224ea9b35c7"
     },
     "Lib.Shimura.CongruenceRelation.KernelReduction": {
-      "sha256": "786a49094bf71cc9a415af52ef2802b6bae7ead947c08a3816fa13ba2593a94c"
+      "sha256": "b8a05dd838a86ddcd0db07a3d9843b98eb48434c5331f88805b3cb7c236b2af1"
     },
     "Lib.Shimura.Deformation.TangentBound": {
       "sha256": "1b670e0655e509702b9dc227862b149f80e655822fe03f62e8c115f9bfbc978b"
     },
     "Lib.Shimura.Deformation.TangentCount": {
-      "sha256": "fc3f1774363a60cb2ab70154a1957c7751b0a0a30dd1520fa453c03f8fb2cb99"
+      "sha256": "c13f1e1c77951dbc8a15e4026129cdd4c1764af0e7da148ab9101405381380f0"
     },
     "Lib.Shimura.Eigenspace": {
       "sha256": "c8b27bff8264e9436363682d4514f8f986d8dc0f9115755f8e242d66798f879f"
@@ -1410,19 +1410,19 @@
       "sha256": "3eaa8ec692a8730d0ccbf55dd2d5ce4d024b9230ea9288611a5590a1563e51f0"
     },
     "Lib.Shimura.IntegralModel.TowerExistence": {
-      "sha256": "0bba3427f9037d11fbff3734a89e9a1e5dfd93b6a87654c3c24882bd71596473"
+      "sha256": "f5cc42bde13a30ba25043bbf021e27d6024a11d893504f277cb7116f7096672a"
     },
     "Lib.Shimura.IntegralModel.UniversalFamily": {
       "sha256": "0851c5fdbb183c5c713c28b1ae02f804bea4a5eb9feb5f73a6cc9e86014ff40c"
     },
     "Lib.Shimura.ThetaGroup": {
-      "sha256": "5c13a1a4cb5d3bd171287202fee0ae4c3dfd9aeeea648f97f22cae139e024700"
+      "sha256": "48086d7adae4c52fe2e66d87e240221ef50e2e802df069b320734304ff70b014"
     },
     "Lib.Shimura.ThetaModuli.FamilyFromPoints": {
       "sha256": "8f68029cb041128b0c0f53ff9409a15535f35cd006bb9bddc827c3899fa223e7"
     },
     "Lib.Shimura.ThetaModuli.FlatClosure": {
-      "sha256": "6fb8fa001f40b15a822b82fea4160a84a5080175ff6ffa48d918387dcf436e68"
+      "sha256": "4d0b957e8edd4e01bc4c201338d405bcfda5f75da971bac806e6de7ab7f108e9"
     },
     "Lib.Shimura.ThetaModuli.PELThetaTori": {
       "sha256": "da3b1304ff6707f5fd611807cd3203b21910d4bb0386d8fea7c1ba5a02ad9170",
@@ -1447,7 +1447,7 @@
       "sha256": "fb383adfaf906efe6fc678c7dc0867ef29496d6b12abb8a589c72106052d73fe"
     },
     "Lib.Shimura.TraceFormula.DefiniteTrace": {
-      "sha256": "f66abd020615bcf3f9e998bb9c5a5075a1ec738849cfe016bbe15ea31f9018be"
+      "sha256": "94417dc9929569ceae8a2bbebf1afee9852c5e41e74c0f538a8c33b44610faa6"
     },
     "Lib.Shimura.TraceFormula.MarkedDefiniteSums": {
       "sha256": "6cd842509d6b5b5467d34f6e893fd7dbf7001478bc7f57a67e918815c9bfce1f"
@@ -1487,13 +1487,13 @@
       "sha256": "0b0dd650fd87cc6866c743fe14c04d231433801af4c38a3b35c1d665d318c97f"
     },
     "Lib.Shimura.Uniformisation.ModelExists": {
-      "sha256": "cfa75a98bceb2adde6e324add11ada58e5743f9abe371b4a445128d8d11d6145"
+      "sha256": "2355c972e687c7ae74b5a72c9e85b544705d9355c72a269d957aca248aef2614"
     },
     "Lib.Shimura.Uniformisation.TorusModel": {
       "sha256": "b1cc1baa6467d0b9f6a339a4c20ecb5f39bf94a2a6a1ce1198bc49130be244c5"
     },
     "Lib.SiegelWeil.Formula.LagrangianZeroTerms": {
-      "sha256": "49ab5a9048f8091dd54e1a7be97e8ffe46ae7128ae3a52b1c528cf1140cc4460"
+      "sha256": "6c90441f7f57dff76d52ee8a78b03ae67418e8324cd8d3ab59e18e28d1eb3174"
     },
     "Lib.SiegelWeil.Formula.StrongApproximation": {
       "sha256": "3de0ca34f95ecd5e7842f36bd06b3900f67bcb31ba67a2d4848813eb8e284bb6"
@@ -1580,7 +1580,7 @@
       "sha256": "8b7fe47de85a844731dcbbacaeb30b5e1b71939efa0f16075178476e39ee7c6a"
     },
     "Lib.Weil.CompactLift.ThetaKernelDefs": {
-      "sha256": "62effde599ec9157e506ca1036957c57adf3c25a69ae91b510756011d27aeb1f"
+      "sha256": "a4b910c4cda268897c1f8ed9f9b9297eb76bd2628018a187f2599d70b8831d82"
     },
     "Lib.Weil.Construction.AdelicRepresentation": {
       "sha256": "d4d26272e7b073a5291fbc6d110d86f7eee600c1a4a13ef6af26d83c9a8f9006"
@@ -1667,7 +1667,7 @@
       "sha256": "d1dfea53c78849842442a0192f7fc6e5f5f47b9518ff89aa4a88f8aa295257c4"
     },
     "Lib.Weil.Fock.PolynomialVectors": {
-      "sha256": "73ddf1173320dc7f4155ac25f7733646f942967863007362e9bdbccd6448a87f"
+      "sha256": "dcf131f7c056828e221fa7b3dcabe6abeccce601f35fe5b49d6d2388c426ef7c"
     },
     "Lib.Weil.Fock.WeightedNorms": {
       "sha256": "8651eddb1ea58c8dce7006a01db16839b468497b5fc81779116193ff23a11ddb"
@@ -1682,7 +1682,7 @@
       "sha256": "ff6882fe35a8a073c9ea8800fecb3feb528d48535bb1002f36102d8588430f67"
     },
     "Lib.Weil.MixedModel.IsotropicSplitting": {
-      "sha256": "07ba73c1b2a6b8053df0fc6f91df1d32e9c6874ed94a178ae5c7e9ad888a20ab"
+      "sha256": "83b6b089f16e4b17e20d38eab070c714ff8f322f05fdf66367d3db95a5a3607e"
     },
     "Lib.Weil.MixedModel.NamedData": {
       "sha256": "6f33b9b16788ab750c14f214c08f5523654df998fa560ba63d14cff5e3fd3755"
@@ -1816,13 +1816,13 @@
       "sha256": "b65b9c5fc3f5066fc73cc48d6bec3dfb083ec5114ac015b68231f37e66a41d85"
     },
     "New.Congruences.FirstOrder.FittingBlock": {
-      "sha256": "f46afb257c87285c077d23022e1123de552ce6fa95f0564ef017546caafb4530"
+      "sha256": "884c1751e86ef6d17a9785d2603fb53da1149eeebf82c967a98ca325d6040b14"
     },
     "New.Congruences.FirstOrder.HeckeStrings": {
       "sha256": "7e7eb6e599ab81b0d9ca981a409d53bf2cd98682185f78abaf6cd63ba15173f9"
     },
     "New.Congruences.FirstOrder.KummerMaps": {
-      "sha256": "d41cfe64e49e6be23156fe6cae0cf51e25c35cad2003af2d6513733d7c266f62"
+      "sha256": "4a747519bbb5bffe3d13bda1068c78b10a625a6ad6795be39ea3d0a246bbd909"
     },
     "New.Congruences.FirstOrder.OnePrime": {
       "sha256": "0d8faf80fd276ac15712f8b74ade485a179c80ab013cd866b1fdcf19406c04f7"
@@ -1831,10 +1831,10 @@
       "sha256": "61af373a6f8bdac0ed8a9feb2167e4480224695879730f0930f165ddbb281f6a"
     },
     "New.Congruences.FirstOrder.RibetLemma": {
-      "sha256": "a33a4fc97f7ad12abdf4dd43797741f61665e3b5f828e7d5b18fa597673d943a"
+      "sha256": "bd7c371197ba2fdc2efe5ac5b4c05d4fe822bc1331c66bb03229a147cbb760d9"
     },
     "New.Congruences.FirstOrder.RibetMatrices": {
-      "sha256": "9c050524c1f0f04e38697320bcc7fb06445758dfc6dbb2037b75481a5b961541"
+      "sha256": "b7d3078f64dca1fb3950b9bb82817c9b028eb5fb86bbaf0c9feebf21d02436f7"
     },
     "New.Congruences.FirstOrder.RibetMethod": {
       "sha256": "ceed245a4928887eef2ff2426d7f38b953eeee5f5a5cf45c3f24ef8e8438448e"
@@ -2002,7 +2002,7 @@
       "sha256": "39ffc88dc90809074488c6cd6554b510b55d1de09d5482c1d5c1414c20e02746"
     },
     "New.Derivatives.Sharpness.Couplings": {
-      "sha256": "720a2acac18ef806785d53bad6b93eb210f560ed08713fbdf9a4359b7196e4b8"
+      "sha256": "e73c21cea652a72d3788de8b833cbc50ace1cac14af2b910a80937dce301bdf0"
     },
     "New.Derivatives.Sharpness.LeastValuation": {
       "sha256": "11ad58b3b6479e180b4ff8ca7f8650b51cd8c47d3087dda113046f89e2601ea8"
@@ -2047,7 +2047,7 @@
       "sha256": "d834143d61f6fb9bf2ea44bad47853b9f3b5f8c77909888d435d15e1f94f85ce"
     },
     "New.Determinant.AuxiliaryForms.GridFirstColumns": {
-      "sha256": "b3441a531189f5acda5f5a0a39db634e9d000daea2915c337951a5201e16fea0"
+      "sha256": "e06ee8a9ed98005cbdcf62de6764eda4c5c6fe55c50c1fd2e20fd014e624c164"
     },
     "New.Determinant.AuxiliaryForms.GridPaths": {
       "sha256": "946115eb176536da698abd408edad10d5220f67edde950424d2edba2c38a50e2"
@@ -2107,7 +2107,7 @@
       "sha256": "bf8bf542bda16ffa09948e13928b82c60b15b8f28c65b791aa2014aff15723f9"
     },
     "New.Determinant.Exchange.RealVectors": {
-      "sha256": "9daf0771908eed766a724407d851e4db55bd4d23b66d93f0570ee3f15b2958bd"
+      "sha256": "ca9cb5f7fc4a180a3e480b988e1a458c831c943aab5cdad0c09375081997fe4e"
     },
     "New.Determinant.Exchange.RemovingPlanes": {
       "sha256": "28f4ee136235215ef369bec687ef4dde7aec412e357cae1cab4907820c79168c"
@@ -2188,7 +2188,7 @@
       "sha256": "cca45f0bca81d229af662051d356e94ce896cb993d0feafaf3dfcdf79112bb0c"
     },
     "New.OneLift.HeckeValues.CharacterLift": {
-      "sha256": "39a3da8c663dd94174f60c0affa8fbfad1ae79065ad2ec17797462c7ea23922e"
+      "sha256": "de75385f9adba84a22b88e013f629fe4637f6246b4a04eabfb0849fb8c1abd55"
     },
     "New.OneLift.HeckeValues.CharacterLiftNorm": {
       "sha256": "8afd90b920a1c8c857f28524a96a361d64605651c3b8134f3a814229e75e053e"
@@ -2302,13 +2302,13 @@
       "sha256": "260f662e6d512ad657df27b4a940bd0235f7f7ec8f4a4177ccc416d4920883a2"
     },
     "New.Spanning.Bessel.Basic": {
-      "sha256": "fb66fe000a9e71d30397dadcc4f21d1d544256483a708a3bc98d69c329e027e1"
+      "sha256": "f6c3c47db79778ac2bb9738cd2694b75cafa4db94e770d5902eeef4497c5fe46"
     },
     "New.Spanning.Bessel.CutTailBound": {
       "sha256": "84a018d617c37fc3aa87bcfdf72bd4ed2e296a401c73ec1150ca1c5cccbebf99"
     },
     "New.Spanning.Bessel.FillingData": {
-      "sha256": "817cf1443a62fa15795d96133ceb2cc2c66d7520b63fd0ee4ad37f671dcb5418"
+      "sha256": "99c900985dcfdc1ea8391298dc86a10c2542fca5beab3304a6f6884040321079"
     },
     "New.Spanning.Bessel.GramSection": {
       "sha256": "2bbb9f1a4ec579f3507dcff57b780a82ce6358de5fb201878a0e7b31eb9ddbc4"
@@ -2512,7 +2512,7 @@
       ]
     },
     "New.Spanning.RemainingTerms.OrthogonalLifts": {
-      "sha256": "20dd15f5ffa97db65bb06d3f609c3f14befd2c8845f2a9a670e0b003b42e055c"
+      "sha256": "7cd0bab3bfd4cf6c182681b25e88b9647e8065f2b7e8d25fb72b401d8f99899d"
     },
     "New.Spanning.RemainingTerms.SchurOrbit": {
       "sha256": "fb9407f1b14e6eb30c03703dbe260a744fc38df8f5ba3243eb925bf6d2eb5d9d"
@@ -2536,7 +2536,7 @@
       ]
     },
     "New.Spanning.RemainingTerms.Size": {
-      "sha256": "25fef4e294d9cae1c30192732fc59f2f62db569c19d2ee50919ca5234783a8cf"
+      "sha256": "2543bb4c0d6c5a722fa22594a2b92c6e629b6f0d228ace7426243d4e0c394c8a"
     },
     "New.Spanning.RemainingTerms.Sum": {
       "sha256": "4418d4ab17ea2f63dee5a834f996997d1d055d5eb1a0457f33e209a8b5a1a21d"
@@ -2641,19 +2641,19 @@
       "sha256": "8476de807736e2006d9b5ea7559f8fdf12892f6a5d1b194ce6d0bd8b32594ca4"
     },
     "New.UpperBound.ElementaryDivisors.AveragingMap": {
-      "sha256": "6721324843035422c5c452392ef7c45533d81cdf207b7f81fd24e4ee3536ff9e"
+      "sha256": "ca3ee0e3fa99549a0b3a35e44078b5139cb0747a15683602eeb43011a62453bc"
     },
     "New.UpperBound.ElementaryDivisors.DefectCount": {
-      "sha256": "edbe11842e0590abc9b0b7d908fcfe38fa58637708042d7c592d2cb314d4d5b8"
+      "sha256": "00925e07b2832be58c11025d6403a58600f178cc38a160ea8d9693b340679f1e"
     },
     "New.UpperBound.ElementaryDivisors.Depth": {
-      "sha256": "7e2f001a7f400425603d77400d1f1032316ec70f0fc6a8cb7dd64ee1f284ded5"
+      "sha256": "5d83a00b7bcc753b14123517bd876bfccf871e0b83304a1cd99956d8431c498a"
     },
     "New.UpperBound.ElementaryDivisors.Edges": {
       "sha256": "50e7160d0cab29b1f41224275eb8463c39e5681a0b6beee4d4f8297340856d5f"
     },
     "New.UpperBound.ElementaryDivisors.ElementaryDivisorTheorem": {
-      "sha256": "f9ea350b4e9b2eb9a22d6770986df0ba0626b32473849b2176d6950fe76e1ba8"
+      "sha256": "16a2cacf51e625fcc32bab27ef7cbe0ac8994b2b5568e46a333c94e438ffa068"
     },
     "New.UpperBound.ElementaryDivisors.FrobeniusFactors": {
       "sha256": "76b4561ecb35b7ddf8344e1636e9c89b71bf648d2edbc341b7c377552360563f"
@@ -2665,13 +2665,13 @@
       "sha256": "e4a6f1f4e32eda37993b05671367d6db20e5cb881d56ca8ab7463685d6d5b8d8"
     },
     "New.UpperBound.ElementaryDivisors.RootLemma": {
-      "sha256": "2931e101fa64e471cdabb1e202a23f289bf7cd308abbd4c3327013be6c9e3116"
+      "sha256": "fa5c784a9b437a87e132c6630d2032da31abb01c7aef7541fd0330733b9967ae"
     },
     "New.UpperBound.ElementaryDivisors.TwistingData": {
       "sha256": "60519eb7dc6ee43fae6fe5a85b3daa8f28eb7defc2aed08429ee2151704e685f"
     },
     "New.UpperBound.Kernels.DefiniteKernelSize": {
-      "sha256": "7832e62d1aff11991d22937400b13ba0844d49e941954e12770f38bed7032092"
+      "sha256": "1bef8069395c3c33cdfbed7615b1ff553e4971a33aefff065b2296d441490ce8"
     },
     "New.UpperBound.Kernels.JetConjugatesAndBounds": {
       "sha256": "54482effd5d0f69e4f0848dea36a38b264323aec01d13c256e116cc9fbeee6ae"

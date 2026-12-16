@@ -179,7 +179,7 @@ theorem tensorDiagonalPolynomial_coeff_bound {I : Type*} [Fintype I] {h : ℕ}
         B / monomialScale T α := by
     by_cases he : productBlockExponent j = α
     · simpa [he, ← monomialScale_productBlockExponent j T] using hθ j
-    · simp only [MvPolynomial.coeff_monomial, he, ite_false, abs_zero]
+    · simp only [MvPolynomial.coeff_monomial, Ne.symm he, ite_false, abs_zero]
       exact div_nonneg hB (monomialScale_pos T hT α).le
   calc
     |∑ j : Fin h → I, (MvPolynomial.monomial (productBlockExponent j) (θ j)).coeff α| ≤

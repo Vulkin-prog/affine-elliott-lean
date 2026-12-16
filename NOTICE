@@ -2,6 +2,16 @@ Affine Elliott formalization
 Based on the paper by Brice Pouly, DOI 10.5281/zenodo.25210647.
 New proofs and notes prepared by OpenAI Codex (GPT-6).
 
+Lean 4.37.0
+The present revision targets the stable Lean and Mathlib 4.37.0 releases.
+The 4.37.0-rc2 headers below and in the Lean files identify earlier ports.
+Further changes in this revision include explicit coercions, local
+elaboration settings, proof updates for coefficients of polynomials and
+finitely supported functions, and adjustments to library interfaces.
+The manifests under docs, scripts/grh and THIRD_PARTY/OAI record the
+current sources and the upstream revisions. The Lean and Mathlib pins
+are in lean-toolchain and lake-manifest.json.
+
 Prime estimates
 The directories Chowla/PrimeTwist and ErdosGRH contain the dependency
 closure of Chowla.PrimeTwist.PrimeSum from Vlado Vojdanovski's

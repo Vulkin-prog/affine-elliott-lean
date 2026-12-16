@@ -312,7 +312,8 @@ lemma exists_forall_eq_mul_map_det_pow (c : Φ → ℕ) (q : MvPolynomial (Φ ×
       (fun ((τ, j, k) : Φ × n × n) ↦ ∑ i : n, (u τ).val.val i j • X (τ, i, k)) q) =
       value (x * u) q := by
     have he (g : Φ × n × n → ℂ) : (eval g).comp C = RingHom.id _ := by ext; simp
-    simp [value, aeval_bind₁, Matrix.mul_apply, mul_comm, he]
+    simp [value, MvPolynomial.map_aeval, MvPolynomial.algebraMap_eq, MvPolynomial.eval₂_id,
+      Matrix.mul_apply, mul_comm, he]
   have h_value (x : Φ → USign (1 : n → ℤˣ)) : value x mean = a * χ x :=
     calc value x mean = ∫ u, χ u⁻¹ * value (x * u) q := by
           simpa only [AlgHom.toLinearMap_apply, h_point] using h_mean (value x).toLinearMap

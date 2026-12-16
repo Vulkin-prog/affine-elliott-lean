@@ -1,3 +1,4 @@
+/- Modified for Mathlib 4.37.0 compatibility. See NOTICE. -/
 /-
 Derived from OpenAI, math/lean at 0a7d702ba75db81ba09de7600adeefcd637588c1.
 Apache-2.0. Adapted for Lean 4.35 and the module system.
@@ -601,7 +602,7 @@ theorem exists_centeredReduction_of_rawFlagReduction {n : ℕ}
         (b.repr (x i) i : ℝ) * (if i = h then 1 else 0) := by
       change xb.repr (integralEmbed (e i)) h = _
       rw [hembedprim]
-      simp [Finsupp.single_apply]
+      simp [Finsupp.single_apply, eq_comm]
     have habove : ∀ j, i < j → a i j = 0 := by
       intro j hij
       rw [haprim]

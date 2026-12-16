@@ -163,11 +163,14 @@ theorem exists_contDiff_witt {J : Matrix m m ℂ} (hJ : Jᴴ = J) {x : Matrix m 
     obtain ⟨L', hL'⟩ := (by fun_prop : ContDiff ℝ 1 L).differentiable_one 1
     open Norms.L2Operator in
       -- The product rule gives `(id - L') + L'`.
-      refine ((HasFDerivAt.comp 1 (by simpa [hL₁] using hasFDerivAt_exp_zero) hL').fun_mul'
+      refine ((HasFDerivAt.comp 1 (by simpa [hL₁] using! hasFDerivAt_exp_zero (𝕂 := ℝ) (𝔸 := Matrix m m ℂ)) hL').fun_mul'
         ((hasFDerivAt_id 1).fun_sub hL')).congr_fderiv ?_
       simp only [Function.comp_apply, hL₁, NormedSpace.exp_zero, sub_zero, id, one_smul,
         MulOpposite.op_one]
-      exact sub_add_cancel _ L'
+      apply ContinuousLinearMap.ext
+      intro z
+      change z - L' z + L' z * 1 = z
+      rw [mul_one, sub_add_cancel]
   obtain ⟨A, hA, hTA⟩ : ∃ A, ContDiff ℝ ∞ A ∧ ∀ᶠ z in nhds 1, T (A z) = z := by
     have hT : ContDiffAt ℝ ω T 1 := by fun_prop
     obtain ⟨A, hA, h_eq⟩ := exists_contDiff_eventuallyEq (hT.to_localInverse hT' (by simp))

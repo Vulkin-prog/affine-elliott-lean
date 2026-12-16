@@ -83,8 +83,8 @@ lemma polyAction_eq_reindex {r : Type} [Fintype r] [DecidableEq r] {t : ℕ}
   · simp [polyAction, hu, lift_apply, Finsupp.sum, Matrix.sum_apply]
   · simp [polyAction, hu, lift_apply, Finsupp.sum, Matrix.sum_apply]
   · simp [polyAction, hu, lift_apply, Finsupp.sum, Matrix.sum_apply]
-  · simp [polyAction, polyChar, hu, lift_apply, diagonal, apply_ite (Algebra.ofId O _),
-      Finsupp.sum, Matrix.sum_apply]
+  · by_cases hij : i = j <;>
+      simp [polyAction, polyChar, hu, lift_apply, diagonal, hij, Finsupp.sum, Matrix.sum_apply]
 
 /-- If the `z g` are coordinates of the `u · g - 1` (`AreCoordinates`), then under every `u x` the
 value of the row `∑ ω g z g` (`rowValue`, `coordRows`) has the determinant of

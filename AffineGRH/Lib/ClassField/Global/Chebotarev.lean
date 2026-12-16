@@ -55,7 +55,7 @@ lemma New.chebotarev {K : Type} [Field K] [NumberField K] [Algebra K Ω] {W : Se
   let H : Subgroup Gal(Ω/K) := zpowers g ⊔ U.toSubgroup
   have hH_open : Fact H.IsOpen := ⟨isOpen_mono le_sup_right U.isOpen'⟩
   let L : IntermediateField K Ω := fixedFieldOf H
-  let g' : H := ⟨g, mem_sup_left (mem_zpowers g)⟩
+  let g' : H := ⟨g, Subgroup.mem_sup_left (mem_zpowers g)⟩
   -- `H / U` is a quotient of `⟨g⟩`, so `U` is the kernel of a character `χ` of `H`.
   have h_cyclic : IsCyclic (H ⧸ U.toSubgroup.subgroupOf H) := by
     -- By the second isomorphism theorem, `H / U` is isomorphic to `⟨g⟩ / (⟨g⟩ ∩ U)`.

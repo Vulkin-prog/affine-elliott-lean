@@ -715,7 +715,7 @@ lemma IsTwistedReduction.exists_comp_eq_smul [IsAlgClosed k] {V : ValuationSubri
     υ • hx₀.isGroupBaseChange.pointEquiv u with ha
   have ha_killed : (D.β - b) ^ n • a = 0 := by
     simpa [ha] using congrArg hx₀.isGroupBaseChange.pointEquiv (h_killed B u hu)
-  obtain ⟨res, -⟩ : ∃ res : B →ₐ[k] k, ⊥ ≤ RingHom.ker res :=
+  obtain ⟨res, -⟩ : ∃ res : B →ₐ[k] k, ⊥ ≤ RingHom.ker (RingHomClass.toRingHom res) :=
     nullstellensatz_exists_le_ker bot_ne_top
   -- For each family, a power of `θ` is a local equation at `a` for its sections; the exponent is
   -- the number of them through the closed point `a₀` of `a`.

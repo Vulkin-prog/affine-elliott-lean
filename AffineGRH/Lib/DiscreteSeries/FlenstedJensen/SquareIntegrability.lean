@@ -104,7 +104,7 @@ namespace New
 
 section BlockDiagonalDet
 
-open Matrix Norms.L2Operator MatrixOrder CStarAlgebra Finset Real Unitary Complex U CStarRing
+open Matrix Norms.L2Operator MatrixOrder ComplexOrder CStarAlgebra Finset Real Unitary Complex U CStarRing
 
 variable {n : Type} [Fintype n] [DecidableEq n] {ε : n → ℤˣ}
 

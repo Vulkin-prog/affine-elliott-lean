@@ -203,7 +203,10 @@ lemma New.exists_mul_prod_eq_one {G ι : Type*} [Monoid G] [Fintype ι] (ψ : G 
     linearIndependent_monoidHom G ℂ (funext fun x ↦ by simpa [← mul_sum, ← h_expand] using hψ x)
   -- The coefficient of `1` is zero on the right; on the left it counts the `T` with product `1`.
   have h_prod_ne_one : ∀ ⦃T : Finset ι⦄, T.prod c ≠ 1 := by
-    simpa [Finsupp.single_apply, hne] using DFunLike.congr_fun h_coeffs 1
+    have h : ∀ ⦃T : Finset ι⦄, 1 ≠ T.prod c := by
+      simpa [Finsupp.single_apply, hne] using DFunLike.congr_fun h_coeffs 1
+    intro T
+    exact (h (T := T)).symm
   exact h_prod_ne_one prod_empty
 
 variable {K : Type*}
@@ -638,7 +641,7 @@ lemma exists_map_norm_eq_of_abelianLift_artinAt_eq_one [IsGalois K L]
   have h_open : IsOpen (SetLike.coe W) := by
     refine W.isOpen_of_mem_nhds ((eventually_artinAt_eq_one χ).mono ?_)
     rintro a ⟨h_unit, h_symbol⟩
-    refine mem_sup_right ⟨funext fun v ↦ Subtype.ext (h_symbol v), ?_⟩
+    refine Subgroup.mem_sup_right ⟨funext fun v ↦ Subtype.ext (h_symbol v), ?_⟩
     exact mem_idelesUnitOff.2 fun v _ ↦ mem_idelesUnitOff.1 h_unit v (Set.notMem_empty v)
   have h_norms (y : (𝔸f L)ˣ) : Units.map (adeleNorm K L) y ∈ W := by
     obtain ⟨_, ⟨z, rfl⟩, u, hu, h_eq⟩ :
@@ -651,7 +654,7 @@ lemma exists_map_norm_eq_of_abelianLift_artinAt_eq_one [IsGalois K L]
     exact Subgroup.mul_mem_sup (by simp)
       (by simp +contextual [h_norm, h_off, v_adeleNorm_eq_one, hu_val])
   have h_index : W.index ≤ Module.finrank K L :=
-    index_le_finrank_of_adeleNorm_mem L h_open (fun y _ ↦ mem_sup_left ⟨y, rfl⟩) h_norms
+    index_le_finrank_of_adeleNorm_mem L h_open (fun y _ ↦ Subgroup.mem_sup_left ⟨y, rfl⟩) h_norms
   set l : ℕ := Module.finrank K L
   let T : Set (FinPlace L) := FinPlace.comap (algebraMap K L) ⁻¹' S
   have hT : T.Finite := by simpa using tendsto_place_comap_cofinite _ hS.compl_mem_cofinite

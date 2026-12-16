@@ -1,3 +1,4 @@
+/- Modified for Mathlib 4.37.0 compatibility. See NOTICE. -/
 /-
 Derived from OpenAI, math/lean at 0a7d702ba75db81ba09de7600adeefcd637588c1.
 Apache-2.0. Adapted for Lean 4.35 and the module system.
@@ -52,7 +53,7 @@ theorem exists_bounded_frequency_direction {ι V : Type*} [AddCommGroup V] [Modu
   let v := c • b i
   have hc : RationalHeightLE c H := (hheight i).inv hi
   have hcoord (j : ι) : b.repr v j = if i = j then c else 0 := by
-    simp only [v, map_smul, Finsupp.smul_apply, Basis.repr_self, Finsupp.single_apply, smul_eq_mul]
+    simp only [v, map_smul, Finsupp.smul_apply, Basis.repr_self, Finsupp.single_apply, smul_eq_mul, show j = i ↔ i = j from eq_comm]
     split_ifs <;> simp
   refine ⟨v, c.den, c.den_pos, hc.2, ?_, ?_, ?_⟩
   · change η (c • b i) = 1

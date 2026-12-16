@@ -1,3 +1,4 @@
+/- Modified for Mathlib 4.37.0 compatibility. See NOTICE. -/
 /-
 Derived from OpenAI, math/lean at 0a7d702ba75db81ba09de7600adeefcd637588c1.
 Apache-2.0. Adapted for Lean 4.35 and the module system.
@@ -40,7 +41,7 @@ theorem monomialArrayPolynomial_coeff_zero_of_not_mem {J K : Type*} [Fintype J]
     (monomialArrayPolynomial e a).coeff m = 0 := by
   classical
   simp only [monomialArrayPolynomial, MvPolynomial.coeff_sum, MvPolynomial.coeff_monomial]
-  exact Finset.sum_eq_zero (fun j _ => ite_eq_right (hm j))
+  exact Finset.sum_eq_zero (fun j _ => ite_eq_right (hm j).symm)
 
 theorem realJetMatrix_monomialArray {α K O J : Type*} [DecidableEq α] [Fintype J]
     (e : J → K →₀ ℕ) (vertices : Finset α → K → ℝ) (rows : O → Finset α)

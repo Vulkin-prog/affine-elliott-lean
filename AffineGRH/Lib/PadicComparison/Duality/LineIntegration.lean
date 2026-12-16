@@ -477,7 +477,7 @@ lemma integrate_naturality (hM' : M'.HasLineFormula) {T : AbFunctor C'}
   -- `f'` acts on such a class by applying `f` to both entries of `w`, and on either side
   -- `integrate` reads off the coefficient of η.
   rw [← h_fam w]
-  simp [integrate]
+  simp [integrate, Finsupp.applyAddHom_apply]
 
 /-- The integral over the line of `y · (η + ξ)`, with η here the class `M.cupClass` placed in degree
 2 (η in `M.lineBasis`), is `y`, for `y` and `ξ` pulled back from the base. -/
@@ -492,7 +492,7 @@ lemma integrate_mul_cupClass (y : TotalH S M.functor) (ξ : TotalH M.functor M.f
   erw [map_add, ← map_comp, ← lerayHirsch_single M.lineBasis false,
     ← (lerayHirsch_single M.lineBasis true _).trans comp_id]
   -- `integrate` reads off the coefficient of η: `y` for the first term, zero for the second.
-  simp [integrate]
+  simp [integrate, Finsupp.applyAddHom_apply]
 
 end TorsionCoeff.HasLineFormula
 

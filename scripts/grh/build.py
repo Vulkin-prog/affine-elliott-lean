@@ -13,7 +13,7 @@ import subprocess
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 GRH = ROOT / '.lake' / 'grh'
-MATHLIB = '0c200c9b54fe785fbaeea52be8f47c60245788bc'
+MATHLIB = 'b19a33db3379b26e9dd8e640ee93c4f0548fca0a'
 PINS = {'grh': ('New.Main', 'https://github.com/Goldbach-Proofs/binary-goldbach-chowla',
                 'ed8973cdab5372e520a9be0f301d96791eddc615')}
 GRH_OPTIONS = ['-j1', '--tstack=400000', '-DautoImplicit=false', '-DrelaxedAutoImplicit=false',
@@ -40,7 +40,7 @@ def path(name):
 
 def manifest(which):
     _, REPO, PIN = PINS[which]
-    verify('version 4.37.0-rc2' in capture('lean','--version'), 'Wrong Lean toolchain')
+    verify('version 4.37.0,' in capture('lean','--version'), 'Wrong Lean toolchain')
     verify(capture('git','rev-parse','HEAD',cwd=ROOT/'.lake/packages/mathlib') == MATHLIB,
            'Mathlib revision mismatch')
     data = json.loads((HERE/(which+'.json')).read_text(encoding='utf8'))
@@ -329,7 +329,7 @@ def main():
         verify(set(names)<={'propext','Classical.choice','Quot.sound'},'Unexpected axiom')
         used[decl] = names
     report = {
-        'lean':'v4.37.0-rc2', 'mathlib':MATHLIB,
+        'lean':'v4.37.0', 'mathlib':MATHLIB,
         'repository':PINS['grh'][1], 'revision':PINS['grh'][2], 'modules':len(db),
         'manifest_sha256':digest((HERE/'grh.json').read_bytes()),
         'source_sha256':digest(proof.read_bytes()), 'axioms':used

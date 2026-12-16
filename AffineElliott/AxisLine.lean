@@ -86,7 +86,7 @@ theorem line_value (f : ℕ → ℝ) (hf : ∀ j, w A.i < j → f j = 0) (n : �
 
 theorem dir_coeff (r : ℝ) (i : Fin d) :
     (D.basis.baseChange ℝ).repr (r • A.dir) i = if A.i = i then r else 0 := by
-  simp [dir,Finsupp.single_apply]
+  simp [dir,Finsupp.single_apply,eq_comm]
 
 end Axis
 end Slicing

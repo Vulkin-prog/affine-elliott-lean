@@ -297,7 +297,7 @@ lemma isOpenSubfunctor_of_landsIn {Z : Scheme}
     _ ↔ LandsIn (specMap (φ.hom : A →+* B) ≫ t x) V := by rw [hU, ht]
     _ ↔ specMap (φ.hom : A →+* B) ⁻¹ᵁ t x ⁻¹ᵁ V = ⊤ := eq_top_iff.symm
     _ ↔ I.map (φ.hom : A →+* B) = ⊤ := hI B φ.hom
-    _ ↔ I.map φ.hom = ⊤ := by rw [Ideal.map_coe]
+    _ ↔ I.map (RingHomClass.toRingHom φ.hom) = ⊤ := Iff.rfl
 
 /-- A point of `W` with values in a `k`-algebra `A` lies over the composite
 `Spec A ⟶ Spec k ⟶ Spec R`, so it is also a point of the base change of `W` to `k`. -/

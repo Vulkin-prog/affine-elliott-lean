@@ -193,7 +193,7 @@ lemma exists_perfection_quotient (hp : (p : S) = 0) (B : Type) [CommRing B] [Alg
   have h_ker (r : B) : π r = 0 ↔ t ∣ r := Ideal.Quotient.eq_zero_iff_dvd t r
   -- A map that kills `t` descends to the quotient `Q`.
   let descend {d : PerfectAlg S} (φ : B →ₐ[S] d.obj) (hφ : φ t = 0) : Q →ₐ[S] d.obj :=
-    liftₐ (span {t}) φ ((RingHom.ker φ).span_singleton_le_iff_mem.2 hφ)
+    liftₐ (span {t}) φ ((RingHom.ker (RingHomClass.toRingHom φ)).span_singleton_le_iff_mem.2 hφ)
   obtain _ | _ := subsingleton_or_nontrivial Q
   · -- The zero ring is perfect, so `Q` itself will do, and `t` divides every element of `B`.
     exact ⟨⟨.of S Q, ⟨bijective_of_subsingleton _⟩⟩, π,

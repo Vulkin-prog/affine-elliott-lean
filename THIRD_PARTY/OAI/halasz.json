@@ -134,8 +134,17 @@
     "output": "63bca383ecd3717daee14e6bf746e4e3eb499c553c55aa9c6ae39e25d776a247"
   },
   "OAI.NumberTheory.Jacobsthal.Harmonic.LinearPolynomialForm": {
+    "edits": [
+      [
+        70,
+        71,
+        [
+          "      MvPolynomial.coeff_X,hm0,hm1,hm2,hc]\n"
+        ]
+      ]
+    ],
     "input": "5622b2009f7b9456585d3869062ccb6559e798c2330dff282a3219dbc38c4440",
-    "output": "763d51cf2c7d3aa9163b623bffad4f1fd84d81b487b5013906ce6c3bbe3e842c"
+    "output": "498681a32ac61f77a93fcd422f1381a6e0bb6b680064e0e605762db042d6a56e"
   },
   "OAI.NumberTheory.Jacobsthal.Harmonic.PolynomialLocalGraph": {
     "input": "748573df953fe0c7a7381721beed63f8752cb195c0d39c6ffa1a41dd9876e19e",

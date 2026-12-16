@@ -1,3 +1,4 @@
+/- Modified for Mathlib 4.37.0 compatibility. See NOTICE. -/
 /-
 Derived from OpenAI, math/lean at 0a7d702ba75db81ba09de7600adeefcd637588c1.
 Apache-2.0. Adapted for Lean 4.35 and the module system.
@@ -53,11 +54,13 @@ theorem weightedBasis_structureConstants (w : σ → ℕ) (d : ℕ) (hw : ∀ i,
           | inr a =>
               simp [weightedBasisBracketCoefficient, scalarDirectionalDerivative_apply,
                 Pi.single_apply, pderiv_monomial, coeff_monomial]
+              simp only [eq_comm]
       | inr a =>
           cases b with
           | inl i =>
               simp [weightedBasisBracketCoefficient, scalarDirectionalDerivative_apply,
                 Pi.single_apply, pderiv_monomial, coeff_monomial]
+              simp only [eq_comm]
           | inr b => simp [weightedBasisBracketCoefficient]
 
 omit [Fintype σ] in

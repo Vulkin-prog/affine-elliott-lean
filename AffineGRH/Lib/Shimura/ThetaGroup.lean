@@ -281,8 +281,11 @@ lemma IsSectionLift.comp {X'' : Over (Spec (CommRingCat.of R''))} {μ : Type}
       (ht : LandsIn (t ≫ 𝟙 X''.left) (M.opens (i, a))) (htb : LandsIn t ((L'.pull g).opens b)) :
       (Θ (Φ s)).val i A (t ≫ 𝟙 X''.left) =
         (w (i, a) * pull (g ≫ f) (s.val a)) A (t ≫ 𝟙 X''.left) := by
-    simp [M, T, IsFrame, IsSection, IsRegularOn] at hu hv hw_eq ht htb ⊢
-    grind
+    have ew := hw_eq (i, a) b A t ht (by simpa [T] using htb)
+    have ev := hv.2 (Φ s) i b A t
+    have eu := hu.2 s b a A (t ≫ g)
+    simp [M, T] at ht htb ew ev eu ⊢
+    rw [ev ht.1 htb, eu htb ht.2, ew, mul_assoc]
   simpa [M] using h_left.ext_of_dominant (𝟙 _) h_right (L'.pull g) h_local
 
 /-- If X' is a commutative group scheme over R' whose global functions are constant, two maps

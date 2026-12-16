@@ -1,3 +1,4 @@
+/- Modified for the coefficient conventions in Mathlib 4.37.0. See NOTICE. -/
 /-
 Derived from OpenAI, math/lean at 0a7d702ba75db81ba09de7600adeefcd637588c1.
 Apache-2.0. Adapted for Lean 4.35 and the module system.
@@ -41,7 +42,7 @@ theorem weightedShearEmbedding_coordinate_row (w : σ → ℕ) (d : ℕ)
         rw [polynomialShearBasis_repr]
         change (shearDerivation x.val (X (Sum.inl i))).coeff a = 0
         rw [shearDerivation_X_inl]
-        simp [MvPolynomial.coeff_C, Ne.symm ha0]
+        simp [MvPolynomial.coeff_C, ha0]
   | inr u =>
       by_cases hb : ∃ b : σ →₀ ℕ, b.mapDomain Sum.inl = a
       · obtain ⟨b, rfl⟩ := hb

@@ -1,3 +1,4 @@
+/- Modified for Mathlib 4.37.0 compatibility. See NOTICE. -/
 /-
 Derived from OpenAI, math/lean at 0a7d702ba75db81ba09de7600adeefcd637588c1.
 Apache-2.0. Adapted for Lean 4.35 and the module system.
@@ -134,7 +135,7 @@ theorem boundedIntegerPolynomial_expansion {K : Type*} [Fintype K]
     · simp [e, MvPolynomial.coeff_monomial]
     · intro d _ hde
       have hdm : d.val ≠ m := fun heq => hde (Subtype.ext heq)
-      simp [MvPolynomial.coeff_monomial, hdm]
+      simp [MvPolynomial.coeff_monomial, Ne.symm hdm]
     · simp
   · have hzero : p.coeff m = 0 := by
       apply MvPolynomial.notMem_support_iff.mp
@@ -144,7 +145,7 @@ theorem boundedIntegerPolynomial_expansion {K : Type*} [Fintype K]
     apply Finset.sum_eq_zero
     intro e _
     have hem : e.val ≠ m := fun heq => hm (heq ▸ e.property)
-    simp [MvPolynomial.coeff_monomial, hem]
+    simp [MvPolynomial.coeff_monomial, Ne.symm hem]
 
 end Erdos3
 
@@ -173,7 +174,7 @@ theorem boundedRealPolynomial_expansion {K : Type*} [Fintype K]
     · simp [e, MvPolynomial.coeff_monomial]
     · intro d _ hde
       have hdm : d.val ≠ m := fun heq => hde (Subtype.ext heq)
-      simp [MvPolynomial.coeff_monomial, hdm]
+      simp [MvPolynomial.coeff_monomial, Ne.symm hdm]
     · simp
   · have hzero : p.coeff m = 0 := by
       apply MvPolynomial.notMem_support_iff.mp
@@ -183,7 +184,7 @@ theorem boundedRealPolynomial_expansion {K : Type*} [Fintype K]
     apply Finset.sum_eq_zero
     intro e _
     have hem : e.val ≠ m := fun heq => hm (heq ▸ e.property)
-    simp [MvPolynomial.coeff_monomial, hem]
+    simp [MvPolynomial.coeff_monomial, Ne.symm hem]
 
 theorem boundedIntegerExponent_card_le (K : Type*) [Fintype K] (h : ℕ) :
     Fintype.card (BoundedIntegerExponent K h) ≤ (Fintype.card K + 1) ^ h := by

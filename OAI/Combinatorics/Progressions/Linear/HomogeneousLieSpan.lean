@@ -1,3 +1,4 @@
+/- Modified for Mathlib 4.37.0 compatibility. See NOTICE. -/
 /-
 Derived from OpenAI, math/lean at 0a7d702ba75db81ba09de7600adeefcd637588c1.
 Apache-2.0. Adapted for Lean 4.35 and the module system.
@@ -52,7 +53,7 @@ theorem component_tree [DecidableEq σ] (α : σ →₀ ℕ) (a : FreeMagma I) :
       if lieTreeMultidegree g a = α then lieTreeEval v a else 0 := by
   classical
   rw [component_apply, E.expand_tree, coefficients_monomial]
-  simp only [Finsupp.single_apply]
+  simp only [Finsupp.single_apply, eq_comm]
 
 theorem component_mem_span {S : Set (σ →₀ ℕ)} {x : L} (hx : x ∈ homogeneousLieSpan v g S)
     (α : σ →₀ ℕ) : E.component α x ∈ homogeneousLieSpan v g (S ∩ {α}) := by

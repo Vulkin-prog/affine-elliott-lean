@@ -9,6 +9,10 @@ public import AffineElliott.LocalMalcev
 public import AffineElliott.MarkedMalcev
 public import AffineElliott.FiniteArrayInverse
 public import AffineElliott.RobustArray
+public import AffineElliott.MovingCriterion
+public import AffineElliott.FrequencyBudget
+public import AffineElliott.MarkedIntervals
+public import AffineElliott.Inverse
 public import AffineGRH.New.Main
 
 /-! # Unconditional forms of the additional criteria and terminal estimates -/
@@ -19,6 +23,63 @@ namespace AffineElliott
 public section
 
 variable {k M q : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ} {δ : ℝ} {f : ℕ → ℂ}
+
+theorem interval_inverse_unconditional (ha : Forms a b) (hM : 0 < M) {α : ℝ}
+    (hα : 0 < α) (hu : α ≤ 1)
+    {C : ℝ} (hC : 1 ≤ C) (hδ : 0 < δ) :
+    ∃ K : ℝ, 1 ≤ K ∧ ∀ᶠ X : ℝ in atTop,
+      ∀ I : Finset ℕ, Set.OrdConnected (I : Set ℕ) →
+        (∀ n ∈ I, 0 < n ∧ (n:ℝ) ≤ C*X) →
+      ∀ f B : Fin k → ℕ → ℂ, (∀ j, MultiplicativeDisk (f j)) →
+        (∀ j n, 0<n → ‖B j n‖ ≤ 1) → ∀ w : ℕ → ℂ, Weight M w →
+      ∀ y : Fin k → ℝ, (∀ j, exp ((log X)^α) ≤ y j ∧ y j ≤ X) →
+      δ * X ≤ ‖markedSum a b f B y w I‖ →
+      Simultaneous (beta a b) f y X K :=
+  interval_inverse hα hu (inverse_at New.grh ha hM (half_pos hα) (by linarith)) hC hδ
+
+open Frequency in
+theorem Frequency.inverse_tracks_unconditional
+    (ha : Forms a b) (hM : 0 < M) {α : ℝ} (hα : 0 < α) (hu : α ≤ 1) :
+    TrackedInverse a b M α :=
+  Frequency.inverse_tracks hα (inverse_at New.grh ha hM hα hu)
+
+open Frequency in
+theorem Frequency.criterion_unconditional {ι : Type*} {l : Filter ι} {A X Z : ι → ℝ}
+    {H : ∀ q : ℕ, DirichletCharacter ℂ q → Prop}
+    (ha : Forms a b) (hM : 0 < M)
+    (hh : ∀ q, ∀ χ : DirichletCharacter ℂ q, χ.IsPrimitive → H q χ)
+    (hx : Tendsto X l atTop) (hz : Tendsto Z l atTop) :
+    Uniform l a b M H X A Z ↔ Tendsto (fun i => A i - penalty (X i) (Z i)) l atTop :=
+  Frequency.criterion ha (inverse_at New.grh ha hM one_pos le_rfl) hh hx hz
+
+open Frequency in
+theorem Frequency.prefix_tracks_unconditional (ha : Forms a b) (hM : 0 < M) {η : ℝ} (hη : 0 < η) :
+    ∃ K : ℝ, 1 ≤ K ∧ ∀ᶠ X : ℝ in atTop,
+      ∀ (f : Fin k → ℕ → ℂ) (w : ℕ → ℂ), (∀ j, MultiplicativeDisk (f j)) →
+        Weight M w → η*X < ‖partialSum (entry a b f w) ⌊X⌋₊‖ →
+        ∀ j, ∃ t : ℝ, |t| ≤ K * X^(k-1) ∧ Tracks (f j) X K t :=
+  Frequency.prefix_tracks ha (inverse_at New.grh ha hM one_pos le_rfl) hη
+
+open Frequency in
+theorem Frequency.adaptive_unconditional (ha : Forms a b) (hM : 0 < M) {η : ℝ} (hη : 0 < η) :
+    ∃ C : ℝ, 1 ≤ C ∧ ∀ᶠ X : ℝ in atTop, ∀ (f : Fin k → ℕ → ℂ) (w : ℕ → ℂ),
+      (∀ j, MultiplicativeDisk (f j)) → Weight M w →
+      (∃ j, ∀ q : ℕ, 0 < q → (q:ℝ) ≤ C → ∀ χ : DirichletCharacter ℂ q,
+        χ.IsPrimitive → ∀ t : ℝ, |t| ≤ C*X^(k-1) →
+          ∃ Z : ℝ, C + penalty X Z < distSq (f j) (twist χ t) Z) →
+        ‖partialSum (entry a b f w) ⌊X⌋₊‖ ≤ η*X :=
+  Frequency.adaptive ha (inverse_at New.grh ha hM one_pos le_rfl) hη
+
+open Frequency in
+theorem Frequency.uniform_varying_unconditional (ha : Forms a b) (hM : 0 < M) {η : ℝ} (hη : 0 < η) :
+    ∃ A₀ : ℝ, 1 ≤ A₀ ∧ ∀ᶠ X : ℝ in atTop, ∀ A : ℝ, A₀ ≤ A →
+      ∀ (f : Fin k → ℕ → ℂ) (w : ℕ → ℂ),
+      (∀ j, MultiplicativeDisk (f j)) → Weight M w →
+      (∃ j, ∀ q : ℕ, 0 < q → (q:ℝ) ≤ A → ∀ χ : DirichletCharacter ℂ q,
+        χ.IsPrimitive → ∀ t : ℝ,
+        |t| ≤ A*X^(k-1) → A ≤ distSq (f j) (twist χ t) (A*X^(k-1))) →
+      ‖partialSum (entry a b f w) ⌊X⌋₊‖ ≤ η*X :=
+  Frequency.uniform_varying ha (inverse_at New.grh ha hM one_pos le_rfl) hη
 
 theorem uniform_block_rigidity_unconditional
     (ha : Forms a b) (hM : 0 < M) (hδ : 0 < δ) :

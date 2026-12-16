@@ -222,7 +222,7 @@ theorem positivePolynomialBasis_bracket_coefficient_height
   by_cases ha : boxedDegreeMonomial x.1 + boxedDegreeMonomial y.1 = boxedDegreeMonomial a
   · rw [ha, coefficients_monomial, Finsupp.single_eq_same]
     exact lie_bracket_coordinate_height e hc _ _ (hb x.1 x.2) (hb y.1 y.2) k
-  · simp only [coefficients_monomial, Finsupp.single_apply, ha, ite_false, map_zero, Finsupp.zero_apply]
+  · simp only [coefficients_monomial, Finsupp.single_apply, Ne.symm ha, ite_false, map_zero, Finsupp.zero_apply]
     exact rationalHeightLE_zero (squarefreeBracketHeight_pos _ hH)
 
 include hH hb hc in

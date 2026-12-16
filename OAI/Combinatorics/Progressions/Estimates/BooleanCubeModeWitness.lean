@@ -418,8 +418,8 @@ theorem homogeneous_eq_rowPolynomial {σ R : Type*} [Fintype σ] [CommRing R]
   induction hp using Submodule.span_induction with
   | mem P hp =>
     obtain ⟨v, rfl⟩ := hp
-    have hs (i : σ) : (Finsupp.single v 1 : σ →₀ ℕ) = Finsupp.single i 1 ↔ v = i :=
-      (Finsupp.single_left_injective (by decide : (1 : ℕ) ≠ 0)).eq_iff
+    have hs (i : σ) : (Finsupp.single i 1 : σ →₀ ℕ) = Finsupp.single v 1 ↔ v = i :=
+      (Finsupp.single_left_injective (by decide : (1 : ℕ) ≠ 0)).eq_iff.trans eq_comm
     simp only [rowPolynomial, polynomialLinearRow, coeff_X, hs, apply_ite, map_one,
       map_zero, ite_mul, one_mul, zero_mul, Finset.sum_ite_eq, Finset.mem_univ, ite_true]
   | zero => simp [rowPolynomial, polynomialLinearRow]

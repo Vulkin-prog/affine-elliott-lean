@@ -1,3 +1,4 @@
+/- Modified for Mathlib 4.37.0 compatibility. See NOTICE. -/
 /-
 Derived from OpenAI, math/lean at 0a7d702ba75db81ba09de7600adeefcd637588c1.
 Apache-2.0. Adapted for Lean 4.35 and the module system.
@@ -473,7 +474,7 @@ theorem coefficients_torusDerivative {t : ℕ} (i : Fin t)
     (p : VectorPolynomial (Fin t) ℚ L) (α : Fin t →₀ ℕ) :
     coefficients (directionalDerivative (RationalTorus.basis t i) p) α =
       (α i + 1 : ℚ) • coefficients p (α + Finsupp.single i 1) := by
-  have hdir (j : Fin t) : (RationalTorus.basis t i) j = if i = j then 1 else 0 := by
+  have hdir (j : Fin t) : (RationalTorus.basis t i) j = if j = i then 1 else 0 := by
     rw [← RationalTorus.basis_repr t (RationalTorus.basis t i) j,
       (RationalTorus.basis t).repr_self, Finsupp.single_apply]
   change coefficients (directionalDerivative (fun j : Fin t => (RationalTorus.basis t i) j) p) α = _

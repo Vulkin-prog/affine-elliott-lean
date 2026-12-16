@@ -226,8 +226,11 @@ lemma _root_.New.det_X_pow_ne_zero {ι σ R : Type*} [Fintype ι] [DecidableEq �
   have d_apply (π : Equiv.Perm ι) (b : ι) :
       d π (v b b) = if v (π b) b = v b b then e (π b) else 0 := by
     simp only [d, Finsupp.finsetSum_apply, Finsupp.single_apply]
-    exact Finset.sum_eq_single b (fun b' _ hb' ↦ ite_eq_right (mt (hv_index (π b') b b' b) hb'))
-      (by simp)
+    rw [Finset.sum_eq_single b]
+    · simp only [eq_comm]
+    · intro b' _ hb'
+      exact ite_eq_right fun h ↦ hb' (hv_index (π b') b b' b h.symm)
+    · simp
   have h_distinct (π : Equiv.Perm ι) (hπ : d π = d 1) : π = 1 := by
     ext b
     have h_exponent : (if v (π b) b = v b b then e (π b) else 0) = e b := by
@@ -238,7 +241,7 @@ lemma _root_.New.det_X_pow_ne_zero {ι σ R : Type*} [Fintype ι] [DecidableEq �
         ∑ π : Equiv.Perm ι, π.sign • monomial (d π) 1 := by
       simp [det_apply, d, X_pow_eq_monomial, monomial_sum_one]
     rw [h_expand, coeff_sum, Finset.sum_eq_single 1 (fun π _ hπ ↦ by
-      simp [coeff_monomial, mt (h_distinct π) hπ]) (by simp)]
+      simp [coeff_monomial, Ne.symm (mt (h_distinct π) hπ)]) (by simp)]
     simp
   exact fun h_zero ↦ by simp [h_zero] at h_coeff
 
@@ -480,7 +483,7 @@ lemma _root_.New.exists_eval_eq_dotProduct_of_mem_span {σ I Y L : Type*} [Finty
   | mem u hu =>
     obtain ⟨v, e, h_lt, h_eval⟩ := hS u hu
     refine ⟨X v ^ e, fun α hα ↦ ?_, fun y ↦ by rw [h_eval, map_pow, eval_X]⟩
-    obtain rfl : Finsupp.single v e = α := by simpa [X_pow_eq_monomial] using hα
+    obtain rfl : α = Finsupp.single v e := by simpa [X_pow_eq_monomial] using hα
     have h_cast : (e : ℝ) < o v := Nat.cast_lt.2 h_lt
     calc weight (fun v : σ ↦ (o v : ℝ))⁻¹ (Finsupp.single v e) = e / o v := by
           simp [weight_single, div_eq_mul_inv]

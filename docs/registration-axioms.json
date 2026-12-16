@@ -5,6 +5,31 @@
       "Quot.sound",
       "propext"
     ],
+    "AffineElliott.Frequency.adaptive_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineElliott.Frequency.criterion_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineElliott.Frequency.inverse_tracks_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineElliott.Frequency.prefix_tracks_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineElliott.Frequency.uniform_varying_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
     "AffineElliott.LastBlock.finite_malcev_unconditional": [
       "Classical.choice",
       "Quot.sound",
@@ -256,6 +281,11 @@
       "propext"
     ],
     "AffineElliott.gowers_inverse_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineElliott.interval_inverse_unconditional": [
       "Classical.choice",
       "Quot.sound",
       "propext"
@@ -571,16 +601,16 @@
       "propext"
     ]
   },
-  "lean": "leanprover/lean4:v4.37.0-rc2",
-  "mathlib": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
+  "lean": "leanprover/lean4:v4.37.0",
+  "mathlib": "b19a33db3379b26e9dd8e640ee93c4f0548fca0a",
   "sources": {
     "ElliottChallenge.lean": "f099f5532a3e529c08dba9d45b7ee5fc0d5b6076358fd018b6911d4d58bff0ec",
-    "ElliottExtensions.lean": "5f15ba1f5696225fbb86443a9526fdcfe3c38a308d9db489575d512858a8f77d",
+    "ElliottExtensions.lean": "e5c92e17413ca0fe14d7b305435ce13ffc0b36388066bbac0f9c8b6f7a1dd5c5",
     "ElliottSolution.lean": "7bf27cc6bdf4697a9998e4f859fbe4cf03ea5d5d7bad70360931a5092f47c6fb",
     "ElliottUnconditional.lean": "92b967b9ee1e6383c774d266bbbb0f8af305813d58cb95fbdfcc4bbc9f7908f7",
     "comparator.json": "50a36f1041dbf5458942ba1215a390444d0c90f47ad301853f4fae92c4bbad75",
-    "formalization.yaml": "6897ae2be27652bf1b804b642f72519af893e7c2deab8b52d4a2542abfdc9789",
-    "scripts/grh/modules.json": "649c86c0c87c7659d474c76c23f4830964d54479656a28cf312952a7d329a6ee"
+    "formalization.yaml": "c697409fb1989fe360c5f3883c5488adf55906781325210dc981d7ad865506c7",
+    "scripts/grh/modules.json": "921ce83d69db301a4fa2e4dc04aa728cf67ecb1f11e98e1552e22bcfc9f53b4d"
   },
   "targets": [
     "AffineElliott.Registration.inverse",

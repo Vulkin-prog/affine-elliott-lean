@@ -1,10 +1,10 @@
 # An inverse theorem for affine correlations of multiplicative functions
 
-Lean 4.37.0-rc2 development for [Brice Pouly’s paper](https://doi.org/10.5281/zenodo.25210647). [Proof status and refinements](docs/findings.md) · [Proof map for all 27 results](docs/proof-map.md) · [Statement index](docs/concordance.md) · [Edition and digests](docs/source.json)
+Lean 4.37.0 development for [Brice Pouly’s paper](https://doi.org/10.5281/zenodo.25210647). [Corrections and strengthenings](docs/revisions.md) · [Research log](docs/findings.md) · [Proof map for all 27 results](docs/proof-map.md) · [Statement index](docs/concordance.md) · [Edition and digests](docs/source.json)
 
 **Theorem 1.1 and the corrected Elliott conjecture.** [Inverse](AffineElliott/Inverse.lean) proves simultaneous inversion for arbitrary multiplicative functions in the closed unit disk, then derives Corollaries 1.2 and 1.3. The [mathematical library](AffineElliott.lean) makes the Dirichlet nonvanishing input explicit. The same Lake build provides [the proof of this input](AffineGRH/New/Reduction/OneSidedBound.lean), [the consequences](ElliottUnconditional.lean) and [the extensions](ElliottExtensions.lean). See [the argument](docs/findings.md#general-multiplicative-functions-and-corrected-elliott) and [the axiom audit](docs/registration-axioms.json).
 
-**Palomar candidate.** One [record](formalization.yaml) covers ten [statements](ElliottChallenge.lean). Their [proofs](ElliottSolution.lean) use the original definitions from the library. The challenge is a separate, Mathlib-only specification. Its ten placeholders occur only there. The solution never imports it. The [local comparison](docs/comparison.md) passed for all ten statements, including replays with con-ron, con-leche and NanoDa. See the [rendering check](docs/rendering.json) and the [comparison target list](comparator.json). Submission remains with the author.
+**Palomar candidate.** One [record](formalization.yaml) covers ten [statements](ElliottChallenge.lean). Their [proofs](ElliottSolution.lean) use the original definitions from the library. The challenge is a separate, Mathlib-only specification. Its ten placeholders occur only there. The solution never imports it. The [local comparison](docs/comparison.md) passed for all ten statements, including replays with con-ron, con-leche and NanoDa. See the [rendering check](docs/rendering.json) and the [comparison target list](comparator.json). The [isolated statement build](docs/isolated-challenge.json) has the same export as the project build. These are local checks. A registry decision requires its own run.
 
 | Result | With the nonvanishing hypothesis | With its proof supplied |
 |---|---|---|
@@ -50,6 +50,8 @@ The inverse-square obstruction strengthens the first edition. [Pouly, Theorem 7.
 
 **Character levels.** At [bounded conductor](docs/findings.md#a-conductor-bound-with-no-bound-on-the-modulus), one may test strong nonpretentiousness uniformly over characters of arbitrarily large level. [InducedDistance](AffineElliott/InducedDistance.lean) gives the exact minimum and [RepeatedShift](AffineElliott/RepeatedShift.lean) illustrates the sharp factor of two and the need for distinct shifts.
 
+**A sharp cutoff criterion for Corollary 1.2.** Let $X,Z\to\infty$ independently. Test squared distances up to $Z$ at threshold $A$, moduli at most $A$ and heights at most $AX^{k-1}$. [MovingCriterion](AffineElliott/MovingCriterion.lean) gives uniform cancellation exactly when $A-\log(\log\max(X,Z)/\log X)\to+\infty$. See the [proof and counterexample](docs/cutoffs.md), which also cover primitive characters alone, one form and periodic weights. [FrequencyBudget](AffineElliott/FrequencyBudget.lean) preserves the simultaneous moment bounds in Theorem 1.1.
+
 **A further criterion for Corollary 1.3.** [PersistentBias](AffineElliott/PersistentBias.lean) reduces strong nonpretentiousness to divergence from one fixed twist if the modulus of the corresponding prime sum is at least a positive multiple of $\sqrt{\log\log X}$ at every sufficiently large cutoff. [Argument and comparison](docs/findings.md#a-single-test-from-a-persistent-prime-bias) · [Example at this scale](AffineElliott/BiasExample.lean).
 
 **Theorem 1.4.** [Separate](AffineElliott/Separate.lean) proves the product law for arbitrary sign and rough-part tests, including one arbitrarily slow cutoff. See the [proof](docs/findings.md#separate-observations) and [unconditional verification](docs/registration-axioms.json).
@@ -62,7 +64,7 @@ The inverse-square obstruction strengthens the first edition. [Pouly, Theorem 7.
 
 **Theorem 7.1.** [GowersInverse](AffineElliott/GowersInverse.lean) proves simultaneous inversion and [detection on a progression](docs/findings.md#detection-on-a-progression) for any fixed Gowers order. [GlobalGowers](AffineElliott/GlobalGowers.lean) proves the global model approximation including the zero convention. Both unconditional versions are in [ElliottUnconditional](ElliottUnconditional.lean).
 
-**Theorem 7.2.** [LocalHeights](AffineElliott/LocalHeights.lean) proves the simultaneous bounds at height $X^{k-1}(X/H)^s$ using [spaced differences](docs/findings.md#local-height-bound-by-spaced-differences). [LocalProfile](AffineElliott/LocalProfile.lean) proves maximal approximation by a periodic weight times a logarithmic phase. The [truncation argument](docs/findings.md#truncation-in-the-maximal-gowers-estimate) works with arbitrarily slowly growing cutoffs. [CubeFactor](AffineElliott/CubeFactor.lean) separates [residues and Lebesgue integrals](docs/findings.md#cube-factorization-by-residue-cells) for varying amplitudes at any fixed period. [HaarTail](AffineElliott/HaarTail.lean) transfers the arithmetic reduction to [complete Haar cubes](docs/findings.md#arithmetic-profile-via-a-second-scale). [TameLog](AffineElliott/TameLog.lean) and [RealMaximal](AffineElliott/RealMaximal.lean) treat [bounded and high frequencies](docs/findings.md#real-maximal-decay-from-fine-integer-grids). [GowersProfile](AffineElliott/GowersProfile.lean) proves the [maximal profile identity](docs/findings.md#assembly-of-the-maximal-profile) in both versions. [Sharpness](AffineElliott/Sharpness.lean) gives [explicit lower bounds](docs/findings.md#sharpness-on-every-block) globally and on every short block.
+**Theorem 7.2.** [LocalHeights](AffineElliott/LocalHeights.lean) proves the simultaneous bounds at height $X^{k-1}(X/H)^s$ using [spaced differences](docs/findings.md#local-height-bound-by-spaced-differences). [LocalProfile](AffineElliott/LocalProfile.lean) proves maximal approximation by a periodic weight times a logarithmic phase. The [truncation argument](docs/findings.md#truncation-in-the-maximal-gowers-estimate) works with arbitrarily slowly growing cutoffs. [CubeFactor](AffineElliott/CubeFactor.lean) separates [residues and Lebesgue integrals](docs/findings.md#cube-factorization-by-residue-cells) for varying amplitudes at any fixed period. [HaarTail](AffineElliott/HaarTail.lean) transfers the arithmetic reduction to [complete Haar cubes](docs/findings.md#arithmetic-profile-via-a-second-scale). [TameLog](AffineElliott/TameLog.lean) and [RealMaximal](AffineElliott/RealMaximal.lean) treat [bounded and high frequencies](docs/findings.md#real-maximal-decay-from-fine-integer-grids). [GowersProfile](AffineElliott/GowersProfile.lean) proves the [maximal profile identity](docs/findings.md#assembly-of-the-maximal-profile) in both versions. [Sharpness](AffineElliott/Sharpness.lean) gives [explicit lower bounds](docs/findings.md#sharpness-on-every-block) globally and on every short block. [HaarBandRate](AffineElliott/HaarBandRate.lean) proves the [two quantitative estimates](docs/findings.md#the-two-haar-errors-have-the-same-inverse-cutoff-bound) for the arithmetic factors and the centered row on the full Haar cube.
 
 **Corollary 7.3.** [PolynomialInverse](AffineElliott/PolynomialInverse.lean) proves inversion, detection and simultaneous rational localization of the coefficients with one fixed denominator. See the [weighted Weyl argument](docs/findings.md#polynomial-twists-and-one-fixed-denominator).
 
@@ -118,12 +120,13 @@ The inverse-square obstruction strengthens the first edition. [Pouly, Theorem 7.
 
 ## Check the project
 
-Use [Lean 4.37.0-rc2](lean-toolchain) and the pinned [manifest](lake-manifest.json).
+Use [Lean 4.37.0](lean-toolchain) and the pinned [manifest](lake-manifest.json).
 
 ```sh
 lake exe cache get
 lake build
 lake build ElliottChallenge
+python3 scripts/check_challenge.py --hash
 python3 scripts/grh/port.py
 python3 scripts/check_registration.py --check
 python3 scripts/check_replay.py
@@ -133,6 +136,8 @@ python3 scripts/check_sources.py
 python3 scripts/check_prime_sources.py
 python3 scripts/check_halasz.py
 ```
+
+To inspect just the specification, run [the challenge check](scripts/check_challenge.py) after fetching the Mathlib cache. It builds a copy of the one source in a temporary directory with Lean and the pinned dependencies. The optional `--hash` checks the export byte for byte against [the isolated run](docs/isolated-challenge.json).
 
 A first build of the full dependency graph can take several hours. For the analytic arguments alone use `lake build AffineElliott`. For the comparison proofs use `lake build ElliottSolution`. Only the separate challenge target emits the ten expected placeholder warnings. The [audit](docs/library-axioms.json) covers the named entries of the library. A conditional theorem can have only standard axioms. Its hypotheses must still be read. The source check uses the public Zenodo edition. To verify downloaded copies offline, give `scripts/check_sources.py` the directory containing `elliott.pdf` and `elliott_sources.zip`. No Palomar submission has been made.
 

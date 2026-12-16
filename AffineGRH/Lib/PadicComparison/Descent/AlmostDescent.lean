@@ -219,11 +219,11 @@ lemma exists_faithfullyFlat_padicTest (V : CommAlg OFlat) [IsDomain V] [Valuatio
   have hp_reg : IsSMulRegular (OC ⊗[Ainf] wittFunctor.obj V) p :=
     isSMulRegular_tensor_witt (.of_ne_zero (NeZero.ne p))
       ⟨inferInstance, (isSMulRegular_algebraMap_iff _).mp (.of_ne_zero h_ne)⟩
-  have hp_mem : (p : OC ⊗[Ainf] wittFunctor.obj V) ∈ ker π := by
+  have hp_mem : (p : OC ⊗[Ainf] wittFunctor.obj V) ∈ ker (RingHomClass.toRingHom π) := by
     simp [natCast_eq_zero_of_algebra_oFlat]
   obtain ⟨W, hW_ring, hW_cell, ρ, hρ⟩ : ∃ (W : Type) (_ : CommRing W) (_ : IsCell p W)
-      (ρ : OC ⊗[Ainf] wittFunctor.obj V →+* W), ∀ x ∈ ker π, ¬IsUnit (ρ x) :=
-    exists_cell_over (ker_isPrime π) hp_reg hp_mem
+      (ρ : OC ⊗[Ainf] wittFunctor.obj V →+* W), ∀ x ∈ ker (RingHomClass.toRingHom π), ¬IsUnit (ρ x) :=
+    exists_cell_over (ker_isPrime (RingHomClass.toRingHom π)) hp_reg hp_mem
   -- `c.fst` is the test with the one cell `W` and `c.snd` the point `ρ`. By `homTiltIso` this
   -- point is induced by `θ ∘ W(φ)` for an algebra map `φ` from `V` to the tilt.
   let c : Sigma (PadicTest.algFunctor ⋙ reprBy ((wittFunctor ⋙ algBaseChange OC).obj V)) :=
@@ -246,7 +246,7 @@ lemma exists_faithfullyFlat_padicTest (V : CommAlg OFlat) [IsDomain V] [Valuatio
   -- `1 ⊗ [v]` is not in the kernel of `π`.
   have h_local (v : V) (hv : IsUnit (φ v)) : IsUnit v := by
     by_contra hv_nonunit
-    have h_mem : (1 ⊗ₜ teichmuller p v : OC ⊗[Ainf] wittFunctor.obj V) ∈ ker π :=
+    have h_mem : (1 ⊗ₜ teichmuller p v : OC ⊗[Ainf] wittFunctor.obj V) ∈ ker (RingHomClass.toRingHom π) :=
       eq_zero_iff_mem.mpr (mul_mem_left _ _ hv_nonunit)
     apply hρ (1 ⊗ₜ teichmuller p v) h_mem
     -- The equation `hφ` of points, evaluated at `1 ⊗ [v]`.
@@ -519,21 +519,21 @@ lemma exists_perfect_valuationRing_factor {ψ : a.obj →ₐ[S] d.obj} {k : d.ob
   -- `d ⧸ ker k` is a perfect domain. Inside it, `V` is the saturation of the image of `a`: the
   -- `y` with `v * y` in the image for some `v ≠ 0` in the image.
   have hb_reduced : IsReduced b.obj := isReduced_of_perfectRing b.property
-  have h_prime : (ker k).IsPrime := by
-    refine ⟨fun h_top ↦ hk (LinearMap.ext fun x ↦ (eq_top_iff.mp h_top trivial : x ∈ ker k)),
+  have h_prime : (ker (RingHomClass.toRingHom k)).IsPrime := by
+    refine ⟨fun h_top ↦ hk (LinearMap.ext fun x ↦ (eq_top_iff.mp h_top trivial : x ∈ ker (RingHomClass.toRingHom k))),
       fun {x y} hxy ↦ ?_⟩
     -- If `k (x * y) = 0` and `k y ∣ k x`, then `k x ^ 2 = 0`; and symmetrically.
     have h_mul : k x * k y = 0 := by simpa using hxy
     rcases hk_total y x with ⟨w, hw⟩ | ⟨w, hw⟩
     · exact .inl (IsReduced.eq_zero (k x) ⟨2, by grind⟩)
     · exact .inr (IsReduced.eq_zero (k y) ⟨2, by grind⟩)
-  have h_perf : PerfectRing (d.obj ⧸ ker k) p := by
+  have h_perf : PerfectRing (d.obj ⧸ ker (RingHomClass.toRingHom k)) p := by
     refine perfectRing_of_pow_surjective natCast_eq_zero_of_algebra_oFlat fun y ↦ ?_
     obtain ⟨y, rfl⟩ := Ideal.Quotient.mk_surjective y
     obtain ⟨x, rfl⟩ := d.property.bijective_frobenius.surjective y
     exact ⟨mkₐ S _ x, rfl⟩
-  let f : a.obj →ₐ[S] d.obj ⧸ ker k := (mkₐ S (ker k)).comp ψ
-  let V : Subalgebra S (d.obj ⧸ ker k) :=
+  let f : a.obj →ₐ[S] d.obj ⧸ ker (RingHomClass.toRingHom k) := (mkₐ S (ker (RingHomClass.toRingHom k))).comp ψ
+  let V : Subalgebra S (d.obj ⧸ ker (RingHomClass.toRingHom k)) :=
     f.range.saturation (f.range.toSubmonoid ⊓ nonZeroDivisors _) inf_le_left
   -- `V` is perfect: if `v * y ^ p` is in the image, so is `(v * y) ^ p`, say `f x ^ p`; then
   -- `v * y = f x`.
@@ -547,7 +547,7 @@ lemma exists_perfect_valuationRing_factor {ψ : a.obj →ₐ[S] d.obj} {k : d.ob
       rw [← map_pow, hx, ← mul_assoc, pow_sub_one_mul out, mul_pow]
     exact ⟨⟨y, v, ⟨hv_range, hv_nzd⟩, x, h_perf.bijective_frobenius.injective h_pow⟩, rfl⟩
   -- Divisibility in the domain passes to `V`: a quotient of two elements of `V` lies in `V`.
-  have h_dvd {y z : V} (h_yz : (y : d.obj ⧸ ker k) ∣ z) : y ∣ z := by
+  have h_dvd {y z : V} (h_yz : (y : d.obj ⧸ ker (RingHomClass.toRingHom k)) ∣ z) : y ∣ z := by
     obtain ⟨w, hw⟩ := h_yz
     obtain rfl | hy := eq_or_ne y 0
     · exact ⟨0, Subtype.ext (by simpa using hw)⟩
@@ -560,10 +560,10 @@ lemma exists_perfect_valuationRing_factor {ψ : a.obj →ₐ[S] d.obj} {k : d.ob
     exact ⟨⟨w, hw_mem⟩, Subtype.ext hw⟩
   -- If `f u = v' * v * y` and `f u' = v * v' * z` with `v' * v` a nonzerodivisor, then `ψ u ∣ ψ u'`
   -- gives `f u ∣ f u'` in `d ⧸ ker k`, hence `y ∣ z` after cancelling `v' * v`.
-  have h_dvd_of_image {y z v v' : d.obj ⧸ ker k} {u u' : a.obj}
+  have h_dvd_of_image {y z v v' : d.obj ⧸ ker (RingHomClass.toRingHom k)} {u u' : a.obj}
       (h_nzd : v' * v ∈ nonZeroDivisors _) (hu : f u = v' * (v * y)) (hu' : f u' = v * (v' * z))
       (huu' : ψ u ∣ ψ u') : y ∣ z := by
-    have h_image : f u ∣ f u' := map_dvd (mkₐ S (ker k)) huu'
+    have h_image : f u ∣ f u' := map_dvd (mkₐ S (ker (RingHomClass.toRingHom k))) huu'
     rwa [hu, hu', ← mul_assoc, ← mul_assoc, mul_comm v v',
       dvd_cancel_left_mem_nonZeroDivisors h_nzd] at h_image
   -- Given `y, z ∈ V`, the multiples `v' * v * y` and `v * v' * z` are images of `u`, `u'` in `a`,
@@ -822,10 +822,10 @@ lemma isCover_of_points (hN : ∀ x : N, pFlat • x = 0) {b b' : PerfectAlg OFl
     -- `V ⧸ ker φ`, and it vanishes there by descent along the faithfully flat map
     -- `V ⧸ ker φ → c.TiltRing`, where `c.TiltRing` is a `b`-algebra through `y ≫ g`.
     obtain ⟨⟨g⟩, hg⟩ := hy c ⟨⟨ofHom (φ.comp (algHom ..))⟩⟩
-    refine tensorPush_quotient_ne_zero i hN hα (ker φ) (.inl hφ_ker) ?_
+    refine tensorPush_quotient_ne_zero i hN hα (ker (RingHomClass.toRingHom φ)) (.inl hφ_ker) ?_
     -- `φ` on `V ⧸ ker φ`, and `g` on `b'`, as maps of `b`-algebras
     exact faithfullyFlat_descent (a := perfectAlgAlong (y ≫ g))
-      { toRingHom := φ.kerLift, commutes' := fun s ↦ congr($(hg.symm).down.hom s) } hφ_flat i
+      { toRingHom := (RingHomClass.toRingHom φ).kerLift, commutes' := fun s ↦ congr($(hg.symm).down.hom s) } hφ_flat i
       ⟨ofHom { toRingHom := g.hom.hom.toRingHom, commutes' := fun s ↦ rfl }⟩ _
 
 end VDescent

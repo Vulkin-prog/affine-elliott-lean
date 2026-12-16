@@ -323,7 +323,7 @@ theorem polynomialIterDifference_linearRow_top_component (n : ℕ)
       intro h
       have hi := congrArg (fun a : I →₀ ℕ => a i) h
       simp at hi
-    simp only [ite_eq_right hz]
+    simp only [ite_eq_right (Ne.symm hz)]
   have hsplit : P = homogeneousComponent (n + 1) P + Q := by dsimp [Q]; abel
   conv_lhs => rw [hsplit, polynomialIterDifference_add]
   funext i

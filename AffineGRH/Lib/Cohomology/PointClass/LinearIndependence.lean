@@ -98,12 +98,12 @@ lemma New.Variety.exists_generic_chart {k : Type} [Field k] [CharZero k] {R : Co
   -- some `γ`.
   have h_reduced : IsReduced a.coordRing := isReduced_of_etale a.etale
   have h_noetherian : IsNoetherianRing a.coordRing := FiniteType.isNoetherianRing k a.coordRing
-  have h_ker_prime : (ker ζ.hom').IsPrime := ker_isPrime ζ.hom'
-  obtain ⟨q, hq, hζ⟩ : ∃ q ∈ (colon (⊥ : Ideal a.coordRing) {1}).minimalPrimes, q ≤ ker ζ.hom' :=
+  have h_ker_prime : (ker (RingHomClass.toRingHom ζ.hom')).IsPrime := ker_isPrime (RingHomClass.toRingHom ζ.hom')
+  obtain ⟨q, hq, hζ⟩ : ∃ q ∈ (colon (⊥ : Ideal a.coordRing) {1}).minimalPrimes, q ≤ ker (RingHomClass.toRingHom ζ.hom') :=
     exists_minimalPrimes_le fun x hx ↦ by simp_all
   have h_q_prime : q.IsPrime := Ideal.IsMinimalPrime.isPrime hq
   obtain ⟨γ, hγ⟩ := Submodule.exists_eq_colon_of_mem_minimalPrimes hq
-  obtain ⟨ψ, hψ⟩ : ∃ ψ : a.coordRing →ₐ[k] q.ResidueField, q = ker ψ :=
+  obtain ⟨ψ, hψ⟩ : ∃ ψ : a.coordRing →ₐ[k] q.ResidueField, q = ker (RingHomClass.toRingHom ψ) :=
     ⟨algHom .., q.ker_algebraMap_residueField.symm⟩
   have hψ_iff (x : a.coordRing) : ψ x = 0 ↔ x * γ = 0 := by simpa [hψ] using Ideal.ext_iff.mp hγ x
   rw [hψ] at hζ
@@ -141,7 +141,7 @@ lemma New.Variety.exists_generic_chart {k : Type} [Field k] [CharZero k] {R : Co
     rw [← ht]
     exact IsHomogeneousSolution.smul (AlgHom.id k _) _ .refl
   exact ⟨a.away β, q.ResidueField, inferInstance, inferInstance, κ, w, n, Λ, ζ ∘ w₀, hκ, hw, hw₁,
-    hΛw, hw₀.comp ζ, .of_ker _ _ hζ h_cone⟩
+    hΛw, hw₀.comp ζ, .of_ker (v := w₀) (κ.hom'.comp (toAway β).hom') ζ.hom' (fun _ h ↦ hζ h) h_cone⟩
 
 /-- If `Λ` is a Noether normalisation of the image of `w` in a field and `Λ 0` is `1` at `w`, then
 the values of `Λ 1`, …, `Λ n` at `w` are algebraically independent. -/
@@ -420,17 +420,17 @@ lemma New.Variety.isOpenSubfunctor_fieldLocus_eq_imp_mem {k : Type} [CommRing k]
       (fieldLocus fun (K : CommAlg k) (x : W.obj K) ↦ u.app K x = u'.app K x → x ∈ V.obj K) := by
   refine isOpenSubfunctor_fieldLocus fun A x ↦ ?_
   obtain ⟨J, hJ⟩ : ∃ J : Ideal A, ∀ (B : CommAlg k) (φ : A ⟶ B),
-      X.map φ (u.app A x) = X.map φ (u'.app A x) ↔ J ≤ ker φ.hom :=
+      X.map φ (u.app A x) = X.map φ (u'.app A x) ↔ J ≤ ker (RingHomClass.toRingHom φ.hom) :=
     IsSeparatedFunctor.exists_ideal A (u.app A x) (u'.app A x)
   obtain ⟨I, hI⟩ : ∃ I : Ideal A, ∀ (B : CommAlg k) (φ : A ⟶ B),
-      W.map φ x ∈ V.obj B ↔ I.map φ.hom = ⊤ := hV A x
+      W.map φ x ∈ V.obj B ↔ I.map (RingHomClass.toRingHom φ.hom) = ⊤ := hV A x
   -- Over a field: `φ` kills `J` exactly at a coincidence, and does not kill `I` exactly on `V`.
   refine ⟨I ⊔ J, fun K φ hK ↦ ?_⟩
   let h_field : Field K := hK.toField
-  have h_coin : u.app K (W.map φ x) = u'.app K (W.map φ x) ↔ J ≤ ker φ.hom := by
+  have h_coin : u.app K (W.map φ x) = u'.app K (W.map φ x) ↔ J ≤ ker (RingHomClass.toRingHom φ.hom) := by
     rw [u.naturality_apply, u'.naturality_apply]
     exact hJ K φ
-  have h_mem : W.map φ x ∈ V.obj K ↔ ¬I ≤ ker φ.hom := by
+  have h_mem : W.map φ x ∈ V.obj K ↔ ¬I ≤ ker (RingHomClass.toRingHom φ.hom) := by
     rw [hI K φ, ← isAtom_top.ne_bot_iff_eq le_top, Ne, I.map_eq_bot_iff_le_ker]
   rw [h_coin, h_mem, sup_le_iff, not_and]
   exact imp_not_comm

@@ -61,7 +61,7 @@ theorem incl_filtered : Filtered A.F D.filtration A.K.incl.toLinearMap :=
 
 theorem P_coord (i j : Fin d) (hj : j ≠ A.i) :
     D.basis.repr (A.P (D.basis i):L) j = if i = j then 1 else 0 := by
-  simp [A.P_apply,U,Finsupp.single_apply,Ne.symm hj]
+  simp [A.P_apply,U,Finsupp.single_apply,hj,eq_comm]
 
 theorem induced_layers {e : ℕ} (b : Basis (Fin e) ℚ A.K)
     (hsel : ∀ i, ∃ j, (b i:L) = (A.P (D.basis j):L)) :

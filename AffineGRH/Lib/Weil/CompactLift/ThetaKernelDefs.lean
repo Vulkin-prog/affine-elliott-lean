@@ -56,7 +56,7 @@ lemma coeff_aeval_smul_X {σ : Type*} (Q : MvPolynomial σ ℂ) (t : ℂ) (m : �
         -prod_X_pow_eq_monomial]
     classical
     rw [h_mon]
-    by_cases h : u = m <;> simp [h]
+    by_cases h : m = u <;> simp [h]
   | add p q hp hq => simp [hp, hq, mul_add, -aeval_eq_bind₁]
 
 /-- A complex polynomial is homogeneous of degree `d` exactly when multiplying the variables by

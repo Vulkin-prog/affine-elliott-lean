@@ -270,7 +270,7 @@ theorem polynomialShear_structureConstants (a b c : PolynomialShearIndex w) :
     polynomialShearMonomial_bracket_X, AddMonoidAlgebra.coeff_sub_apply]
   simp only [polynomialShearBracketCoefficient, Int.cast_sub, Int.cast_ite,
     Int.cast_natCast, Int.cast_zero]
-  split_ifs <;> simp_all [coeff_monomial]
+  split_ifs <;> simp_all [coeff_monomial, eq_comm]
 
 omit [Fintype σ] in
 theorem polynomialShearBracketCoefficient_natAbs_le (s : ℕ)

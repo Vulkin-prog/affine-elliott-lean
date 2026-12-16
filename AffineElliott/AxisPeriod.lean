@@ -60,7 +60,7 @@ theorem late_period (a t : ℕ) :
   change (A.residue a:ℝ) / A.m - rightEval s A.z (↑(a+A.period*t:ℕ)) / A.m = (D.grid:ℝ)*b at hb
   rw [late,A.line_value,A.value_late,← neg_sub, hb]
   have hu : (fun i => D.basis.repr (D.basis A.i) i) ∈ denominatorGrid 1 := by
-    refine ⟨fun i => if A.i = i then 1 else 0,?_⟩
+    refine ⟨fun i => if i = A.i then 1 else 0,?_⟩
     intro i
     simp [Finsupp.single_apply]
   have h := Chowla.Horizontal.line_mem D hu (-b)

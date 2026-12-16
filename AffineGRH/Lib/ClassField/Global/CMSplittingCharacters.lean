@@ -718,6 +718,8 @@ lemma New.nonempty_splittingChar {E : Type} [Field E] [CMType E] [HasPrimitiveRo
     obtain ⟨⟨y, b⟩, hx_eq : Units.map toAdele.toMonoidHom y * (b * star b) = x⟩ := hR
     have h_phase : phase x = 1 := New.prod_div_norm_eq_one_of_mem_idelesUnitOff hE hx_eq hU
     exact Circle.ext (h_phase.trans Circle.coe_one.symm)
+  let _ : DivisibleBy ℝ ℤ := divisibleByOfSMulRightSurj ℝ ℤ fun {n} hn t ↦
+    ⟨t / n, by change n • (t / (n : ℝ)) = t; rw [zsmul_eq_mul, mul_div_cancel₀ _ (Int.cast_ne_zero.mpr hn)]⟩
   let h_divisible : DivisibleBy (Additive Circle) ℤ :=
     Surjective.divisibleBy (fun t : ℝ ↦ .ofMul (exp t)) exp_surjective exp_zsmul
   obtain ⟨υ, hυR, hυ⟩ : ∃ υ : (𝔸 E)ˣ →* Circle, R ≤ υ.ker ∧ ∀ x : U, υ x = S x :=

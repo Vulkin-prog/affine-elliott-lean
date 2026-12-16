@@ -176,6 +176,9 @@ lemma Filling.exists_hasLeftInv_colSpan_eq (L : Submodule R (n → R)) :
 
 variable [StarRing R] {J : Matrix n n R}
 
+-- The group U J sits inside GL. Use the two subtype projections here.
+attribute [-instance] Matrix.UnitaryGroup.coeMatrix Matrix.SpecialLinearGroup.hasCoeToMatrix
+
 omit [DecidableEq n] in
 lemma HasLeftInv.of_isUnit_gram (h_gram : IsUnit (Xᴴ * J * X)) : HasLeftInv X :=
   ⟨h_gram.unit⁻¹.val * (Xᴴ * J), by rw [Matrix.mul_assoc, h_gram.val_inv_mul]⟩

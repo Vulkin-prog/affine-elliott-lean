@@ -349,7 +349,7 @@ lemma seriesEquiv_symm_sub (s t : c.S) :
   c.seriesEquiv.symm.toRingEquiv.map_sub s t
 
 lemma z_pow_mem_span : c.z ^ c.e ∈ span {c.E, ↑p} := by
-  simp [span_insert (_ * _), mem_sup_left, mem_span_singleton]
+  simp [span_insert (_ * _), Submodule.mem_sup_left, mem_span_singleton]
 
 /-- Every `s` in `S` is a constant of `Λ` plus `z` times some `t` in `S`. -/
 lemma exists_eq_const_add_z_mul (s : c.S) :
@@ -372,7 +372,7 @@ instance : c.maxIdeal.IsMaximal := by
   have h_map : (maximalIdeal (WittFq c.f)⟦X⟧).map c.seriesEquiv = c.maxIdeal := by
     simp [h_max, pair_comm X, map_span, seriesEquiv_X]
   rw [← h_map]
-  exact map_isMaximal_of_equiv c.seriesEquiv
+  exact map_isMaximal_of_equiv c.seriesEquiv.toRingEquiv
 
 /-- The ring `S` of a chart is complete and separated for its maximal ideal `(p, z)`. -/
 instance : IsAdicComplete c.maxIdeal c.S := by
