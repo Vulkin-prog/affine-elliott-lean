@@ -949,6 +949,21 @@ $1/\max(1,A)^2-\varepsilon$. The same tests work for **all pairs**
 $1\le y_1,y_2\le(\log N)^A$. This strengthens the obstruction in §6 of
 the first edition. We do not claim an optimal constant for $A>1$.
 
+**Relation to the author's other work.** The same constant already
+occurs in [A product criterion for ordinary correlations of multiplicative
+functions](https://doi.org/10.5281/zenodo.25212956), Theorem 7.1 and
+§§7.1–7.3, pp. 23–26. That theorem allows general affine forms, individual
+thresholds and completely multiplicative phases with pointwise product
+one at the primes. For $y_j\ge2$ and
+$\log(\max_j y_j)=o(\log X/\log\log X)$ its lower bound for the
+modulus of the weighted correlation is the product of the individual factors
+$\min(1,\log\log X/\log y_j)$ up to a relative error tending to zero.
+Here the proof for two consecutive integers uses an elementary
+positive quadratic form to choose a bounded multiple of a single
+frequency. It also checks the marginal means and the order of the
+quantifiers for the full rectangle of thresholds. The product-criterion
+paper is a comparison, with no input from it required by the Lean proof.
+
 Write $L=\log N$ and suppose $A\ge1$. The cost from the primes
 $P=\{p:L<p\le L^A\}$ has two distinct components. First, the Mertens
 estimate in [ReciprocalBand](../AffineElliott/ReciprocalBand.lean)
