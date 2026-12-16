@@ -43,7 +43,7 @@ All four statements use the namespace `AffineElliott`. The [definitions](AffineE
 
 **Theorem 10.1.** [LocalArray](AffineElliott/LocalArray.lean) proves [both local estimates](docs/findings.md#local-uniformity-of-the-complex-array), including the supremum over all tests in the given complexity class and all subintervals of a block. The scale ratio can vary in a compact subset of the positive half-line.
 
-**Lemma 10.2.** [TerminalDyad](AffineElliott/TerminalDyad.lean) proves a [subpower version](docs/findings.md#a-uniform-subpower-version-of-lemma-102) on the full range of terminal bases for integer band starts. The power saving for general nilsequences remains open in the formalization.
+**Lemma 10.2.** [TerminalDyad](AffineElliott/TerminalDyad.lean) proves a [subpower version](docs/findings.md#a-uniform-subpower-version-of-lemma-102) on the full range of terminal bases for integer band starts. The [power saving for a common twist](docs/findings.md#the-power-estimate-for-a-common-twist) and the [full power estimate in degree or dimension zero](AffineElliott/ZeroStep.lean) are proved. The power estimate for general nilsequences remains open in the formalization.
 
 **Lemmas 11.1 and 11.2.** [ExteriorMeans](AffineElliott/ExteriorMeans.lean) and [Recovery](AffineElliott/Recovery.lean) prove the two assertions on compact slices of any subsequential limit in §11. [Reordering the proof](docs/findings.md#the-complex-limit-law-after-proposition-21) shows that all the exterior means vanish. One sliding word suffices at every scale.
 
