@@ -1236,3 +1236,16 @@ $$
 * [GraphDescent](../AffineElliott/GraphDescent.lean) extends the degree-$s$ obstruction by zero coefficients to match the other branch. [GraphInduction](../AffineElliott/GraphInduction.lean) chooses the exponents uniformly over a finite set of dimensions. The step can increase after passing to the kernel. The filter in [PowerCriterion](../AffineElliott/PowerCriterion.lean) allows a separate eventual threshold for each fixed step.
 
 **Scope.** The result concerns the filtered rational BCH tests in this repository. A check of the conventions for the broader coordinate description in the paper is also necessary. The original general power bound is still open in this formalization.
+
+## The projection estimate in Lemma 10.2
+
+**Status change.** [PowerProjection](../AffineElliott/PowerProjection.lean) proves the second estimate above, for every step $s\ge 2$ and dimension $d$. It uses the same Dirichlet nonvanishing input as the arithmetic part of the paper. The theorem `terminal_power_of_pairs` leaves only the first estimate among the two local hypotheses.
+
+**Why the power survives.** The prime graph theorem in [FrequentStatement](../Chowla/PrimeTwist/FrequentStatement.lean) already accepts any parameter $2\le T\le |\mathcal P|^c$ and returns a cost $T^C$. The constants depend on the dimension and polynomial degree. It suffices to apply that result with a small positive exponent, while keeping the cost of preparing and reading the graph polynomial.
+
+1. [TwoStepFrame](../AffineElliott/TwoStepFrame.lean) uses a rational two-step projection of the noncommutative Lie algebra. [FrameProbes](../AffineElliott/FrameProbes.lean) clears both projected coordinate systems with a single denominator for each edge.
+2. [LinearWindow](../AffineElliott/LinearWindow.lean) estimates the projected slow terms on the full interval around the original block. [LinearProjected](../AffineElliott/LinearProjected.lean) uses the exact two-step product law, including the bracket terms, to cancel the middle orbit.
+3. [PaletteCost](../AffineElliott/PaletteCost.lean) pays for the choice of automorphism and denominator and the change of orientation. [LinearCut](../AffineElliott/LinearCut.lean) gives a symmetric graph with these two choices fixed.
+4. [PowerGeometry](../AffineElliott/PowerGeometry.lean) verifies the hypotheses of the graph theorem at the prime scale. [PullSymmetry](../AffineElliott/PullSymmetry.lean) chooses one side with at least half the selected vertices, then pulls the common form back by the same automorphism on every selected vertex. [ProjectedObstruction](../AffineElliott/ProjectedObstruction.lean) assembles the estimates before taking the limit in the scale parameters.
+
+The dependence on dimension is essential to this proof. The constants are allowed to grow as the dimension varies. The eventual bound is uniform over all models within the fixed dimension limit.

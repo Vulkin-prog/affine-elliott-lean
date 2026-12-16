@@ -106,3 +106,4 @@ public import AffineElliott.UnmarkedWindows
 public import AffineElliott.UniversalGraph
 public import AffineElliott.GraphCriterion
 public import AffineElliott.PowerCriterion
+public import AffineElliott.PowerProjection

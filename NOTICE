@@ -191,3 +191,12 @@ PreimageBasis, PreimageGrid, ProductCoordinates and TranslationLip use
 the OpenAI grid and BCH coordinate arguments cited above (Apache-2.0).
 These changes isolate fixed-dimensional bounds and track the degree,
 logarithmic cost and density separately.
+
+Polynomial projection
+The new modules TwoStepFrame, FrameProbes, LinearWindow, LinearProjected,
+PaletteCost, LinearCut, PowerGeometry, PullSymmetry, ProjectedObstruction
+and PowerProjection in AffineElliott adapt Chowla/Subdirect/{Projection,
+Pull,Samples,Factors,Window,Linked,Projected}, Chowla/Bipartition/{Budget,
+Projected,Symmetric} and Chowla/PrimeTwist/{SceneGeometry,ObstructionPull,
+LinksObstruction,SceneObstruction} by Vlado Vojdanovski (Apache-2.0).
+Dimension-dependent exponents allow polynomially growing input parameters.
