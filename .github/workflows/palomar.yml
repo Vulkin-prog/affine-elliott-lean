@@ -1,0 +1,30 @@
+name: Palomar mechanical preflight
+run-name: Palomar check of ${{ github.sha }}
+
+# Manually run the full public verification job at the selected ref.
+# This job has read access only. It cannot file or register a submission.
+on:
+  workflow_dispatch:
+    inputs:
+      relationship:
+        description: Relationship to the substantive Lean formalization
+        required: true
+        type: choice
+        options:
+          - I am a responsible author or maintainer
+          - I have approval from a responsible author or maintainer
+
+permissions:
+  contents: read
+
+jobs:
+  palomar-preflight:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@371b10270cd842146ac1d535cfa756092da526ff
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: 371b10270cd842146ac1d535cfa756092da526ff
+      request_id: affinelean37
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"comparator_config_path":"comparator.json","authorization_relationship":${{ toJSON(inputs.relationship) }}}'
