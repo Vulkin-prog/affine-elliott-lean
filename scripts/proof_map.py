@@ -56,7 +56,7 @@ INDEX = {
         "One slow threshold per parallel class. The nonvanishing input is needed in this route only for nonsingleton classes."),
     "Theorem 10.1": ("local_array",
         "The suprema over the native nilsequence class and subintervals and the Gowers conclusion are both included."),
-    "Lemma 10.2": ("terminal_stretched finite_terminal uniform_terminal terminal_budget terminal_commutative terminal_small terminal_polynomial",
+    "Lemma 10.2": ("terminal_stretched finite_terminal uniform_terminal polynomial_selection power_of_common terminal_budget terminal_commutative terminal_small terminal_polynomial",
         "Partial in the first edition. The full class has a stretched exponential bound. The power is proved for commutative geometries, hence in particular in dimension at most two or step at most one."),
     "Lemma 11.1": ("exterior_means",
         "For the actual limit laws the simultaneous zero version of the exterior means works."),

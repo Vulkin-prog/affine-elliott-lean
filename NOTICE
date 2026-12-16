@@ -143,3 +143,14 @@ and in AffineElliott/FlexibleDescent.lean, the geometric arguments and
 the original descent are adapted from Vlado Vojdanovski's ordinary-chowla
 (Apache-2.0, revision identified above). The fixed exponent extraction
 is specific to the present application.
+
+Common geometries with polynomial losses
+AffineElliott/FixedCover.lean, FixedPigeonhole.lean, FixedModel.lean
+and BoundedModel.lean adapt the geometric constructions in
+OAI/Combinatorics/Progressions/{Sampling/IntegralGridBudget,
+Estimates/LinearMapIntegralCover, Geometry/CommonRationalModelCoordinates,
+Estimates/CommonIntegralModelEquivalences, Nilpotent/CommonVariableDimensionNiltests}.
+They come from the OpenAI math release at 0a7d702ba75db81ba09de7600adeefcd637588c1
+under Apache-2.0, via the port identified above. The estimates now
+separate the dimension from logarithmic height throughout selection,
+base changes and transport of the observable.

@@ -1167,3 +1167,19 @@ $$
 \sum_{n\le z}\sum_{d\mid n}e_j(d)\le z\sum_{d\le Y}e_j(d)/d.
 $$
 [RepairCorrelation](../AffineElliott/RepairCorrelation.lean) uses injectivity at each site to control the change in the affine sum. Take $\varepsilon=\delta/(2(s+1)C)$ where $s$ counts the other sites and all forms are at most $CX$ on the interval. For large $X$ this retains at least $\delta X/2$. Apply the finite criterion at this level with exponent $B$ and take $A=B+1$. [RepairDetection](../AffineElliott/RepairDetection.lean) transfers the detected twist back to the original row, using $\exp((\log R)^A)\ge2\exp((\log R)^B)$ eventually. This yields precisely the stated threshold at exponent $A$.
+
+## Common geometry with polynomial losses
+
+**Source.** Lemma 10.2, cofactor comparison on pp. 42–43. [PolynomialSelection](../AffineElliott/PolynomialSelection.lean) covers varying noncommutative geometries. At fixed degree and dimension bounds $s,m$, one can move a positive fraction of the selected blocks to a single rational model at polynomial cost in the initial complexity $T=e^p$, $p\ge1$. The tests retain their exact values at every argument.
+
+Here is an explicit exponent. Write $K_s$ for the universal BCH denominator bound in the imported library. Put
+$$
+c_{s,d}=K_s+2d^3+1+9(d^3+(s+1)d^2),\qquad M_{s,m}=7c_{s,m}+2 .
+$$
+The final complexity is at most $T^{M_{s,m}}$ and the retained fraction is at least $T^{-M_{s,m}}$.
+
+* [Integral cover](../AffineElliott/FixedCover.lean). For a model with lattice grid parameter $\ell\le e^p$, the construction gives an integral sublattice with grid at most $K_s\lceil e^p\rceil^{d^3}\ell$. Its logarithm is at most $(K_s+2d^3+1)p$.
+* [Counting](../AffineElliott/FixedPigeonhole.lean). There are $d^3+(s+1)d^2$ rational entries in the structure constants and layer bases. Keep a common coordinate list, then one common integral grid.
+* [Transport](../AffineElliott/FixedModel.lean). The Lipschitz multiplier of the equivalence of models is $2(2d+1)\le e^{6p}$. The norm bound and values are preserved. [BoundedModel](../AffineElliott/BoundedModel.lean) allows the original dimension to vary up to $m$.
+
+[OneGeometry](../AffineElliott/OneGeometry.lean) uses this estimate to reduce the desired power bound to exclusion of a family of large correlations on a single geometry. More precisely, it suffices to exclude `CommonPeak` at logarithmic cost $\beta R_Z$ for some $\beta>0$, uniformly over all admissible common models. The initial selection of separated blocks costs $3p$ in addition to the model cost $M_{s,m}p$. This proves the required dependence on complexity at the model-selection step. The subsequent comparison and dimension descent still have to preserve a power.

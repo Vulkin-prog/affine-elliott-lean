@@ -8775,6 +8775,24 @@
     "file": "AffineElliott/PowerMellin.lean",
     "kind": "structure"
   },
+  "AffineElliott.LastBlock.CommonPeak": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/OneGeometry.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.CommonPeak.mono": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/OneGeometry.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.CommutativeClass": {
     "axioms": [
       "Classical.choice",
@@ -9189,6 +9207,15 @@
     "file": "AffineElliott/FlexibleMaximum.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LastBlock.bounded_common_model": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/BoundedModel.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.budget": {
     "axioms": [
       "Classical.choice",
@@ -9257,6 +9284,33 @@
     "file": "AffineElliott/PowerBudget.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LastBlock.commonCost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FixedPigeonhole.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.commonCost_mono": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/BoundedModel.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.commonCost_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FixedPigeonhole.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.common_geometry": {
     "axioms": [
       "Classical.choice",
@@ -9264,6 +9318,15 @@
       "propext"
     ],
     "file": "AffineElliott/CommonTerminal.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.common_of_peak": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/OneGeometry.lean",
     "kind": "theorem"
   },
   "AffineElliott.LastBlock.commute_large": {
@@ -9311,6 +9374,15 @@
     "file": "AffineElliott/PhaseCut.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LastBlock.coordinateCost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FixedPigeonhole.lean",
+    "kind": "def"
+  },
   "AffineElliott.LastBlock.cost_inv": {
     "axioms": [
       "Classical.choice",
@@ -9327,6 +9399,42 @@
       "propext"
     ],
     "file": "AffineElliott/PowerGraph.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.coverCost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FixedCover.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.coverCost_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FixedPigeonhole.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.coverCost_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FixedCover.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.cover_allowance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FixedCover.lean",
     "kind": "theorem"
   },
   "AffineElliott.LastBlock.cut_price": {
@@ -9483,6 +9591,24 @@
     "file": "AffineElliott/PowerCosts.lean",
     "kind": "def"
   },
+  "AffineElliott.LastBlock.fixed_common_model": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FixedModel.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.fixed_cover": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FixedCover.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.fixed_enough": {
     "axioms": [
       "Classical.choice",
@@ -9490,6 +9616,24 @@
       "propext"
     ],
     "file": "AffineElliott/PowerCosts.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.fixed_integral_models": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FixedPigeonhole.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.fixed_transport": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FixedModel.lean",
     "kind": "theorem"
   },
   "AffineElliott.LastBlock.flexible_descent": {
@@ -9684,6 +9828,24 @@
       "propext"
     ],
     "file": "AffineElliott/StrongMode.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.modelCost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/BoundedModel.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.modelCost_min": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/BoundedModel.lean",
     "kind": "theorem"
   },
   "AffineElliott.LastBlock.model_budget": {
@@ -9893,6 +10055,15 @@
     "file": "AffineElliott/PowerGraph.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LastBlock.polynomial_selection": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PolynomialSelection.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.power": {
     "axioms": [
       "Classical.choice",
@@ -9954,6 +10125,15 @@
       "propext"
     ],
     "file": "AffineElliott/PowerRanges.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.power_of_common": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/OneGeometry.lean",
     "kind": "theorem"
   },
   "AffineElliott.LastBlock.power_pos": {

@@ -101,3 +101,4 @@ public import AffineElliott.RepeatedShift
 public import AffineElliott.FiniteTerminal
 public import AffineElliott.FiniteArrayInverse
 public import AffineElliott.RobustArray
+public import AffineElliott.OneGeometry
