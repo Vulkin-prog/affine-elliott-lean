@@ -1,0 +1,150 @@
+version: v0.4
+project:
+  name: An inverse theorem for affine correlations of multiplicative functions
+  description: >-
+    A large mean of a product of one-bounded multiplicative functions on
+    fixed affine forms with distinct roots forces simultaneous approximation
+    by primitive Dirichlet characters times Archimedean twists. The first k
+    moments of the frequencies give the height X^(k−1). Each site may also
+    carry a separate arbitrary test of its large prime factors. We derive
+    the corrected Elliott conjecture for ordinary and logarithmic averages,
+    the varying-function and asymptotic versions, and a product law for
+    separate observations of Liouville signs and rough parts. The law allows
+    one arbitrarily slow cutoff. For two independent cutoffs through (log N)^A,
+    we give a discrepancy at least 1/max(1,A)^2 minus any fixed positive
+    error, with arbitrarily small marginal means. We also give a one-twist
+    criterion for strong nonpretentiousness when the complex prime sum
+    has persistent bias of square root size. The analytic arguments use a
+    checked nonvanishing theorem for Dirichlet L-functions. The full power
+    saving of the source's auxiliary Lemma 10.2 is outside these claims.
+  authors:
+    - Brice Pouly
+  responsible_maintainers:
+    - Brice Pouly
+  license: Apache-2.0
+classification:
+  arxiv: [math.NT]
+  msc2020: [11N37, 11N64]
+sources:
+  - title: An inverse theorem for affine correlations of multiplicative functions
+    authors: [Brice Pouly]
+    id: https://doi.org/10.5281/zenodo.25210647
+    type: paper
+    relationship: formalizes
+    location: Section 1, Theorem 1.1 through Theorem 1.4, with results from Sections 2–11.
+    license: CC-BY-4.0
+    note: >-
+      First edition, also Hexagon 2612.02133v1. The comparison concerns
+      the opening results. The development includes other results listed in
+      docs/proof-map.md. It uses an alternative proof of Proposition 2.1.
+  - title: "The structure of correlations of multiplicative functions at almost all scales, with applications to the Chowla and Elliott conjectures"
+    authors: [Terence Tao, Joni Teräväinen]
+    id: https://arxiv.org/abs/1809.02518v2
+    type: paper
+    relationship: formalizes
+    location: Conjecture 1.3(i) and (ii).
+    note: Both conclusions appear together in the declaration corrected.
+  - title: On Elliott's conjecture and applications
+    authors: [Oleksiy Klurman, Alexander P. Mangerel, Joni Teräväinen]
+    id: https://arxiv.org/abs/2304.05344v2
+    type: paper
+    relationship: formalizes
+    location: Conjecture 2.12.
+    note: The declaration asymptotic uses the distance at X with the separate parameter A.
+  - title: An averaged form of Chowla's conjecture
+    authors: [Kaisa Matomäki, Maksym Radziwiłł, Terence Tao]
+    id: https://arxiv.org/abs/1503.05121v3
+    type: paper
+    relationship: adapts
+    location: Remark 1.9.
+    note: The declaration varying allows affine forms and a bounded periodic weight.
+  - title: A small remark on the Elliott conjecture
+    authors: [Terence Tao]
+    id: https://terrytao.wordpress.com/2015/10/30/a-small-remark-on-the-elliott-conjecture/
+    type: web discussion
+    relationship: background
+    location: Conjecture 1.
+    note: The library treats distinct shifts and one-bounded functions.
+  - title: Ordinary Chowla correlations of all orders
+    authors: [Vlado Vojdanovski]
+    id: https://github.com/Vlado-V/ordinary-chowla/blob/eb022d3b81880c295389e55757edebb56e03eb8d/paper/chowla.pdf
+    type: paper
+    relationship: adapts
+    location: Main argument and appendix, especially the passage to longer intervals.
+    note: The analytic argument is adapted to complex arrays with small-prime dilations.
+  - title: A product criterion for ordinary correlations of multiplicative functions
+    authors: [Brice Pouly]
+    id: https://doi.org/10.5281/zenodo.25212956
+    type: paper
+    relationship: background
+    location: Theorem 7.1 and Sections 7.1–7.3.
+    note: The two-site lower bound has the same constant. The proof here uses a bounded multiple of one frequency.
+related_formalizations:
+  - id: https://github.com/Vlado-V/ordinary-chowla/tree/eb022d3b81880c295389e55757edebb56e03eb8d
+    relationship: adapts
+    note: >-
+      The array proof ports and extends this Lean development. The changes
+      include the phase factors, a real projection argument, a more flexible
+      growth assumption in the terminal descent and estimates for twists.
+  - id: https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1
+    relationship: builds-on
+    note: >-
+      Arithmetic progression, Halász and nilsequence results, in part
+      through the ordinary Chowla development. See NOTICE for the port.
+  - id: https://github.com/Goldbach-Proofs/binary-goldbach-chowla/tree/ed8973cdab5372e520a9be0f301d96791eddc615
+    relationship: builds-on
+    note: >-
+      Source for the Dirichlet nonvanishing theorem New.grh from the readable
+      edition by Anthropic of Levent Alpöge's proof. The dependency closure
+      has been ported to this toolchain. No Goldbach claim is used.
+  - id: https://github.com/Vulkin-prog/quartic-liouville-below-half-lean/tree/97795c32c5525b6291f43518447c4075b584aca2
+    relationship: other
+    note: Adaptation of earlier port and verification scripts, with upstream attribution in NOTICE.
+  - id: https://github.com/Vulkin-prog/reflected-liouville-patterns-lean/tree/1e8a414fd91d8a2b2ae825ec2d23511a2057c6c4
+    relationship: other
+    note: Reuse of nonvanishing proof preparation scripts.
+  - id: https://github.com/Vulkin-prog/shifted-cofactor-cancellation-lean/tree/f891ac6f67b81e72327cc8dfdf5a9efa1ac7792c
+    relationship: other
+    note: Earlier port of part of the two-point library.
+automation:
+  methods:
+    - method: agent
+      framework: Codex
+      models: [OpenAI GPT-6]
+      tool_setup: Lean v4.37.0-rc2 with Mathlib at 0c200c9b54fe785fbaeea52be8f47c60245788bc.
+      prompting_notes: >-
+        The author selected this paper, requested public Lean proofs and
+        a trace of corrections, and permitted reuse and alternative proofs.
+        Codex developed the formalization, ported dependencies, chose proof
+        strategies, compared statements and prepared the checks and metadata.
+  notes: >-
+    Brice Pouly is the paper author and project owner. His paper discloses
+    substantial OpenAI assistance. AI involvement in this project extends
+    to mathematical reasoning, proof development and review. Authorship
+    metadata do not imply personal inspection of every proof.
+review:
+  status: agent-reviewed
+  notes: >-
+    Local compilation, axiom inspection and a source-to-declaration review
+    are documented in the repository. No independent human review or
+    acceptance by a registry is claimed.
+scope: >-
+  One registration with ten compared theorems in AffineElliott.Registration.
+  The claims use positive slopes, distinct roots, a fixed period, one-bounded
+  multiplicative functions on positive integers and zero extension at
+  nonpositive arguments. The height estimate is stated separately for
+  any injective list of real translation parameters. The two-slow-cutoff
+  example uses consecutive integers. The additional prime_bias criterion
+  was derived during formalization. It requires a fixed primitive twist
+  and an eventual lower bound at all large cutoffs. Only propext, Classical.choice and
+  Quot.sound are permitted.
+known_gaps:
+  - >-
+    The original auxiliary Lemma 10.2 asks for a power saving for the full
+    class of nilsequences. A stretched exponential estimate and an alternative
+    route suffice here. The power estimate for noncommutative groups in
+    dimension at least three and step at least two remains open in this project.
+  - >-
+    The comparison covers the opening claims and the additional criterion.
+    The rest of the development is indexed in the proof map.
+    No claim is made to formalize every argument of the original manuscript.

@@ -56,7 +56,7 @@ INDEX = {
         "One slow threshold per parallel class. The nonvanishing input is needed in this route only for nonsingleton classes."),
     "Theorem 10.1": ("local_array",
         "The suprema over the native nilsequence class and subintervals and the Gowers conclusion are both included."),
-    "Lemma 10.2": ("terminal_stretched terminal_commutative terminal_small terminal_polynomial",
+    "Lemma 10.2": ("terminal_stretched terminal_budget terminal_commutative terminal_small terminal_polynomial",
         "Partial in the first edition. The full class has a stretched exponential bound. The power is proved for commutative geometries, hence in particular in dimension at most two or step at most one."),
     "Lemma 11.1": ("exterior_means",
         "For the actual limit laws the simultaneous zero version of the exterior means works."),
@@ -72,18 +72,18 @@ def read(path):
 def generate():
     rows = read("statements.json")
     checked = read("library-axioms.json")
-    closed = read("weak-unconditional.json")["axioms"]
+    closed = read("registration-axioms.json")["axioms"]
     if list(INDEX) != [row["number"] for row in rows]:
         raise ValueError("The statement order changed")
     output = [
         "# Proof map for the first edition", "",
         "The [source index](concordance.md) fixes the numbering and the [research log](findings.md) gives the proof changes. Of the 27 printed results, 26 have proofs at the indicated scope, including all nine theorems. The general power in Lemma 10.2 remains a separate quantitative problem. The proofs of Theorem 10.1 and the corrected Elliott conjecture do not require that power.", "",
-        "The declaration links lead to the statements in the main library. **Closed** links lead to the specialization with the Dirichlet nonvanishing input discharged. The other links give results without that additional input. For the precise hypotheses, see the linked types, including the ordinary mathematical premises. The two axiom inventories are [library](library-axioms.json) and [composition](weak-unconditional.json).", "",
+        "The declaration links lead to the statements in the main library. **Closed** links lead to the specialization with the Dirichlet nonvanishing input discharged. The other links give results without that additional input. For the precise hypotheses, see the linked types, including the ordinary mathematical premises. The two axiom inventories are [library](library-axioms.json) and [composition](registration-axioms.json).", "",
         "| Source | Page | Lean entry points | Scope |",
         "|---|---:|---|---|",
     ]
-    link = ROOT / 'scripts/grh/WeakInverse.lean.in'
-    aux = link.read_text()
+    main = ROOT / 'ElliottUnconditional.lean'
+    extensions = ROOT / 'ElliottExtensions.lean'
     for row in rows:
         title = row["number"]
         decls, comment = INDEX[title]
@@ -101,8 +101,13 @@ def generate():
             ref = key.removeprefix('AffineElliott.')
             item = f"[`{ref}`](../{file}#L{line})"
             long = name+'_unconditional'
+            link = main
+            if key + '_unconditional' in closed and 'AffineElliott.' + long not in closed:
+                link = extensions
+                long = ref + '_unconditional'
             if 'AffineElliott.'+long in closed:
-                at = re.search(r"^theorem (?:AffineElliott\.)?"+long+r"\b",aux,re.M).start()
+                aux = link.read_text()
+                at = re.search(r"^theorem (?:AffineElliott\.)?"+re.escape(long)+r"\b",aux,re.M).start()
                 ln = aux[:at].count('\n')+1
                 item += f" ([Closed](../{link.relative_to(ROOT)}#L{ln}))"
             elif re.search(r'DirichletLNonvanishing|FreeAssumption|\(hG : Input ',src[m.start():].split(' :=',1)[0]):

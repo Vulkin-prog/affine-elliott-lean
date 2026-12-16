@@ -1,0 +1,2798 @@
+{
+  "ordinary_sha256": "7b6126175e964cc9cd966ff9009baecddb49ec28442af18ada70512543851c00",
+  "modules": {
+    "Lib.Adelic.Adeles.AdditiveCharacter": {
+      "sha256": "c4c3e069fb9f8c8f67f7d1f3e67c841f91eff895efa56ac687ecb2d9c7a27d27"
+    },
+    "Lib.Adelic.Adeles.Basic": {
+      "sha256": "60a7e519f88c791a603251a8fc69bd904ffc25a987996fa56da29b12108809d3"
+    },
+    "Lib.Adelic.Adeles.IdeleModulus": {
+      "sha256": "05abd60ce4a4d916bfff186bec6c2e8c3d842d0b1374d2a50c69c49c13157441"
+    },
+    "Lib.Adelic.Adeles.LocalFactors": {
+      "sha256": "738aab53d99bfca33a5d73c2b3a5fa6326c15119fe209671f32379edb9466af8"
+    },
+    "Lib.Adelic.Adeles.SemilocalProducts": {
+      "sha256": "01fbc3df6b97abd416be39f458b84743ab87cc761eb14736acb6436d7b9be00a"
+    },
+    "Lib.Adelic.Adeles.StrongApproximation": {
+      "sha256": "e4fc79b84d1382ea2ccf5121b15be70bb1f3a91e4981f80bc7423f7be411dc91"
+    },
+    "Lib.Adelic.AutomorphicForms.AutomorphicAsAlgebraic": {
+      "sha256": "a18fe0b848204fe5f93c41dfff2f9fe49f0a82d2ce8ff57de4fa3767ef94b11e"
+    },
+    "Lib.Adelic.AutomorphicForms.Basic": {
+      "sha256": "27a3f58142f37c8cb3f3fc079259bfa311f40c7eb0880f7b8b9e49406c90b5ac"
+    },
+    "Lib.Adelic.AutomorphicForms.BlockPeriods": {
+      "sha256": "23250d15f8e0ff73d538792f73283f70d0a25377dc8ecd844d61426794a959db"
+    },
+    "Lib.Adelic.AutomorphicForms.Cuspidality": {
+      "sha256": "b85d8bfabd8d12b9af0d223e8496ae8c2697ce2602b3b77936091ad127e61815",
+      "replace_lines": [
+        [
+          91,
+          1,
+          "  rw [cuspConst, rootDiscr_def, ← add_assoc]\n"
+        ]
+      ]
+    },
+    "Lib.Adelic.AutomorphicForms.HeckeEigenforms": {
+      "sha256": "a4128279d47e8952a9d3aaa6884973404dcc3454becff817a9fa3cee090a2ef3"
+    },
+    "Lib.Adelic.AutomorphicForms.PAdicGauge": {
+      "sha256": "86ef4a78bf0240fb9b9bb4be32130ac2acf5be6cff9b6cebb652d5a0cff55ca4"
+    },
+    "Lib.Adelic.AutomorphicForms.RealConvolution": {
+      "sha256": "2c108b412c8a0967254a7e93428e3ca7e5065293f21e4f2d2e5b70b7b7a9317d"
+    },
+    "Lib.Adelic.AutomorphicForms.SmoothAlgebraicForms": {
+      "sha256": "88bb804c559082410296dbf9c4d257b95519cdfced028f09972e0211e101f837"
+    },
+    "Lib.Adelic.AutomorphicForms.UnipotentRadical": {
+      "sha256": "8cc0a2001d515bdd23f0603b95a21a41ac2ea5568b5d60578aefdcc6b67702f7"
+    },
+    "Lib.Adelic.Hecke.Basic": {
+      "sha256": "23b824c84caeb29258561310981b34287232d4756415806438babed100a5493e"
+    },
+    "Lib.Adelic.Hecke.ClassSums": {
+      "sha256": "b9188f6c074218c74aa8cdbb11c20da7cd8204df22aa298700f4548fdcaf1911"
+    },
+    "Lib.Adelic.Landherr": {
+      "sha256": "2930ef3e201694cf519cf087afc6cfbe8d5db2e7b6323d0f5b73f60a5b9148bb"
+    },
+    "Lib.Adelic.QuotientMeasure.Basic": {
+      "sha256": "4edac9ea5251e2c2b5ec5b4fb7c051f13126a69d8f1e54464d0540200dccccb0"
+    },
+    "Lib.Adelic.QuotientMeasure.IwasawaUnfolding": {
+      "sha256": "468f8f26d81c4c98d11e42763d84247c87deb6ab4d18f4885d6af89de927dc69"
+    },
+    "Lib.Adelic.QuotientMeasure.MovingTheQuotient": {
+      "sha256": "59ff88fdf38fd49394fa9b0feaa2f2e175763b1a89a75bdd6a4a3efcfb7f64f3"
+    },
+    "Lib.Adelic.QuotientMeasure.UnfoldingInStages": {
+      "sha256": "f5bd13ed193a4a2ecc1e099e12881cfd59cd7f8fd15be6a44a0d30ecddc3722a"
+    },
+    "Lib.Adelic.Reduction.DefiniteClassSums": {
+      "sha256": "3b4ab1e6bdaba9dff70c97f7f53007bd643a7421f10a1192b3ed147873bad2ea"
+    },
+    "Lib.Adelic.Reduction.FiniteVolume": {
+      "sha256": "681c2351a5f8a979d4e4ec5d60b84682223a37ae5d1bf004baafebe8c6a608da"
+    },
+    "Lib.Adelic.Reduction.FirstMinimumShortBases": {
+      "sha256": "b2395c223a21bbfdddc58c830a62ac05fdec2d4bdcd5eba64b17154401a3f2bf"
+    },
+    "Lib.Adelic.Reduction.MinkowskiTheorems": {
+      "sha256": "d7b7364d7cf3fb21b9ffafe03bc74d55f5083098206dc47ef56de3e44b0b1d8c"
+    },
+    "Lib.Adelic.TraceFormula.ChangingSigns": {
+      "sha256": "8da3107820fa35b9895c94089b732cbd7190cac901c9158ee97d022566d496ef"
+    },
+    "Lib.Adelic.TraceFormula.Convergence": {
+      "sha256": "5ab9a7818d7d96ab6e754f1ee3f8f51548607574ffbf52d0c053366f89efa3e4"
+    },
+    "Lib.Adelic.TraceFormula.CoprimeFactors": {
+      "sha256": "2a7bc7e878ba4b4c440ee5e7426f0663ce72b355cd65ed2c242a21259f9b68ac"
+    },
+    "Lib.Adelic.TraceFormula.CuspidalComparison": {
+      "sha256": "a2c4b3cd8f90fd9ae5c99e42b54530510715660d753da52875c33dfa96e79af9"
+    },
+    "Lib.Adelic.TraceFormula.CuspidalType": {
+      "sha256": "d2238d5c9f3830433f8964d9b6158657a8c8bf4df64ec9e475e8781f2fb39c5c"
+    },
+    "Lib.Adelic.TraceFormula.FibreIntegral": {
+      "sha256": "8fd1480d0fe340d20c818017bb263cd291a27c1950cf9f9a4960a071ca66768c"
+    },
+    "Lib.Adelic.TraceFormula.IsotropicStabiliser": {
+      "sha256": "209675bfea3df442278f3113c5d13f732405f68e19ba126372641fb95a66239e"
+    },
+    "Lib.Adelic.TraceFormula.KernelBound": {
+      "sha256": "514e227452f17c153ab03b68a98c7e0e1eea8409f6eecbc4b9c4e905ecfe1f01"
+    },
+    "Lib.Adelic.TraceFormula.LevelAlgebra": {
+      "sha256": "f22e5e0dbb12dcbd58b023d52db6fbbe7e18436967528bf812ae457e6f3cbec0"
+    },
+    "Lib.Adelic.TraceFormula.LevelCut": {
+      "sha256": "2daa45ea79a516f83b7de445b3b87d69f1f2a4b70ede78673a00466cb300f131"
+    },
+    "Lib.Adelic.TraceFormula.LineCount": {
+      "sha256": "7333f0294afe9eacc5a0b68220a8b72864526de398489e1f5e62237c81351d27"
+    },
+    "Lib.Adelic.TraceFormula.LineDeterminant": {
+      "sha256": "0d89086ff02dd9b05ba4bf59aa99dfdcd581820a970e1c60616b5464757999bf"
+    },
+    "Lib.Adelic.TraceFormula.LineStabiliser": {
+      "sha256": "fcc11d9d30314c1e0cba1140ba141933bbf547507c338205f716e6c4ac6b188b"
+    },
+    "Lib.Adelic.TraceFormula.OffPlace": {
+      "sha256": "e699f067886da8dd9ce431d84ee028463563fdca0e02aa2f211ef2062ca19949"
+    },
+    "Lib.Adelic.TraceFormula.OrbitalUnfolding": {
+      "sha256": "69635bf5e49f9b58552cdec6f1bea7ea20565d6a1baff5c1b03b033b71be84d9"
+    },
+    "Lib.Adelic.TraceFormula.ReduciblePolynomials": {
+      "sha256": "00de016181764815c0fb312dae7e146501155f3eed19b525d8d16b475c40ab95"
+    },
+    "Lib.Adelic.TraceFormula.Stretch": {
+      "sha256": "a27521d14a1ef4c023de071bb40d8a2c9cb6cd7ff84afb0376788cf56375282c"
+    },
+    "Lib.Adelic.TraceFormula.TestFunction": {
+      "sha256": "f079923ad18746f72174514d1289bb780de1c5462296c1b9d8adc9a9d5e53edb"
+    },
+    "Lib.Adelic.TraceFormula.TraceComparison": {
+      "sha256": "96c3572d1f8e9f182c9bbbda9f99c5f43a1b156dcd494d4f1e9f65f806ba2426"
+    },
+    "Lib.Adelic.Unitary.ComponentsAndBlockSums": {
+      "sha256": "36f886ec24f078aca9965f1ef7f36b54e50ee73d57b6ca753382b49fe468d9d2"
+    },
+    "Lib.Adelic.Unitary.CongruenceLevels": {
+      "sha256": "cd505500283d4b6b274648a7c948ecebc08401ac58357a2bf26b9c9eb848a5cc"
+    },
+    "Lib.Adelic.Unitary.Defs": {
+      "sha256": "ee4d55c7b55f2c6ada2ba87710c72d3346ea4d7f0c22a78616ce640453c059af"
+    },
+    "Lib.Adelic.Unitary.GramMatrix": {
+      "sha256": "44c657a1fed11b5bece619259faca50cd1564b2cd2e38d98e994b144e5dfb46c"
+    },
+    "Lib.Adelic.Unitary.RationalPoints": {
+      "sha256": "523e4c64fe4b53af0d658c1b0945d191b5a8b8f4a752435bddc3d253aeac84b5"
+    },
+    "Lib.Adelic.Unitary.WeakApproximation": {
+      "sha256": "e6af19b9124206b80d1f2377cec4e21bdacd34f6efde3c41cd674bf2ac565191"
+    },
+    "Lib.Adelic.Witt.IwasawaDecomposition": {
+      "sha256": "e7e8f96fa41d2dec411d13436fdad9042f2fb32a51bac78c8f159efa68806be7"
+    },
+    "Lib.Adelic.Witt.SmoothWitt": {
+      "sha256": "433263ec7a4d4cc04a0e35f20992ed650277ead85424d0861616aa233d1477cb"
+    },
+    "Lib.Adelic.Witt.WittTheorem": {
+      "sha256": "6deda562942228fdaa4172e6cc549417efc61229eeb335006317eba7aa39a6e4"
+    },
+    "Lib.Analytic.DirichletTheta": {
+      "sha256": "6ef90a70eed52def972fb9a05178ee4772e48de911c756b8231682c734875461"
+    },
+    "Lib.Analytic.EntireLFunction": {
+      "sha256": "b19d03c510fff2171be0368519cae7674d5086a4ea4ecf353fea77611367c4e2"
+    },
+    "Lib.Analytic.Landau": {
+      "sha256": "a6cf2457953969c976fb10d4e4b8e6f45dc9c7c679d046b0188e598329008d71"
+    },
+    "Lib.Analytic.PolyaVinogradov": {
+      "sha256": "4f9330d5f4574e07c9377786d93ede3637790afeca1a0e70b0a635856f4cf239"
+    },
+    "Lib.Analytic.PrimeNumberTheorem.LFunctionGrowth": {
+      "sha256": "777f8b4ad84d4e24af070aecdb29f953d92dab76244198389d0e17bd926ee14b"
+    },
+    "Lib.Analytic.PrimeNumberTheorem.Tauberian": {
+      "sha256": "45c44730f69649afa43f810197058354557e391d57c6aaceef08cce9fb905dc0"
+    },
+    "Lib.Analytic.PrimeNumberTheorem.ZeroFreeRegion": {
+      "sha256": "83ee43342d4d8a1e5affa9fe9fea0f08170987839eec76f7872ef12706d860cc"
+    },
+    "Lib.Analytic.Primes": {
+      "sha256": "c2700b84c8b98721d599d585ec13b7e23409f0be4b7cc3e509e4b103e53ba51f"
+    },
+    "Lib.Analytic.QuadraticTwist": {
+      "sha256": "7f72d8abe27aca0bad2fff0f04761a444c818bfdcc3149e50092180deb0bd939"
+    },
+    "Lib.Analytic.ZeroSymmetry": {
+      "sha256": "9ed2e785518865ce2f7f84dd6ed2fbd67139ce6ab4779ff0a91e5f60e5587bcc"
+    },
+    "Lib.Base": {
+      "sha256": "4c49c6c47e1cf79094e302768d3f3c89b5d1f8de766721a7ba1bebebe906a6a7"
+    },
+    "Lib.CM.ChowlaSelberg": {
+      "sha256": "285cb7d720999e3732fa856fe6e6e78f133edeeb32004ba33e94b653c486bbb2"
+    },
+    "Lib.CM.ConjugateCurve": {
+      "sha256": "4a480351d36fa8c9f0630aec2019bceed55a10ed11924186beaed2cf5dc9a5da"
+    },
+    "Lib.CM.FiniteLattices": {
+      "sha256": "7286099c5986e8c516970ae9e8477ac28fe4ad2ff6223806db76d933d6b1d20a"
+    },
+    "Lib.CM.FormalGroup.FormalParameter": {
+      "sha256": "d1b41deb8c44979a97347795417c05d8913d8997e13a560355b538a537b620a2"
+    },
+    "Lib.CM.FormalGroup.InseparableDegree": {
+      "sha256": "74d80516a907714e8d0c4ec52c89259187d7948fb11b2abcccd6029c1ce67414"
+    },
+    "Lib.CM.FormalGroup.IntegralParameter": {
+      "sha256": "b03470e70d3cc1cfdf70185632de43c0b7b6f33cd437c80137728ad8440001ae"
+    },
+    "Lib.CM.FormalGroup.PrimeNotation": {
+      "sha256": "b8a2e8c8c1e4b9e2e0a9daa966cd611f1fb7eda1c83b57266bd3692fce366289"
+    },
+    "Lib.CM.GoodReduction": {
+      "sha256": "fefeb563ac13278826f5009e1cd32d7f0b97253d8170c32719e1393181d4e239"
+    },
+    "Lib.CM.Integrality.Doubling": {
+      "sha256": "9671044ccf85e388fd34064fba3f77030735d06ce16aad647295b48a31c7aca2"
+    },
+    "Lib.CM.Integrality.IntegralSections": {
+      "sha256": "bbdf8d67a83347ea55e6895fdad9962725069d97d77ef4e8fdbafc7ee11cdff8"
+    },
+    "Lib.CM.Integrality.IsogenyIntegrality": {
+      "sha256": "e7761ad5edc4d6ee1c8ed554d19686eed2c49cc51546a0ed9c09fab287a387f4"
+    },
+    "Lib.CM.Integrality.LogTheta": {
+      "sha256": "219a9d6b8a97b3ac7f91e7238d3bdb452518c3be2f51e92c78de411ca9c92a0c"
+    },
+    "Lib.CM.Integrality.TorsionValues": {
+      "sha256": "373369aa3340c22a305ad2d42b9be0c478510c0a9da2898d16f10aa3c19bb15e"
+    },
+    "Lib.CM.KroneckerLimit": {
+      "sha256": "433906f78205fdb588d7de88181dcbf39def70157f0b497316997ae05c3f670a"
+    },
+    "Lib.CM.Sigma.Basic": {
+      "sha256": "1678664e7432e11a9149bab30b5b32fe91cafe73d45cccacb432f4903252419b"
+    },
+    "Lib.CM.Sigma.ThetaSections": {
+      "sha256": "28bf82823a3aa1c090d59bcb1dc22a514a41ee3be327ba660e600089b4d36f5c"
+    },
+    "Lib.ClassField.Avatar.HeckeBaseChange": {
+      "sha256": "d0057dc487dc0c78fabcbacfeb602b7d64712a46af459d2a7236e8d1d6149149"
+    },
+    "Lib.ClassField.Avatar.LocalGlobalCompatibility": {
+      "sha256": "50e684efd6834e9cf74ca2f8892f7358c4e8088df9bb84149c1931f63c0a6b71"
+    },
+    "Lib.ClassField.GaloisCohomology.ContinuousCocycles": {
+      "sha256": "b8f3a8a11742dd08f76865f5e5146ff3a82b495101dd7ad5123c932e9d450e63",
+      "replace_lines": [
+        [
+          64,
+          1,
+          "  (h : ∀ (g : H) (m : M), u (ρ (φ g) m) = ρ' g (u m))\n"
+        ],
+        [
+          116,
+          2,
+          "`u (ρ (φ g) m) = ρ' g (u m)` (the supplied hypothesis `h`), the additive map `f ↦ u ∘ f ∘ φ` from continuous 1-cocycles of `ρ` to those of `ρ'`. -/\n"
+        ],
+        [
+          124,
+          2,
+          "`R`-linear `u : M → N` with `u (ρ (φ g) m) = ρ' g (u m)` (the supplied hypothesis `h`): the class of `f` goes to the class of\n"
+        ],
+        [
+          554,
+          1,
+          "  pairMapH2 (subgroupIncl U) LinearMap.id (fun _ _ => rfl)\n"
+        ],
+        [
+          581,
+          1,
+          "lemma discreteTopology_quotient : DiscreteTopology (A.V ⧸ W) :=\n"
+        ]
+      ]
+    },
+    "Lib.ClassField.GaloisCohomology.KummerCyclicClasses": {
+      "sha256": "205a09d17119f3563b9d01260abbd6ca21b235659675bc801267de8da2fd7e02"
+    },
+    "Lib.ClassField.GaloisCohomology.ShapiroCorestriction": {
+      "sha256": "ce11e6f9dafc8a339995d123fb5ab3f610cb480cc42aed347e0321710a8aa596",
+      "replace_lines": [
+        [
+          65,
+          1,
+          "def New.QZChar.comap : QZChar Γ →+ QZChar H := pairMapZ1 φ LinearMap.id (fun _ _ ↦ rfl)\n"
+        ],
+        [
+          349,
+          1,
+          "      (pairMapH2 swap LinearMap.id (fun _ _ ↦ rfl)) ((M.restrictTo V).resH2 (U.subgroupOf V) (M.resH2 V α)) := by\n"
+        ]
+      ]
+    },
+    "Lib.ClassField.GaloisCohomology.TameSelmerCocycles": {
+      "sha256": "9c83551cea72ee7d8275b29f9b51c2cd01237d66fd9bc673f1fc5f27536a5191"
+    },
+    "Lib.ClassField.GaloisCohomology.TateIndexFormula": {
+      "sha256": "928c8feea38d7477f129909b7c360db379f83f04d4625093ffa702d345a341b4"
+    },
+    "Lib.ClassField.Global.AlbertBrauerHasseNoether": {
+      "sha256": "ebf73a8e40284df71fd08b3228cd63c15a0eb3ed8a9a555df119cc67a0a0501b",
+      "replace_lines": [
+        [
+          716,
+          1,
+          "        (pairMapH2 (.mk (inclusion U.normalCore_le) (continuous_subtype_val.subtype_mk _)) .id (fun _ _ ↦ rfl)) ((unitsModule Γ).resH2 U α) := by\n"
+        ]
+      ]
+    },
+    "Lib.ClassField.Global.ArtinMap": {
+      "sha256": "abc1758dca6e2501e568425f9e4b04d6bc592aa4376460a78b3fd73ffa033821"
+    },
+    "Lib.ClassField.Global.ArtinReciprocity": {
+      "sha256": "1015e51bdbe3fbbfe6cbb0ad0a1762a1b803eb2fb5350ef448b626f19af849f8"
+    },
+    "Lib.ClassField.Global.CMSplittingCharacters": {
+      "sha256": "812a02c84e2faa612e8972b245a9244c2ba477b03896f01a12133df38d4b3b29"
+    },
+    "Lib.ClassField.Global.Chebotarev": {
+      "sha256": "7141ff2eea04b8edb0e4deee9b6ff2f68de284ced326739a106aaaa9df05e75d"
+    },
+    "Lib.ClassField.Global.ExistenceTheorem": {
+      "sha256": "2165df414bcc04cf524e5ee2f846201d2a86a87b3750dcb47b144392fa2b4be9"
+    },
+    "Lib.ClassField.Global.NormTheorems": {
+      "sha256": "314f499bc9a3c5077b5f8175a29ec3e801b94dd046b2e304924e13ee78f18408"
+    },
+    "Lib.ClassField.GreenbergWiles.CocycleCounts": {
+      "sha256": "8f6b4b435409611c35a0d8f4513948c3cba010d9c78b22c41f9df376022e429a"
+    },
+    "Lib.ClassField.GreenbergWiles.Relations": {
+      "sha256": "7b645b0335d7d017ef5becbc0a2ce78df374ffbe3e5b778dc7a4744ecc8c1543"
+    },
+    "Lib.ClassField.GreenbergWiles.RelationsModL": {
+      "sha256": "61996ddccf80e176e87028e1ba9dc2268787aceb9e27d42ab45e98ed85773dbf"
+    },
+    "Lib.ClassField.GreenbergWiles.SelmerLevels": {
+      "sha256": "7db40aa05935e05e2ad6e0e2f41fd11ccc33eb612287f13357cab1039a28a082"
+    },
+    "Lib.ClassField.GreenbergWiles.SelmerRelations": {
+      "sha256": "730a5b19c1faff8d98896707e5a06ebfd837720923d3f3d133a5dc2227cbb92c"
+    },
+    "Lib.ClassField.GreenbergWiles.SplitPrimeReciprocity": {
+      "sha256": "df305a47f52bf2fa8775796aa4aa58da4d1d7c731871c07695ae4097a3279ab2"
+    },
+    "Lib.ClassField.Grunwald": {
+      "sha256": "6850f0ec58dfca9c9e71a05e552008176de25bd137c204eb723a831ed036fa0f"
+    },
+    "Lib.ClassField.HeckeCharacter.AlgebraicValues": {
+      "sha256": "05e5ec1fbaf6fb743494603904202fad5ced884ba461c6ca9e28f16f2ac43c13"
+    },
+    "Lib.ClassField.HeckeCharacter.Basic": {
+      "sha256": "59f8d7125c7b5e52a9d83fae84ae78297bd4edcdbf4be0ebff06d7eda3deb65e"
+    },
+    "Lib.ClassField.HeckeCharacter.SplitTameCharacters": {
+      "sha256": "1f53c2ac96b4dd3fe3bb8a27f6d31bbd99b3cc1dfde4467618fff920b538028c"
+    },
+    "Lib.ClassField.HeckeCharacter.SplittingCharacters": {
+      "sha256": "79674690c09a12db427afec5a3f85b5a64d9b09c73a6f6856b4b684b43de10e6"
+    },
+    "Lib.ClassField.HeckeCharacter.TameModulus": {
+      "sha256": "a2bb50a5f23399141047bf38dab6c701c703cfb4cf1925c657dfa6107f4e6057"
+    },
+    "Lib.ClassField.HeckeL.ContinuationAtOne": {
+      "sha256": "f9af9b88fe3a54129024a38d98a906141d0c23c4663e22da832266bc0c8a0803"
+    },
+    "Lib.ClassField.HeckeL.EulerProduct": {
+      "sha256": "1ad109b8de705d0cbb207aa5233d991b3350ca59a0caf6b1e011a5e410d5f82d"
+    },
+    "Lib.ClassField.HeckeL.IdelicThetaSum": {
+      "sha256": "a7a0de052f63c695121b6f374cfab6d4fb924aceba02854556dce7e245c2c6d7"
+    },
+    "Lib.ClassField.Local.ArtinMap": {
+      "sha256": "bdbed75c72c516252f52593045d509c3c8ec359c2b12d92dfe5325416260b60e"
+    },
+    "Lib.ClassField.Local.InvariantMap": {
+      "sha256": "fed4136a81c6cf9ab696ce6f585d59115649d8b021f9f64baa464eefa8181672",
+      "replace_lines": [
+        [
+          239,
+          1,
+          "    (pairMapH2 φ (Units.map j).toAdditive.toIntLinearMap\n      (by intro g m; exact DiscreteUnits.ext (hj g m.toMul.val))) (classOfInvariant Γ k A r) =\n"
+        ],
+        [
+          267,
+          1,
+          "  have h_map : (pairMapH2 φ (Units.map j).toAdditive.toIntLinearMap\n      (by intro g m; exact DiscreteUnits.ext (hj g m.toMul.val))) (cyclicClass unitsRep χ w) =\n"
+        ],
+        [
+          285,
+          1,
+          "    (pairMapH2 φ (Units.map j).toAdditive.toIntLinearMap\n      (by intro g m; exact DiscreteUnits.ext (hj g m.toMul.val))) (classOfInvariant Γ k A r) =\n"
+        ]
+      ]
+    },
+    "Lib.ClassField.LocalDuality.CrystallineDuality": {
+      "sha256": "43cad6954f50b51a4c3beb55e321e81d8c02a42fa25c296715256725815898a4"
+    },
+    "Lib.ClassField.LocalDuality.DualityInequality": {
+      "sha256": "00774db9232efabc86a9e7ecdf22b136443445854d6c06c8dca330989d912756"
+    },
+    "Lib.ClassField.LocalDuality.KummerFiniteness": {
+      "sha256": "791c6e4fb2e69f2549223eb075d34921b632442a606f106766b7135fa98a2e95"
+    },
+    "Lib.ClassField.Places.DecompositionCompletion": {
+      "sha256": "1929da83873d290c33865307bda6e52d30988f8ced9799994f6d85f15f07cd50"
+    },
+    "Lib.ClassField.Places.DecompositionCyclotomic": {
+      "sha256": "8cca21b75c8738d4fff6294d04416a73473a001deb3e83329625711559f21b13"
+    },
+    "Lib.ClassField.Places.GaloisDefs": {
+      "sha256": "b293346769260288dc5d064452f927188e28af8504e99e64e4203b5ba2d4a5c0"
+    },
+    "Lib.ClassField.Places.Ideles": {
+      "sha256": "e778c3fa6ff5b77f2a951351f984eccda39a8faad8c4181a920de9f3f9b17dae"
+    },
+    "Lib.ClassField.Places.LocalFields": {
+      "sha256": "71c73747fb47a50e71d344956b7ee293a3e31074bb5974a825b8ae5363fd862d"
+    },
+    "Lib.ClassField.Places.ProfiniteGalois": {
+      "sha256": "7d1d2c5c7c63da48e70bafe46dadcf401800b9500c29938865f750e341bccd57"
+    },
+    "Lib.ClassField.Places.TameInertia": {
+      "sha256": "1c9585f28299116fddc907f1201a4ea4ee171c0d0e275ba1cca335e10faa17c8"
+    },
+    "Lib.ClassField.Places.ValuationSubrings": {
+      "sha256": "78039fff8637476a1a4258074a046719edf7d1ffc320135c64fe7c26f6bbf14a",
+      "replace_lines": [
+        [
+          215,
+          1,
+          "lemma prime_span_natCast_rat {p : ℕ} (hp : p.Prime) : _root_.Prime (span {(p : 𝓞 ℚ)}) := by\n"
+        ]
+      ]
+    },
+    "Lib.Cohomology.Etale.Basic": {
+      "sha256": "5c1e64f11ebd053a515b75c8417230b61e729506607998fe7eff6cc4bdbbd2ef"
+    },
+    "Lib.Cohomology.Etale.BijectiveComparisons": {
+      "sha256": "18474dfdb20e8f04702b84a53d7227ace4a929afe0b7c2310ed95d79943e204a"
+    },
+    "Lib.Cohomology.Etale.DenseSubfunctors": {
+      "sha256": "5b921731752cbd9c1d97f6571ecea4d7262992c4af0e8f25f7914eece25eef37"
+    },
+    "Lib.Cohomology.Etale.EllAdicCohomology": {
+      "sha256": "2c733af505b37a325e6f0616785fc2ee0b5417ccee2bd95eec4b371688a3d3b3"
+    },
+    "Lib.Cohomology.Etale.FilteredLimits": {
+      "sha256": "8676bca6dfa3ce23b7b9ed293d7bd01b241f3eacec449aa2cd00e9715e26093c"
+    },
+    "Lib.Cohomology.Etale.ProperFunctors": {
+      "sha256": "fd1ef27c60fd8672bbb629ae37a3b49536122117956357422d88be1d0b6c2a5f"
+    },
+    "Lib.Cohomology.Etale.RelativeChains": {
+      "sha256": "ff957077b5f9fd03517fe036c50eeda922464ebb20a82671da6918ff6342b582"
+    },
+    "Lib.Cohomology.Hodge.CupProduct": {
+      "sha256": "c453f38b2c921d2a80f1e97412fac24a39a49246d11e3915a95cd28223346d8c"
+    },
+    "Lib.Cohomology.Hodge.DepthVanishing": {
+      "sha256": "62e9966acd360d00f64f8c029b9ffcfcc1f09fe0d7fe07eca9d4d2eaeaa3a0f7"
+    },
+    "Lib.Cohomology.Hodge.DiagonalClass": {
+      "sha256": "b4fe42d21107d7bebe5b2ffbe416e9833cde6eef394a176673ff0eab16674151"
+    },
+    "Lib.Cohomology.Hodge.FixedPointFormula": {
+      "sha256": "5ba7e63ba6a75b875eee797927f4d9529383e5b5acea3241a7662afd5a694907"
+    },
+    "Lib.Cohomology.Hodge.GrothendieckSymbol": {
+      "sha256": "fb71149781995671b9042a130ae805260a9e8a7c90807c6bda741ffbc83f2a38"
+    },
+    "Lib.Cohomology.Hodge.Kunneth": {
+      "sha256": "446794a82213a4f4b5b8383500bdb054b367ad49ca1ec63248b9e06c06fe4fbc"
+    },
+    "Lib.Cohomology.Hodge.Site": {
+      "sha256": "4b97e3b009920d46b4565240e0ea751c93543ac9f616187ae12fceb9b3a022ff",
+      "replace_lines": [
+        [
+          333,
+          1,
+          "lemma EtaleChart.existsUnique_univPoint :\n"
+        ]
+      ]
+    },
+    "Lib.Cohomology.LerayHirsch": {
+      "sha256": "acc3480665ce54d97208ce94db3331dc14eb86286b5ef06e6ae4001098abd42d"
+    },
+    "Lib.Cohomology.PointClass.LinearIndependence": {
+      "sha256": "86c0487c812b29e59d759cda62322ed47e4c8522377ea4d64da9ef688ec84601",
+      "replace_lines": [
+        [
+          305,
+          0,
+          "    have := FractionRing.isScalarTower_liftAlgebra S (FractionRing c.coordRing)\n    have := (IsFractionRing.isAlgebraic_iff' S c.coordRing (FractionRing c.coordRing)).1 h_alg\n    have : Algebra.IsAlgebraic (FractionRing S) (FractionRing c.coordRing) :=\n      ⟨fun _ ↦ (IsFractionRing.isAlgebraic_iff S (FractionRing S) (FractionRing c.coordRing)).1\n        (Algebra.IsAlgebraic.isAlgebraic _)⟩\n"
+        ]
+      ]
+    },
+    "Lib.Cohomology.PointClass.NoetherNormalization": {
+      "sha256": "79d9fb1e00fa1262475499a6416ebb7f0abf9f03657b55eab8e1e9763efbbc2e"
+    },
+    "Lib.Cohomology.PointClass.ProjectiveNonvanishing": {
+      "sha256": "e50e95051638fc99b67541475f2b961171e87874216a965556b6ef7f421229c3"
+    },
+    "Lib.Cohomology.PointClass.ProjectiveSpace": {
+      "sha256": "9ce01ae68b96f9580ae7cb4d50ad21370cd5e0b7fd3672619d650e582eb419cf",
+      "replace_lines": [
+        [
+          64,
+          1,
+          "  map f := ↾Quot.map (unimodular.toFunctor.map f) fun _ _ ⟨u, h⟩ ↦ ⟨u.map f.hom.toMonoidHom, by\n"
+        ]
+      ]
+    },
+    "Lib.Cohomology.ProjectiveLine.ChernClass": {
+      "sha256": "77a619e61cdff9f3f81bcc72d69990bb262fb3b930da2071d3ff1de4c25477e8"
+    },
+    "Lib.Cohomology.ProjectiveLine.ConstantLineFormula": {
+      "sha256": "24444f19bb01e36fff4272f7847491c729804a805a3c8b8b8165db0074084e7a",
+      "replace_lines": [
+        [
+          247,
+          1,
+          "    { val B := ⟨⟨CommAlg.homOfRingHom (algebraMap k B.obj) (by tauto)⟩⟩\n"
+        ]
+      ]
+    },
+    "Lib.Cohomology.ProjectiveLine.PerfectLine": {
+      "sha256": "cf2de52c9fc1d9dee8a8a8521508e6e4ec703e5570c5f8cdc1de183c6278ca35"
+    },
+    "Lib.Cohomology.ProjectiveLine.TiltedLineFormula": {
+      "sha256": "cdc26e9ab0f550390f555b9f9c4759cab65f33b043b24fb1c5f23535ae083c0e"
+    },
+    "Lib.Cohomology.ProperBaseChange.LineCharts": {
+      "sha256": "ff64d000b6dede040aea7b4f2764cb53fd50ba04eb1a879acb848f48414a52e8"
+    },
+    "Lib.Cohomology.ProperBaseChange.PlaceSpace": {
+      "sha256": "9c688e34fd9463179929601da55cfbf88e85cedc15e6d52ea7035f024e3ffd52"
+    },
+    "Lib.Cohomology.ProperBaseChange.SubringSplitting": {
+      "sha256": "e6c766049780a7f731b93e450eb73d2d7103ab8fb473bf4c6fa55ea438bc66af"
+    },
+    "Lib.Cohomology.ProperBaseChange.Theorem": {
+      "sha256": "7f8417dbd6e59aeef1793714ac43f49702f412d0e06b50e1e2a8147ff3f53c18",
+      "replace_lines": [
+        [
+          148,
+          1,
+          "def New.Variety.ResiduePlace.residueValue {C : CommRingCat} (y : killingPlaces z q C) :\n"
+        ],
+        [
+          164,
+          1,
+          "lemma New.Variety.ResiduePlace.extendedIdeal_le_ker_residueValue_comp\n"
+        ]
+      ]
+    },
+    "Lib.Cohomology.SmoothBaseChange": {
+      "sha256": "e47ac4b1ac23757c2f55079e27a283a30dcef85592a41bc0e269a40549985100"
+    },
+    "Lib.Cohomology.TorsionTheories": {
+      "sha256": "e53531bf2ab5cb96fdf01ac043eeb3dcd653461a532d61b71c222a2b83069383",
+      "replace_lines": [
+        [
+          455,
+          1,
+          "  AddEquiv.ofBijective ((TotalH.comp (.homClass ((tensorPoint (freeAbMap (tautologicalSection (X := X)))).app\n      (elementsProj X ⋙ N)))).comp (TotalH.map (restrictAlong (elementsProj X)))) <| by\n"
+        ]
+      ]
+    },
+    "Lib.Cohomology.WoodsHole": {
+      "sha256": "cff59be1e1f50963800c33f642c0297698d0f40bc4f8ded486ea5c0fcbd2bdbe"
+    },
+    "Lib.Cyclotomic.Kolyvagin.DerivativeCocycles": {
+      "sha256": "6ffd89f6715f3a45b5a857172e3a89b2ad456d7095335e4ee6a52ace9150b298"
+    },
+    "Lib.Cyclotomic.Kolyvagin.ReciprocityComponentBounds": {
+      "sha256": "0d24b8e86a7141225d268d06de0219ed95652b193bede9655001bfbfb64f8b26"
+    },
+    "Lib.Cyclotomic.OddSha": {
+      "sha256": "69beb30334864f7c409c743321bb42caf523c725677f37488484e6bbce3c515f"
+    },
+    "Lib.Cyclotomic.Stickelberger": {
+      "sha256": "e7d768536a9cab8f289b0ffba19560edb40789eb0ae66b98da867c37cdafe07f"
+    },
+    "Lib.Cyclotomic.Voronoi": {
+      "sha256": "3245ea1ffd3cc70d1c42f06bf1663f5bf1f8539d7983133d557e404dbc2cf265"
+    },
+    "Lib.DiscreteSeries.Bessel.Basic": {
+      "sha256": "66a8d5b96761ba3584667d2d872fcb9a659085d58484bf5a951052a2e2d4e83f"
+    },
+    "Lib.DiscreteSeries.Bessel.FrameFibre": {
+      "sha256": "c499db890130ee695a9c1d05c6a5622069a3d0dc14b491b78180d883b449126b"
+    },
+    "Lib.DiscreteSeries.Bessel.SchurBound": {
+      "sha256": "080c2a350e9e8923233bf505d5b7c8fe12a7e35221fe26cd04074f068cf4ad5f"
+    },
+    "Lib.DiscreteSeries.Bessel.UnipotentHaarMeasure": {
+      "sha256": "741cb52810b18f977a5ff41e481766152c7c3a3ad45c04ab1afab97a823fa6c0"
+    },
+    "Lib.DiscreteSeries.Bruhat.BigCell": {
+      "sha256": "329da5c0b8331a1c37469f8fba766f580acbcdb2312507358fd22290961afef1"
+    },
+    "Lib.DiscreteSeries.Bruhat.ComplexPlace": {
+      "sha256": "87565275ad30888a86384673ca2ff3675cb810257c84c8154727aa38ea17a23c",
+      "replace_lines": [
+        [
+          83,
+          1,
+          "      norm_num [LeftInverse], ?_⟩, ?_⟩\n"
+        ],
+        [
+          86,
+          0,
+          "    · norm_num [add_mul]\n"
+        ]
+      ]
+    },
+    "Lib.DiscreteSeries.Bruhat.FloorFibre": {
+      "sha256": "727e18124ce938381a6f0a4b9d25ca3fe25f25cc056e723f1355de543e90d64b"
+    },
+    "Lib.DiscreteSeries.Bruhat.FloorGroups": {
+      "sha256": "d41d3e602edc7d343a263213774b1c44f47318ea9599fc7dda07a2129220a4d0"
+    },
+    "Lib.DiscreteSeries.Bruhat.FloorMeasures": {
+      "sha256": "16fa08fcc6b36568640fa4f1f6b8b6132ffb27da16d99b0fa98cf202fa76240f"
+    },
+    "Lib.DiscreteSeries.Bruhat.FourierKernels": {
+      "sha256": "7dde33fbdeb4340db90e37aef7a18551d5e2978eb20065486fd6a7532113e950"
+    },
+    "Lib.DiscreteSeries.Bruhat.QuadricBlocks": {
+      "sha256": "3d4bdd8a0ef83f8f4c0db98f39c957d770d24b35d401f2399785efb2a1d93c30",
+      "replace_lines": [
+        [
+          138,
+          1,
+          "seal Finset.sum in\n"
+        ]
+      ]
+    },
+    "Lib.DiscreteSeries.Bruhat.SphereFibres": {
+      "sha256": "a297338dd15dab4baea14ad60db5628e326cf06783d6e44905ee15ec4e38af6f"
+    },
+    "Lib.DiscreteSeries.Character.FormalDegree": {
+      "sha256": "747fa270dee320501badef359da24329b8c29c208d11fa2e7ba774063051cfba"
+    },
+    "Lib.DiscreteSeries.Character.MultiplicityOrbitalIntegral": {
+      "sha256": "9891a61927eed0174e2e7747e958a0e5963b11bda5e2fcf9dbd3673173055e41"
+    },
+    "Lib.DiscreteSeries.Character.OpenOrbitIntegral": {
+      "sha256": "d8850878cdb90dace57dbd85741ab1e016ad36fb070a7bda19efbe3a55cb891d"
+    },
+    "Lib.DiscreteSeries.Character.WeylCharacterFormula": {
+      "sha256": "b111a34cb8e4060fb277b8dcdcad258151129cb231f78ce5d0eaf7be4c9ce544"
+    },
+    "Lib.DiscreteSeries.CuspKernel": {
+      "sha256": "970dc34273cafb0172d644e7e70b61947afee6cc216c6f54418394fe0f56f9d1"
+    },
+    "Lib.DiscreteSeries.FlenstedJensen.CasimirEigenfunction": {
+      "sha256": "6c6f25bdc1dac459dad4cc913d8a5d6a0a94b5417cf9f257c8c6eeeeff91c068"
+    },
+    "Lib.DiscreteSeries.FlenstedJensen.Defs": {
+      "sha256": "a9a13ca3d100a86cd225f2705c4575c9d4680a3dbc0515397eba59a9c32f1bc9"
+    },
+    "Lib.DiscreteSeries.FlenstedJensen.FlagDensities": {
+      "sha256": "9457c009fe1366a7ab2a3ee48d382b9b9bdbf17ccbe5af3ab8c4783cdfdce887"
+    },
+    "Lib.DiscreteSeries.FlenstedJensen.PsiKTypes": {
+      "sha256": "8d492a5dbb07ade1e1efad2a36d70f5e756b62c981f715b85dfca81c4d9ca888"
+    },
+    "Lib.DiscreteSeries.FlenstedJensen.RightDerivatives": {
+      "sha256": "b9047b714200f7525c5dcd2c227d855cecfde9e1f37a623b96ec0a0a4b1a3ded"
+    },
+    "Lib.DiscreteSeries.FlenstedJensen.SquareIntegrability": {
+      "sha256": "c169a97e4c8865fc4552a502b7ec927ec00f595d8a7aa1d409996384b001c204"
+    },
+    "Lib.DiscreteSeries.Haar.CayleyChart": {
+      "sha256": "2fbc2deeffc9b86065d5506b6f8058b4c768a2bed185450928d6640c805eb405",
+      "replace_lines": [
+        [
+          407,
+          1,
+          "lemma measurable_cayleyDenom : Measurable (fun y : Matrix n n ℝ => cayleyDenom J y) :=\n"
+        ],
+        [
+          412,
+          1,
+          "lemma measurable_cayleyDenom_inv :\n"
+        ]
+      ]
+    },
+    "Lib.DiscreteSeries.Haar.GramCoordinates": {
+      "sha256": "cb8cb3582cc40e5463441f8abeb43cae6419236fb341be7a1694a9c0e8c48e55"
+    },
+    "Lib.DiscreteSeries.Haar.GramFibre": {
+      "sha256": "7fd66ca9bbcb8ec1b5e15da6e183309a2c9b88f8cd5ba7648c6ab907a91e0355"
+    },
+    "Lib.DiscreteSeries.Haar.GramPolar": {
+      "sha256": "2f1e005fbcfeaada019b590baa6f4edd4d5e38a39bd3c19dd0cb1828a90e86ea"
+    },
+    "Lib.DiscreteSeries.Haar.TotalMass": {
+      "sha256": "9210c87e65aea27b5f532639be100bed2d00b148260ead4b163ce5f71a5d924f"
+    },
+    "Lib.DiscreteSeries.Holomorphic.HighestVectorExtension": {
+      "sha256": "ad156430f025e313db78a1dbf689f8bd96291fee98a76a28585e72cc44e25914"
+    },
+    "Lib.DiscreteSeries.Holomorphic.MaximalCompactMinors": {
+      "sha256": "63e26485d2c68584455b7cbbf909ed9d9b4b198be1f0243fc0e27a824c787958"
+    },
+    "Lib.DiscreteSeries.Holomorphic.ModelFunction": {
+      "sha256": "1faf12d482888b0019acea643634475a816281a2fb1aae35c814b95f2639d6ac"
+    },
+    "Lib.DiscreteSeries.Holomorphic.PeaksAwayFromCusp": {
+      "sha256": "92c96aeb31da9ed6d34ab395cfea561a71b856b1dbc2f770739869052a1a89e2"
+    },
+    "Lib.DiscreteSeries.Rigidity.HighestVectorsAndFiltration": {
+      "sha256": "38b9fdc87f1593ea84441eac11d8be523bb8c208b0374dd846b65830104b2b93"
+    },
+    "Lib.DiscreteSeries.Rigidity.KernelFixes": {
+      "sha256": "3087124ffcbc8102d8d70d3c9f061fbd2a6b0030ad96eb4c820276a3ac1a0c13"
+    },
+    "Lib.DiscreteSeries.Rigidity.RepresentationsAndCasimirs": {
+      "sha256": "267df24d5ec6a847f97002b494643f0b65da2a48df58d6d3cc51527252c0e875"
+    },
+    "Lib.DiscreteSeries.Theta.BlockRule": {
+      "sha256": "f25f4cdcaea7b8cae191062c4532e695e8372bd4ddda802f8659b4a931994680"
+    },
+    "Lib.DiscreteSeries.Theta.CasimirComparison": {
+      "sha256": "93d2527a71173c479d60e1420247c9ee94ed46d7edcf8040fbdc934c25ccbc59"
+    },
+    "Lib.DiscreteSeries.Theta.FockDualPair": {
+      "sha256": "8445ff5862f56c2a5598b96250912564b2e9961aebefe89132beaac2a17328da"
+    },
+    "Lib.DiscreteSeries.Theta.FockJointHarmonics": {
+      "sha256": "b0afc6169bf3e7beb3e2f9b45fb6f64ccfd9601292636efc4948ab4151ccf99d"
+    },
+    "Lib.DiscreteSeries.Theta.LocalCorrespondence": {
+      "sha256": "5e7286651fe99d08786825733260571c1ffda6e2eed6d00e4a5eef15f9e7baa1"
+    },
+    "Lib.GLn.Branching.IntegralMap": {
+      "sha256": "8969954bd6d9397dbb0ec5b7f0afb5435d3a2f3fd303d21aa2a74819a557a237"
+    },
+    "Lib.GLn.Branching.NormBound": {
+      "sha256": "1ba5d724e38f101c9ac3df46a13c07721e7097ab8c7a0cff773bc298b5df0208"
+    },
+    "Lib.GLn.Dual": {
+      "sha256": "2476fdfe845346c30f81caa4f5971e937adef5c4948d1a1cf4aebe4d8683e793"
+    },
+    "Lib.GLn.SchurModule.Basic": {
+      "sha256": "bc0f200066354f10a57af1d84df9defa67d677673fdc0bd401c07ab981ecd7af"
+    },
+    "Lib.GLn.SchurModule.GramMatrix": {
+      "sha256": "7b1e7d731738457232fa26df61bf00e833fe2e53a79fab83b7846422b3236a77"
+    },
+    "Lib.GLn.SchurModule.LeadingRows": {
+      "sha256": "764055bc4c2489782623c1116c2586cca7fc11abf032cc1c2ca3f6449b8a239f"
+    },
+    "Lib.GLn.SchurModule.MinorBasis": {
+      "sha256": "6032b7039cc289c0bac02e28c09a983f78c2bf9eacbff3801224a144d670d29d"
+    },
+    "Lib.GLn.SchurModule.Polarisation": {
+      "sha256": "e0a399c2b794bab48abf95cd2d38767ad3cc6232e740f7891a14bc40860d0046"
+    },
+    "Lib.GLn.SchurModule.SchurMatrix": {
+      "sha256": "d739ab39bff7d7be6ab63f4d913ccd5b48f4ebf5464e191c91beb26eb3af56fe"
+    },
+    "Lib.GLn.SchurModule.SchurNorm": {
+      "sha256": "3046fb8c89cfeb15ff8c848716a4c011a03ffe1ddf16922579a03a5fe9b8c6b3"
+    },
+    "Lib.GLn.SchurModule.SchurOrthogonality": {
+      "sha256": "ae9d4a1c0d19cdee40b0c21df3f46faa962692c7a949b486997bfbf03242f167"
+    },
+    "Lib.GLn.SchurModule.TensorModel": {
+      "sha256": "511ef0a8bf98d2ff3db6f15e1a4263f64436297102d2a5f085ad96cf704896ba"
+    },
+    "Lib.GLn.SchurModule.WeylKernel": {
+      "sha256": "e895891f2191cdd7b295cbd3a804c844b6f493b48a39ed6251ee66c2ab0277d9"
+    },
+    "Lib.GaloisRep.BaseChange.CommutingHeckeFamilies": {
+      "sha256": "96b9054ceece6855225b4a61c7cc3deb81ac17cda29e8e68c915ac8efa4eca51"
+    },
+    "Lib.GaloisRep.BaseChange.CongruenceLevelMatching": {
+      "sha256": "5db6317e9805d62a5f5fb7a54a476cef794b56f4ea42f6b453fdb6bb6084e9c2"
+    },
+    "Lib.GaloisRep.BaseChange.Defs": {
+      "sha256": "96b5a95c5e5c2d016e1f49d0ebb2ca08e3b3c008ca7c78dc9886699a449b4f8a"
+    },
+    "Lib.GaloisRep.BaseChange.GlobalRoot": {
+      "sha256": "6203ed1956ce134a411997706e86509e72a242c2c39744e0d75a64a8facf0674"
+    },
+    "Lib.GaloisRep.BaseChange.IwahoriEigenforms": {
+      "sha256": "b35fbaf5e79fa38b4e2d0a3f28b370732ec48bbb009bd1c211a96609ff4e318e"
+    },
+    "Lib.GaloisRep.BaseChange.PrimeDegreeTransfer": {
+      "sha256": "08a783cae1166d372dcad56d395d9477d8ea29f64ccd99cf5f6262a33d923707"
+    },
+    "Lib.GaloisRep.BaseChange.ShintaniLift": {
+      "sha256": "bd3c48bb410b8e4511bf00765e2bbb1d005e90446a5ea65446022317b35d412c"
+    },
+    "Lib.GaloisRep.BaseChange.StepMatchingPairs": {
+      "sha256": "1f4fd269e303b5d0576c2499da369e298555821bf741f9440e1075d625e69c7d"
+    },
+    "Lib.GaloisRep.BaseChange.TwistedTraceIdentity": {
+      "sha256": "dae2615552f2233e17656afb43e14503c42757880c61497f876db53f61e44703"
+    },
+    "Lib.GaloisRep.Hilbert90.TameActions": {
+      "sha256": "57b2b735790da2fb780908f20bf5f6af079adfa563ce6061cdc562fc8691bf32"
+    },
+    "Lib.GaloisRep.Hilbert90.UnitaryGroups": {
+      "sha256": "5134c2817fb7ea24d4dd63293def6437af012b0f98bea0d10e7b67447ef0dadc"
+    },
+    "Lib.GaloisRep.KillingPolynomials": {
+      "sha256": "59a8788d93435004574cfb49a08456062be17943ee03add8e2653de136df80ee"
+    },
+    "Lib.GaloisRep.LocalGlobal.IwahoriCompatibility": {
+      "sha256": "e8f903316dbbd0c5bd8016f0ece11d3cf434921228ec7320f3aeb5c06ccaf5c1"
+    },
+    "Lib.GaloisRep.LocalGlobal.LabelCompatibility": {
+      "sha256": "b5762456a3ea35d03cb9bf7e859b12c647c452ed01867949e6278e05dcc10f87"
+    },
+    "Lib.GaloisRep.LocalGlobal.LocalFormTypes": {
+      "sha256": "8a9f43af32e38f1470cbbe943a769b1224316c97cf167cb7654a7a0a1f97dfd9"
+    },
+    "Lib.GaloisRep.Main.AllRanks": {
+      "sha256": "b84a7ecb1f924bf9bce0e9edebdbd16203032974e1b1b607ca355b6acb598e52"
+    },
+    "Lib.GaloisRep.Main.AttachedRepresentations": {
+      "sha256": "b9ecf240249785fe5866919885f81ad75e005c2593c520cd34805e2ee9279436"
+    },
+    "Lib.GaloisRep.Main.CuspidalTypes": {
+      "sha256": "755b9900ee99de4b3393c38e51c82fa28cfb0bc9dc816914863e7027424520ef"
+    },
+    "Lib.GaloisRep.Main.Defs": {
+      "sha256": "829b7e7d4dddfd65f27140ca35ed6fb7f8bc745d95ab616414e5cb5b077ef480"
+    },
+    "Lib.GaloisRep.Main.DivisibleSelmerModules": {
+      "sha256": "bf54e36f7e8403c72983f3eea66678e6de74b8edca94cbf0f2ac26e535c9f758"
+    },
+    "Lib.GaloisRep.Main.LocalConditions": {
+      "sha256": "70579da72855f542bd5591d5c09c76c23ae33decb0fa3001befbf2ad49efab6a"
+    },
+    "Lib.GaloisRep.Main.OddRank": {
+      "sha256": "f1423d01e670ab5fe00eb01e216392625d7e76ae3d24517d60adbbc7460955b7"
+    },
+    "Lib.GaloisRep.Main.QuadraticStep": {
+      "sha256": "9a212d336985cefae37cdc862ce2ff3dbb4146dceeb96607e20c3414133d042e"
+    },
+    "Lib.GaloisRep.Main.SeedRepresentation": {
+      "sha256": "5879444102739204a5ee768dfe466b6612c2a6ff468e193d2d7bebeccde3bb6c"
+    },
+    "Lib.GaloisRep.Main.SelmerModules": {
+      "sha256": "686b6c3b1c3014244588d4c5d2d1976265dfb07f15e65df0e10129907d1b2a7b"
+    },
+    "Lib.GaloisRep.Main.SplitCase": {
+      "sha256": "5ae012d831e93909e1bb60f1476b173ba79468f9ec25b31d6e25be084741a21b"
+    },
+    "Lib.GaloisRep.Main.ThetaLift": {
+      "sha256": "fbc0c0b21f77e74813051e129fc4b844ce3e6e9b2601a70656e81ea0294dac2a"
+    },
+    "Lib.GaloisRep.Pseudocharacter.Pseudorepresentations": {
+      "sha256": "d63c388c9078b06ab391dc5cf25de4a1e866f37c276ce30c072b1f7d1eacf897"
+    },
+    "Lib.GaloisRep.Pseudocharacter.SemisimpleRepresentations": {
+      "sha256": "84824e8d79ae100ceae5b427637d8cfcbf5ae3a1f60d00105f4f3cff8ae5fb6e"
+    },
+    "Lib.GaloisRep.TaylorWiles": {
+      "sha256": "0a286101a43562885cfbc063d0e3d03a264d6baaa2960e1959fdc51709b3cb0f"
+    },
+    "Lib.GaloisRep.WeightCongruence": {
+      "sha256": "71fbf4d7d6bb12675c96e48f533d173559d041de8f6d9454fdce0c175ec3b338"
+    },
+    "Lib.General.Algebra.AbsIntegrallyClosed": {
+      "sha256": "10d54686c6df5a04fd5559eede05658c3465d8ba3efffa64b9c5dc4e09a05dd8"
+    },
+    "Lib.General.Algebra.AdicCompletion": {
+      "sha256": "020a966b88ee238da907d9ed6b4cc6e0fc5ab605990ada78272b4e0c1a2a3456",
+      "replace_lines": [
+        [
+          257,
+          1,
+          "  liftRingHom J (fun n ↦ (quotientMap (J ^ n) f (by grw [← le_comap_pow, ← h])).comp (evalₐ I n).toRingHom)\n"
+        ]
+      ]
+    },
+    "Lib.General.Algebra.BlockFittingBound": {
+      "sha256": "08177426900196b08ed43e46bf04d3553e283efc3f7cf0bdf8f81e946b632ebb"
+    },
+    "Lib.General.Algebra.CartanMap": {
+      "sha256": "ff7afb2b99a93fcb13a3bf3b1cfff8a587f2d414b36bdb140501fd73ae09b1a4"
+    },
+    "Lib.General.Algebra.CohomologyBaseChange": {
+      "sha256": "9966a022b8c902464e77c704db0ba56b0088dc9ae4b6a4780066f45efe3b1f1f"
+    },
+    "Lib.General.Algebra.FittingIdealsAndLengths": {
+      "sha256": "c3b3e8878f5dbdd1eea0411b16ed62684cce5f308a2bee767821e355d9c3eb9b"
+    },
+    "Lib.General.Algebra.IntegralPowerSeries": {
+      "sha256": "8203eee2274ad7342e4940daecd00ee527057d13797c52f97679f582aabe2cb2"
+    },
+    "Lib.General.Algebra.LevelModulus": {
+      "sha256": "0021b54ce3070fae6cec3d608ec7858d1eb51ffe073b8f8c0a681e6961da7ec6"
+    },
+    "Lib.General.Algebra.LongExactSequences": {
+      "sha256": "11e9cbc78aaefd74eb3c578c15c11da3cb165cdfadfcc6eab361fe64b01f4d34"
+    },
+    "Lib.General.Algebra.MultivariatePolynomials": {
+      "sha256": "631353f136d7485e4421563e9a605d7d91839e5abeaaba59c0d929195ea52d89"
+    },
+    "Lib.General.Algebra.PerfectAlgebras": {
+      "sha256": "762eefe4bf2acfaf98aff36bfd75e58969c0bbce501027a0dc20b3829f56e19d"
+    },
+    "Lib.General.Algebra.ResidueSums": {
+      "sha256": "1d77008f7718ecda89599f525483bfb72a30eecb50bac85cc47264da35fbf844"
+    },
+    "Lib.General.Algebra.SeriesBounds": {
+      "sha256": "2a58a19980010ee334eb39a9456421acc9ba5d0d499bbc3165baf310ae48e9e7"
+    },
+    "Lib.General.Algebra.SeriesCongruences": {
+      "sha256": "3f0437363176e1a8a070d3269b5eedd50092cad3cb000afdb0d2200cfbfaf28e"
+    },
+    "Lib.General.Algebra.SharpMinors": {
+      "sha256": "bb08c6e62463b759cd9275245e8c24740a81e282d4f115033cb2614905afdc5e"
+    },
+    "Lib.General.Analysis.FiniteFourier": {
+      "sha256": "9b61275b71cacdd5f35ecc8a62eb61da1a97a0b01bd2eed7feefe3f3e29c4916"
+    },
+    "Lib.General.Analysis.FourierTransforms": {
+      "sha256": "c8c3b5369275b8b26262df4306b13450f391380a377da8cbfd18cfc482e91fdd"
+    },
+    "Lib.General.Analysis.GaussianIntegral": {
+      "sha256": "b0bc14b9b36efb6d8584d2f4dea43e36ae48231c3e965623e0dc72265662a71e"
+    },
+    "Lib.General.Analysis.HolomorphicIntegrals": {
+      "sha256": "0faec53ee67abdc36904b501f8d4de3e7f55b6d973c889964bde635df94d22c5",
+      "replace_lines": [
+        [
+          7,
+          0,
+          "import all Mathlib.NumberTheory.Padics.Measure.Basic\n"
+        ]
+      ]
+    },
+    "Lib.General.Analysis.MeanValueAndTaylor": {
+      "sha256": "f688711a58366314823a06583d285d9bd9279484773fd8e5b6899bbb0ae018a5"
+    },
+    "Lib.General.Analysis.PackingAndSobolev": {
+      "sha256": "fffd491629afe0b90698b9462eb9e2cd4f9eb60fafaf6781cb26ed75cac1c94d"
+    },
+    "Lib.General.Combinatorics": {
+      "sha256": "cc70d6244327af6d4a1a4b1674180f6979d64bcedfe85aca0633225313dcee83"
+    },
+    "Lib.General.Geometry.DenseComplexPoints": {
+      "sha256": "590b9de2b2976182481131c3f29b237f371cff190a1995dad6305304dec3bc39"
+    },
+    "Lib.General.Geometry.EtaleCharts": {
+      "sha256": "674180b001b7c59ea8f4f9adf708c53f09bcf882d29faf4b670ca290794987ca"
+    },
+    "Lib.General.Geometry.GaloisCovers": {
+      "sha256": "1c97b0c4fbe1c5cf2d5625e952d388b631faf0ab0ecc3bf38e96ca580536bc05"
+    },
+    "Lib.General.Geometry.GeometricPoints": {
+      "sha256": "c0a504079ab1d961ac0bc032008f0c508a9679b3cbac795b4c79d1f6936a6f09"
+    },
+    "Lib.General.Geometry.LineBundles": {
+      "sha256": "d6fe1e43b89547e8261012961fa13302fb42f0a46211baeebc7fa5ff40d7a580"
+    },
+    "Lib.General.Geometry.PointsOfProperSchemes": {
+      "sha256": "331ad051ddcafb67ac96e791729e325dae98de8579dc39dfd8565b4b6af8e526"
+    },
+    "Lib.General.Geometry.ProjectiveSpace": {
+      "sha256": "0da162ba5d5cb896893636c41f3b4a003c1fcb69d61217d476e8192ff46e0d0f"
+    },
+    "Lib.General.Geometry.SerreTheorem": {
+      "sha256": "3711f2389d697d5a3e053b9a471b262850f3a7b388d98aaf8a9af030f0163dfc"
+    },
+    "Lib.General.Geometry.SmoothnessCriterion": {
+      "sha256": "09d7c6c971e04b426caa66e3059945a3f42fee19678197cb5281012cec928ed1"
+    },
+    "Lib.General.Groups.BesselGroups": {
+      "sha256": "f55d6b16144a59b85def3b22e92e927e7ef6fe298637a1b063e9fcd301524d04"
+    },
+    "Lib.General.Groups.CharacterTheory": {
+      "sha256": "713ce551139af68b83ddae6e6ded76714ff07e0808abfce038224c382bd20173"
+    },
+    "Lib.General.Groups.CongruenceSubgroups": {
+      "sha256": "0a59d4f16bcf574dc1da6eddbb822f66a43e8e4b82634fce49596597538afac9"
+    },
+    "Lib.General.Groups.IndexOfProduct": {
+      "sha256": "6872ca1c6aa7b8d51e5b8100bf13729460eb15d0763f41f6ada653315a90141c"
+    },
+    "Lib.General.Groups.ProfiniteCharacters": {
+      "sha256": "9d8a50dc951e5f929407fe6a7d7da399511608c62d896f97243f1c5d1688a573",
+      "replace_lines": [
+        [
+          211,
+          1,
+          "  pairMapZ1 (ContinuousMonoidHom.id G) (ofZMod n).toIntLinearMap (fun _ _ => rfl)\n"
+        ]
+      ]
+    },
+    "Lib.General.LinearAlgebra.BlockEmbeddings": {
+      "sha256": "28d9e94f451579835e18d7845052925a3d79f6050cd75fcb7b174f4c90566631"
+    },
+    "Lib.General.LinearAlgebra.Eigenvalues": {
+      "sha256": "5a37444c8f85eac8c3c93a741d30cd4c9632b24932c1afdbaab9cd4eb3155fab"
+    },
+    "Lib.General.LinearAlgebra.GramDeterminant": {
+      "sha256": "7eb0a629f161fce30e7e5f94cc8647b8fd071c5b40d65fc78a2795274b43f446"
+    },
+    "Lib.General.LinearAlgebra.HermiteForm": {
+      "sha256": "ca401ef8a7fd808ed0ac94953e5acf45c80c6cafc702177ca8108c87181d511d"
+    },
+    "Lib.General.LinearAlgebra.HermitianMatrices": {
+      "sha256": "7ee238fcc1e7186f0404a717653b574d7806c1f0a28a621f7bfc00ff6bbdbcbb"
+    },
+    "Lib.General.LinearAlgebra.IdempotentRadical": {
+      "sha256": "c907d10dace27736c696032b37ade31d5bfe9fdf6d1a204dc50ea9a0523398bd"
+    },
+    "Lib.General.LinearAlgebra.IntegralLattices": {
+      "sha256": "c1dca25efc3eee28c07441de42de0aea777487c398123a5017796cbc8c9232a4"
+    },
+    "Lib.General.LinearAlgebra.MatricesNearIdentity": {
+      "sha256": "d660dffe3d9481f0e928402f0a592af2bbed46d2017fa9c031c3b7d37c271a5c"
+    },
+    "Lib.General.LinearAlgebra.MatrixNormBounds": {
+      "sha256": "464fcd688fbd67a6547cb977f3788edf064e99cf107d26cc1f56dfae1fe24074"
+    },
+    "Lib.General.LinearAlgebra.MatrixPolynomials": {
+      "sha256": "0ce21029fc211f90f9f21838af23a0ddffa676040b9e07c10065dac90ca2db54"
+    },
+    "Lib.General.LinearAlgebra.MinorProducts": {
+      "sha256": "eb5b7657f1adf9d3cfaa808857576a2c77743e147aeacd819861ee32d26103f9"
+    },
+    "Lib.General.LinearAlgebra.PartnerAlgebra": {
+      "sha256": "5944b9e3f2c13b904a0f678b70ecd2349740bd4066a2eea89a0954e0e3478bc1"
+    },
+    "Lib.General.LinearAlgebra.PolarDecomposition": {
+      "sha256": "758736ee89713cb910aa53c3a3f3da23895069012f42b0931af038301168ca01"
+    },
+    "Lib.General.LinearAlgebra.TensorChains": {
+      "sha256": "a6413243497b6e2c560c78b770d8d839421e12cb41189b9ebe27a7002e8222a5"
+    },
+    "Lib.General.Measure.FibreMeasure": {
+      "sha256": "9fe1205034a5fc647301e2098751a5e000623c32031444072ef7ddf321afc342"
+    },
+    "Lib.General.Measure.HaarModulus": {
+      "sha256": "96bda619fb21f179c4851e6b7f995c21f2300108b791f7f9ebe995edb29cac01"
+    },
+    "Lib.General.Measure.HaarNormalisation": {
+      "sha256": "b6c05dfdd3747772af19b1b32c073c629e953574d19dca8941b7c41833001fe4"
+    },
+    "Lib.General.Measure.IdempotentKernel": {
+      "sha256": "81517697c46f97dfbef5c6fa0071515bafc837b537972cd4600060f8127ae9e5"
+    },
+    "Lib.General.Measure.IntegralOperators": {
+      "sha256": "80bc186cd8e35944947110954b7fddcd66f9b424b7495e9211b4230314d16388"
+    },
+    "Lib.General.Measure.QuadricDisintegration": {
+      "sha256": "9753e56a75f53e31bd2ca4fc46b892e300bb20e82c0ae650e157e075abce031e"
+    },
+    "Lib.General.NumberTheory.CMFields": {
+      "sha256": "e697a0a3c4293b747bd25834f048be27615b9aff91a9b969173fcf71f8bea47b"
+    },
+    "Lib.General.NumberTheory.CoefficientInclusion": {
+      "sha256": "22737487f9843702414ee00ac41f0e7a8f90a90544a3bf358a128b071c0c19f3"
+    },
+    "Lib.General.NumberTheory.CoefficientRings": {
+      "sha256": "ec87adca690fec7c69f4ad953750a16d4f3116cf31508de79ec52035e4759e8f"
+    },
+    "Lib.General.NumberTheory.EmbeddingsAndDifferent": {
+      "sha256": "bd047d4d6c8f0b3f21a6ae2016ab65d4a0dec5297f607369b0965c8b359be8d0",
+      "replace_lines": [
+        [
+          4,
+          0,
+          "import all Mathlib.NumberTheory.NumberField.Discriminant.Basic\n"
+        ]
+      ]
+    },
+    "Lib.General.NumberTheory.FrobeniusOrbits": {
+      "sha256": "d977b27347fb2911edf422cd06f0cbe24e4428c63c126cff1eb5896ad8012554"
+    },
+    "Lib.General.NumberTheory.GaussValuation": {
+      "sha256": "fa8bce5f7d632fd338d5c71bd75194f139513d93052f462f3c4f5b739c268ddd"
+    },
+    "Lib.General.NumberTheory.ImaginaryQuadraticField": {
+      "sha256": "559bfe80505505a94cb11ce85e1635e34b64a53ecc920e6da12b777f67938059",
+      "replace_lines": [
+        [
+          163,
+          1,
+          "  embOfSqrt d (y := gaussSum ((quadraticChar (ZMod d)).ringHomComp (castRingHom M))\n    (zmodChar d ((IsPrimitiveRoot.iff_def x d).mp hx).left)) <| by\n"
+        ]
+      ]
+    },
+    "Lib.General.NumberTheory.LargeResidueField": {
+      "sha256": "b8d656b4cdaf3ba80a29ff8fed20024950fe54dcbb9db6fccc3cc51f691c82e8"
+    },
+    "Lib.General.NumberTheory.LatticeCovolumes": {
+      "sha256": "0465ffafde3003cf90ace78033c31b3d1b27b5c76f8c5a4b903131e206fcf303"
+    },
+    "Lib.General.NumberTheory.PadicLimitsValuation": {
+      "sha256": "eff56677fcdf236fab6515f2c19267b1663b40934717e9d9148144a666089403"
+    },
+    "Lib.General.NumberTheory.SUnitsAndClassNumber": {
+      "sha256": "edbf32244b0326ab31434f85873f7f91fd453411bdebc6592b0ec99124588a33"
+    },
+    "Lib.General.Topology": {
+      "sha256": "e307c15dfe474056764cb47f3882141725049cab6a93614fbc75e88946b53b6b"
+    },
+    "Lib.LocalGL.Green.CuspidalFunctions": {
+      "sha256": "7097830ecb91cb69b10ca96dc62af9e4c50b3b264230d31da8880f0b5f1231f9"
+    },
+    "Lib.LocalGL.Green.HallAlgebra": {
+      "sha256": "c0cfb88c29ceae28ef05e9ad7a0bd99ba86514160006e8528d7d048345fe24b9",
+      "replace_lines": [
+        [
+          422,
+          1,
+          "      sum_comap (g := g) (g' := W.endOnQuot) W.val.mkQ (by aesop)\n"
+        ]
+      ]
+    },
+    "Lib.LocalGL.Green.LabelCharacters": {
+      "sha256": "42301c82332801c1b9abfa1ef1bc0a24b0c04030232f739512dfe990fb7a88b3"
+    },
+    "Lib.LocalGL.Green.TauFunctions": {
+      "sha256": "0b76582fadefb0cfd66ff7d8cbabe33d709b38f2c9346c88c6672eb26d930f0a"
+    },
+    "Lib.LocalGL.Iwahori.HeckeDegrees": {
+      "sha256": "6ec426c4f78de3d16cced59257edd191954e25f75f837140e5d82d1fb890a9c0"
+    },
+    "Lib.LocalGL.Iwahori.ParahoricStructure": {
+      "sha256": "f0d9a89579d778f997aa7ef349a94f37e801dd4231067713cfbda0042c7436cd"
+    },
+    "Lib.LocalGL.Iwahori.QuadraticRelation": {
+      "sha256": "048e82bb353ed88f97e10d1b2ca30790a0ecd5941fa978225587a698fe46a235"
+    },
+    "Lib.LocalGL.Iwahori.SortedExponents": {
+      "sha256": "0a382e143d7cacb818dcfbbb76a9935545c951f91432a96c60a08e08d7971150"
+    },
+    "Lib.LocalGL.Iwahori.SphericalExponents": {
+      "sha256": "fcb56e19926e72609a8d405f311482bfeffc59112d8c059b3f4a9d312334b56b"
+    },
+    "Lib.LocalGL.Shintani.CosetDescent": {
+      "sha256": "1be4a787f45ccff7f3758c9ad5c5bafb50d644b47edc93a1d30837f53f0bd7e0",
+      "replace_lines": [
+        [
+          117,
+          1,
+          "lemma reindexGL_comp_galActionGL {n' : Type*} [Fintype n'] [DecidableEq n'] (e : n ≃ n')\n"
+        ]
+      ]
+    },
+    "Lib.LocalGL.Shintani.CosetRootChoice": {
+      "sha256": "6d82d967b9dce2e98635be5e17c68a1308d0e293afbda3674dde5cb03559b66e"
+    },
+    "Lib.LocalGL.Shintani.LiftingGreenCharacters": {
+      "sha256": "bde2dbd23f4fe6f62d7b752f229f3dce63024f444187a95f7bb14b043eb43b35"
+    },
+    "Lib.LocalGL.SphericalChainLemma": {
+      "sha256": "1c85a6d2a2037250345d5c0111ecfab9c7bf377a8d612fe0d136adfa9e5ea64a"
+    },
+    "Lib.PadicComparison.Completion": {
+      "sha256": "2e83e588a97a9995d6ffd35d490aa8ba6f59fa0ae790bdd0f5d84d9ae23d8acd"
+    },
+    "Lib.PadicComparison.Crystalline.ComparisonMap": {
+      "sha256": "a91f39c5348b9a8688c2ba9fb4b74dfcd14d552ccd63dc247dcef298794b74e1"
+    },
+    "Lib.PadicComparison.Crystalline.DividedPowerEnvelope": {
+      "sha256": "dba906e24a4bf7c93a8035bc9a72df3256bd32aa3e7ba5cb4737c70d3e80db6b"
+    },
+    "Lib.PadicComparison.CrystallineFrobenius": {
+      "sha256": "341468e45b65a6454ca8518eeb256450b8f082b129a9d987c5297cf574d6fe1b"
+    },
+    "Lib.PadicComparison.Descent.AlmostDescent": {
+      "sha256": "9b9e86c5b225a8606cd8f26bba544294db6b1ff1624c6ac4c19ee50c6137ace1",
+      "replace_lines": [
+        [
+          297,
+          1,
+          "def tensorCoeffMap (Φ : C ⥤ ModuleCat S) (f : M →ₗ[S] M') :\n"
+        ]
+      ]
+    },
+    "Lib.PadicComparison.Descent.TestCategory": {
+      "sha256": "8d0a5309165926759d556a95abc54806286a6fdd0702ace209325e7bd3c0c59b"
+    },
+    "Lib.PadicComparison.Descent.TestCovers": {
+      "sha256": "d6adb7a1f7dc4f7b1e0024fcb9a38e9e1af5cc7c3e75ab4af06c5b59b2534ee5"
+    },
+    "Lib.PadicComparison.Duality.GoodPairs": {
+      "sha256": "4276183b7b7e87aef2f7ea6cc120bbf665495bc527c6fa2602908f2f39128a6f",
+      "replace_lines": [
+        [
+          338,
+          1,
+          "  refine (TotalH.comp_assoc_of_sq ?_ _).trans\n    (congrArg (TotalH.comp (.homClass ((tensorPoint (freeAbMap (tautologicalSection\n      (X := projLineAlong t.toTestOver)))).app\n      (elementsProj (projLineAlong t.toTestOver) ⋙ (t.toTestOver ⋙ relFreeAb V)))))\n      (map_pullbackAlong (Φ := restrictAlong (elementsProj (projLineAlong t.toTestOver)))\n        (f := (abTensor.obj (t.toTestOver ⋙ relFreeAb V)).map\n          ((restrictAlong _).map (relFreeAb.π S'))))).symm\n"
+        ]
+      ]
+    },
+    "Lib.PadicComparison.Duality.LineIntegration": {
+      "sha256": "a6a4f7d7b4607bcfa7d463ffa3021f8733d08c858d7015c1c00f431bf7f7e963"
+    },
+    "Lib.PadicComparison.HodgeTate.ExtCocycles": {
+      "sha256": "6e108845caf1bffea66068677a8f05b6dd2dcb14f2a1cb09b4df49210ea563c7"
+    },
+    "Lib.PadicComparison.HodgeTate.GaloisWeight": {
+      "sha256": "5c81b2c425327f725c97a3877c895d452e45d69399b7ac5bd228596085381280"
+    },
+    "Lib.PadicComparison.HodgeTate.GenericFibre": {
+      "sha256": "a2786cfc43a5c7d7b23bee95e28a0d529130bf0b68084ab388659998ab32d009"
+    },
+    "Lib.PadicComparison.HodgeTate.Map": {
+      "sha256": "86bfefb6eed705ed53c4dc10be8f72d3722410321f8fa9dcaa1518f8ac6ac6c3"
+    },
+    "Lib.PadicComparison.HodgeTate.PeriodMap": {
+      "sha256": "eb926200845c4987697f55d871c5315e1c0316ee4e4adf0b7bba94248b32c772"
+    },
+    "Lib.PadicComparison.Primitive.ComparisonTheorem": {
+      "sha256": "8c620ac46abe55c0158bd5d03cbb61557c691fb6d31b697003ceb3ef98ee30f5"
+    },
+    "Lib.PadicComparison.Primitive.PeriodCoefficients": {
+      "sha256": "a14402d0e6f70bad203ac7233bffee5a71de04af7c4cf64651e75e2ea46a7303",
+      "replace_lines": [
+        [
+          645,
+          1,
+          "def tiltTheory_support {p : ℕ} [ThePrime p] (Ω : Type) [CommRing Ω]\n"
+        ]
+      ]
+    },
+    "Lib.PadicComparison.Primitive.Periods": {
+      "sha256": "eb3f79342df498722c84aab9e9ed9061cd2b76bc6482663cb63c1dcb7cd1e2fc"
+    },
+    "Lib.PadicComparison.ToricTower": {
+      "sha256": "c9f8b4beac73be5ba2fc9a6049846c7e999bfac20ea201a730a585e864867cb4",
+      "replace_lines": [
+        [
+          141,
+          1,
+          "lemma TimesBNat.shiftEnd_naturality {D D' : TimesBNat C} (f : D ⟶ D') :\n"
+        ]
+      ]
+    },
+    "Lib.PadicHodge.ArtinSchreierSequence": {
+      "sha256": "ccfb319ea23791a4e8e5c609437c569b71cd2e3dab600a8068a94b6c8212e889"
+    },
+    "Lib.PadicHodge.BlochKato": {
+      "sha256": "6480d94053aa6fed31a0e84b7e81726475ed200baa21c3d5fad4cca8dee5e21c"
+    },
+    "Lib.PadicHodge.Characters": {
+      "sha256": "875282b3dbea5c117743cb3309e3e8d26e6c094e91309e3e41d321f8db0f6a33"
+    },
+    "Lib.PadicHodge.Crystalline.Basic": {
+      "sha256": "8f33871c0348394058b166b41eb9c60dc3522749965e58584cdf51f1b1e10881"
+    },
+    "Lib.PadicHodge.Crystalline.FixedRatios": {
+      "sha256": "c568f62051c5b74418f41225c5a390409aa868c5071b48e60727012b85840d13"
+    },
+    "Lib.PadicHodge.Crystalline.HodgeTateForms": {
+      "sha256": "d7fe504090da04c14234956d390904c6ef3654611c80e3b445b1671c3bd94bb4"
+    },
+    "Lib.PadicHodge.Crystalline.HodgeTateJumps": {
+      "sha256": "125d5d598820b81282a4932e3f3a95ebd2a1c75b66c58f5bb512073c998076b3"
+    },
+    "Lib.PadicHodge.Crystalline.Regularity": {
+      "sha256": "b59f47ff762847a9660a7521a18e8c98d93c19ad0dfc8af2257ba063713a64d7",
+      "replace_lines": [
+        [
+          4,
+          0,
+          "import all Mathlib.LinearAlgebra.TensorProduct.Pi\n"
+        ]
+      ]
+    },
+    "Lib.PadicHodge.Kisin.Bicommutant": {
+      "sha256": "f12b02d2e00c7dbcf7f1aa7abc69e9bcae5f2027e4ecd354b86b6fd2f4686330"
+    },
+    "Lib.PadicHodge.Kisin.Charts": {
+      "sha256": "96db34ae65a87f928de542d12029542807d835e5f88f419e726822bcbf978de4"
+    },
+    "Lib.PadicHodge.Kisin.FrameTheorem": {
+      "sha256": "dd51e37636d550fa75cf5f83660568e23fb951f5a3a5576369fe2cf4c776d092"
+    },
+    "Lib.PadicHodge.Kisin.KummerChartDeRham": {
+      "sha256": "27cf29a977e22b835e693fe7307010b55877752ca02bee20bb1f3cd1604bf1c6"
+    },
+    "Lib.PadicHodge.Kisin.KummerChartExistence": {
+      "sha256": "652427b2f714bc2bfbf1f6267d84f35c33b3ec61c8397bc2e1890f560cc89d3e"
+    },
+    "Lib.PadicHodge.Kisin.Modules": {
+      "sha256": "0253d314048d28d9f579918ccf92c12169364e07454a10699fc0484d27c9383f"
+    },
+    "Lib.PadicHodge.Kisin.PeriodMatrixBasis": {
+      "sha256": "d093aebf61b1ecf908ec83b9067130cfadcae2b7eb69f5497976bd139f70e24f"
+    },
+    "Lib.PadicHodge.Kisin.PeriodMatrixFrame": {
+      "sha256": "0c9bc9f3072733b70510b5a56825d39c2ac78df5d337b23ddbd179b96e6cbba5"
+    },
+    "Lib.PadicHodge.Limit.CrystallineLimit": {
+      "sha256": "897fc9b70e89d5ba3197b21821845514c1595ff57a187cfe9264a5967153f515"
+    },
+    "Lib.PadicHodge.Limit.TraceLimit": {
+      "sha256": "5e0ca15e09bd987f640e1fc7a274e7d7343bd093169a28fd267dc56c32bf1302"
+    },
+    "Lib.PadicHodge.PeriodRings.Ainf": {
+      "sha256": "ca9f6463dc6ddaf201784911a927e3c0f2d0f3672f72e7d3ca72095a705854a7"
+    },
+    "Lib.PadicHodge.PeriodRings.AxTheorem": {
+      "sha256": "b01550f2acfc27acb3709cbb5320800e93f264c63ce2619908cb04484524a4c7"
+    },
+    "Lib.PadicHodge.PeriodRings.CrystallineRings": {
+      "sha256": "fc35881e3dec1bee3130cf5a2a18cdaecf6acf73a7fa946f221bbdd450bc6084",
+      "replace_lines": [
+        [
+          394,
+          1,
+          "    simp [R, hF_alg, hF_X, aeval_def, eval₂_eq_sum, sum, Polynomial.map]\n"
+        ]
+      ]
+    },
+    "Lib.PadicHodge.PeriodRings.DeRhamPeriods": {
+      "sha256": "14afed282fd1c6d4eaaba8eccaf35325976296f60862a91569ca37e90af0582b"
+    },
+    "Lib.PadicHodge.RadiusLemma": {
+      "sha256": "d48a90f22ddf70403cba0d967b29c605f46cde522a08c2b59b9315517f5e6911"
+    },
+    "Lib.PadicHodge.TateSen": {
+      "sha256": "9b98af72a84f519ce39932ea5f29ccb89087cecd0102b72df1bfef455050f311"
+    },
+    "Lib.Shimura.AbelianScheme.Basic": {
+      "sha256": "92429d7828dc0fe7c2f97865136892bcb1543eaf78345561cd12e0bd6ab9a2e2"
+    },
+    "Lib.Shimura.AbelianScheme.IsogenyFlatness": {
+      "sha256": "682ab93af53ce337b86d7ba19332e5a4989b87bb08baab35a93d943fd9704341"
+    },
+    "Lib.Shimura.AbelianScheme.Pairings": {
+      "sha256": "000873ce8c69797582763c5d9b809a27752435d3dd82f680e676b4ad11d87353"
+    },
+    "Lib.Shimura.AbelianScheme.TangentCoordinates": {
+      "sha256": "b20bdfeecc429ea8a0cc0398c3326443dca6c91dd3023eb18643b51bd92d47a8"
+    },
+    "Lib.Shimura.ArcExtension": {
+      "sha256": "f331d4cb59a242b0f91b33ee1e33418cbab6dd907a8ecb8666022f108c4903b4",
+      "replace_lines": [
+        [
+          143,
+          1,
+          "noncomputable def thetaChart (h : HasThetaCoords Λ (atGeneric s) L B χ θ) (z : V) : κ :=\n"
+        ]
+      ]
+    },
+    "Lib.Shimura.ComplexTheta.AppellHumbertData": {
+      "sha256": "55943724dccdbca8d2d22e975c11e1df0dea03003814b1347cd1c7d18833ac50"
+    },
+    "Lib.Shimura.ComplexTheta.DimensionFormula": {
+      "sha256": "55156d4174345d5a68e69803e14e1ea61344e5b3573938b660ff193535854bd0"
+    },
+    "Lib.Shimura.CongruenceRelation.EichlerShimura": {
+      "sha256": "c1d4a6fd7fb25b6f60f432411522a113b20c49a04bbf695fb514ac89b46dda8e"
+    },
+    "Lib.Shimura.CongruenceRelation.HeckeNeighbours": {
+      "sha256": "b19f8fa90bc2c150183c413d764da4b965be5c9b2fec87e5bc7a6ad9c5736670"
+    },
+    "Lib.Shimura.CongruenceRelation.KernelReduction": {
+      "sha256": "786a49094bf71cc9a415af52ef2802b6bae7ead947c08a3816fa13ba2593a94c"
+    },
+    "Lib.Shimura.Deformation.TangentBound": {
+      "sha256": "1b670e0655e509702b9dc227862b149f80e655822fe03f62e8c115f9bfbc978b"
+    },
+    "Lib.Shimura.Deformation.TangentCount": {
+      "sha256": "fc3f1774363a60cb2ab70154a1957c7751b0a0a30dd1520fa453c03f8fb2cb99"
+    },
+    "Lib.Shimura.Eigenspace": {
+      "sha256": "c8b27bff8264e9436363682d4514f8f986d8dc0f9115755f8e242d66798f879f"
+    },
+    "Lib.Shimura.GoodReduction.GaussSums": {
+      "sha256": "0c5b0cbd4fa858e30d8aa2241be6b5e42c0af1a98bdd991e82a6fa23b79dbbc1"
+    },
+    "Lib.Shimura.GoodReduction.MultiplicativeNorm": {
+      "sha256": "8eada92e4df8eb3096718dbc908bf7ebf13b9ecc0d7eb69239f6f037da99feb8"
+    },
+    "Lib.Shimura.GoodReduction.TorsionSizes": {
+      "sha256": "bd32fc6df14129458c939b9f471ddddcb22e5cd471c6cf408679a153f970bd32"
+    },
+    "Lib.Shimura.HeckeTower.HeckeData": {
+      "sha256": "f6f380c4f953aa8c65ce28f047df9a5a936b561e8a5f126fedea67dc89644d57"
+    },
+    "Lib.Shimura.HeckeTower.Model": {
+      "sha256": "2c1a7e0b71bb3e5f91eeab46c5cc6cd9b5804e30572e917464834a3a8e1b4f9f"
+    },
+    "Lib.Shimura.IntegralModel.BallImmersion": {
+      "sha256": "82615baaa2297f53d23d8641528305a131394fec4e2ffc88cb92e02bbba6892f"
+    },
+    "Lib.Shimura.IntegralModel.PELDataExistence": {
+      "sha256": "3eaa8ec692a8730d0ccbf55dd2d5ce4d024b9230ea9288611a5590a1563e51f0"
+    },
+    "Lib.Shimura.IntegralModel.TowerExistence": {
+      "sha256": "0bba3427f9037d11fbff3734a89e9a1e5dfd93b6a87654c3c24882bd71596473"
+    },
+    "Lib.Shimura.IntegralModel.UniversalFamily": {
+      "sha256": "0851c5fdbb183c5c713c28b1ae02f804bea4a5eb9feb5f73a6cc9e86014ff40c"
+    },
+    "Lib.Shimura.ThetaGroup": {
+      "sha256": "5c13a1a4cb5d3bd171287202fee0ae4c3dfd9aeeea648f97f22cae139e024700"
+    },
+    "Lib.Shimura.ThetaModuli.FamilyFromPoints": {
+      "sha256": "8f68029cb041128b0c0f53ff9409a15535f35cd006bb9bddc827c3899fa223e7"
+    },
+    "Lib.Shimura.ThetaModuli.FlatClosure": {
+      "sha256": "6fb8fa001f40b15a822b82fea4160a84a5080175ff6ffa48d918387dcf436e68"
+    },
+    "Lib.Shimura.ThetaModuli.PELThetaTori": {
+      "sha256": "da3b1304ff6707f5fd611807cd3203b21910d4bb0386d8fea7c1ba5a02ad9170",
+      "replace_lines": [
+        [
+          251,
+          1,
+          "noncomputable def polarisationForm (β : Matrix D.Index D.Index E) :\n    RealVectors E D.Index →ₗ[ℝ] RealVectors E D.Index →ₗ[ℝ] ℝ := by\n"
+        ]
+      ]
+    },
+    "Lib.Shimura.ThetaModuli.ThetaFamilyRigidity": {
+      "sha256": "656268a45f589f6df785e4d0bc66f6a86d987eded39ed4e5e9e0139c23294e98"
+    },
+    "Lib.Shimura.ThetaModuli.UniversalFamily": {
+      "sha256": "6e31c09af3c44b6b94479cc72ac3736cf5808f22be493fb9fde780a952ceaa5e"
+    },
+    "Lib.Shimura.ThetaNormality.NormalGeneration": {
+      "sha256": "a723d607c6eea0c61a416145ca6cc9a5832d95cf1866ec71047bc4c97cb42ad0"
+    },
+    "Lib.Shimura.ThetaNormality.RiemannRelation": {
+      "sha256": "fb383adfaf906efe6fc678c7dc0867ef29496d6b12abb8a589c72106052d73fe"
+    },
+    "Lib.Shimura.TraceFormula.DefiniteTrace": {
+      "sha256": "f66abd020615bcf3f9e998bb9c5a5075a1ec738849cfe016bbe15ea31f9018be"
+    },
+    "Lib.Shimura.TraceFormula.MarkedDefiniteSums": {
+      "sha256": "6cd842509d6b5b5467d34f6e893fd7dbf7001478bc7f57a67e918815c9bfce1f"
+    },
+    "Lib.Shimura.TraceFormula.TestFunction": {
+      "sha256": "323696da9c5be9957a7bb3e680b5975729382dfcdb753ffcbb88e9855f376a15"
+    },
+    "Lib.Shimura.Transfer.Lefschetz": {
+      "sha256": "84153939d5c18d03257ffcc7a136f799e905c09de2af1a614342d43fb58dd67d"
+    },
+    "Lib.Shimura.Transfer.MarkedPairs": {
+      "sha256": "a633a22ea173a755eb38fca100cadec6ad9a747e27c2bdd04976652d47d770e2"
+    },
+    "Lib.Shimura.Transfer.WeightOccurs": {
+      "sha256": "4fc0b7511120c2774ff77a928dc1dd6b89cb9b7c030765738d87f50964da9c4d"
+    },
+    "Lib.Shimura.Uniformisation.AdelicFrames": {
+      "sha256": "ef7ceba03a95b3d88cbbc480eb57acf5831dfa202c4124b1d0f2cb5f7ac0e17b"
+    },
+    "Lib.Shimura.Uniformisation.AppellHumbert": {
+      "sha256": "61f6772f34ed13c4869bc2a4f12fe7f856c97c5c70f27c09e1c0ec9115a33a2f"
+    },
+    "Lib.Shimura.Uniformisation.BallModel": {
+      "sha256": "3e6aca8bc30f58de332a486618b435b2f1fbb3e454c07f69f1faaa4cd2eb9686",
+      "replace_lines": [
+        [
+          191,
+          1,
+          "  exact h_near.mono fun b hb ↦ isUnit_iff_ne_zero.mpr\n    (fun hz ↦ hb (by rw [hz, zero_smul]; rfl))\n"
+        ]
+      ]
+    },
+    "Lib.Shimura.Uniformisation.HolomorphicFamilies": {
+      "sha256": "156178f5e6405a32eb31b7f822bb616daa1673ec163fb97ee8506007503aa352"
+    },
+    "Lib.Shimura.Uniformisation.LieExponential": {
+      "sha256": "0b0dd650fd87cc6866c743fe14c04d231433801af4c38a3b35c1d665d318c97f"
+    },
+    "Lib.Shimura.Uniformisation.ModelExists": {
+      "sha256": "cfa75a98bceb2adde6e324add11ada58e5743f9abe371b4a445128d8d11d6145"
+    },
+    "Lib.Shimura.Uniformisation.TorusModel": {
+      "sha256": "b1cc1baa6467d0b9f6a339a4c20ecb5f39bf94a2a6a1ce1198bc49130be244c5"
+    },
+    "Lib.SiegelWeil.Formula.LagrangianZeroTerms": {
+      "sha256": "49ab5a9048f8091dd54e1a7be97e8ffe46ae7128ae3a52b1c528cf1140cc4460"
+    },
+    "Lib.SiegelWeil.Formula.StrongApproximation": {
+      "sha256": "3de0ca34f95ecd5e7842f36bd06b3900f67bcb31ba67a2d4848813eb8e284bb6"
+    },
+    "Lib.SiegelWeil.Formula.WeilRange": {
+      "sha256": "c3a84f05cf3f98961930cba1bfc8721ad649433f8025b49774bceab3bda991aa"
+    },
+    "Lib.SiegelWeil.Mass": {
+      "sha256": "381beca5bcf3942a107c8937d61d5f2de1b518fd0068e678e7366187239b4f7c"
+    },
+    "Lib.SiegelWeil.NeighbourLattices": {
+      "sha256": "30e6f1c4a6d699cc3f61f2191fd67e209f7e5fdf03c74cd43c66c998610d720d"
+    },
+    "Lib.SiegelWeil.OneVector.ClassGaussSums": {
+      "sha256": "df1dc78041bd68d5613976f5ddcc68d132dedf9474af94b41206a0ed265f8ae4"
+    },
+    "Lib.SiegelWeil.OneVector.FinitePlaceDensity": {
+      "sha256": "fee25ee1d36697de936ae1f0099e4b16473623905fa0d271e75307e61aabcf88"
+    },
+    "Lib.SiegelWeil.OneVector.ResidueClasses": {
+      "sha256": "cc6ec9b01418d9a17a3e296ab5a390d4bd7dd834437bbceaab38de2ed55baf31"
+    },
+    "Lib.SiegelWeil.OneVector.SemilocalDensityBounds": {
+      "sha256": "adaa3957de8f1962db8fd537fac3f9715b269a4e004b015f9fbd6ad6517bd6a1"
+    },
+    "Lib.SiegelWeil.OneVector.SiegelClassSum": {
+      "sha256": "098e13460a00a053adb19fecd125f2d22d3f95edd304853bd3dc14c3472c6a0e"
+    },
+    "Lib.SiegelWeil.OneVector.StandardQuadrics": {
+      "sha256": "769f3318332442c42fa8e693fc742b9e1f9527eb0b66d7fb507c6d55c0ec4a82"
+    },
+    "Lib.SiegelWeil.RallisInner.Doubling": {
+      "sha256": "75fdc053be78599289c09250618ea30bc60b27352b13e7f1ea0dcc4e93157f20"
+    },
+    "Lib.SiegelWeil.RallisInner.SharpData": {
+      "sha256": "1fa1db2db3566d3f1cbbade8bd68b1b69bdf847861c6ed2528f36e23bd0152ea"
+    },
+    "Lib.SiegelWeil.Reproduction": {
+      "sha256": "a2a7e4703c6f7e07cb00792b66f64cd935f07b8809bf79894676878fdb27c037"
+    },
+    "Lib.SiegelWeil.SingularForms.CentreCoefficients": {
+      "sha256": "2aa7ac6e6d6f08ecdf1a153c9b1df405ff9004b7646a0b1bfeedf722ce3c17c9"
+    },
+    "Lib.SiegelWeil.SingularForms.UnimodularCoefficients": {
+      "sha256": "25372aa0da3e46379d60ed548d9fabf0de8fc79bf30ca0c999326cc6c1a3f4b1"
+    },
+    "Lib.SiegelWeil.Tower.ConstantTerm": {
+      "sha256": "f21c6b4c9a5dca7cdf8084b65650ead25e70ae6880998a8fbc3c0b52cdb13d4a"
+    },
+    "Lib.SiegelWeil.Tower.FiniteTateIntegral": {
+      "sha256": "2701705beb3f9c13421289682572aff5238c32d025cd3ce0f8d3bd3eff923d97"
+    },
+    "Lib.SiegelWeil.Tower.FunctionalEquation": {
+      "sha256": "219dd97a2a810d8ced772182a8de5134fbdae1339af84ec34e884c17de0e9166"
+    },
+    "Lib.SiegelWeil.Tower.LargeSideConstantTerm": {
+      "sha256": "380f469b2bee473386b8ad40836597a7d56b3f48dc509a1a9bb8547cfa93b2db"
+    },
+    "Lib.SiegelWeil.Tower.LineGaussSums": {
+      "sha256": "1a4a30cc038784c3bffb26833931373aea221af47feb716d8f6f6110da23205a"
+    },
+    "Lib.SiegelWeil.Tower.LineTerms": {
+      "sha256": "df8fefb900df9368995a30f87cdab41882c24386bd1c44af1d5ce878945b2ce7"
+    },
+    "Lib.SiegelWeil.Tower.PrincipalIdeles": {
+      "sha256": "1d2686c4b1fdf3aa229022457981a6b2f85de6d0df4c103470722071a5fbd9f7"
+    },
+    "Lib.SiegelWeil.Tower.RealConeIntegral": {
+      "sha256": "bfcf58eaca5f7417aac1663f21c5e29ffec493716c56b9122a9e843e416bde05"
+    },
+    "Lib.SiegelWeil.Tower.TestVector": {
+      "sha256": "c9b13c576941b82e24051fec04c94f8d07663d292ab985a9e6dfa33a207bc37a"
+    },
+    "Lib.SiegelWeil.UnramifiedSeries.RallisSeries": {
+      "sha256": "d84c252ee75152201212d8d722feba8752b55b17a554e040124c7512f4215bf7"
+    },
+    "Lib.SiegelWeil.UnramifiedSeries.VacuumCoefficients": {
+      "sha256": "3a293071370401ef2b137b091adf16875f7b97cf7a569a6c4f75f4109aa00859"
+    },
+    "Lib.Speed": {
+      "sha256": "4538bdce7f79da67a82d2702bdacb95e826bbddbf307f8106a271d767d146e51"
+    },
+    "Lib.Weil.CompactLift.DefiniteThetaLift": {
+      "sha256": "8b7fe47de85a844731dcbbacaeb30b5e1b71939efa0f16075178476e39ee7c6a"
+    },
+    "Lib.Weil.CompactLift.ThetaKernelDefs": {
+      "sha256": "62effde599ec9157e506ca1036957c57adf3c25a69ae91b510756011d27aeb1f"
+    },
+    "Lib.Weil.Construction.AdelicRepresentation": {
+      "sha256": "d4d26272e7b073a5291fbc6d110d86f7eee600c1a4a13ef6af26d83c9a8f9006"
+    },
+    "Lib.Weil.Construction.CanonicalTheta": {
+      "sha256": "371b03c893bbcf10ea57a4fbd617e299f08a3badd97dc93da245ac75b2c5b323"
+    },
+    "Lib.Weil.Construction.FiniteCocycle": {
+      "sha256": "e77b565cec716b74bc1058fce4bda38fe23ad0d4dff6ea6008f3f7e0c2534915"
+    },
+    "Lib.Weil.Construction.FiniteMultiplier": {
+      "sha256": "59e42881fd3f9c5bad321e7871348198df67aa0130b8f787aa8a13b6a51356b0"
+    },
+    "Lib.Weil.Construction.FourierInversion": {
+      "sha256": "ac9a63c604bb991e962fd73ed1c02eb484a19a51e9efcfbae9a6fadd8995e410"
+    },
+    "Lib.Weil.Construction.HeisenbergModel": {
+      "sha256": "3a71cc51e68cc11dd09fcee8c6b7cb9e0988eacd74fe8c1ccf600cf3f5420e4e"
+    },
+    "Lib.Weil.Construction.ProductsAndTransport": {
+      "sha256": "c3e66aae06e8b63551525d68f490db3f8f0b44bacae2a54de4fc05940de0ec37"
+    },
+    "Lib.Weil.Construction.ThetaDictionary": {
+      "sha256": "be4313670cca2a266b69f432498746218aaf5321ff0acdcc5e0d8fab982fd933"
+    },
+    "Lib.Weil.Construction.ThetaJets": {
+      "sha256": "70c26b0610757aac00b6e966129389c660a98d95410524b2d5668a9d2b370820"
+    },
+    "Lib.Weil.Construction.VacuumProjections": {
+      "sha256": "fc63a61a5658427ac8485f80e6e83f5b2fbddc74e72771c21e7a10e449a1f0d3"
+    },
+    "Lib.Weil.Construction.WeilData": {
+      "sha256": "23f807b131c14823639460e1d28769f281df1541dfd33cefdce471d22586e24d"
+    },
+    "Lib.Weil.Construction.WeilOperators": {
+      "sha256": "3a985290efebfe3896e38a83941f1a704cd6966f9f5e14cf7fc29f32d6c8de0a"
+    },
+    "Lib.Weil.DualPair.Defs": {
+      "sha256": "74f95d623d32d02eac662c89cc5bcf3eba6912148ad0efb44614f789f32bb519"
+    },
+    "Lib.Weil.DualPair.FiniteAction": {
+      "sha256": "a7446f33d299a1bd031f4651fc3299293d27d721df82130f70242e28380ba6b8"
+    },
+    "Lib.Weil.DualPair.Flip": {
+      "sha256": "5de07f028a4adc657779c21bf02ab8b22948148bad7957d45826c92fb8fbd79b"
+    },
+    "Lib.Weil.DualPair.GaloisLaw": {
+      "sha256": "fab726a4888a30da32f50c5eae1d053b315af7c044d3ec9444c809e1948f9c1a"
+    },
+    "Lib.Weil.DualPair.HolomorphicData": {
+      "sha256": "4caa3dea1455bbcc01fb9e2770846c61ef415e32cbcd7d9bec5a0b88a9c1610f"
+    },
+    "Lib.Weil.DualPair.KernelDecay": {
+      "sha256": "0f87410b9b903398a290c56bd5bfcd53c0c689ed2f9e3dad8b0dc5d982789a48"
+    },
+    "Lib.Weil.DualPair.KernelLaws": {
+      "sha256": "c2503d84816696c002f24a7c29db94d700b3ae0f55fea321db80f0ed566f369f"
+    },
+    "Lib.Weil.DualPair.Kronecker": {
+      "sha256": "a81b9100cff5d698feea58e36b50e58eb353d87fbf0478130593bd33b028159c"
+    },
+    "Lib.Weil.DualPair.MixedModel": {
+      "sha256": "b93a52fdc8a9224ba88bbda8be411be2499843923fb1a63c3fd2f097b62ccfee"
+    },
+    "Lib.Weil.DualPair.ShortIsotropicVectors": {
+      "sha256": "04fca9c9137c5e472c130dff0ef6be1dd4b7707d4bad9ddc1599846525998042"
+    },
+    "Lib.Weil.DualPair.ThetaIntegrals": {
+      "sha256": "f502d49c0eb621ba35756c0cf12d639aaae10f9669af3e1df7d1a9452d28b819"
+    },
+    "Lib.Weil.DualPair.ThetaLiftConvergence": {
+      "sha256": "5c8019a0907e583d85ec2147f309892ba709c6a14cac15241b5ab5a0724913e9"
+    },
+    "Lib.Weil.DualPair.TwoEdges": {
+      "sha256": "1a9496cf48b7219a9254c5f26fa579e37af3b549f7b3b84f3d9b59117afd9f41"
+    },
+    "Lib.Weil.DualPair.WeilAction": {
+      "sha256": "83a8e68fef29bd99c5876d79ab263bb65e6282b032ac085843e633649774eb0e"
+    },
+    "Lib.Weil.Fock.Basic": {
+      "sha256": "050ef6394b8d5088f40ec6941b85f60e90f59e9807cfd0c63e3035464d378f83"
+    },
+    "Lib.Weil.Fock.OscillatorPair": {
+      "sha256": "d1dfea53c78849842442a0192f7fc6e5f5f47b9518ff89aa4a88f8aa295257c4"
+    },
+    "Lib.Weil.Fock.PolynomialVectors": {
+      "sha256": "73ddf1173320dc7f4155ac25f7733646f942967863007362e9bdbccd6448a87f"
+    },
+    "Lib.Weil.Fock.WeightedNorms": {
+      "sha256": "8651eddb1ea58c8dce7006a01db16839b468497b5fc81779116193ff23a11ddb"
+    },
+    "Lib.Weil.Lift": {
+      "sha256": "f7d119611094fdb34f226615fd4cb0d167e7f812936731f94a3ccbf3130cfc3b"
+    },
+    "Lib.Weil.MixedModel.AdaptedSplitting": {
+      "sha256": "4548869fe2624053481dfbdd0a17e55249505e14288788707e4e1397d2cedd78"
+    },
+    "Lib.Weil.MixedModel.FockSections": {
+      "sha256": "ff6882fe35a8a073c9ea8800fecb3feb528d48535bb1002f36102d8588430f67"
+    },
+    "Lib.Weil.MixedModel.IsotropicSplitting": {
+      "sha256": "07ba73c1b2a6b8053df0fc6f91df1d32e9c6874ed94a178ae5c7e9ad888a20ab"
+    },
+    "Lib.Weil.MixedModel.NamedData": {
+      "sha256": "6f33b9b16788ab750c14f214c08f5523654df998fa560ba63d14cff5e3fd3755"
+    },
+    "Lib.Weil.MixedModel.RealTheta": {
+      "sha256": "e4bdc6a5da9d1c617ce93267f544e3cc9f106bd646904c967d526872988cc897",
+      "replace_lines": [
+        [
+          130,
+          1,
+          "    Continuous (realVec : (NumberField.InfinitePlace E × n → ℂ) → n → 𝔸 E) := by\n  refine continuous_pi fun i ↦ Continuous.prodMk ?_ continuous_const\n  refine continuous_pi fun w ↦ ?_\n  exact continuous_const.mul (continuous_apply (w, i))\n"
+        ]
+      ]
+    },
+    "Lib.Weil.MixedModel.SchwartzBruhat": {
+      "sha256": "74d4fb8a3728905919d8e879ea30a70b5e785e22fdc66850806495137bc7ec34"
+    },
+    "Lib.Weil.MixedModel.Slices": {
+      "sha256": "fd89c780493e66a852e28e5e96293fbcc3d739f4754ea6bfeeb207316e21c74e",
+      "replace_lines": [
+        [
+          122,
+          2,
+          "  have h_exists := h.exists_apply_zero_omega_integrated_eq isMixedLaw_slice\n  simp [↓ Splitting.slice] at h_exists\n  choose T hT using h_exists\n"
+        ]
+      ]
+    },
+    "Lib.Weil.MixedModel.TargetZeroTerm": {
+      "sha256": "b0cf525fd058f8b5004c78aa4800f7672aa67a72fceacd57a26f600f90d2f94e"
+    },
+    "Lib.Weil.MixedModel.ThetaInvariance": {
+      "sha256": "ba5afe583c62b1c000f3c3d2b4b5b48453a163121da6b05852846c23683d20d4"
+    },
+    "Lib.Weil.MixedModel.ZeroTerm": {
+      "sha256": "ae56a356fed22da98ecef015ce1955a50bf436a79c01cf3d231746fffedd580f"
+    },
+    "Lib.Weil.Periods.BesselIntegral": {
+      "sha256": "4587a15fc1db31777ede174991c182f0734bf12b42ea438f22a98fad114034d1"
+    },
+    "Lib.Weil.Periods.ConstantTerm": {
+      "sha256": "ac70a52393cfd00fb3ce71889280394989cfc1a579675180d75c7bf382590939"
+    },
+    "Lib.Weil.Periods.DescentVanishing": {
+      "sha256": "23a674721850c77bb8be9d1e3eacffc0a117d79380bf0a254e1d9dbadbc35ccc"
+    },
+    "Lib.Weil.Periods.Equivariant": {
+      "sha256": "f76c3fe5350934ce54aa1a7a303c9d0a673ba437213117487cca78f5de97599b"
+    },
+    "Lib.Weil.Periods.GradedLattice": {
+      "sha256": "f5afd235e2ab6a5d730abdc1f464b674fa4c55a793902794f0a869b4ee9d8e82"
+    },
+    "Lib.Weil.Periods.Grading": {
+      "sha256": "e5f7455cef7978adec1c3af22fbe4fd2d8f4d0b67f159c64187807081207cca4",
+      "replace_lines": [
+        [
+          144,
+          1,
+          "  ((U.reindex Y.indexEquiv\n      (J := fromBlocks (stdForm E (1 : X → ℤˣ)) 0 0\n        ((of fun a b : Fin s ↦ if a = b.rev then (if a = b then -N else 1) else 0).map toAdele)) (by\n"
+        ],
+        [
+          146,
+          1,
+          "        -- the string is specified above. The rewrite has to unfold `gradedGram`, hence `erw`.\n"
+        ]
+      ]
+    },
+    "Lib.Weil.Periods.LatticeBounds": {
+      "sha256": "c217a1effc8fe1b0d9014d6fce4ec92503745dc6c19e1d3c6c66e5f32a4e71eb"
+    },
+    "Lib.Weil.Periods.PointLattice": {
+      "sha256": "f0e9f1e25f1769d09cbef2b7529dbd430296e1a1ceaa7e7fa93788c691e5891b"
+    },
+    "Lib.Weil.Periods.RealAndFinitePoints": {
+      "sha256": "9511cc213b01b9e20be5b4626f2661ef0ac0c3c6bd130f6f26ba097ac02113e4"
+    },
+    "Lib.Weil.Periods.StringPowers": {
+      "sha256": "e6ab98298d3a3c8c6712e54199b0a96730ef17ddaf8d5a0672768907b2838f14"
+    },
+    "Lib.Weil.Periods.Unfolding": {
+      "sha256": "521d4acf57be52a7cb5524cdd774b4cd3b85de293fbfb30f11236e364952ba5d"
+    },
+    "Lib.Weil.Seesaw": {
+      "sha256": "a5c3435663937b0b665f4e664fa73d8ff150e0092271f3c17374ee814a713fa0"
+    },
+    "Lib.Weil.TameGaussSum": {
+      "sha256": "72771dc57f54d553aa1f8821ec492d3993c261b4b1429b70df1a9edeada1be21"
+    },
+    "Lib.Weil.Unramified.HeckeGL": {
+      "sha256": "db848750d4e4ba7ffbb6497416519490a0d02d36ca2a62a4d5c0b0273ac82019"
+    },
+    "Lib.Weil.Unramified.HeckeTransfer": {
+      "sha256": "9c0f352e9af4ebf6c29b1125122250c0bd8e8f7976ab7ca4f85e19261e14e991"
+    },
+    "Lib.Weil.Unramified.SplitHecke": {
+      "sha256": "1753cd5c662f139ecec86ecbc04ee5c9804cf0576fb38bd1f34f5c8747efe1a4"
+    },
+    "New.Appendix.DiscreteSeries.GaussianShape": {
+      "sha256": "7e5aa699474e96eed0d2f895452f8e61719c4bee6d099bd80993dfc29d57730b"
+    },
+    "New.Appendix.DiscreteSeries.Localization": {
+      "sha256": "dff1ec9a4beaae1e6ae56be36d847143628cf648e0efd3f984e132f34c827a1b"
+    },
+    "New.Appendix.DiscreteSeries.MinorSecondOrder": {
+      "sha256": "f24d9cef1a8d8614b4b24d1f2725ecd6408f5007fa4ce7e5184add40b14615bb"
+    },
+    "New.Appendix.DiscreteSeries.OneMinor": {
+      "sha256": "541ccf48d73bd7e318817aa4d44a459bb7178a59758f67081226aa4e81de9fe1"
+    },
+    "New.Appendix.DiscreteSeries.Periods": {
+      "sha256": "aa47c5ad9eca835ada7cf411ce1866e4c04d2f85a822fb44267333a97ae813c7"
+    },
+    "New.Appendix.DiscreteSeries.PositionGroup": {
+      "sha256": "9e741eed2718be77dd3c3878a5ac8be83c08ca9c2befe2d573b389f0f58d4ef6"
+    },
+    "New.Appendix.DiscreteSeries.Positions": {
+      "sha256": "9ff6c4d7149c55ef255876fb5fc99f85a3274903836150fbd19a3479d14ad43b"
+    },
+    "New.Appendix.DiscreteSeries.StationaryPosition": {
+      "sha256": "fa32d799eec2f7e0b781202bb28f8eb1e67fb927604127662c15afc6f7228799"
+    },
+    "New.Appendix.DiscreteSeries.SteepParameters": {
+      "sha256": "a73292370e9612c2a9f85aee4f40a7ac11f121da89e61d5d22310633294ad2ae"
+    },
+    "New.Congruences.FirstOrder.AuxiliaryPrimeTie": {
+      "sha256": "0d6bb67b6af8e7af0c9e791e3d6a50efa00ce5ba916fafa97dee748601276522"
+    },
+    "New.Congruences.FirstOrder.DenominatorBound": {
+      "sha256": "578c0bbf23beb216af25e1a5009b17133b73796a7aa0d02eb1616b3f99a3c9c5"
+    },
+    "New.Congruences.FirstOrder.EvenClasses": {
+      "sha256": "b65b9c5fc3f5066fc73cc48d6bec3dfb083ec5114ac015b68231f37e66a41d85"
+    },
+    "New.Congruences.FirstOrder.FittingBlock": {
+      "sha256": "f46afb257c87285c077d23022e1123de552ce6fa95f0564ef017546caafb4530"
+    },
+    "New.Congruences.FirstOrder.HeckeStrings": {
+      "sha256": "7e7eb6e599ab81b0d9ca981a409d53bf2cd98682185f78abaf6cd63ba15173f9"
+    },
+    "New.Congruences.FirstOrder.KummerMaps": {
+      "sha256": "d41cfe64e49e6be23156fe6cae0cf51e25c35cad2003af2d6513733d7c266f62"
+    },
+    "New.Congruences.FirstOrder.OnePrime": {
+      "sha256": "0d8faf80fd276ac15712f8b74ade485a179c80ab013cd866b1fdcf19406c04f7"
+    },
+    "New.Congruences.FirstOrder.RibetElement": {
+      "sha256": "61af373a6f8bdac0ed8a9feb2167e4480224695879730f0930f165ddbb281f6a"
+    },
+    "New.Congruences.FirstOrder.RibetLemma": {
+      "sha256": "a33a4fc97f7ad12abdf4dd43797741f61665e3b5f828e7d5b18fa597673d943a"
+    },
+    "New.Congruences.FirstOrder.RibetMatrices": {
+      "sha256": "9c050524c1f0f04e38697320bcc7fb06445758dfc6dbb2037b75481a5b961541"
+    },
+    "New.Congruences.FirstOrder.RibetMethod": {
+      "sha256": "ceed245a4928887eef2ff2426d7f38b953eeee5f5a5cf45c3f24ef8e8438448e"
+    },
+    "New.Congruences.FirstOrder.TateTwistCocycles": {
+      "sha256": "3d7fd0eaeee5ade93b8500413df0bd4f1bd002abdbfffcdc55e127466b991ff3"
+    },
+    "New.Congruences.FirstOrder.TiedTraces": {
+      "sha256": "7d93320ae0ab89579fd27d92863ef7620f12d1b3cb7ae672d709ab6701fb10b0"
+    },
+    "New.Congruences.FirstOrder.TraceRelations": {
+      "sha256": "3162f6e66f3794498f2d60d1e4459b8560f1e301b34912504e8e8bc6d6207b30"
+    },
+    "New.Congruences.FirstOrder.TrianglePrimes": {
+      "sha256": "b82a5cc174a830decb6c88a3db1d5001620ac4a5d1d15d0b300916c20017d5e0"
+    },
+    "New.Congruences.FitTwistsExist": {
+      "sha256": "61be11763e29e8a14378bb4c5a7a951e7d3e68e746f1e555c786db4b11298fe9"
+    },
+    "New.Congruences.GaloisRepresentations.AttachedRepresentations": {
+      "sha256": "6fe2b2470cca979495c9792be123d7d5eb173688eddbe1b448c3cdfc22b9e1c9"
+    },
+    "New.Congruences.GaloisRepresentations.BaseLevelOfLabel": {
+      "sha256": "0bc87e4ea2d23f052c1b244d5db141d94f961c1d0b7ba7d801b879a9c1164393"
+    },
+    "New.Congruences.GaloisRepresentations.RowsAndColumnsFromLabels": {
+      "sha256": "4fe14b58abab9189160282d1a377140454e074f6a502cc8923a784995897737a"
+    },
+    "New.Congruences.GaloisRepresentations.RowsFromEigensystems": {
+      "sha256": "54ee7303589e41219838b114b9e6a587eff3ad445873d59951a5272f4a28ae90"
+    },
+    "New.Congruences.GaloisRepresentations.SelmerHypotheses": {
+      "sha256": "b51a62553a10304834c9cdaa861b4c4c9290c98a3a24899b1e70b0a6baad568f"
+    },
+    "New.Congruences.Lifting.CupOrthogonalityBounds": {
+      "sha256": "5cc2fd8dfe0f7664f7d5707821c036138d20559e36a3684f06a4c3bd4d3d275f"
+    },
+    "New.Congruences.Lifting.CupProductBound": {
+      "sha256": "8e39d886b264d0e09eb0ed547d595a8882c2961e3f0fb9fa9e47fe8b2274e4a2"
+    },
+    "New.Congruences.Lifting.CutExponentBounds": {
+      "sha256": "18c506404da33db53daec7c789f5c2f28c64635dfdaeee3464248695e43bb846"
+    },
+    "New.Congruences.Lifting.DeepPoints": {
+      "sha256": "f39663c8a210ec9b664757f7affa34a6cf1737ed15ddcc7308cf6b90f7397d04"
+    },
+    "New.Congruences.Lifting.ExponentLattices": {
+      "sha256": "5a1534ffc4f81fe262266fe5f34308073ad7a182508fefa78133d5ba3d4b2a7b"
+    },
+    "New.Congruences.Lifting.FewLowJumps": {
+      "sha256": "dc7a3baa83a58957349e877672091ee56954f97288fb67d014900ef849e7253c"
+    },
+    "New.Congruences.Lifting.HodgeExpansion": {
+      "sha256": "9711120d674dac27297e9b0bb23422b1e04fa1437f69546ff2501e36e11d02c4"
+    },
+    "New.Congruences.Lifting.LongGap": {
+      "sha256": "3863d5b38fe546a117a53b2d9cc298bd460ee23f0eb0b7357c6cca8acb870ab0"
+    },
+    "New.Congruences.Lifting.SafeMoves": {
+      "sha256": "6048144d7564fadc76e4a470f6353f89ffd3779216a8421a499af76b260da8dc"
+    },
+    "New.Congruences.Lifting.SidePoints": {
+      "sha256": "48c2220d2a94e56b1cb1adccd96d60383b8d8a05e60e3aa72cf40c80223b8c86"
+    },
+    "New.Congruences.Lifting.TameCharts": {
+      "sha256": "b747b8c3470ccb3720a61b0d19b7576761cdecd956d0105b594765b88a481c60"
+    },
+    "New.Congruences.LocalLoss.Basic": {
+      "sha256": "f0181ad0fe9fd08d9b3e55b407dfc4ac3d004cbb586bbf1d60c634f9a45c5dbf"
+    },
+    "New.Congruences.LocalLoss.CrystallineCocycles": {
+      "sha256": "c2147824307520870ea59412e3106d334dae9a5ee77f98e3830fa52751505d78"
+    },
+    "New.Congruences.LocalLoss.CrystallineDefect": {
+      "sha256": "acf06b057dc9df015196aa76191fb9f0f3a52c735ed6d2db658971bbf3a6e2ad"
+    },
+    "New.Congruences.LocalLoss.LocalLattices": {
+      "sha256": "4a60aa7dde37591815b82726e0e6ead5c17d14e96bf07bd618f25600eb589d62"
+    },
+    "New.Congruences.LocalLoss.TateDualBound": {
+      "sha256": "2954cd8d6c725d5dfe8dbefa48206de745867e94532cc20ef94248f2188faabd"
+    },
+    "New.Congruences.Selmer.AuxiliaryPrimes": {
+      "sha256": "639b76db14f4cffc8153857341a40d30152b512c206c09d750d6a2c043a5d9a2"
+    },
+    "New.Congruences.Selmer.ClassSums": {
+      "sha256": "67def221ead85db3362b0a83e2a2586d90854145ab19fbecb9748c4bc5ccfdeb"
+    },
+    "New.Congruences.Selmer.Count": {
+      "sha256": "280e29442170f835dae7f2bb24a7a236e88015209bccc917294b95e0aef589f9"
+    },
+    "New.Congruences.Selmer.Descent": {
+      "sha256": "336b500c681d557d970b0607122752bc65091958989ad2863d262225a4204ba2"
+    },
+    "New.Congruences.Selmer.GeneralTheorem": {
+      "sha256": "5f84e9f0c6ebbb5df9cd8ab6791c41b8fd02a90ff5a5b054a2efa3842ca3746a"
+    },
+    "New.Congruences.Selmer.LValueSystems": {
+      "sha256": "03a3a7f9e307ffb337fb24b361ad9c9b61b63753ba889c0a755bdbc182adcb51"
+    },
+    "New.Congruences.Selmer.Line": {
+      "sha256": "0429c1c3fe1ff5e52251d72f3399ddd290ce40226042343b5f1a47ffb5d9ee8f"
+    },
+    "New.Congruences.Selmer.MainSummands": {
+      "sha256": "ddcf77d7f312583d55cf7f21826ece858986546723c0076491805718dca3905d"
+    },
+    "New.Congruences.Selmer.Mirror": {
+      "sha256": "f94da72d37569faba19604ca4f24b1310deeccc695d0c1c2e9bb954f20ab8226"
+    },
+    "New.Congruences.Selmer.OneSystem": {
+      "sha256": "aca41d545b3ac9bbc15a4981013ca1e314712cd02f6e1fe98d9b1531c018c670"
+    },
+    "New.Congruences.Selmer.RootsOfUnity": {
+      "sha256": "96a263afdb594f3f492c902d0f2dae1bb9569c20e09184b87584664136f224c8"
+    },
+    "New.Congruences.Selmer.SelmerData": {
+      "sha256": "28cddb0a010200bcabe63d22691148b2aa48ef279fa1a9009f4e8e9fdc8fe72d"
+    },
+    "New.Congruences.Selmer.StickelbergerLine": {
+      "sha256": "269b25681ac392808ea7f05cf40506f9c37323823ff2ebe8b294c2368188a4be"
+    },
+    "New.Congruences.Selmer.StickelbergerSystems": {
+      "sha256": "3124dc528b90abc4d472a3d3f9bc876ad7999c1b671d8e437ff9539e7fdc323f"
+    },
+    "New.Congruences.Selmer.TwistingTheorem": {
+      "sha256": "dbab2bce898b5cfc8e67de5d3c32fd92304d10067a02ab0cf08425c86a3f6ef9"
+    },
+    "New.Congruences.Selmer.Untied": {
+      "sha256": "a65d8111fac010f468a7db50daa99a06a10656a209b548bc8ac05779598eb8c1"
+    },
+    "New.Derivatives.Divisibility.Count": {
+      "sha256": "a1a920f451bfd4715d910fd8e6c02cec83b151916a3fde528a0c8c467a90505a"
+    },
+    "New.Derivatives.Divisibility.NormalForm": {
+      "sha256": "0979efcb81722bc9dc34f9978cda21fddd2713a45079526f06131391036b0e54"
+    },
+    "New.Derivatives.Divisibility.NullFrames": {
+      "sha256": "336831fd02271b4ba9385f528aa31abc34444c3bf1c44f5de71f29c14791e484"
+    },
+    "New.Derivatives.Field.ChosenPlaces": {
+      "sha256": "4ca438d83b916a03f102d368b51e5bc14652b4b61c4072aab10c90976565fb91"
+    },
+    "New.Derivatives.Field.PrimeDecomposition": {
+      "sha256": "96ce8064b5d08517c4694d96a9528eb36ca7cccb3434d9cc7d11bead393e71ca"
+    },
+    "New.Derivatives.Field.WeilData": {
+      "sha256": "ff4b014126beebd3ffe2eca55495027b1b28b9e8603add960a57c8d6bc05e304"
+    },
+    "New.Derivatives.FormalGroup.Exponent": {
+      "sha256": "61befa129d164edf637294e6c596cd6988ca2e935aff7b0f158527ec59803ad1"
+    },
+    "New.Derivatives.FormalGroup.FrobeniusCongruence": {
+      "sha256": "d06c6ae2d535e7cc4bd894c401c3754a67846f032177e2164b82bebd0701a63b"
+    },
+    "New.Derivatives.FormalGroup.Resolution": {
+      "sha256": "9f1037a93b3124a0cdbc545a9e9d92c680200213f3d7840fd4d9656b14597c98"
+    },
+    "New.Derivatives.FormalGroup.ThetaProducts": {
+      "sha256": "eea3b8f2b54d9de868b82d98b99f7daff6956f0e6dc2852c24f25b7861632b01"
+    },
+    "New.Derivatives.Sharpness.BoundAttained": {
+      "sha256": "02d38ba469dd0ee07ea66683f1235555f37205c54e0025266d1618019430d5ba"
+    },
+    "New.Derivatives.Sharpness.Cases": {
+      "sha256": "39ffc88dc90809074488c6cd6554b510b55d1de09d5482c1d5c1414c20e02746"
+    },
+    "New.Derivatives.Sharpness.Couplings": {
+      "sha256": "720a2acac18ef806785d53bad6b93eb210f560ed08713fbdf9a4359b7196e4b8"
+    },
+    "New.Derivatives.Sharpness.LeastValuation": {
+      "sha256": "11ad58b3b6479e180b4ff8ca7f8650b51cd8c47d3087dda113046f89e2601ea8"
+    },
+    "New.Derivatives.Sharpness.NearPairs": {
+      "sha256": "d8c805270d0b85df437f6eb4b499217f8877356bb13be6fc2a0011d491c773b7"
+    },
+    "New.Derivatives.Sharpness.OneCurve": {
+      "sha256": "0a9e020e362ab7e2aecc8f9f740859dd9dba6bb98ed885c4a9b0af672c749e74"
+    },
+    "New.Derivatives.Vacuum.Divisibility": {
+      "sha256": "9b0641d1bf5714f73ef74fbbef8019da9a7944a7bd44d701ba7575d2323b5401"
+    },
+    "New.Derivatives.Vacuum.IntegralVacuum": {
+      "sha256": "bd0fcf8f94331bea050b0a9a32bb0ad9f1c9ca3a0cb0626e8492ccad285030d2"
+    },
+    "New.Derivatives.Vacuum.JetIntegrality": {
+      "sha256": "908ab21d7c963585600246232b6379c699ac7238745eb255683608fc36eae18c"
+    },
+    "New.Derivatives.Vacuum.Scale": {
+      "sha256": "c5d4749693063f9e05f362d1f97dcd082674df70f148439373b53d69f6d369e3"
+    },
+    "New.Derivatives.Vacuum.ShortVectors": {
+      "sha256": "e3c001b21cda4fb840b29ce768bf5a58fb20a342b3805defa95e3170534e4fa8"
+    },
+    "New.Derivatives.Vacuum.StandardDataProducts": {
+      "sha256": "f2befdec1aa3aa6443dfaae73f1bfa09e9a613c9432308622953d5aa1f3bafb4"
+    },
+    "New.Derivatives.Vacuum.TightFrames": {
+      "sha256": "a3b5feec824edf327125782637d8ae8ce9a2118bb77cae86643e902341b47376"
+    },
+    "New.Determinant.AuxiliaryForms.DeepLevelPoincarePeriod": {
+      "sha256": "313ba09239b89e98a4113e29628072f7cecaa6d7ab4fea85735619e66cf0def6"
+    },
+    "New.Determinant.AuxiliaryForms.DeepLevelVanishing": {
+      "sha256": "8bc0d323446d9c42a05e59c62c4a28f22f3afd5313bc0cb1bbd03b63cdbd6dd3"
+    },
+    "New.Determinant.AuxiliaryForms.DiagonalTurns": {
+      "sha256": "6ec5e413718a13bd94612061d3ad2b13bcb26015affdd512dfbdde7620811c70"
+    },
+    "New.Determinant.AuxiliaryForms.FirstPath": {
+      "sha256": "d834143d61f6fb9bf2ea44bad47853b9f3b5f8c77909888d435d15e1f94f85ce"
+    },
+    "New.Determinant.AuxiliaryForms.GridFirstColumns": {
+      "sha256": "b3441a531189f5acda5f5a0a39db634e9d000daea2915c337951a5201e16fea0"
+    },
+    "New.Determinant.AuxiliaryForms.GridPaths": {
+      "sha256": "946115eb176536da698abd408edad10d5220f67edde950424d2edba2c38a50e2"
+    },
+    "New.Determinant.AuxiliaryForms.LastPath": {
+      "sha256": "8f2cf5f76390c82fa0dfdf375f65f49707c8257547e4ad501c5b8149fe7446d5"
+    },
+    "New.Determinant.AuxiliaryForms.PathData": {
+      "sha256": "6e4963cee3c210aa8fe4019a94c5c4112ede872d6857df5028384ece5995981c"
+    },
+    "New.Determinant.AuxiliaryForms.RegularParameters": {
+      "sha256": "930a69aabd1ca8fffb90e5c8bafd027c31a1c22653e9fd7bc7d0bf49321dec83"
+    },
+    "New.Determinant.AuxiliaryForms.SpanningForms": {
+      "sha256": "8291c0fefc0df4629aa9601e48fce6f0273334d60b681df52f6b0e90f775f971"
+    },
+    "New.Determinant.AuxiliaryForms.Turns": {
+      "sha256": "c739c1481ac8e9dcbea5b5430da6fcecdd040d971eb5d7c2ad2d1302d0ee85d8"
+    },
+    "New.Determinant.Chain.ChainNorms": {
+      "sha256": "c374b4f900d576b614efd16870c87ce6dbfa2dedc460151762bb15fcbb04c9cf"
+    },
+    "New.Determinant.Chain.Moduli": {
+      "sha256": "bebad5b27818b3c1c4440ccc7daf4ecaa4539a63bc0930ace96312447b452957"
+    },
+    "New.Determinant.Chain.NormOfChain": {
+      "sha256": "c10a6c3e8e655ab61708ff755c4ddf7d79706b12fff07ad3f4098738a19d7ba8"
+    },
+    "New.Determinant.Chain.SquareLaw": {
+      "sha256": "593cf8b5e027b1dd22f78fcc575311f27c0fd95409238300cbfc9c7724a9065b"
+    },
+    "New.Determinant.Chain.TriangleLifts": {
+      "sha256": "beedbb2d3030f218810d32d82f23d200dfe4d1afb3c67b9b2115ab32362c6ef6"
+    },
+    "New.Determinant.Chain.TriangleNorms": {
+      "sha256": "1365f3084952cebe783811bda7e8b0bcebef22b51b8a85ed2721b18310aa951d"
+    },
+    "New.Determinant.Exchange.ConeImage": {
+      "sha256": "8814e30a21fd5a1e02819172c800106b43b5d684128af46c2ccbf517b1ac2b06"
+    },
+    "New.Determinant.Exchange.EquivariantDifference": {
+      "sha256": "bbc2e9b17ed81d656397de5ec84ffd57d9977f4c0555efeee617cd7d8a54455f"
+    },
+    "New.Determinant.Exchange.ExplicitMatching": {
+      "sha256": "a0fa01e721d9176c3fab07124ae176d80497c574a21304598e071592e75f0779"
+    },
+    "New.Determinant.Exchange.LargeTriple": {
+      "sha256": "d5e3c806a7b76de555b705d8a8e532522a69e794032bde8b4ecfcec32cc593db"
+    },
+    "New.Determinant.Exchange.MatchingPartners": {
+      "sha256": "52b6df943ea019b49f75d2b84c90b18479ca7dd893f6b1c203e44f01e97b9c47"
+    },
+    "New.Determinant.Exchange.NegativeIndices": {
+      "sha256": "da725cb0692a5e30a98e2ba732413906d62b5f057a10ee3f5381ba00a9cd0beb"
+    },
+    "New.Determinant.Exchange.OneSquare": {
+      "sha256": "bf8bf542bda16ffa09948e13928b82c60b15b8f28c65b791aa2014aff15723f9"
+    },
+    "New.Determinant.Exchange.RealVectors": {
+      "sha256": "9daf0771908eed766a724407d851e4db55bd4d23b66d93f0570ee3f15b2958bd"
+    },
+    "New.Determinant.Exchange.RemovingPlanes": {
+      "sha256": "28f4ee136235215ef369bec687ef4dde7aec412e357cae1cab4907820c79168c"
+    },
+    "New.Determinant.Exchange.StableSpacesStandardData": {
+      "sha256": "ffad209f661ac05731bcb5e1ff246741ece6ea963c8e764976083e1b7b3b557f"
+    },
+    "New.Determinant.Exchange.TheoremForPartners": {
+      "sha256": "266f30a2269d98061ecbc9b9f03a7178ea7f2208abc7247a498230abd5bc3af0"
+    },
+    "New.Determinant.Exchange.VanishingDescends": {
+      "sha256": "ded280d83644532135b1e06a5b8d8660996dfcc7478fca95100e5f19caa5b064"
+    },
+    "New.Determinant.Norms.AdjointThetaLift": {
+      "sha256": "78ae7cb9ff44f315423aeec6e571e617fe581d9ba93c1391442e084616cbe891"
+    },
+    "New.Determinant.Norms.VectorKernel": {
+      "sha256": "65a0045cdc0baf1f99241c1a4c8313d7547f99051744a4ece19772f79da30b9e"
+    },
+    "New.Determinant.Twist.FitTwists": {
+      "sha256": "eb7dcc8c2c6d4aa7919d08ddec27f26650dd11c3f3f0377521f21553b746fb85"
+    },
+    "New.Determinant.Twist.LongForms": {
+      "sha256": "e221609bcfdd9ef3d08285b80684ce3aaeb3bc0a42c0a16cd3060e364f1279c8"
+    },
+    "New.Main": {
+      "sha256": "6173e97e2899325fede1b040504295544c8638aa91bcf65d4c6d5ee72f721621"
+    },
+    "New.OneLift.ComparisonOperator.DeterminantProducts": {
+      "sha256": "14cca2ec8f115a45d52956a4daf0ff61b497e4db89d909b0a20d89fad6010041"
+    },
+    "New.OneLift.ComparisonOperator.ExchangeData": {
+      "sha256": "f3a74df93d397daeb7377682c41b536f6b09c2a85ca0a3ff3a8d77e4115fe2fc"
+    },
+    "New.OneLift.ComparisonOperator.FirstFactors": {
+      "sha256": "fda18b82dea1f8cd60d262ad0bf609d191b5d063414c802ae75d3821caa3e612"
+    },
+    "New.OneLift.ComparisonOperator.GluedForms": {
+      "sha256": "e4e243e92ba6dec8bf5749229e4b7eb763eff1810282b1ee63bc498956912abc"
+    },
+    "New.OneLift.ComparisonOperator.GluedLattices": {
+      "sha256": "28407abd10930163b6acdd5fdb8e7d0cb79036585af1ce5d96cce9f1d764e068"
+    },
+    "New.OneLift.ComparisonOperator.GluingMaps": {
+      "sha256": "1098365f61dc1fa292705ca7e1cd7d993af46c41603721e941c9c652b4b800b9"
+    },
+    "New.OneLift.ComparisonOperator.LineCoordinates": {
+      "sha256": "060a34d56a86fd9a243168b7007e7559a4213d7e37786c64f7f07b11e789d451"
+    },
+    "New.OneLift.ComparisonOperator.OneExchange": {
+      "sha256": "d02cf5fb87e4069c132dde6ea299567cc5b6042bdfd64e6445206b28d506ec01"
+    },
+    "New.OneLift.ComparisonOperator.ProductsSpan": {
+      "sha256": "1df7118ae3bdad162029ba6d3c22f2be603a3d1e35fa83b07a59b6cfa4ec690a"
+    },
+    "New.OneLift.ComparisonOperator.ThetaKernelEstimates": {
+      "sha256": "104ff6572547c007cb15000447f9c7d01b51e5a4a21dda564a98646727bb408d"
+    },
+    "New.OneLift.ComparisonOperator.ThreeExchanges": {
+      "sha256": "1137a2f64f8009a4eb9ecd5ecaa60c233f531eed7de93ea49416f44047ae8538"
+    },
+    "New.OneLift.FalseLifts.BottomOfTower": {
+      "sha256": "fe4d16f3be7584915b1c9e14b26055c9ea323200949297db8fd9464035e531b2"
+    },
+    "New.OneLift.FalseLifts.HyperbolicPlaneStep": {
+      "sha256": "2ffd362d496e81abfaa3c669317615649a65d0d9a4d6d541f44d350ad520e4e4"
+    },
+    "New.OneLift.FalseLifts.PeriodsOfFalseLifts": {
+      "sha256": "64407c0c4a2754e1a6b4baabbfb3b42b91f2534bd0ad8206f685cddb797164dd"
+    },
+    "New.OneLift.HeckeValues.AlgebraicPartIntegrality": {
+      "sha256": "6ce6d0cd4dd0f325c277b405754825c937462a215c29daa15666a51d02712396"
+    },
+    "New.OneLift.HeckeValues.AlgebraicPartSize": {
+      "sha256": "20958e8c29cb46823face13c30e18b6406ebdb736467c9986c8e97c22056f3dd"
+    },
+    "New.OneLift.HeckeValues.CentralAction": {
+      "sha256": "cca45f0bca81d229af662051d356e94ce896cb993d0feafaf3dfcdf79112bb0c"
+    },
+    "New.OneLift.HeckeValues.CharacterLift": {
+      "sha256": "39a3da8c663dd94174f60c0affa8fbfad1ae79065ad2ec17797462c7ea23922e"
+    },
+    "New.OneLift.HeckeValues.CharacterLiftNorm": {
+      "sha256": "8afd90b920a1c8c857f28524a96a361d64605651c3b8134f3a814229e75e053e"
+    },
+    "New.OneLift.HeckeValues.PeriodAtOne": {
+      "sha256": "72219315049b4038f0bfa3e200eb33652959a6e783222cf1cd7f18131edf55ec"
+    },
+    "New.OneLift.HeckeValues.TwistedRatio": {
+      "sha256": "c69898975d6bd1422dd873ba50328514a9d11d3181a42a055915a43c18600005"
+    },
+    "New.OneLift.HeckeValues.TwistedValueHeights": {
+      "sha256": "7639801723c3e9e6214ea556cf3361cedd25f77262ec628661dcf1640540002b"
+    },
+    "New.OneLift.LiftVolumeHeight": {
+      "sha256": "6066996a2fa544ae8e6c5456b008f618634e9ed1a5eb9ce3d8cfa2ccd98f6bf1"
+    },
+    "New.OneLift.TestedForms": {
+      "sha256": "3903d010f3685d1f6a3594ee441ecbbf541bf361c236d296bae69f79539960e8"
+    },
+    "New.Reduction.Data.AdmissibleData": {
+      "sha256": "3829de49fa3f2cc512544f9edc1f06d3917d6b520bd803d5a4146764d7de1881"
+    },
+    "New.Reduction.Data.Existence": {
+      "sha256": "971f2087239ab2ad2221f32e39f9c7cdbb72c6af93f59f715c6727c4af782c4a",
+      "replace_lines": [
+        [
+          400,
+          1,
+          "    exists_isLeast_pow (z := exp (y / 2)) one_lt_two (Real.one_lt_exp_iff.mpr (by linarith))\n"
+        ],
+        [
+          402,
+          1,
+          "    exists_isLeast_pow (q := 3) (z := exp (5 * y)) (by simp) (Real.one_lt_exp_iff.mpr (by linarith))\n"
+        ]
+      ]
+    },
+    "New.Reduction.Data.FieldsAndPlaces": {
+      "sha256": "086be5a93a6d00296b7bc65ec170030eb000f9fcb1609859a7d494f4c1f50027"
+    },
+    "New.Reduction.Data.LevelAndTwists": {
+      "sha256": "c16582618cf4013f5b40fa22165c58da1ae189d90005d71dd63220159539f5ea"
+    },
+    "New.Reduction.Data.Magnitudes": {
+      "sha256": "d4e30eeb2f6db92c8d5db4abf9183bc9a6ace45cebd1625581d59b4c8c310e74",
+      "replace_lines": [
+        [
+          502,
+          0,
+          "\ninclude D\n/-- If `|F| ≤ exp l`, `exp l' ≤ G` and `l < l'`, then `F < G`. -/\nprotected lemma lt_of_hasLogBound\n"
+        ],
+        [
+          530,
+          4,
+          "    : F < G :=\n"
+        ],
+        [
+          540,
+          1,
+          "protected lemma le_of_hasLogBound\n  (h_exp : l < l' := by\n    (try simp only [_root_.max_def])\n    (try push_cast)\n    (try simp (disch := first | rfl | decide |\n        (by_contra h_nc; linarith only [h_nc, D.scale_1', D.mul_log_logB_le_logX, D.scale_3',\n          D.scale_4', D.log_logX₁_le_log_logB, D.constantBound_le_log_logB, D.log_logB_le_logB,\n          D.log_logB_pos, D.log_logB_ge, D.logX_pos, D.logX₁_pos, D.logB_pos, D.log_logX₁_pos,\n          (D.constantBound_bounds).1, (D.constantBound_bounds).2.1,\n          (D.constantBound_bounds).2.2.1, (D.constantBound_bounds).2.2.2])) only\n      [ite_eq_left, ite_eq_right])\n    first\n      | linarith only [D.scale_1', D.mul_log_logB_le_logX, D.scale_3', D.scale_4',\n          D.log_logX₁_le_log_logB, D.constantBound_le_log_logB, D.log_logB_le_logB,\n          D.log_logB_pos, D.log_logB_ge, D.logX_pos, D.logX₁_pos, D.logB_pos, D.log_logX₁_pos,\n          (D.constantBound_bounds).1, (D.constantBound_bounds).2.1,\n          (D.constantBound_bounds).2.2.1, (D.constantBound_bounds).2.2.2]\n      | (try simp) <;> (try split_ifs) <;>\n        linarith [D.scale_1', D.mul_log_logB_le_logX, D.scale_3', D.scale_4',\n          D.log_logX₁_le_log_logB, D.constantBound_le_log_logB, D.log_logB_le_logB,\n          D.log_logB_pos, D.log_logB_ge, D.logX_pos, D.logX₁_pos, D.logB_pos, D.log_logX₁_pos,\n          (D.constantBound_bounds).1, (D.constantBound_bounds).2.1,\n          (D.constantBound_bounds).2.2.1, (D.constantBound_bounds).2.2.2]\n      | (try simp) <;> (try split_ifs) <;>\n        nlinarith [D.scale_1', D.mul_log_logB_le_logX, D.scale_3', D.scale_4',\n          D.log_logX₁_le_log_logB, D.constantBound_le_log_logB, D.log_logB_le_logB,\n          D.log_logB_pos, D.log_logB_ge, D.logX_pos, D.logX₁_pos, D.logB_pos, D.log_logX₁_pos,\n          (D.constantBound_bounds).1, (D.constantBound_bounds).2.1,\n          (D.constantBound_bounds).2.2.1, (D.constantBound_bounds).2.2.2])\n    : F ≤ G := (D.lt_of_hasLogBound h_exp).le\n"
+        ],
+        [
+          543,
+          1,
+          "lemma nat_lt_of_hasLogBound\n  (h_exp : l < l' := by\n    (try simp only [_root_.max_def])\n    (try push_cast)\n    (try simp (disch := first | rfl | decide |\n        (by_contra h_nc; linarith only [h_nc, D.scale_1', D.mul_log_logB_le_logX, D.scale_3',\n          D.scale_4', D.log_logX₁_le_log_logB, D.constantBound_le_log_logB, D.log_logB_le_logB,\n          D.log_logB_pos, D.log_logB_ge, D.logX_pos, D.logX₁_pos, D.logB_pos, D.log_logX₁_pos,\n          (D.constantBound_bounds).1, (D.constantBound_bounds).2.1,\n          (D.constantBound_bounds).2.2.1, (D.constantBound_bounds).2.2.2])) only\n      [ite_eq_left, ite_eq_right])\n    first\n      | linarith only [D.scale_1', D.mul_log_logB_le_logX, D.scale_3', D.scale_4',\n          D.log_logX₁_le_log_logB, D.constantBound_le_log_logB, D.log_logB_le_logB,\n          D.log_logB_pos, D.log_logB_ge, D.logX_pos, D.logX₁_pos, D.logB_pos, D.log_logX₁_pos,\n          (D.constantBound_bounds).1, (D.constantBound_bounds).2.1,\n          (D.constantBound_bounds).2.2.1, (D.constantBound_bounds).2.2.2]\n      | (try simp) <;> (try split_ifs) <;>\n        linarith [D.scale_1', D.mul_log_logB_le_logX, D.scale_3', D.scale_4',\n          D.log_logX₁_le_log_logB, D.constantBound_le_log_logB, D.log_logB_le_logB,\n          D.log_logB_pos, D.log_logB_ge, D.logX_pos, D.logX₁_pos, D.logB_pos, D.log_logX₁_pos,\n          (D.constantBound_bounds).1, (D.constantBound_bounds).2.1,\n          (D.constantBound_bounds).2.2.1, (D.constantBound_bounds).2.2.2]\n      | (try simp) <;> (try split_ifs) <;>\n        nlinarith [D.scale_1', D.mul_log_logB_le_logX, D.scale_3', D.scale_4',\n          D.log_logX₁_le_log_logB, D.constantBound_le_log_logB, D.log_logB_le_logB,\n          D.log_logB_pos, D.log_logB_ge, D.logX_pos, D.logX₁_pos, D.logB_pos, D.log_logX₁_pos,\n          (D.constantBound_bounds).1, (D.constantBound_bounds).2.1,\n          (D.constantBound_bounds).2.2.1, (D.constantBound_bounds).2.2.2])\n    : A < B := cast_lt.mp (D.lt_of_hasLogBound h_exp)\n"
+        ],
+        [
+          546,
+          1,
+          "lemma nat_le_of_hasLogBound\n  (h_exp : l < l' := by\n    (try simp only [_root_.max_def])\n    (try push_cast)\n    (try simp (disch := first | rfl | decide |\n        (by_contra h_nc; linarith only [h_nc, D.scale_1', D.mul_log_logB_le_logX, D.scale_3',\n          D.scale_4', D.log_logX₁_le_log_logB, D.constantBound_le_log_logB, D.log_logB_le_logB,\n          D.log_logB_pos, D.log_logB_ge, D.logX_pos, D.logX₁_pos, D.logB_pos, D.log_logX₁_pos,\n          (D.constantBound_bounds).1, (D.constantBound_bounds).2.1,\n          (D.constantBound_bounds).2.2.1, (D.constantBound_bounds).2.2.2])) only\n      [ite_eq_left, ite_eq_right])\n    first\n      | linarith only [D.scale_1', D.mul_log_logB_le_logX, D.scale_3', D.scale_4',\n          D.log_logX₁_le_log_logB, D.constantBound_le_log_logB, D.log_logB_le_logB,\n          D.log_logB_pos, D.log_logB_ge, D.logX_pos, D.logX₁_pos, D.logB_pos, D.log_logX₁_pos,\n          (D.constantBound_bounds).1, (D.constantBound_bounds).2.1,\n          (D.constantBound_bounds).2.2.1, (D.constantBound_bounds).2.2.2]\n      | (try simp) <;> (try split_ifs) <;>\n        linarith [D.scale_1', D.mul_log_logB_le_logX, D.scale_3', D.scale_4',\n          D.log_logX₁_le_log_logB, D.constantBound_le_log_logB, D.log_logB_le_logB,\n          D.log_logB_pos, D.log_logB_ge, D.logX_pos, D.logX₁_pos, D.logB_pos, D.log_logX₁_pos,\n          (D.constantBound_bounds).1, (D.constantBound_bounds).2.1,\n          (D.constantBound_bounds).2.2.1, (D.constantBound_bounds).2.2.2]\n      | (try simp) <;> (try split_ifs) <;>\n        nlinarith [D.scale_1', D.mul_log_logB_le_logX, D.scale_3', D.scale_4',\n          D.log_logX₁_le_log_logB, D.constantBound_le_log_logB, D.log_logB_le_logB,\n          D.log_logB_pos, D.log_logB_ge, D.logX_pos, D.logX₁_pos, D.logB_pos, D.log_logX₁_pos,\n          (D.constantBound_bounds).1, (D.constantBound_bounds).2.1,\n          (D.constantBound_bounds).2.2.1, (D.constantBound_bounds).2.2.2])\n    : A ≤ B := (D.nat_lt_of_hasLogBound h_exp).le\n"
+        ]
+      ]
+    },
+    "New.Reduction.Data.Sizes": {
+      "sha256": "e684ca2165f3de78a02302ca6dfab820e703bc6f08092cf9c0b6d90522d07f9c"
+    },
+    "New.Reduction.IntegralTargetForms": {
+      "sha256": "eff2417c922b265294e127b3b97ea45837d525183627651022f5e93119eef59e"
+    },
+    "New.Reduction.Lattices.Colength": {
+      "sha256": "757f073a192dbec9a72d9b695b27f14c8622a0e4c61f503ca0e943a490784bae"
+    },
+    "New.Reduction.Lattices.Heights": {
+      "sha256": "8bf9e9e11c8ca1bd874cb73cb78e05dd5f7dbf99dcc4d943d69786a4ef027a80"
+    },
+    "New.Reduction.Lattices.TwistedLattice": {
+      "sha256": "5536d87bacdb5822001f07bfa124de8590b579827cec71dc9633ac99ddda7de4"
+    },
+    "New.Reduction.MainInequality": {
+      "sha256": "8b30174f775c3fe0ba0cb419096a3ea28f79c5b44db689208fc68703ce6314ba"
+    },
+    "New.Reduction.OneSidedBound": {
+      "sha256": "d12c3af2d28e57e102c2b61b73b699b5c86a3b6cddf5da5a51ead757cd9e6410"
+    },
+    "New.Reduction.PrimeSums": {
+      "sha256": "4f5692fafab8c562738fd7157f4d91a9390f49e09398abe26df0e1a9b573dbb1"
+    },
+    "New.Reduction.ShortAndEnough": {
+      "sha256": "cd340dfb3d7d7ad3eefba64517dceba40004a6364c9c17ee3cb09751177824ef"
+    },
+    "New.Reduction.Zeros.Criterion": {
+      "sha256": "9953cdd57dc14bd1f50c372fed170a1261e33d7d9bd8ed4c39127a8efde3ba82"
+    },
+    "New.Reduction.Zeros.PrimeError": {
+      "sha256": "5bdc65c5bd0165190748e017fce916e09e423a894f2962340986bbb972f37541"
+    },
+    "New.Reduction.Zeros.PrimeNumberTheorem": {
+      "sha256": "3240636a847351fd546c9380f981b2fcdae024182be421d574ad4eff872be779"
+    },
+    "New.Spanning.Bessel.Average": {
+      "sha256": "260f662e6d512ad657df27b4a940bd0235f7f7ec8f4a4177ccc416d4920883a2"
+    },
+    "New.Spanning.Bessel.Basic": {
+      "sha256": "fb66fe000a9e71d30397dadcc4f21d1d544256483a708a3bc98d69c329e027e1"
+    },
+    "New.Spanning.Bessel.CutTailBound": {
+      "sha256": "84a018d617c37fc3aa87bcfdf72bd4ed2e296a401c73ec1150ca1c5cccbebf99"
+    },
+    "New.Spanning.Bessel.FillingData": {
+      "sha256": "817cf1443a62fa15795d96133ceb2cc2c66d7520b63fd0ee4ad37f671dcb5418"
+    },
+    "New.Spanning.Bessel.GramSection": {
+      "sha256": "2bbb9f1a4ec579f3507dcff57b780a82ce6358de5fb201878a0e7b31eb9ddbc4"
+    },
+    "New.Spanning.Bessel.LargeFunction": {
+      "sha256": "d3e5b9e88a4bcc750cbbf8601462c1721bc55bd786e551c2825b76110688181e"
+    },
+    "New.Spanning.Bessel.MeanValue": {
+      "sha256": "8407b05cf19a293323bfe7e32c7d5d31a15503f012297bc53062bbef905636c7"
+    },
+    "New.Spanning.Bessel.OpenCellBound": {
+      "sha256": "21260115794ca79b69c93ec8c5de10b0a8c8452a29a6767b686d2c4a381e918a"
+    },
+    "New.Spanning.Bessel.OpenCellPairing": {
+      "sha256": "fa0d30b476fd812b8317f073efac1c3c231565ee86f22cebb3dc7a27cd4070fb"
+    },
+    "New.Spanning.Bessel.Orthonormality": {
+      "sha256": "3d3f981dfc18a12bc1a9ed304ea05ae9a3680b25b7f4de8a01d7bbaec7931d9b"
+    },
+    "New.Spanning.Bessel.SchurBound": {
+      "sha256": "234a0f781442cae3415507b0d8c3a6469b2c930fb1755ee941fc41704ad6371d"
+    },
+    "New.Spanning.Bessel.SobolevBound": {
+      "sha256": "bc7ae3da797a05715c2ff33f3d8fdba1dde4982b748066a91599140daa0b0b2b"
+    },
+    "New.Spanning.Frames.BesselVector": {
+      "sha256": "26d2cc8b5bcc7702899b25b2e566163efbdbd0ce86d0605078e4a6461acb42ae"
+    },
+    "New.Spanning.Frames.Correlations": {
+      "sha256": "b7f2a6c76513a3ff58c83564258562d1154853ace511542e7773b9b1755c6009"
+    },
+    "New.Spanning.Frames.Densities": {
+      "sha256": "3cd76210fb84fe154904f6c74a050e091d34cca7e200a8907ce560722f59cb1b"
+    },
+    "New.Spanning.Frames.Depth": {
+      "sha256": "169b89d5e9687b7a67c06a1733130bcdb181a25a99f310dc68643d6d05e92df8"
+    },
+    "New.Spanning.Frames.FiberMeasures": {
+      "sha256": "b02e248979a79e4f9d65d86883ac4ab92234aaca5b7e5e790c226d49b9122b11"
+    },
+    "New.Spanning.Frames.FiniteDepth": {
+      "sha256": "6909e1ee91816211c3840f09c8847333f889c6fda08dccd720e58f7554e39660"
+    },
+    "New.Spanning.Frames.FiniteShells": {
+      "sha256": "cf1dfd11a5cb76f17be16c08408a8890084018e71a0d2e8f8948a8dfa1c5e15b"
+    },
+    "New.Spanning.Frames.FixedLines": {
+      "sha256": "823b6261d3bce2492dcff6197a12d73c886690c1244f29d395e9efaced056105"
+    },
+    "New.Spanning.Frames.Gains": {
+      "sha256": "467f833a77d750f976f544a79080424685a8be2708931849cb01bdc6a191e242"
+    },
+    "New.Spanning.Frames.Lengths": {
+      "sha256": "b05dd3e865a9ba7981bf080c45f36b73589d44df9da7819fd2a18a77c8606185"
+    },
+    "New.Spanning.Frames.Levels": {
+      "sha256": "49b14c4ce165c3f51c8bbacd1ee0664f51697dbcf97fb1c44041fd01681ed112"
+    },
+    "New.Spanning.Frames.OneFrame": {
+      "sha256": "cc39e659ddb1209f3e909616caf13413cc92ed533523aacc3e9f899448fceb64"
+    },
+    "New.Spanning.Frames.QuadricPlancherel": {
+      "sha256": "b467317932bc2abf2a871d7af4d4b29e654cec8371bd3f9a62bb4fb88480e6fb"
+    },
+    "New.Spanning.Frames.QuadricVolumes": {
+      "sha256": "b88cf235371dae319bebd34562f76ada94f80fe63e540748dbf8b785d6809034"
+    },
+    "New.Spanning.Frames.RealBandLimits": {
+      "sha256": "121f4805be98cda4ac58f0656614969bb1ab3f5632f7fca35af0cfd9ab672618"
+    },
+    "New.Spanning.Frames.RealPlaceGauge": {
+      "sha256": "f62eb95a2083456356835f2b179796dfb210b297566a24870d06fc1f51c2f6c2",
+      "replace_lines": [
+        [
+          588,
+          1,
+          "lemma realGauge_ofReal_pow {x : ℝ} (hx : 0 ≤ x) (n : ℕ) :\n    ENNReal.ofReal x ^ n = ENNReal.ofReal (x ^ n) := (ENNReal.ofReal_pow hx n).symm\nlemma realGauge_ofReal_mul {x y : ℝ} (hx : 0 ≤ x) :\n    ENNReal.ofReal x * ENNReal.ofReal y = ENNReal.ofReal (x * y) := (ENNReal.ofReal_mul hx).symm\nlemma realGauge_ofReal_coe (x : NNReal) :\n    (x : ENNReal) = ENNReal.ofReal (x : ℝ) := ENNReal.ofReal_coe_nnreal.symm\n\nattribute [-simp] ENNReal.ofReal_pow ENNReal.ofReal_mul ENNReal.ofReal_coe_nnreal\nattribute [local simp] realGauge_ofReal_pow realGauge_ofReal_mul realGauge_ofReal_coe\nattribute [local simp ←] dotProduct_mulVec\n"
+        ],
+        [
+          1113,
+          2,
+          "      hasMatrixSize_boxSet := ?box\n"
+        ],
+        [
+          1125,
+          0,
+          "  case box => simp +contextual [HasMatrixSize, (norm_apply_le_l2_opNorm ..).trans, hρ.trans']\n"
+        ]
+      ]
+    },
+    "New.Spanning.Frames.RealShells": {
+      "sha256": "63409a7316abe8117442c84262b4e1092666940873076f67cd71cdc45b8f2d01"
+    },
+    "New.Spanning.Frames.Shells": {
+      "sha256": "b17f0c6d169e53ec1bd80247c696da2c3e9fccb1fccdf7c55e3dbc94f8e8f1af"
+    },
+    "New.Spanning.Frames.StandardLevel": {
+      "sha256": "4d6aed44e1d7c8c885d89fc7ec949fe60313c372dc046a0f60c13a16b52137e3"
+    },
+    "New.Spanning.Frames.TopCorrelation": {
+      "sha256": "d02cc9ca69b49c1576ba0011e68990869785d66f927e926363b7798b168a3112"
+    },
+    "New.Spanning.Frames.TopFloor": {
+      "sha256": "4dfdbcff4ddacae6b3cbd339fc87ef33843310e643afc70ad002b772643e04a4"
+    },
+    "New.Spanning.Frames.TwoGauges": {
+      "sha256": "ca5f50ee95b75bc60c6ccc30c665086e524d0e3e04a7986d02a22ad2f431d665"
+    },
+    "New.Spanning.MainTerm.BadTypes": {
+      "sha256": "79ff62523d50c28be970ee836f24f2983bad40974feb3defdf787a7d7da58ee5"
+    },
+    "New.Spanning.MainTerm.EnergyEstimate": {
+      "sha256": "ef3c483ac6e7ce78e206d03ddddeb01991cff1abf753d2d5fab25ce1034e65db"
+    },
+    "New.Spanning.MainTerm.FillingLevel": {
+      "sha256": "45961885a8cb2dba9c219691f35d8ad79a3fb29481cee4e5395b86f559b5b0af"
+    },
+    "New.Spanning.MainTerm.FiniteSieveSystem": {
+      "sha256": "c30c0ab8947705933a22a6b3cb4526bd5ca9d1413cfb0bc6a5888ac2c002d7c3"
+    },
+    "New.Spanning.MainTerm.Frequencies": {
+      "sha256": "06e985f3af864dad2d4a423f630afc1fb990b384c50e0f7d84a4766a35dfaafd"
+    },
+    "New.Spanning.MainTerm.GlobalSieve": {
+      "sha256": "4052ff45148f720c9d0c6b180548dfcae5211055fd8eba51c26979b048e79b67"
+    },
+    "New.Spanning.MainTerm.GlobalToLocal": {
+      "sha256": "671daa573e5c3c7be1db1344b65008a4991dcfbcf6fe5144d16a9052ef66c563"
+    },
+    "New.Spanning.MainTerm.KloostermanSum": {
+      "sha256": "11a7f2e228ffd8eb14711237c3c23d47da5dd3392f03f3d147f0b057e3347b23"
+    },
+    "New.Spanning.MainTerm.SiegelTopBound": {
+      "sha256": "ab501d517a918f53f4b29445d6a586a48db78cb303ea5a4d5a5fda0dd15a03b1"
+    },
+    "New.Spanning.MainTerm.SieveSystem": {
+      "sha256": "83703e265d52ffe494a291dad72b4d91c20dae662f59de52c1d014029c22448a"
+    },
+    "New.Spanning.Multiplicities.EqualMultiplicities": {
+      "sha256": "7d2fb635b41adb741859770282c1b02439f11210bec171eafae1b049557a5b4c"
+    },
+    "New.Spanning.Multiplicities.HeckeEigensystems": {
+      "sha256": "659f34c3cec8e2a5e908715d87e55d8fa74b8a4a04c226ac9b6b7cf0107254b2"
+    },
+    "New.Spanning.RemainingTerms.BorderedDeterminant": {
+      "sha256": "f5974c9dcccbe15f008cdfc28aac894ac3eeca45ee71b93d0daee28b58f1774d"
+    },
+    "New.Spanning.RemainingTerms.Box": {
+      "sha256": "08a10f3b6813bd5d3a765198c1ff1e8c52315219f2422954262d547ad42bcafc"
+    },
+    "New.Spanning.RemainingTerms.ColumnLattice": {
+      "sha256": "a58852cac77cfd6cd90f2a72b303b4d16a12cda5b8905c7804236fa1b56332bc"
+    },
+    "New.Spanning.RemainingTerms.Count": {
+      "sha256": "91c4f443dd6cadc8bb4cf540f4310b76e3cee99ac046a25d4768fadfb0bd7ef4"
+    },
+    "New.Spanning.RemainingTerms.Cut": {
+      "sha256": "c44adccdb972c4edba136ca57714ffa36cc479a4431adf5b37908d8b1743712e"
+    },
+    "New.Spanning.RemainingTerms.Data": {
+      "sha256": "9e2967bedb524ed60386eeb73b6ea65006f4b643c720c62895c62df917da4316"
+    },
+    "New.Spanning.RemainingTerms.Denominators": {
+      "sha256": "cd27c951defff269187fe16d404e1b436c7a28e0fe10f4447d12949c91bf69dc"
+    },
+    "New.Spanning.RemainingTerms.Discriminants": {
+      "sha256": "af088b5cf2f6093fe1fa80d5a07e7de4c198671634f7ee709bc65ff55b8df101"
+    },
+    "New.Spanning.RemainingTerms.FrameCount": {
+      "sha256": "feeb7b477e49dc38780be789f6cf653687a52959cb9f4b59629ba1e5802ea45e"
+    },
+    "New.Spanning.RemainingTerms.FrameParts": {
+      "sha256": "b44c32749c64186b0890aaa66300d2358f8fdc7d846d846e65ed14d95878b72b"
+    },
+    "New.Spanning.RemainingTerms.FramesOverLattice": {
+      "sha256": "12e3efb0557b595e6b1bb35e5856f5ade7757557ad8ed93652428ff524d44d58"
+    },
+    "New.Spanning.RemainingTerms.Gain": {
+      "sha256": "138a0c30e60a40fd533aa57b9fc57e5cca9cbb5bc1ba1a2b7b554f6811df8794"
+    },
+    "New.Spanning.RemainingTerms.LatticesOfCorank": {
+      "sha256": "3cc6a0a03df642c964dabf4bac837d26585e2d5d4eae77d4b6cfe03c30d07f1e"
+    },
+    "New.Spanning.RemainingTerms.LinkLattice": {
+      "sha256": "ce2a6246b2dc2e5826d641adcefc1dc42843d3d902f53835cfbe1580c7227098"
+    },
+    "New.Spanning.RemainingTerms.LinkVectors": {
+      "sha256": "ac05495c9be6c3706a3a08a8a17477a321324e7d7150e6a119c751f70acdbe70"
+    },
+    "New.Spanning.RemainingTerms.OneRealPlace": {
+      "sha256": "47ea0cbed10b076c863e7f62b6440ecd7e1aa232caa72afef09f79db21cc0d96"
+    },
+    "New.Spanning.RemainingTerms.OrbitSize": {
+      "sha256": "f0958fa4bbfb10cc2160c3eca3409aae793ed9bf449454c0a461dbbe14a034aa",
+      "replace_lines": [
+        [
+          318,
+          1,
+          "  have h_rd : 1 ≤ rd := by\n    rw [show rd = NumberField.rootDiscr E from rfl, NumberField.rootDiscr_def, Int.cast_abs]\n    exact one_le_rpow h_discr (by positivity)\n"
+        ]
+      ]
+    },
+    "New.Spanning.RemainingTerms.OrthogonalLifts": {
+      "sha256": "20dd15f5ffa97db65bb06d3f609c3f14befd2c8845f2a9a670e0b003b42e055c"
+    },
+    "New.Spanning.RemainingTerms.SchurOrbit": {
+      "sha256": "fb9407f1b14e6eb30c03703dbe260a744fc38df8f5ba3243eb925bf6d2eb5d9d"
+    },
+    "New.Spanning.RemainingTerms.SchurTest": {
+      "sha256": "1a71c7c821bca8709503db49c0c207ff300401442c79a2684b88b4cd567bd309"
+    },
+    "New.Spanning.RemainingTerms.SiegelLemma": {
+      "sha256": "cff8f330641acf452c3c1bf5c212fe01f35d92ba913cfb7495f99028cfc4d00f",
+      "replace_lines": [
+        [
+          611,
+          1,
+          "  have h_rootDiscr_nonneg : 0 ≤ rootDiscr E := (rootDiscr_pos E).le\n"
+        ],
+        [
+          649,
+          1,
+          "  have h_rootDiscr_nonneg : 0 ≤ rootDiscr E := (rootDiscr_pos E).le\n"
+        ]
+      ]
+    },
+    "New.Spanning.RemainingTerms.Size": {
+      "sha256": "25fef4e294d9cae1c30192732fc59f2f62db569c19d2ee50919ca5234783a8cf"
+    },
+    "New.Spanning.RemainingTerms.Sum": {
+      "sha256": "4418d4ab17ea2f63dee5a834f996997d1d055d5eb1a0457f33e209a8b5a1a21d"
+    },
+    "New.Spanning.SecondMoment.FewTranslates": {
+      "sha256": "2da8bbcf08ee0de9885524044fcb941ffd3b54b964dc3e5440607ae4bfefca67"
+    },
+    "New.Spanning.SecondMoment.PositiveType": {
+      "sha256": "d89ec4197f60e7d3254a656a66a7e52041afdbfa208cdecd7494e7ef34e7f88c"
+    },
+    "New.Spanning.SecondMoment.SpanningTheorem": {
+      "sha256": "056a7d29f190cf58ed82d21ea6865e051c8816aaa893b71f812d8afed7a62ce5"
+    },
+    "New.Spanning.Unfolding.AmplitudeSums": {
+      "sha256": "fc3d428674b38d5d10b7747a2a71bea1485092c7b1e76f15178d391f0119d9e1"
+    },
+    "New.Spanning.Unfolding.BesselFormula": {
+      "sha256": "c84718f3f469a4a5e59508108f8d50213b519a88b754f961ccdde1b13aa0c0f2"
+    },
+    "New.Spanning.Unfolding.BesselLevelStructure": {
+      "sha256": "e42dc6df886c584fe01aee536b43ab2eed206e5e79cfc87780c30e94f363ca88"
+    },
+    "New.Spanning.Unfolding.Climbing": {
+      "sha256": "56a7de25683e5a50d45a90d19bb3063e80727b5577bbe6bf3f13d4adf7ecfd1c"
+    },
+    "New.Spanning.Unfolding.CutoffIntegral": {
+      "sha256": "d0f0797b021f443b8d4e74bf97c674e8dc004f8e66550d91c600d31412ea080a"
+    },
+    "New.Spanning.Unfolding.FillingAdmissible": {
+      "sha256": "99f2db2475d8666f54c81c1a371b38b21c885ad875183e76296efebcaad30f89"
+    },
+    "New.Spanning.Unfolding.FrameMass": {
+      "sha256": "2b3f1147733556e66d785cede4bcce710d1d5323cafcb6bd7bcb49224b58aa00"
+    },
+    "New.Spanning.Unfolding.Link": {
+      "sha256": "6e76204180328dd041d2e17c226cf342f8b8637131c53c94495dce3f60098faf"
+    },
+    "New.Spanning.Unfolding.MomentBounds": {
+      "sha256": "e8c56053e49f48f84e6c973d277335647758ef3d460b9d9e009531a9dec0684a"
+    },
+    "New.Spanning.Unfolding.Moments": {
+      "sha256": "54cbb0a875a772c8fc683baa90a82f1dac3a32bfd51849f32defd28812e115bb"
+    },
+    "New.Spanning.Unfolding.Packing": {
+      "sha256": "75268a45dc0c3202174c920155122b3d7e47269e8467b3cb33c2ffe08f52f2fd"
+    },
+    "New.Spanning.Unfolding.PoincareSeries": {
+      "sha256": "b1c92818d169870ea5bcfbea6f75da5242cd64a06de26295996ca7929b4ba811"
+    },
+    "New.Spanning.Unfolding.ReducedGroups": {
+      "sha256": "f829c26c92e58f39d81c8da16587736db8b0b978cd58dff8e3ce7ad1cb838207"
+    },
+    "New.Spanning.Unfolding.ReducedPoints": {
+      "sha256": "b35e7eb424433a5add280ac5dc05c1a1c80a0ec4ed79f35e220115824957e3f2"
+    },
+    "New.Spanning.Unfolding.SeriesPeriod": {
+      "sha256": "87e4f2e7ad2e868d81dda0deeb667c9ef482e5aa1fc9d770d7b1c6f0f5cdf568"
+    },
+    "New.Spanning.Unfolding.Setup": {
+      "sha256": "ed786d298c4ec0931b6bbf52255d9cd33d479911e27b8554653133fd18167d11"
+    },
+    "New.Spanning.Unfolding.SquareExpansion": {
+      "sha256": "61ef63e62e43dc90e0322bb34df1f2c065cd88045c4999dc6d6b59334056adfb"
+    },
+    "New.Spanning.Unfolding.TermStructure": {
+      "sha256": "f29f1e1bf7f84a3accfa8a2bc71723596f952b59b75c8b5d0b83409997366992"
+    },
+    "New.Spanning.Unfolding.Terms": {
+      "sha256": "23104276286df41702dda61b7216d1894ffc836817d97ed58beb569ee10a2cc6"
+    },
+    "New.UpperBound.Divisibility.ChainDatumExpansion": {
+      "sha256": "9ef77e292a40d871e9f2e47bf899b1cb5324de1f8a959277035dc0f2449742be"
+    },
+    "New.UpperBound.Divisibility.ChainValuation": {
+      "sha256": "ed14f9c06fde018531d853278a377112be780e34fa0379bbf46da7db4f77034d"
+    },
+    "New.UpperBound.Divisibility.ColengthAtLevel": {
+      "sha256": "dbd06962ab4681acfd3631b994e8538d7a821f9a2a678d3ec06fc4ae0514e7ae"
+    },
+    "New.UpperBound.Divisibility.HeckeEdges": {
+      "sha256": "42a8ce9f86f7656a92afbc4973560e6a5791ebbeab7707ecea5feb0d14bcb2ee"
+    },
+    "New.UpperBound.Divisibility.JetExponent": {
+      "sha256": "6962b067897f2b3d6d5288951227f93d7c2e79d77be8c1cd7e040d43730f749b"
+    },
+    "New.UpperBound.Divisibility.LocalDivisibility": {
+      "sha256": "9f1117228a6656d87d1a30cf093a73ef4eedfa51d8276365d4532770892ce48f"
+    },
+    "New.UpperBound.Divisibility.MarkOperator": {
+      "sha256": "c4a7ee2fc5d4c8c245868e88511a505e64b7658974cff9ce4fd203572b2528f9"
+    },
+    "New.UpperBound.Divisibility.MarkedPrimes": {
+      "sha256": "fba23ad70aba3fc0353a9a8c61fa07fb0223410e90b494958641ec52f4ccb6d9"
+    },
+    "New.UpperBound.Divisibility.SetupAtLevel": {
+      "sha256": "4aaf8d6055d94f50311d1825124e9ee7c482a9c7def9273a424dd1fbe5b6b8b8"
+    },
+    "New.UpperBound.Divisibility.ValuationAtLevel": {
+      "sha256": "b31bd0ced5c17a1f81afba2272df6cdfb58163e6894a12f735667815c13960c6"
+    },
+    "New.UpperBound.Divisibility.ValuationAtNonSplitPrimes": {
+      "sha256": "8476de807736e2006d9b5ea7559f8fdf12892f6a5d1b194ce6d0bd8b32594ca4"
+    },
+    "New.UpperBound.ElementaryDivisors.AveragingMap": {
+      "sha256": "6721324843035422c5c452392ef7c45533d81cdf207b7f81fd24e4ee3536ff9e"
+    },
+    "New.UpperBound.ElementaryDivisors.DefectCount": {
+      "sha256": "edbe11842e0590abc9b0b7d908fcfe38fa58637708042d7c592d2cb314d4d5b8"
+    },
+    "New.UpperBound.ElementaryDivisors.Depth": {
+      "sha256": "7e2f001a7f400425603d77400d1f1032316ec70f0fc6a8cb7dd64ee1f284ded5"
+    },
+    "New.UpperBound.ElementaryDivisors.Edges": {
+      "sha256": "50e7160d0cab29b1f41224275eb8463c39e5681a0b6beee4d4f8297340856d5f"
+    },
+    "New.UpperBound.ElementaryDivisors.ElementaryDivisorTheorem": {
+      "sha256": "f9ea350b4e9b2eb9a22d6770986df0ba0626b32473849b2176d6950fe76e1ba8"
+    },
+    "New.UpperBound.ElementaryDivisors.FrobeniusFactors": {
+      "sha256": "76b4561ecb35b7ddf8344e1636e9c89b71bf648d2edbc341b7c377552360563f"
+    },
+    "New.UpperBound.ElementaryDivisors.InvariantAverage": {
+      "sha256": "516df404ca502f278ba7661859b16baaa13466c25ea01c15f0e0bd45d1b27395"
+    },
+    "New.UpperBound.ElementaryDivisors.PieriCone": {
+      "sha256": "e4a6f1f4e32eda37993b05671367d6db20e5cb881d56ca8ab7463685d6d5b8d8"
+    },
+    "New.UpperBound.ElementaryDivisors.RootLemma": {
+      "sha256": "2931e101fa64e471cdabb1e202a23f289bf7cd308abbd4c3327013be6c9e3116"
+    },
+    "New.UpperBound.ElementaryDivisors.TwistingData": {
+      "sha256": "60519eb7dc6ee43fae6fe5a85b3daa8f28eb7defc2aed08429ee2151704e685f"
+    },
+    "New.UpperBound.Kernels.DefiniteKernelSize": {
+      "sha256": "7832e62d1aff11991d22937400b13ba0844d49e941954e12770f38bed7032092"
+    },
+    "New.UpperBound.Kernels.JetConjugatesAndBounds": {
+      "sha256": "54482effd5d0f69e4f0848dea36a38b264323aec01d13c256e116cc9fbeee6ae"
+    },
+    "New.UpperBound.Kernels.ThetaLiftGauge": {
+      "sha256": "804ebe2be3ed7001c7337f25902d22d2af98e3ada68a21cb8f91c5cd17216605"
+    },
+    "New.UpperBound.Objects.AuxiliaryPair": {
+      "sha256": "05ff4fbe057741d2cfbff338056949fec10da8c31b3f1096a4c47b7a8215a182"
+    },
+    "New.UpperBound.Objects.CharactersAtLevel": {
+      "sha256": "050d4058167efc21d181cefacc227d71c37f9fa1f1818f2e53dbd7725c7dc747"
+    },
+    "New.UpperBound.Objects.Columns": {
+      "sha256": "122cf86365bbb331f6d11895b77493b63734eb79456c8cbeb8ae901e9a98a222",
+      "replace_lines": [
+        [
+          864,
+          3,
+          "    ((weight.hasWeight_rankTwist (n := D.X j)).of_weight_eq\n      (by funext v; grind [lastEntry, card_X]))\n"
+        ]
+      ]
+    },
+    "New.UpperBound.Objects.InsertBlock": {
+      "sha256": "0266bba29b738b451bc3df622cd73a3139818acab6a63cf10f4c4d58be935b0a"
+    },
+    "New.UpperBound.Objects.LabelsAndIndexTypes": {
+      "sha256": "b05e8cf39257eb73f06fc22394bdc5c3618e7d54e48eb7812485a4add5fdc909"
+    },
+    "New.UpperBound.Objects.LiftChains": {
+      "sha256": "67da0f81294ceafb2e8f8746c32c32bcfde8db57ec940caacdd686186e60e14b"
+    },
+    "New.UpperBound.Objects.LiftLawsModuloN": {
+      "sha256": "f82b1d3999f37640cc2d1afb0659e06335831b12997894d56f2efd04f384d53e"
+    },
+    "New.UpperBound.Objects.Parameters": {
+      "sha256": "9c8cf58aa71217ac12242b0cec34a14cf0df2d98dc3ba3582c84908c9cb2c8fb"
+    },
+    "New.UpperBound.Objects.PoincareMap": {
+      "sha256": "5e1dd955ea8b18f3265d10af01654acbeb40fd6dea0a145864cbdae250726fcb"
+    },
+    "New.UpperBound.Objects.RowChain": {
+      "sha256": "25a1fa94f97dcd368b6e827739a20235ba1d869c602d41bae98710f22ff6a0db"
+    },
+    "New.UpperBound.Objects.Rows": {
+      "sha256": "1c6371e811d7ddcececa7f3565ee850d42c00f9e325a2d1fe04665cd2ff690e1"
+    },
+    "New.UpperBound.Objects.Weights": {
+      "sha256": "7e5d640ed3ed7dcd40e6f933577151d1fab33e2a949f971d5d40a4980c1af764"
+    },
+    "New.UpperBound.Seesaw.AdmissibleCombinations": {
+      "sha256": "0ae18d5533f1af9828db9adf5af0f7c97e26d818d4db33cfe4fa91e503ab6e67"
+    },
+    "New.UpperBound.Seesaw.AdmissibleEvaluation": {
+      "sha256": "e38bf4f7a03a673c13cf0aba15c50ee1846b4f5bb9bc7c100acf6bb1434c45db"
+    },
+    "New.UpperBound.Seesaw.Cut": {
+      "sha256": "38ddccc23354ca8c9721b6f86daa3cad7215b2ce06355e97f8856a7996956cc9"
+    },
+    "New.UpperBound.Seesaw.EdgePairEvaluation": {
+      "sha256": "d8ad368bd228a11737dbd7bf7583112c51d27b49e23008ee7fe53fb06b5aff7a",
+      "replace_lines": [
+        [
+          1168,
+          0,
+          "open Space in\nopen scoped TensorProduct in\n"
+        ],
+        [
+          1171,
+          1,
+          "def doubleLiftEvalY (i : ℕ) :\n    𝒮 ((D.spaceY (2 * i + 1)).hom (flipSum (D.spaceY (2 * i)) (D.spaceY (2 * i + 2)))) →ₗ[ℂ]\n    ((stdSpace D.E (D.X (2 * i))).hom (stdSpace D.E (D.X (2 * i + 1)))).finitePart ⊗[ℂ]\n      ((stdSpace D.E (D.X (2 * i + 1))).hom (stdSpace D.E (D.X (2 * i + 2)))).finitePart := by\n"
+        ]
+      ]
+    },
+    "New.UpperBound.Seesaw.Frequency": {
+      "sha256": "6b8f2417580384bfbd80ff775c542a1788da7455bfddb2677073217749c54339"
+    },
+    "New.UpperBound.Seesaw.GluedLevel": {
+      "sha256": "0fdc992bf4128b04ca64cda40b62380fd24da66af66ec1a89482146080abb853"
+    },
+    "New.UpperBound.Seesaw.GoodDatum": {
+      "sha256": "652d2e344c22813dbb9e51419a8dcf467ea2403dcd3238f3ba4b4392d6100a86"
+    },
+    "New.UpperBound.Seesaw.IntegralAsCosetSum": {
+      "sha256": "37e02a731d3121914300c928647b4c5b680597f099cee61ede20f4b3d478882f"
+    },
+    "New.UpperBound.Seesaw.LevelIdeles": {
+      "sha256": "c15dd71f60d9e461cf8cfac302f2f5db5b1a528ba2fae136cab5a4d153e87035"
+    },
+    "New.UpperBound.Seesaw.NeighbourLattice": {
+      "sha256": "cec84310a92eda1dc8243073e09ecc21e9f5965b816ef3919c98f5bad460b576"
+    },
+    "New.UpperBound.Seesaw.NeighbourVacuum": {
+      "sha256": "8db00e0eb26afe1d66d382ea7e26d8b5e02120ec158bac5ac968244d63be66f1"
+    },
+    "New.UpperBound.Seesaw.Sandwich": {
+      "sha256": "c489f1d06669664d9e5d316f4567cb2965b4ea541027655a6cf79c3b2d1f3ff1"
+    },
+    "New.UpperBound.Seesaw.SeesawIdentity": {
+      "sha256": "926c6a77085868c63422e71d829ab78fa43631d0eae9b4405ebf18d08c514b86"
+    },
+    "New.UpperBound.Seesaw.StandardLines": {
+      "sha256": "696be5234fa7481b2a0d8e886e24534a8d6785da4b1064f170bfc19b1d016941"
+    },
+    "New.UpperBound.Seesaw.UnfoldingStages": {
+      "sha256": "70a517a2682ed09c23acf6f4d91d6caf8d0d2e2014568eb445bc238d6a3284a9"
+    },
+    "New.UpperBound.Size.ArchimedeanSize": {
+      "sha256": "6c6b2dab0c2baa6531ecfa24ad13333c79be13edc6457585db7d461eca2f89d4"
+    },
+    "New.UpperBound.Size.ClassCount": {
+      "sha256": "6c47c520d10242f2f5ed43a2a1b08b1ed900a702445aca695ca90b24b6f8cbca"
+    },
+    "New.UpperBound.Size.Estimates": {
+      "sha256": "f4690f829aa26a411d2f6bfb115a129f28b8f3c815207cfa834457e09dd08043"
+    },
+    "New.UpperBound.Size.ShortColumns": {
+      "sha256": "bc12335b266845a68d227b5b7664394127016902b9e977ee1eee189ffdaefa9f"
+    },
+    "Statements": {
+      "sha256": "556720eab62fa0bc45e79f2aaeffae2e8b1b19733a376132d884a66a06c5947c"
+    }
+  }
+}

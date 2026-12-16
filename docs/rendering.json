@@ -1,0 +1,42 @@
+{
+  "tool": "https://github.com/PalomarRegistry/verso/tree/822fb5789080d95bd20302e90cea438d1c2af396",
+  "statement_sha256": "5b249ae26a916cc9df7bdeb6ac01162c8b2d926209254e568a1f046174bf7a89",
+  "scope": "Local check of the Challenge with the merged Verso toolchain, Palomar’s core notation audit, metadata reader and bundle sanitizer. Independent of any registry run.",
+  "statements_found": 10,
+  "checks_commit": "e54accd4d2753bddebc7a485cad6f6ca73ec6df5",
+  "statement_names": [
+    "AffineElliott.Registration.inverse",
+    "AffineElliott.Registration.heights",
+    "AffineElliott.Registration.varying",
+    "AffineElliott.Registration.asymptotic",
+    "AffineElliott.Registration.corrected",
+    "AffineElliott.Registration.ordinary",
+    "AffineElliott.Registration.logarithmic",
+    "AffineElliott.Registration.separate",
+    "AffineElliott.Registration.two_slow",
+    "AffineElliott.Registration.prime_bias"
+  ],
+  "core_notation_bytes": [
+    78,
+    389,
+    826,
+    1241,
+    1289,
+    623,
+    769,
+    1844,
+    1197,
+    769
+  ],
+  "formalization_sha256": "921d8e847a3f3a8e63157c8b46afce06800baba896203177d63b43ca8fc7fee0",
+  "raw": {
+    "file_count": 141,
+    "total_bytes": 2436582,
+    "largest_bytes": 584733
+  },
+  "sanitized": {
+    "file_count": 76,
+    "total_bytes": 1820378,
+    "largest_bytes": 561699
+  }
+}

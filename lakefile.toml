@@ -1,6 +1,6 @@
 name = "AffineElliott"
 version = "0.1.0"
-defaultTargets = ["AffineElliott"]
+defaultTargets = ["AffineElliott", "ElliottSolution", "ElliottUnconditional", "ElliottExtensions"]
 
 [[require]]
 name = "mathlib"
@@ -29,3 +29,20 @@ globs = ["PrimeNumberTheoremAnd.+"]
 [[lean_lib]]
 name = "StrongPNT"
 globs = ["StrongPNT.+"]
+
+[[lean_lib]]
+name = "AffineGRH"
+globs = ["AffineGRH.+"]
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, maxSynthPendingDepth = 3, maxHeartbeats = 4000000, pp.unicode.fun = true }
+
+[[lean_lib]]
+name = "ElliottChallenge"
+
+[[lean_lib]]
+name = "ElliottSolution"
+
+[[lean_lib]]
+name = "ElliottUnconditional"
+
+[[lean_lib]]
+name = "ElliottExtensions"

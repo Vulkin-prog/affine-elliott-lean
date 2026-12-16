@@ -1071,3 +1071,24 @@ Choose $0<c<1$ with $4Kc\le(\eta/4)^2$. At any fixed finite number of consecutiv
 **Example.** The [explicit unimodular function](../AffineElliott/BiasExample.lean) has $h=1$. At prime $p$ let $T$ and $T'$ be the sums of $1/\ell$ for primes below $p$ and up to $p$, respectively. Give $f(p)$ real part $1/(\sqrt{1+T}+\sqrt{1+T'})$ and choose the sign of its imaginary part to bring the running imaginary sum towards zero. Extend completely multiplicatively. Then $\Re B_f(X)=\sqrt{1+\sum_{p\le X}1/p}-1$ exactly and $|\Im B_f(X)|\le1/2$. The proof checks $\sqrt{R_X}/4\le |B_f(X)|\le2\sqrt{R_X}$ and $\mathcal D(f,1;X)^2\ge R_X/4$ eventually. This shows the difference between the two hypotheses, without asserting a sharp transition.
 
 **Literature check.** [Frantzikinakis, Definition 3 and Proposition 6.1](https://arxiv.org/abs/1606.08420v2) give the definition of strong aperiodicity and a sufficient criterion when almost all prime values are roots of unity of bounded order. The displayed example has infinitely many real parts at the primes. [Klurman, Mangerel and Teräväinen, Lemma 6.1](https://arxiv.org/abs/2304.05344v2) start with small distances on sets of scales of positive lower logarithmic density. Here the lower bound for the prime correlation is imposed at all large cutoffs and even sparse bounded fits are controlled. [Renard, Theorem 1.2](https://arxiv.org/abs/2609.37332v1) treats the case of a nonpretentious function equal to one away from a set of primes of relative density zero.
+
+## Loss at the last step of Section 10
+
+**Source.** Lemma 10.2 and its application in the last comparison of the iteration, pp. 40–43. The question about the exponent in the lemma is distinct from the smallness of the term actually used. The latter can be settled explicitly.
+
+Put $R=\log\log X$, $0<\delta\le1$ and $Z_*=\delta^{-100}$. Suppose $Z_*\le\log R$ and $\log P\ge aR$ with $a>0$. For each fixed integer $d\ge0$ and $J\le(\log R)^d$ the extra factor has logarithm bounded above by
+
+$$
+ \sqrt{Z_*}+2J\log(1/\delta)
+ \le (2J+1)\log R \le 3(\log R)^{d+1}.
+$$
+
+This is eventually at most $(\log P)^\eta/2$ for each $\eta>0$. Thus after multiplication by $\exp(\sqrt{Z_*})$ and division by $\delta^{2J}$, the stretched exponential bound still gives $\exp(-(\log P)^\eta/2)$. The dependence on $J$ here is only in the numerical loss. The number of arithmetic marks in the terminal estimate and the bounds on degree and dimension stay fixed.
+
+[TerminalMargin](../AffineElliott/TerminalMargin.lean) proves the estimate for the actual maximal averages and deduces the uniform little-o statement for $\delta=(\log\log\log H)^{-c/100}$, $0\le c\le1$, $H\le\lceil R^{12}\rceil$ with $\log\log\log H\ge1$. The proof uses the same threshold as the [length iteration](../Chowla/Ladder/Spacing.lean). See also [the unconditional version](../ElliottExtensions.lean). This verifies the loss comparison. It does not improve the exponent in the noncommutative case of Lemma 10.2.
+
+## Compiling the nonvanishing argument in the same project
+
+The [module port](../AffineGRH) places the entire dependency closure of the upstream theorem in Lake. To reproduce the port compare [the first manifest](../scripts/grh/grh.json) and [the additional edits](../scripts/grh/modules.json) with the pinned source. All 802 modules were reconstructed from that source. Beyond the common changes to imports, whitespace and headers, 41 files needed additional edits for visibility or elaboration. The theorem used here is [New.grh](../AffineGRH/New/Reduction/OneSidedBound.lean#L244). The [specializations](../ElliottUnconditional.lean) share their statements with the earlier separate build.
+
+[The ten comparison targets](../ElliottSolution.lean) import the proofs directly. The [challenge](../ElliottChallenge.lean) only imports Mathlib and gives the definitions needed to read the targets. [The registration audit](registration-axioms.json) checks the ten targets, the nonvanishing theorem, the 79 declarations from the earlier composition and eight further specializations, including the uniform conductor bound and the prime bias criterion. All use only the standard permitted axioms. Sources, compiler and dependency pins are given in the repository. This is a local audit.

@@ -1,10 +1,12 @@
 # An inverse theorem for affine correlations of multiplicative functions
 
-Lean 4 formalization in progress for [Brice Pouly’s paper](https://doi.org/10.5281/zenodo.25210647). [Proof status and refinements](docs/findings.md) · [Proof map for all 27 results](docs/proof-map.md) · [Statement index](docs/concordance.md) · [Edition and digests](docs/source.json)
+Lean 4.37.0-rc2 development for [Brice Pouly’s paper](https://doi.org/10.5281/zenodo.25210647). [Proof status and refinements](docs/findings.md) · [Proof map for all 27 results](docs/proof-map.md) · [Statement index](docs/concordance.md) · [Edition and digests](docs/source.json)
 
-**Theorem 1.1 and the corrected Elliott conjecture.** [Inverse](AffineElliott/Inverse.lean) proves simultaneous inversion for arbitrary multiplicative functions in the closed unit disk, then derives Corollaries 1.2 and 1.3. [The default library](AffineElliott.lean) uses the paper's explicit Dirichlet nonvanishing hypothesis. [The additional build](scripts/grh/WeakInverse.lean.in) discharges it using the separately checked proof of `New.grh`. See the [proof outline](docs/findings.md#general-multiplicative-functions-and-corrected-elliott) and [axiom audit](docs/weak-unconditional.json).
+**Theorem 1.1 and the corrected Elliott conjecture.** [Inverse](AffineElliott/Inverse.lean) proves simultaneous inversion for arbitrary multiplicative functions in the closed unit disk, then derives Corollaries 1.2 and 1.3. The [mathematical library](AffineElliott.lean) makes the Dirichlet nonvanishing input explicit. The same Lake build provides [the proof of this input](AffineGRH/New/Reduction/OneSidedBound.lean), [the consequences](ElliottUnconditional.lean) and [the extensions](ElliottExtensions.lean). See [the argument](docs/findings.md#general-multiplicative-functions-and-corrected-elliott) and [the axiom audit](docs/registration-axioms.json).
 
-| Result | Default build | Additional build |
+**Palomar candidate.** One [record](formalization.yaml) covers ten [statements](ElliottChallenge.lean). Their [proofs](ElliottSolution.lean) use the original definitions from the library. The challenge is a separate, Mathlib-only specification. Its ten placeholders occur only there. The solution never imports it. The [local rendering check](docs/rendering.json) and the [comparison target list](comparator.json) are available for inspection. Submission remains with the author.
+
+| Result | With the nonvanishing hypothesis | With its proof supplied |
 |---|---|---|
 | Simultaneous inverse theorem | `simultaneous_inverse` | `simultaneous_inverse_unconditional` |
 | Varying functions | `varying_functions` | `varying_functions_unconditional` |
@@ -17,15 +19,15 @@ All six statements use the namespace `AffineElliott`. The [definitions](AffineEl
 
 **A further criterion for Corollary 1.3.** [PersistentBias](AffineElliott/PersistentBias.lean) reduces strong nonpretentiousness to divergence from one fixed twist if the modulus of the corresponding prime sum is at least a positive multiple of $\sqrt{\log\log X}$ at every sufficiently large cutoff. [Argument and comparison](docs/findings.md#a-single-test-from-a-persistent-prime-bias) · [Example at this scale](AffineElliott/BiasExample.lean).
 
-**Theorem 1.4.** [Separate](AffineElliott/Separate.lean) proves the product law for arbitrary sign and rough-part tests, including one arbitrarily slow cutoff. See the [proof](docs/findings.md#separate-observations) and [unconditional verification](docs/weak-unconditional.json).
+**Theorem 1.4.** [Separate](AffineElliott/Separate.lean) proves the product law for arbitrary sign and rough-part tests, including one arbitrarily slow cutoff. See the [proof](docs/findings.md#separate-observations) and [unconditional verification](docs/registration-axioms.json).
 
 **Two slow thresholds.** [TwoSlow](AffineElliott/TwoSlow.lean) proves the counterexample in §6. For every fixed $A>0$ and $\varepsilon>0$, [IndependentCuts](AffineElliott/IndependentCuts.lean) gives two tests that work for all $1\le y_1,y_2\le (\log N)^A$ simultaneously once $N$ is large. Both marginal means are at most $\varepsilon$ in modulus. The discrepancy is at least $1/\max(1,A)^2-\varepsilon$. The [proof](docs/findings.md#an-inverse-square-lower-bound-with-independent-cutoffs) is unconditional.
 
 **Corollary 6.1.** [JointBillingsley](AffineElliott/JointBillingsley.lean) proves convergence in law of the entire ordered prime-factor lists with their Liouville signs, including every fixed residue class. The [one-integer proof](AffineElliott/Billingsley.lean) gives the explicit error $64K/\sqrt{1+\log X}$ for $K$-Lipschitz tests. The [construction of PD(1)](docs/findings.md#ordered-prime-factors-and-the-limit-measure) uses independent uniforms and convergence in real $\ell^1$.
 
-**Theorem 6.2.** The [local principle](AffineElliott/LocalTests.lean) and all three arrays are proved. See [model replacement](AffineElliott/LocalReplacement.lean), [strong nonpretentiousness](AffineElliott/LocalElliott.lean) and [centered observations](AffineElliott/LocalObservations.lean). The [paired translates proof](docs/findings.md#paired-translates-for-local-gowers-norms) avoids a mixed-cube tiling. All three results are also checked in the additional build.
+**Theorem 6.2.** The [local principle](AffineElliott/LocalTests.lean) and all three arrays are proved. See [model replacement](AffineElliott/LocalReplacement.lean), [strong nonpretentiousness](AffineElliott/LocalElliott.lean) and [centered observations](AffineElliott/LocalObservations.lean). The [paired translates proof](docs/findings.md#paired-translates-for-local-gowers-norms) avoids a mixed-cube tiling. All three unconditional versions are in [ElliottUnconditional](ElliottUnconditional.lean).
 
-**Theorem 7.1.** [GowersInverse](AffineElliott/GowersInverse.lean) proves simultaneous inversion and [detection on a progression](docs/findings.md#detection-on-a-progression) for any fixed Gowers order. [GlobalGowers](AffineElliott/GlobalGowers.lean) proves the global model approximation including the zero convention. Both statements are checked in the additional build.
+**Theorem 7.1.** [GowersInverse](AffineElliott/GowersInverse.lean) proves simultaneous inversion and [detection on a progression](docs/findings.md#detection-on-a-progression) for any fixed Gowers order. [GlobalGowers](AffineElliott/GlobalGowers.lean) proves the global model approximation including the zero convention. Both unconditional versions are in [ElliottUnconditional](ElliottUnconditional.lean).
 
 **Theorem 7.2.** [LocalHeights](AffineElliott/LocalHeights.lean) proves the simultaneous bounds at height $X^{k-1}(X/H)^s$ using [spaced differences](docs/findings.md#local-height-bound-by-spaced-differences). [LocalProfile](AffineElliott/LocalProfile.lean) proves maximal approximation by a periodic weight times a logarithmic phase. The [truncation argument](docs/findings.md#truncation-in-the-maximal-gowers-estimate) works with arbitrarily slowly growing cutoffs. [CubeFactor](AffineElliott/CubeFactor.lean) separates [residues and Lebesgue integrals](docs/findings.md#cube-factorization-by-residue-cells) for varying amplitudes at any fixed period. [HaarTail](AffineElliott/HaarTail.lean) transfers the arithmetic reduction to [complete Haar cubes](docs/findings.md#arithmetic-profile-via-a-second-scale). [TameLog](AffineElliott/TameLog.lean) and [RealMaximal](AffineElliott/RealMaximal.lean) treat [bounded and high frequencies](docs/findings.md#real-maximal-decay-from-fine-integer-grids). [GowersProfile](AffineElliott/GowersProfile.lean) proves the [maximal profile identity](docs/findings.md#assembly-of-the-maximal-profile) in both versions. [Sharpness](AffineElliott/Sharpness.lean) gives [explicit lower bounds](docs/findings.md#sharpness-on-every-block) globally and on every short block.
 
@@ -33,13 +35,13 @@ All six statements use the namespace `AffineElliott`. The [definitions](AffineEl
 
 **Corollary 7.4.** [PolynomialFactor](AffineElliott/PolynomialFactor.lean) proves the separation of the two suprema at bounded local frequency by [sampling on two grids](docs/findings.md#polynomial-optimization-on-two-grids). [PolynomialProfile](AffineElliott/PolynomialProfile.lean) gives both versions of the maximal profile with [the rational supremum on Haar residues](docs/findings.md#the-rational-supremum-on-haar-residues).
 
-**Theorem 8.1.** With one arbitrary divergent cutoff, [FreeDetection](AffineElliott/FreeDetection.lean) gives a simultaneous fit and a bounded-step progression. [FreePolynomial](AffineElliott/FreePolynomial.lean) also localizes the coefficients with a single denominator. [FreeModel](AffineElliott/FreeModel.lean) and [FreeFormula](AffineElliott/FreeFormula.lean) prove replacement at every order and the uniform integral formula for any qualifying fit. In these statements `k + 1` counts the sites. At a single site `one_free` supplies the entire input in the default library. See the [proof](docs/findings.md#bounded-step-detection-at-the-free-cutoff) and [additional verification](docs/weak-unconditional.json).
+**Theorem 8.1.** With one arbitrary divergent cutoff, [FreeDetection](AffineElliott/FreeDetection.lean) gives a simultaneous fit and a bounded-step progression. [FreePolynomial](AffineElliott/FreePolynomial.lean) also localizes the coefficients with a single denominator. [FreeModel](AffineElliott/FreeModel.lean) and [FreeFormula](AffineElliott/FreeFormula.lean) prove replacement at every order and the uniform integral formula for any qualifying fit. In these statements `k + 1` counts the sites. At a single site `one_free` supplies the entire input in the main library. See the [proof](docs/findings.md#bounded-step-detection-at-the-free-cutoff) and [axiom check](docs/registration-axioms.json).
 
 **Lemma 8.2.** [PrimeCubes](AffineElliott/PrimeCubes.lean) proves the two-prime Gowers reduction, including free exclusion of small primes and a fixed interval containing the common support. The [proof over a cyclic group](docs/findings.md#two-cubes-without-a-prime-field) uses the fixed-prime criterion and keeps the original modulus.
 
 **Lemma 8.3.** [FixedPrimeInverse](AffineElliott/FixedPrimeInverse.lean) proves the interval inverse theorem for disk-valued arrays. The [finite form](docs/findings.md#a-finite-form-of-the-one-site-inverse-theorem) requires the dilation law only on a bounded list of primes congruent to one modulo any prescribed positive integer.
 
-**Proposition 8.4.** [OneSite](AffineElliott/OneSite.lean) gives both bounded-height detection and replacement for every bounded fit at any divergent cutoff. The [proof](docs/findings.md#the-two-conclusions-at-an-unrestricted-site) is uniform in both endpoints and unconditional in the default build.
+**Proposition 8.4.** [OneSite](AffineElliott/OneSite.lean) gives both bounded-height detection and replacement for every bounded fit at any divergent cutoff. The [proof](docs/findings.md#the-two-conclusions-at-an-unrestricted-site) is uniform in both endpoints and unconditional in the main library.
 
 **Corollary 8.5.** [Neighbors](AffineElliott/Neighbors.lean) proves local cancellation with arbitrarily slow neighbouring cutoffs, including the specialization to a fixed function. The [proof](docs/findings.md#neighbours-with-arbitrarily-slow-cutoffs) gives a deterministic estimate for every random realization.
 
@@ -61,11 +63,11 @@ All six statements use the namespace `AffineElliott`. The [definitions](AffineEl
 * [Prefix](AffineElliott/Prefix.lean) uses the terminal half of one large prefix. The scale is uniform in all variable functions.
 * [Elliott](AffineElliott/Elliott.lean) proves the implications for real cutoffs and for arbitrary windows of sufficiently large harmonic mass. The latter also allows the other functions and the periodic weight to vary with the window.
 
-**Proposition 2.1.** [OneArray](AffineElliott/OneArray.lean) proves the full complex array statement with Dirichlet nonvanishing. [MixedArrays](AffineElliott/MixedArrays.lean) allows different rows at the different shifts, a moving lower endpoint and varying bounded periodic weights. The proof uses [a slowly varying multiplier](Chowla/Tuning/Slow.lean) to reduce to real moments. The [optional verification](scripts/grh/OneArray.lean.in) also discharges the zero hypothesis. See the [proof and its dependencies](docs/findings.md#recovery-of-complex-moments).
+**Proposition 2.1.** [OneArray](AffineElliott/OneArray.lean) proves the full complex array statement with Dirichlet nonvanishing. [MixedArrays](AffineElliott/MixedArrays.lean) allows different rows at the different shifts, a moving lower endpoint and varying bounded periodic weights. The proof uses [a slowly varying multiplier](Chowla/Tuning/Slow.lean) to reduce to real moments. The [unconditional version](ElliottUnconditional.lean) also discharges the zero hypothesis. See the [proof and its dependencies](docs/findings.md#recovery-of-complex-moments).
 
-**First inverse step.** [WeakInverse](AffineElliott/WeakInverse.lean) obtains simultaneous primitive fits for a large correlation of completely multiplicative phases with arbitrary cofactor tests. For every fixed $\varepsilon>0$, one fixed $A$ suffices for conductors at most $(\log X)^A$, heights at most $X^A$ and squared distances at most $\varepsilon\log\log X$. The later arguments bound the parameters and recover the joint frequency relations. See [the estimates](docs/findings.md#first-simultaneous-inverse-step) and [optional unconditional specialization](scripts/grh/WeakInverse.lean.in).
+**First inverse step.** [WeakInverse](AffineElliott/WeakInverse.lean) obtains simultaneous primitive fits for a large correlation of completely multiplicative phases with arbitrary cofactor tests. For every fixed $\varepsilon>0$, one fixed $A$ suffices for conductors at most $(\log X)^A$, heights at most $X^A$ and squared distances at most $\varepsilon\log\log X$. The later arguments bound the parameters and recover the joint frequency relations. See [the estimates](docs/findings.md#first-simultaneous-inverse-step) and [unconditional specialization](ElliottUnconditional.lean).
 
-**Lemma 3.2 and the discrete replacement.** [Subtraction](AffineElliott/Subtraction.lean) and [Missing](AffineElliott/Missing.lean) prove the two cases at the stated exponent. [Replacement](AffineElliott/Replacement.lean) proves the uniform model replacement in §4 for phase inputs. The argument [estimates twists before subtraction](docs/findings.md#twisting-before-subtraction) and uses [a common prime range](docs/findings.md#uniform-subtraction-and-the-phase-replacement-formula). Both the second-case estimate and the replacement have an [optional proof without the zero hypothesis](scripts/grh/WeakInverse.lean.in).
+**Lemma 3.2 and the discrete replacement.** [Subtraction](AffineElliott/Subtraction.lean) and [Missing](AffineElliott/Missing.lean) prove the two cases at the stated exponent. [Replacement](AffineElliott/Replacement.lean) proves the uniform model replacement in §4 for phase inputs. The argument [estimates twists before subtraction](docs/findings.md#twisting-before-subtraction) and uses [a common prime range](docs/findings.md#uniform-subtraction-and-the-phase-replacement-formula). Both the second-case estimate and the replacement have an [unconditional proof](ElliottUnconditional.lean).
 
 **Finite-prime part of §4.** [One divisor expansion](docs/findings.md#one-expansion-for-the-finite-primes) suffices even at conductor primes. [RealReduction](AffineElliott/RealReduction.lean) reduces model separation to [two real-variable estimates](AffineElliott/RealWave.lean). [LogDecay](AffineElliott/LogDecay.lean) proves [uniform decay](docs/findings.md#uniform-decay-of-the-logarithmic-integral). [GridCancellation](AffineElliott/GridCancellation.lean) gives a [van der Corput bound](docs/findings.md#period-multiples-in-van-der-corput-differencing) used in [the short-period sum estimate](AffineElliott/LogShort.lean).
 
@@ -79,7 +81,7 @@ All six statements use the namespace `AffineElliott`. The [definitions](AffineEl
 
 **Proposition 2.2.** [Sampling](AffineElliott/Sampling.lean) proves the distinguished-site estimate for arbitrary integral shifts and positive slopes. The proof uses the prefix moments at one site and eventual exact dilations at each site. It uses a new four-letter comparison with no rounding of the disk. Proposition 2.1 supplies these moments through `ArrayLimit.prefix`.
 
-**Lemma 3.1.** [PrimeSums](AffineElliott/PrimeSums.lean) proves the full prime estimate including the principal integral, saving a logarithm. [The optional proof](scripts/grh/PrimeSums.lean.in) removes the zero hypothesis for this lemma. See the [derivation and constants](docs/findings.md) and [credits](NOTICE).
+**Lemma 3.1.** [PrimeSums](AffineElliott/PrimeSums.lean) proves the full prime estimate including the principal integral, saving a logarithm. [The specialization](ElliottUnconditional.lean) removes the zero hypothesis for this lemma. See the [derivation and constants](docs/findings.md) and [credits](NOTICE).
 
 ## Check the project
 
@@ -88,6 +90,9 @@ Use [Lean 4.37.0-rc2](lean-toolchain) and the pinned [manifest](lake-manifest.js
 ```sh
 lake exe cache get
 lake build
+lake build ElliottChallenge
+python3 scripts/grh/port.py
+python3 scripts/check_registration.py --check
 python3 scripts/audit.py --check
 python3 scripts/proof_map.py --check
 python3 scripts/check_sources.py
@@ -95,13 +100,17 @@ python3 scripts/check_prime_sources.py
 python3 scripts/check_halasz.py
 ```
 
-The inverse-theorem dependency graph makes the first build lengthy. The [audit](docs/library-axioms.json) covers the named entries of the library. A conditional theorem can have only standard axioms. Its hypotheses must still be read. The source check uses the public Zenodo edition. No Palomar submission has been made.
+A first build of the full dependency graph can take several hours. For the analytic arguments alone use `lake build AffineElliott`. For the comparison proofs use `lake build ElliottSolution`. Only the separate challenge target emits the ten expected placeholder warnings. The [audit](docs/library-axioms.json) covers the named entries of the library. A conditional theorem can have only standard axioms. Its hypotheses must still be read. The source check uses the public Zenodo edition. To verify downloaded copies offline, give `scripts/check_sources.py` the directory containing `elliott.pdf` and `elliott_sources.zip`. No Palomar submission has been made.
 
 The prime source check can also take a local checkout of [ordinary-chowla](https://github.com/Vlado-V/ordinary-chowla/tree/eb022d3b81880c295389e55757edebb56e03eb8d) to check the original and local digests of the vendored proofs. The [array manifest](docs/array-source.json) identifies each adapted file. [NOTICE](NOTICE) records attribution and the scope of changes.
 
-### Optional verification without the GRH hypothesis
+### Provenance and an alternative check of the proof of Dirichlet nonvanishing
 
-The following additional build retrieves the pinned sources for the 802-module dependency closure of [New.Main](https://github.com/Goldbach-Proofs/binary-goldbach-chowla/tree/ed8973cdab5372e520a9be0f301d96791eddc615), verifies both source and port hashes, compiles the port, then checks the composition with Lean at trust level zero. It can take several hours on a new machine. Use a fresh build directory when verifying a third-party checkout.
+The [module port](AffineGRH) contains the 802 files needed by `New.grh` from the readable edition of Levent Alpöge’s proof. See the [notices](NOTICE) and [upstream attribution](scripts/grh/GRH-ATTRIBUTION.md). No statement about Goldbach’s problem is an input to the argument. To reconstruct the vendored files, run `python3 scripts/grh/port.py --source /path/to/binary-goldbach-chowla` using the pinned checkout. It checks both manifests, including the import closure, and compares every file with the result of applying the recorded edits to the original source.
+
+An independent build route uses a separate Lean search path with the original module names.
+
+This route retrieves the pinned sources for the 802-module dependency closure of [New.Main](https://github.com/Goldbach-Proofs/binary-goldbach-chowla/tree/ed8973cdab5372e520a9be0f301d96791eddc615), verifies both source and port hashes, compiles the port, then checks the composition with Lean at trust level zero. It can take several hours on a new machine. Use a fresh build directory when verifying a third-party checkout.
 
 ```sh
 lake env python3 scripts/grh/build.py --jobs 2

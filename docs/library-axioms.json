@@ -9167,6 +9167,15 @@
     "file": "AffineElliott/StrongMode.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LastBlock.comparison_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TerminalMargin.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.constant_orbit": {
     "axioms": [
       "Classical.choice",
@@ -9463,6 +9472,15 @@
       "propext"
     ],
     "file": "AffineElliott/TerminalMass.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.margin": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TerminalMargin.lean",
     "kind": "theorem"
   },
   "AffineElliott.LastBlock.maximal": {
@@ -10019,6 +10037,15 @@
     "file": "AffineElliott/PowerBlocks.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LastBlock.terminal_budget": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TerminalMargin.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.terminal_commutative": {
     "axioms": [
       "Classical.choice",
@@ -10044,6 +10071,15 @@
       "propext"
     ],
     "file": "AffineElliott/FlexibleMaximum.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.terminal_margin": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TerminalMargin.lean",
     "kind": "theorem"
   },
   "AffineElliott.LastBlock.terminal_polynomial": {

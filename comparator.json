@@ -1,0 +1,21 @@
+{
+  "challenge_module": "ElliottChallenge",
+  "solution_module": "ElliottSolution",
+  "theorem_names": [
+    "AffineElliott.Registration.inverse",
+    "AffineElliott.Registration.heights",
+    "AffineElliott.Registration.varying",
+    "AffineElliott.Registration.asymptotic",
+    "AffineElliott.Registration.corrected",
+    "AffineElliott.Registration.ordinary",
+    "AffineElliott.Registration.logarithmic",
+    "AffineElliott.Registration.separate",
+    "AffineElliott.Registration.two_slow",
+    "AffineElliott.Registration.prime_bias"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

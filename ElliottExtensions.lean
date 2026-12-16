@@ -1,0 +1,87 @@
+module
+
+public import AffineElliott.BiasExample
+public import AffineElliott.UniformConductor
+public import AffineElliott.TerminalMargin
+public import AffineGRH.New.Main
+
+/-! # Uniformity in the modulus and strong nonpretentiousness -/
+
+open Finset Real Filter
+open scoped Classical Topology ComplexConjugate
+namespace AffineElliott
+public section
+
+variable {k M q : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ} {δ : ℝ} {f : ℕ → ℂ}
+
+theorem uniform_block_rigidity_unconditional
+    (ha : Forms a b) (hM : 0 < M) (hδ : 0 < δ) :
+    ∃ K : ℝ, 1 ≤ K ∧ ∀ Q : ℕ, 0 < Q → ∀ (w : ℕ → ℂ) (F : Fin k → ℕ → ℂ),
+      Weight M w → (∀ i, StableAt Q (F i)) → δ ≤ ‖finiteMean a b M Q w F‖ →
+      ∀ j, ∀ q : ℕ, 0 < q → ∀ χ : DirichletCharacter ℂ q, χ.IsPrimitive →
+        ∀ s : ℝ, ThinDistance (F j) (twist χ s) →
+          (q:ℝ) ≤ K ∧ ∀ Y : ℝ, distSq (F j) (twist χ s) Y ≤ K :=
+  uniform_block_rigidity New.grh ha hM hδ
+
+theorem uniform_conductor_unconditional
+    (ha : Forms a b) (hM : 0 < M) (hδ : 0 < δ) :
+    ∃ K : ℝ, 1 ≤ K ∧ ∀ Q : ℕ, 0 < Q → ∀ (w : ℕ → ℂ) (F : Fin k → ℕ → ℂ),
+      Weight M w → (∀ i, BasedOn Q (F i)) → δ ≤ ‖finiteMean a b M Q w F‖ →
+      ∀ j, ∀ q : ℕ, 0 < q → ∀ χ : DirichletCharacter ℂ q, χ.IsPrimitive →
+        CharacterAway Q χ (F j) → (q:ℝ) ≤ K ∧ ∀ Y : ℝ, distSq (F j) (twist χ 0) Y ≤ K :=
+  uniform_conductor New.grh ha hM hδ
+
+theorem rigid_distance_unconditional
+    (hf : MultiplicativeDisk f) (hq : 0 < q) {χ : DirichletCharacter ℂ q}
+    (hχ : χ.IsPrimitive) {s : ℝ} (hthin : ThinDistance f (twist χ s))
+    {K : ℝ} {D : ℕ}
+    (h : ∃ᶠ X : ℝ in atTop, ∃ t : ℝ, |t| ≤ X^D ∧ Close f X K t) :
+    (q:ℝ) ≤ K ∧ ∀ Y : ℝ, distSq f (twist χ s) Y ≤ K :=
+  rigid_distance New.grh hf hq hχ hthin h
+
+theorem strong_iff_unbounded_unconditional
+    (hf : MultiplicativeDisk f) (hq : 0 < q) {χ : DirichletCharacter ℂ q}
+    (hχ : χ.IsPrimitive) {s : ℝ} (hthin : ThinDistance f (twist χ s)) :
+    Strong f ↔ ∀ B : ℝ, ∃ Y : ℝ, B < distSq f (twist χ s) Y :=
+  strong_iff_unbounded New.grh hf hq hχ hthin
+
+variable {χ : DirichletCharacter ℂ q} {s : ℝ}
+
+theorem strong_iff_of_bias_unconditional
+    (hf : MultiplicativeDisk f) (hq : 0 < q) (hχ : χ.IsPrimitive)
+    (hb : PersistentBias f (twist χ s)) :
+    Strong f ↔ ∀ B : ℝ, ∃ Y : ℝ, B < distSq f (twist χ s) Y :=
+  strong_iff_of_bias New.grh hf hq hχ hb
+
+theorem prime_bias_criterion_unconditional
+    {g : ℕ → ℂ} (hg : MultiplicativeDisk g)
+    {m : ℕ} (hm : 0 < m) (ξ : DirichletCharacter ℂ m) (hξ : ξ.IsPrimitive) (u : ℝ)
+    (h : ∃ η : ℝ, 0 < η ∧ ∀ᶠ X : ℝ in atTop,
+      η * √(log (log X)) ≤ ‖∑ p ∈ primes X, g p * conj (twist ξ u p) / p‖) :
+    Strong g ↔ Tendsto (fun X : ℝ => distSq g (twist ξ u) X) atTop atTop :=
+  prime_bias_criterion New.grh hg hm ξ hξ u h
+
+theorem Bias.Example.strong_unconditional : Strong Bias.Example.signal :=
+  Bias.Example.strong New.grh
+
+section
+open Chowla Chowla.Ladder Chowla.Terminal LastBlock
+variable {X Z : ℕ → ℝ} {σ : ℕ → Signal} {E α β B C : ℝ}
+
+theorem LastBlock.terminal_budget_unconditional
+    (hs : ArrayControl X σ) (hn : Near X Z E)
+    (ha : 0 < α) (hb : 1000000 ≤ β) (hB : β ≤ B) (hC : 0 < C)
+    (j s m d : ℕ) :
+    ∃ η : ℝ, 0 < η ∧ η ≤ 1/2 ∧ ∀ ε : ℝ, 0 < ε →
+    ∀ᶠ i in atTop, ∀ P Q h S, Parameters (X i) (Z i) P Q h S α β B C →
+      ∀ H : ℕ, H ≤ height (X i) → 0 < H → 0 < log (H:ℝ) → 0 < R H →
+      1 ≤ triple H → ∀ c : ℝ, 0 ≤ c → c ≤ 1 →
+      ∀ J : ℕ, (J:ℝ) ≤ (log (R (X i)))^d →
+      let δ := threshold c H
+      exp (√(z δ)) * maximal ⟨σ i,Z i,P,Q,h,S,j⟩ s m ((log P)^η)
+        ≤ ε * δ^(2*J) :=
+  terminal_budget New.grh hs hn ha hb hB hC j s m d
+end
+
+end
+end AffineElliott

@@ -96,3 +96,4 @@ public import AffineElliott.CorrectedElliott
 public import AffineElliott.IndependentCuts
 public import AffineElliott.UniformConductor
 public import AffineElliott.BiasExample
+public import AffineElliott.TerminalMargin
