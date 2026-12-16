@@ -4,7 +4,7 @@ public import AffineElliott.BiasExample
 public import AffineElliott.UniformConductor
 public import AffineElliott.TerminalMargin
 public import AffineElliott.RepeatedShift
-public import AffineElliott.UniformPower
+public import AffineElliott.MalcevPower
 public import AffineElliott.FiniteArrayInverse
 public import AffineElliott.RobustArray
 public import AffineGRH.New.Main
@@ -174,6 +174,34 @@ theorem robust_array_inverse_unconditional
       δ*x ≤ ‖anchoredSum a₀ b₀ a b σ.value (fun j => (F j).value) w I‖ →
       LargeTwistAt x σ A :=
   robust_array_inverse New.grh h₀ ha hsep hM hδ
+end
+
+section
+open Chowla Chowla.Ladder LastBlock
+variable {γ c a b B C : ℝ}
+
+theorem LastBlock.terminal_malcev_unconditional
+    {X Z : ℕ → ℝ} {σ : ℕ → Signal} (hs : ArrayControl X σ) (hn : Near X Z E)
+    (ha : 0 < a) (hb : 1000000 ≤ b) (hB : b ≤ B) (hC : 0 < C) (j k m : ℕ) :
+    ∃ η : ℝ, 0 < η ∧ ∀ᶠ i in atTop, MalcevRow (X i) (Z i) (σ i) a b B C j k m η :=
+  terminal_malcev New.grh hs hn ha hb hB hC j k m
+
+theorem LastBlock.uniform_malcev_unconditional
+    (hγ : 0 < γ) (hc : 0 < c) (ha : 0 < a) (hb : 1000000 ≤ b)
+    (hB : b ≤ B) (hC : 0 < C) (E : ℝ) (j k m : ℕ) :
+    ∃ η : ℝ, 0 < η ∧ ∀ (X Z : ℕ → ℝ) (σ : ℕ → Signal), Tendsto X atTop atTop →
+      PrimeAction X σ γ → TwistSavings X σ c → Near X Z E →
+      ∀ᶠ i in atTop, MalcevRow (X i) (Z i) (σ i) a b B C j k m η :=
+  uniform_malcev New.grh hγ hc ha hb hB hC E j k m
+
+theorem LastBlock.finite_malcev_unconditional
+    (hγ : 0 < γ) (hc : 0 < c) (ha : 0 < a) (hb : 1000000 ≤ b)
+    (hB : b ≤ B) (hC : 0 < C) (E : ℝ) (j k m : ℕ) :
+    ∃ A η : ℝ, 2 ≤ A ∧ 0 < η ∧ η ≤ 1/A ∧ ∀ᶠ x : ℝ in atTop, ∀ σ : Signal,
+      RowPrimes x σ γ → RowTwists x σ A c →
+      ∀ z : ℝ, 1 < z → |log z - log x| ≤ E * (R x)^2 →
+        MalcevRow x z σ a b B C j k m η :=
+  finite_malcev New.grh hγ hc ha hb hB hC E j k m
 end
 
 end

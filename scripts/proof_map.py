@@ -56,8 +56,8 @@ INDEX = {
         "One slow threshold per parallel class. The nonvanishing input is needed in this route only for nonsingleton classes."),
     "Theorem 10.1": ("local_array",
         "The suprema over the native nilsequence class and subintervals and the Gowers conclusion are both included."),
-    "Lemma 10.2": ("terminal_power finite_power uniform_power terminal_stretched finite_terminal uniform_terminal polynomial_selection power_of_common terminal_budget terminal_commutative terminal_small terminal_polynomial",
-        "Power saving for all the filtered rational BCH tests, including noncommutative geometries, for integer band starts and lengths. See the scope note for the coordinate conventions."),
+    "Lemma 10.2": ("terminal_malcev uniform_malcev finite_malcev terminal_power finite_power uniform_power terminal_stretched finite_terminal uniform_terminal polynomial_selection power_of_common terminal_budget terminal_commutative terminal_small terminal_polynomial",
+        "Power saving for the Mal’cev class with arbitrary polynomial logarithmic coordinates, including varying noncommutative geometry. Here the band starts and lengths are integers."),
     "Lemma 11.1": ("exterior_means",
         "For the actual limit laws the simultaneous zero version of the exterior means works."),
     "Lemma 11.2": ("recovery recovery_band",
@@ -77,7 +77,7 @@ def generate():
         raise ValueError("The statement order changed")
     output = [
         "# Proof map for the first edition", "",
-        "The [source index](concordance.md) fixes the numbering and the [research log](findings.md) gives the proof changes. Of the 27 printed results, 26 have proofs at the indicated scope, including all nine theorems. The power in Lemma 10.2 holds for the filtered BCH tests. The precise translation of the first edition’s conventions is treated separately. The proofs of Theorem 10.1 and the corrected Elliott conjecture do not require that power.", "",
+        "The [source index](concordance.md) fixes the numbering and the [research log](findings.md) gives the proof changes. Of the 27 printed results, 26 have proofs at the indicated scope, including all nine theorems. Lemma 10.2 also has the power saving for the Mal’cev class, with integer band starts and lengths. The first edition leaves the convention for these three parameters implicit. The proofs of Theorem 10.1 and the corrected Elliott conjecture do not require that power.", "",
         "The declaration links lead to the statements in the main library. **Closed** links lead to the specialization with the Dirichlet nonvanishing input discharged. The other links give results without that additional input. For the precise hypotheses, see the linked types, including the ordinary mathematical premises. The two axiom inventories are [library](library-axioms.json) and [composition](registration-axioms.json).", "",
         "| Source | Page | Lean entry points | Scope |",
         "|---|---:|---|---|",

@@ -232,3 +232,10 @@ Vlado Vojdanovski (Apache-2.0). They retain the original filtration and
 give fixed-dimensional costs. The rational and height calculations also
 adapt OpenAI's RationalLieSubalgebra, ScaledPolynomialDualBounds and
 BCHDenominatorBudget (Apache-2.0).
+
+The Malcev cover and metric comparison use OpenAI's BCHOuterGridChangeBasis,
+ConjugationCoordinates, BCHLatticeImageGap, FrozenCosetVariation,
+WeightedTranslationTwistedNiltest and LogCharacterBudget. Adaptations in
+MalcevOrbit use Chowla/Horizontal/Slow and Chowla/OrbitReduction/Integral.
+The triangular coordinate maps and their estimates use the formal-papers
+modules credited above.

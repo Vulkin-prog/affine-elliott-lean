@@ -110,3 +110,4 @@ public import AffineElliott.PowerProjection
 public import AffineElliott.PairCriterion
 public import AffineElliott.FrameDichotomy
 public import AffineElliott.UniformPower
+public import AffineElliott.MalcevPower
