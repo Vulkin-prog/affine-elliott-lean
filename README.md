@@ -17,7 +17,7 @@ All six statements use the namespace `AffineElliott`. The [definitions](AffineEl
 
 **Theorem 1.4.** [Separate](AffineElliott/Separate.lean) proves the product law for arbitrary sign and rough-part tests, including one arbitrarily slow cutoff. See the [proof](docs/findings.md#separate-observations) and [unconditional verification](docs/weak-unconditional.json).
 
-**Two slow thresholds.** [TwoSlow](AffineElliott/TwoSlow.lean) proves the counterexample in §6. [ProductFailure](AffineElliott/ProductFailure.lean) extends failure to every fixed power of $\log N$. The marginal means tend to zero and the discrepancy stays bounded below in modulus. This [extension](docs/findings.md#two-slow-cutoffs-and-an-extended-counterexample) is unconditional.
+**Two slow thresholds.** [TwoSlow](AffineElliott/TwoSlow.lean) proves the counterexample in §6. For every fixed $A>0$ and $\varepsilon>0$, [IndependentCuts](AffineElliott/IndependentCuts.lean) gives two tests that work for all $1\le y_1,y_2\le (\log N)^A$ simultaneously once $N$ is large. Both marginal means are at most $\varepsilon$ in modulus. The discrepancy is at least $1/\max(1,A)^2-\varepsilon$. The [proof](docs/findings.md#an-inverse-square-lower-bound-with-independent-cutoffs) is unconditional.
 
 **Corollary 6.1.** [JointBillingsley](AffineElliott/JointBillingsley.lean) proves convergence in law of the entire ordered prime-factor lists with their Liouville signs, including every fixed residue class. The [one-integer proof](AffineElliott/Billingsley.lean) gives the explicit error $64K/\sqrt{1+\log X}$ for $K$-Lipschitz tests. The [construction of PD(1)](docs/findings.md#ordered-prime-factors-and-the-limit-measure) uses independent uniforms and convergence in real $\ell^1$.
 

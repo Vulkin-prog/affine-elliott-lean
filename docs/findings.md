@@ -939,3 +939,59 @@ $H_N\ge\log(N+1)$ to verify the divergence condition of the window
 form. Negative shifts use the zero extension on nonpositive arguments.
 Changing that convention on finitely many terms does not affect either
 limit.
+
+## An inverse-square lower bound with independent cutoffs
+
+For every fixed $A>0$ and $\varepsilon>0$, all sufficiently large integers $N$
+admit a pair of tests on the rough parts of $n,n+1$ with both marginal
+means of modulus at most $\varepsilon$ and discrepancy of modulus at least
+$1/\max(1,A)^2-\varepsilon$. The same tests work for **all pairs**
+$1\le y_1,y_2\le(\log N)^A$. This strengthens the obstruction in §6 of
+the first edition. We do not claim an optimal constant for $A>1$.
+
+Write $L=\log N$ and suppose $A\ge1$. The cost from the primes
+$P=\{p:L<p\le L^A\}$ has two distinct components. First, the Mertens
+estimate in [ReciprocalBand](../AffineElliott/ReciprocalBand.lean)
+gives $W=\sum_{p\in P}1/p=\log A+o(1)$. Second, take
+$T(t)=\sum_{p\in P}\cos(t\log p)/p$. For any initial frequency $t_0$,
+
+$$
+\sum_{0\le i,j\le M}T((i-j)t_0)
+ =\sum_{p\in P}\frac1p\left|\sum_{j=0}^M p^{ijt_0}\right|^2\ge0.
+$$
+
+The diagonal contributes $(M+1)W$. Thus some $1\le m\le M$ satisfies
+$T(mt_0)\ge-W/M$. Choose $M$ large in terms of $A$ and the allowed error
+before taking $N$ large. [WaveEnergy](../AffineElliott/WaveEnergy.lean)
+and [PairChoice](../AffineElliott/PairChoice.lean) prove that we can
+retain the alignment through $L$ while choosing
+$N^{1/4}\le t=mt_0\le N^{1/2}$ with $W-T(t)\le\log A+2\delta$ for any
+fixed $\delta>0$.
+
+Since $p$ cannot divide both $n$ and $n+1$, the two first-order losses
+are disjoint. [NeighborCost](../AffineElliott/NeighborCost.lean) and
+[NeighborPrime](../AffineElliott/NeighborPrime.lean) bound the loss of
+the real part of the local average by
+$x_p=2(1-\cos(t\log p))/p+4/p^2$. For $p>L\ge16$,
+$x_p\le8/p\le1/2$. Using $1-x\ge\exp(-x-2x^2)$ on this range,
+[PairSurvival](../AffineElliott/PairSurvival.lean) bounds the modulus
+of the product over $P$ from below by
+
+$$
+\exp\left(-2(W-T(t))-\frac{132}{\lfloor L\rfloor}\right).
+$$
+
+The main integral for the joint average is $N+o(N)$, and both
+individual means are $o(1)$ in this frequency range.
+[PairLimit](../AffineElliott/PairLimit.lean) combines all errors.
+The tests $d^{it}$ and $d^{-it}$ already work simultaneously at every
+**common** cutoff up to $L^A$. This uses the fact that each omitted
+factor has modulus at most one.
+
+For independent cutoffs, [IndependentCuts](../AffineElliott/IndependentCuts.lean)
+uses the identity $R_Y(R_y(n))=R_Y(n)$ for $1\le y\le Y=L^A$.
+Apply $R_Y$ to the observed input of each test first. This preserves
+both the endpoint joint average and the two endpoint marginal means
+exactly. For $0<A<1$ restrict the range obtained with $A=1$.
+The tests ignore both signs throughout. The argument uses no
+nonvanishing conjecture.

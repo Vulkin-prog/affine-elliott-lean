@@ -11297,6 +11297,33 @@
     "file": "AffineElliott/LocalObservations.lean",
     "kind": "theorem"
   },
+  "AffineElliott.Observation.trim": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/IndependentCuts.lean",
+    "kind": "def"
+  },
+  "AffineElliott.Observation.trim_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/IndependentCuts.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.Observation.trim_value": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/IndependentCuts.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.Observation.value": {
     "axioms": [
       "Classical.choice",
@@ -12747,6 +12774,276 @@
     ],
     "file": "AffineElliott/ReturnProduct.lean",
     "kind": "def"
+  },
+  "AffineElliott.RoughPair.assemble": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairLimit.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.RoughPair.band_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairSurvival.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.RoughPair.cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WaveEnergy.lean",
+    "kind": "def"
+  },
+  "AffineElliott.RoughPair.cost_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WaveEnergy.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.RoughPair.discount": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairLimit.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.RoughPair.dyadic_first": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NeighborPrime.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.RoughPair.exists_gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WaveEnergy.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.RoughPair.exists_multiple": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WaveEnergy.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.RoughPair.exponential_discount": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairSurvival.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.RoughPair.gram_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WaveEnergy.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.RoughPair.hit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NeighborCost.lean",
+    "kind": "def"
+  },
+  "AffineElliott.RoughPair.hit_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NeighborCost.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.RoughPair.inverse_square_gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairLimit.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.RoughPair.local_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NeighborCost.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.RoughPair.pairFactor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NeighborPrime.lean",
+    "kind": "def"
+  },
+  "AffineElliott.RoughPair.point_loss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NeighborCost.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.RoughPair.primeLoss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NeighborPrime.lean",
+    "kind": "def"
+  },
+  "AffineElliott.RoughPair.primeLoss_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NeighborPrime.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.RoughPair.prime_discount": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairSurvival.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.RoughPair.prime_loss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NeighborPrime.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.RoughPair.prime_sum_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ReciprocalBand.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.RoughPair.re_le_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NeighborPrime.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.RoughPair.reciprocal_power_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ReciprocalBand.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.RoughPair.score": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WaveEnergy.lean",
+    "kind": "def"
+  },
+  "AffineElliott.RoughPair.score_neg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WaveEnergy.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.RoughPair.score_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/WaveEnergy.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.RoughPair.select_wave": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairChoice.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.RoughPair.small_band": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairChoice.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.RoughPair.split_neighbors": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/NeighborCost.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.RoughPair.wave_antitone": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairSurvival.lean",
+    "kind": "theorem"
   },
   "AffineElliott.SampleCosts": {
     "axioms": [
@@ -20780,6 +21077,15 @@
     "file": "AffineElliott/IndependentCycles.lean",
     "kind": "theorem"
   },
+  "AffineElliott.independent_cutoffs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/IndependentCuts.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.independent_frequency": {
     "axioms": [
       "Classical.choice",
@@ -21251,6 +21557,15 @@
       "propext"
     ],
     "file": "AffineElliott/KernelTaylor.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.inverse_square_failure": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PairLimit.lean",
     "kind": "theorem"
   },
   "AffineElliott.inverse_window": {
