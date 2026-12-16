@@ -1146,3 +1146,24 @@ $$
 The other forms may coincide with each other. The row need not be multiplicative away from the specified small primes. This is a detection statement. Its lower bound tends to zero and its cutoff is ineffective. The pretentious-distance conclusion of Theorem 1.1 uses additional arguments.
 
 **Why a single range suffices.** Otherwise choose a failing example with $A=i+1$ and $X_i\ge i+1$. The [short-window estimates](../AffineElliott/ShortWindows.lean) for the distinguished row give convergence in the filter of arrays used in the proof of Proposition 2.1. Indeed, for a fixed test of order $a$, changes of base cost at most $3aR$ in logarithmic distance. The saving on the chosen sequence absorbs the required factors since $(\log R_x)^k\le(\log R)^{2k}$ when $|\log(x/X)|\le aR$ and $X$ is sufficiently large. Apply the prefix moment theorem to this row. Each other site eventually has the requisite phases for every fixed dilation, by prime factorization. The distinguished sampling theorem makes the normalized sum tend to zero, contradicting $\delta>0$.
+
+## Allowing errors in the prime identities
+
+**Source.** The exact identities in Proposition 2.1, p. 5, and the proof of the finite criterion above. [RobustArray](../AffineElliott/RobustArray.lean) proves the same conclusion with an error tolerance. Only dilations ending below $Y=X(\log X)^A$ must be checked. The order of choice is forms, period, lower bound $\delta$, then $A$ and $\varepsilon>0$, then $X$, rows, weight and interval.
+
+At each site $j$, let $e_j(m)$ be any nonnegative upper bound for
+$$
+|r_j(m)-\omega_j(p)r_j(m/p)|\qquad (p\mid m,\ p\le D_j)
+$$
+over the prime divisors in the given range, where $D_0=L^A$ and $D_j=A$ for $j>0$. The phases have modulus one. It suffices that
+$$
+\sum_{m\le Y}\frac{e_0(m)}m\le \exp(-(\log R)^A),\qquad
+\sum_{m\le Y}\frac{e_j(m)}m\le\varepsilon\quad (j>0).
+$$
+An integer with several bad prime divisors may be charged only for the largest error. Identities holding exactly up to $Y$ give zero cost, by `DilationBudget.of_exact`.
+
+[PrimeRepair](../AffineElliott/PrimeRepair.lean) replaces $r_j(n)$ by $\omega_j(u)r_j(v)$, where $u$ is the $D_j$-smooth part of $n$, $v=n/u$, and $\omega_j$ is extended completely multiplicatively. Stripping one prime at a time visits distinct divisors of $n$. The total error up to $z\le Y$ is consequently bounded by
+$$
+\sum_{n\le z}\sum_{d\mid n}e_j(d)\le z\sum_{d\le Y}e_j(d)/d.
+$$
+[RepairCorrelation](../AffineElliott/RepairCorrelation.lean) uses injectivity at each site to control the change in the affine sum. Take $\varepsilon=\delta/(2(s+1)C)$ where $s$ counts the other sites and all forms are at most $CX$ on the interval. For large $X$ this retains at least $\delta X/2$. Apply the finite criterion at this level with exponent $B$ and take $A=B+1$. [RepairDetection](../AffineElliott/RepairDetection.lean) transfers the detected twist back to the original row, using $\exp((\log R)^A)\ge2\exp((\log R)^B)$ eventually. This yields precisely the stated threshold at exponent $A$.

@@ -18,7 +18,7 @@ INDEX = {
         "A single fixed strongly nonpretentious site. The other sites may vary even in the harmonic windows. Equivalent test with bounded conductor and unbounded level."),
     "Theorem 1.4": ("separate_observations product_failure inverse_square_failure independent_cutoffs",
         "One arbitrarily slow threshold is allowed. Two independently varying cutoffs up to (log N)^A admit a discrepancy of at least 1/max(1,A)^2 − ε with both means small."),
-    "Proposition 2.1": ("one_array finite_array_inverse",
+    "Proposition 2.1": ("one_array finite_array_inverse robust_array_inverse",
         "The tuple of shifts is injective. An arbitrary subset specifies the conjugations."),
     "Proposition 2.2": ("distinguished_sampling",
         "Only the distinguished site must be separated from the rest. The proof uses finite samples."),

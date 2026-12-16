@@ -1978,6 +1978,51 @@
     "file": "AffineElliott/Jets.lean",
     "kind": "theorem"
   },
+  "AffineElliott.DilationBudget": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeRepair.lean",
+    "kind": "def"
+  },
+  "AffineElliott.DilationBudget.of_exact": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeRepair.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.DilationBudget.prefix": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeRepair.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.DilationBudget.twists": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeRepair.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.DilationBudget.weaken": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeRepair.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.Directions.Admissible": {
     "axioms": [
       "Classical.choice",
@@ -15019,6 +15064,15 @@
     "file": "AffineElliott/Sampling.lean",
     "kind": "def"
   },
+  "AffineElliott.anchored_change": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RepairCorrelation.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.approx_joint": {
     "axioms": [
       "Classical.choice",
@@ -17397,6 +17451,15 @@
     "file": "AffineElliott/CommonSplit.lean",
     "kind": "theorem"
   },
+  "AffineElliott.common_range": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RepairCorrelation.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.common_replacement": {
     "axioms": [
       "Classical.choice",
@@ -19369,6 +19432,15 @@
     "file": "AffineElliott/CharCut.lean",
     "kind": "theorem"
   },
+  "AffineElliott.divisor_average": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeRepair.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.divisor_supply": {
     "axioms": [
       "Classical.choice",
@@ -19386,6 +19458,15 @@
     ],
     "file": "AffineElliott/KataiAffine.lean",
     "kind": "def"
+  },
+  "AffineElliott.double_rate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RepairDetection.lean",
+    "kind": "theorem"
   },
   "AffineElliott.double_unitTwist": {
     "axioms": [
@@ -23218,6 +23299,15 @@
       "propext"
     ],
     "file": "AffineElliott/Progression.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.lin_range": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RepairCorrelation.lean",
     "kind": "theorem"
   },
   "AffineElliott.lin_strict_on": {
@@ -29876,6 +29966,15 @@
     "file": "AffineElliott/Height.lean",
     "kind": "theorem"
   },
+  "AffineElliott.recover_twist": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RepairDetection.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.reducedKernel": {
     "axioms": [
       "Classical.choice",
@@ -30122,6 +30221,51 @@
       "propext"
     ],
     "file": "AffineElliott/PrimePole.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.repaired": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeRepair.lean",
+    "kind": "def"
+  },
+  "AffineElliott.repaired_acts": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeRepair.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.repaired_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RepairCorrelation.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.repaired_point": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeRepair.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.repaired_rough": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PrimeRepair.lean",
     "kind": "theorem"
   },
   "AffineElliott.repeated_shift": {
@@ -30665,6 +30809,15 @@
       "propext"
     ],
     "file": "AffineElliott/Divergence.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.robust_array_inverse": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RobustArray.lean",
     "kind": "theorem"
   },
   "AffineElliott.root_product": {
@@ -32140,6 +32293,15 @@
       "propext"
     ],
     "file": "AffineElliott/ShortTransfer.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.short_window_upper": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/RepairDetection.lean",
     "kind": "theorem"
   },
   "AffineElliott.short_word_small": {

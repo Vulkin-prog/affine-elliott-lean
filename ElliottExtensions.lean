@@ -6,6 +6,7 @@ public import AffineElliott.TerminalMargin
 public import AffineElliott.RepeatedShift
 public import AffineElliott.FiniteTerminal
 public import AffineElliott.FiniteArrayInverse
+public import AffineElliott.RobustArray
 public import AffineGRH.New.Main
 
 /-! # Uniformity in the modulus and strong nonpretentiousness -/
@@ -129,6 +130,23 @@ theorem finite_array_inverse_unconditional
       δ*x ≤ ‖anchoredSum a₀ b₀ a b σ.value (fun j => (F j).value) w I‖ →
       LargeTwistAt x σ A :=
   finite_array_inverse New.grh h₀ ha hsep hM hδ
+end
+
+section
+open Chowla Chowla.Terminal
+variable {s a₀ M : ℕ} {a : Fin s → ℕ} {b₀ : ℤ} {b : Fin s → ℤ} {δ : ℝ}
+
+theorem robust_array_inverse_unconditional
+    (h₀ : 0 < a₀) (ha : ∀ j, 0 < a j) (hsep : ∀ j, (a₀:ℤ)*b j ≠ a j*b₀)
+    (hM : 0 < M) (hδ : 0 < δ) :
+    ∃ A : ℕ, 1 ≤ A ∧ ∃ ε : ℝ, 0 < ε ∧
+    ∀ᶠ x : ℝ in atTop, ∀ (σ : Signal) (F : Fin s → Signal) (w : ℕ → ℂ) (I : Finset ℕ),
+      InScale x I → Weight M w →
+      DilationBudget σ ((log x)^A) (x*(log x)^A) (1 / rate x A) →
+      (∀ j, DilationBudget (F j) A (x*(log x)^A) ε) →
+      δ*x ≤ ‖anchoredSum a₀ b₀ a b σ.value (fun j => (F j).value) w I‖ →
+      LargeTwistAt x σ A :=
+  robust_array_inverse New.grh h₀ ha hsep hM hδ
 end
 
 end
