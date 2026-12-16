@@ -8,11 +8,12 @@ Lean 4 formalization in progress for [Brice Pouly’s paper](https://doi.org/10.
 |---|---|---|
 | Simultaneous inverse theorem | `simultaneous_inverse` | `simultaneous_inverse_unconditional` |
 | Varying functions | `varying_functions` | `varying_functions_unconditional` |
-| [Asymptotic Elliott, KMT Conjecture 2.12](docs/findings.md#asymptotic-elliott-with-two-cutoffs) | `asymptotic_elliott` | `asymptotic_elliott_unconditional` |
+| [Asymptotic Elliott, KMT Conjecture 2.12](docs/findings.md#asymptotic-elliott-with-two-cutoffs) | `kmt_elliott` | `kmt_elliott_unconditional` |
+| [Corrected Elliott, both parts of Tao–Teräväinen Conjecture 1.3](docs/findings.md#both-parts-of-the-corrected-elliott-conjecture) | `corrected_elliott` | `corrected_elliott_unconditional` |
 | Ordinary Elliott | `elliott_ordinary` | `elliott_ordinary_unconditional` |
 | Logarithmic Elliott | `elliott_log` | `elliott_log_unconditional` |
 
-All five statements use the namespace `AffineElliott`. The [definitions](AffineElliott/Model.lean) specify the quantifiers, including the uniform height range in the strong nonpretentiousness condition. All nine numbered theorems have proofs. The open quantitative case is in Lemma 10.2.
+All six statements use the namespace `AffineElliott`. The [definitions](AffineElliott/Model.lean) specify the quantifiers, including the uniform height range in the strong nonpretentiousness condition. All nine numbered theorems have proofs. The open quantitative case is in Lemma 10.2.
 
 **Theorem 1.4.** [Separate](AffineElliott/Separate.lean) proves the product law for arbitrary sign and rough-part tests, including one arbitrarily slow cutoff. See the [proof](docs/findings.md#separate-observations) and [unconditional verification](docs/weak-unconditional.json).
 

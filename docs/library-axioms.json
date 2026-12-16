@@ -16659,6 +16659,15 @@
     "file": "AffineElliott/GridCubes.lean",
     "kind": "theorem"
   },
+  "AffineElliott.corrected_elliott": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CorrectedElliott.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.corrected_log": {
     "axioms": [
       "Classical.choice",
@@ -21548,6 +21557,15 @@
       "propext"
     ],
     "file": "AffineElliott/BandSwitch.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.kmt_elliott": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AsymptoticElliott.lean",
     "kind": "theorem"
   },
   "AffineElliott.labelCut": {
@@ -27007,6 +27025,15 @@
       "propext"
     ],
     "file": "AffineElliott/Prefix.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.prefix_mass_tendsto": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CorrectedElliott.lean",
     "kind": "theorem"
   },
   "AffineElliott.prefix_mertens": {
@@ -32709,6 +32736,15 @@
     "file": "AffineElliott/WindowCapture.lean",
     "kind": "theorem"
   },
+  "AffineElliott.strong_of_infimum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CorrectedElliott.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.strong_uniform": {
     "axioms": [
       "Classical.choice",
@@ -34393,6 +34429,15 @@
       "propext"
     ],
     "file": "AffineElliott/Inverse.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.varying_primitive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/AsymptoticElliott.lean",
     "kind": "theorem"
   },
   "AffineElliott.varying_real": {

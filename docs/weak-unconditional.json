@@ -5,7 +5,7 @@
   "revision": "ed8973cdab5372e520a9be0f301d96791eddc615",
   "modules": 802,
   "manifest_sha256": "7b6126175e964cc9cd966ff9009baecddb49ec28442af18ada70512543851c00",
-  "source_sha256": "d4d88b8fdef990ec165bdb018ec5904bc43b3520967366c35fae75cc8efa2355",
+  "source_sha256": "c76b490aea5cb5fe3a37c819f108ff59e6c45a0712bc8ac211418d76c0223204",
   "axioms": {
     "AffineElliott.nonvanishing": [
       "Classical.choice",
@@ -383,6 +383,21 @@
       "propext"
     ],
     "AffineElliott.asymptotic_elliott_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineElliott.varying_primitive_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineElliott.kmt_elliott_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineElliott.corrected_elliott_unconditional": [
       "Classical.choice",
       "Quot.sound",
       "propext"

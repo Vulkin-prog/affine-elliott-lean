@@ -911,3 +911,31 @@ The statement `asymptotic_elliott` also allows a bounded periodic weight,
 positive integer slopes and any distinguished site. To recover Conjecture
 2.12 take unit slopes, distinct positive shifts and the constant weight
 one of period one. The result includes $k=1$.
+
+For the square-distance hypothesis in [Tao's Conjecture 1](https://terrytao.wordpress.com/2015/10/30/a-small-remark-on-the-elliott-conjecture/),
+`varying_primitive` only tests primitive characters of conductor at most
+$A$. This suffices because the witness supplied by the inverse argument
+is primitive. The functions are one-bounded and the shifts distinct,
+as specified in the paragraph after Corollary 1.2. The threshold on $X$
+is again independent of $A$. For the exact unweighted KMT assertion
+`kmt_elliott` writes the infimum explicitly and evaluates each factor at
+$n+h_i$. The shifts may include zero.
+
+## Both parts of the corrected Elliott conjecture
+
+[CorrectedElliott](../AffineElliott/CorrectedElliott.lean) states
+[Conjecture 1.3 of Tao and Teräväinen](https://arxiv.org/pdf/1809.02518v2#page=2)
+with the infimum of the distance over $|t|\le X$, for every fixed
+character. To deduce the pointwise condition `Strong`, first take the
+infimum above the square root of the desired bound. The lower bound
+zero for the set of distances permits comparison with each of its elements.
+No minimizer or continuity assertion is needed.
+
+In `corrected_elliott`, one limit is the average over exactly
+$\lfloor X\rfloor$ terms, the other the harmonic average over the same
+range. The first follows by applying the ordinary form of Corollary 1.3
+at the integer part of $X$. For the second, `prefix_mass_tendsto` uses
+$H_N\ge\log(N+1)$ to verify the divergence condition of the window
+form. Negative shifts use the zero extension on nonpositive arguments.
+Changing that convention on finitely many terms does not affect either
+limit.

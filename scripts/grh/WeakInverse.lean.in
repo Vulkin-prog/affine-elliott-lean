@@ -55,6 +55,7 @@ import AffineElliott.PowerPeak
 import AffineElliott.PowerTorus
 import AffineElliott.Stretched
 import AffineElliott.AsymptoticElliott
+import AffineElliott.CorrectedElliott
 import New.Main
 
 /-! Compose the two checked proofs outside the default dependency graph. -/
@@ -1413,3 +1414,66 @@ theorem asymptotic_elliott_unconditional
 end AffineElliott
 end
 #print axioms AffineElliott.asymptotic_elliott_unconditional
+
+section
+-- varying_primitive_unconditional
+namespace AffineElliott
+open Real
+variable {k M : ℕ} {a : Fin k → ℕ} {b : Fin k → ℤ}
+
+theorem varying_primitive_unconditional
+    (ha : Forms a b) (hM : 0 < M) {η : ℝ} (hη : 0 < η) :
+    ∃ A₀ : ℝ, 2 ≤ A₀ ∧ ∀ᶠ X : ℝ in atTop, ∀ A : ℝ, A₀ ≤ A →
+      ∀ (f : Fin k → ℕ → ℂ) (w : ℕ → ℂ),
+      (∀ j, MultiplicativeDisk (f j)) → Weight M w →
+      (∃ j, ∀ q : ℕ, 0 < q → (q:ℝ) ≤ A → ∀ χ : DirichletCharacter ℂ q,
+        χ.IsPrimitive → ∀ t : ℝ,
+        |t| ≤ A*X^(k-1) → A ≤ distSq (f j) (twist χ t) X) →
+      ‖partialSum (entry a b f w) ⌊X⌋₊‖ ≤ η*X :=
+  varying_primitive nonvanishing ha hM hη
+end AffineElliott
+end
+#print axioms AffineElliott.varying_primitive_unconditional
+
+section
+-- kmt_elliott_unconditional
+namespace AffineElliott
+open Real
+variable {k : ℕ}
+
+theorem kmt_elliott_unconditional
+    (hk : 0 < k) {h : Fin k → ℕ} (hh : Function.Injective h)
+    {η : ℝ} (hη : 0 < η) :
+    ∃ A₀ : ℝ, 2 ≤ A₀ ∧ ∀ A X : ℝ, A₀ ≤ A → A ≤ X →
+      ∀ f : Fin k → ℕ → ℂ, (∀ j, MultiplicativeDisk (f j)) →
+      (∀ q : ℕ, 0 < q → (q:ℝ) ≤ A → ∀ χ : DirichletCharacter ℂ q,
+        A ≤ sInf ((fun t : ℝ => √(distSq (f ⟨0,hk⟩) (twist χ t) X)) ''
+          {t : ℝ | |t| ≤ A*X^(k-1)})) →
+      ‖(∑ n ∈ Icc 1 ⌊X⌋₊, ∏ i, f i (n+h i)) / (X:ℂ)‖ ≤ η :=
+  kmt_elliott nonvanishing hk hh hη
+end AffineElliott
+end
+#print axioms AffineElliott.kmt_elliott_unconditional
+
+section
+-- corrected_elliott_unconditional
+namespace AffineElliott
+open Real
+variable {k : ℕ} {b : Fin k → ℤ}
+
+theorem corrected_elliott_unconditional
+    (hb : Function.Injective b) (g : Fin k → ℕ → ℂ)
+    (hg : ∀ i, MultiplicativeDisk (g i))
+    (h : ∃ j, ∀ q : ℕ, 0 < q → ∀ χ : DirichletCharacter ℂ q,
+      Tendsto (fun X : ℝ => sInf ((fun t : ℝ => √(distSq (g j) (twist χ t) X)) ''
+        {t : ℝ | |t| ≤ X})) atTop atTop) :
+    Tendsto (fun X : ℝ =>
+      (∑ n ∈ Icc 1 ⌊X⌋₊, ∏ i, positivePart (g i) ((n:ℤ) + b i).toNat) /
+        (⌊X⌋₊:ℂ)) atTop (𝓝 0) ∧
+    Tendsto (fun X : ℝ =>
+      (∑ n ∈ Icc 1 ⌊X⌋₊, (∏ i, positivePart (g i) ((n:ℤ) + b i).toNat) / (n:ℂ)) /
+        ((∑ n ∈ Icc 1 ⌊X⌋₊, 1/(n:ℝ)):ℂ)) atTop (𝓝 0) :=
+  corrected_elliott nonvanishing hb g hg h
+end AffineElliott
+end
+#print axioms AffineElliott.corrected_elliott_unconditional

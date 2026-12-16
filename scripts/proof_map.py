@@ -12,9 +12,9 @@ DOC = ROOT / "docs"
 INDEX = {
     "Theorem 1.1": ("simultaneous_inverse height_bound",
         "Primitive conductors, separate marks, all moments through degree k−1, then individual heights."),
-    "Corollary 1.2": ("varying_functions varying_cutoff asymptotic_elliott",
-        "First fix the accuracy, then A, then take the cutoff large. A bounded periodic weight is allowed. The last two links also give the different cutoffs of KMT, Conjecture 2.12."),
-    "Corollary 1.3": ("elliott_ordinary elliott_log",
+    "Corollary 1.2": ("varying_functions varying_primitive varying_cutoff asymptotic_elliott kmt_elliott",
+        "First fix the accuracy, then A, then take the cutoff large. A bounded periodic weight is allowed. Includes the cutoff of Tao (2015) and Conjecture 2.12 of Klurman–Mangerel–Teräväinen."),
+    "Corollary 1.3": ("elliott_ordinary elliott_log corrected_elliott",
         "A single fixed strongly nonpretentious site. The other sites may vary even in the harmonic windows."),
     "Theorem 1.4": ("separate_observations product_failure",
         "One arbitrarily slow threshold is allowed. The obstruction at two sites extends to every fixed power of the logarithm."),
