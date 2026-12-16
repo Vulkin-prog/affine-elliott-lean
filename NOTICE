@@ -111,3 +111,16 @@ Chowla/Archimedean/Transfer.lean by Vlado Vojdanovski (ordinary-chowla,
 Apache-2.0). They keep a power of the logarithm through the finite
 estimates and use the original real scale. PowerWindows.lean adapts
 Chowla/Archimedean/Blocks.lean to residue classes of all starts.
+
+Real polynomial phases
+AffineElliott/PhaseCut.lean, PhasePair.lean, PowerSlide.lean, PowerCosts.lean,
+PowerGraph.lean, PowerBlocks.lean, PowerFit.lean, PowerExclude.lean and
+PowerPeak.lean adapt parts of the following ordinary-chowla modules by
+Vlado Vojdanovski (Apache-2.0, revision above).
+  Direct/{Cyclic,Padding,Periodic,Weighted}
+  MarkedArithmetic/{Criteria,Uniform,Scene}
+  MarkedGraph/{Abelian,Arithmetic,Piece,Polynomial,Scene}
+  Archimedean/Estimate and Abelian/{Assembly,Local,Rates}
+They use a direct polynomial cutoff on the occupied half of the cyclic
+group, a fixed moment, independent detection and error parameters, and
+an explicit power budget for graph extraction and synchronization.

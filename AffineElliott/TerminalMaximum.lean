@@ -65,10 +65,14 @@ theorem maximum_nonneg (D : Scene) (s m : ℕ) (p : ℝ) (u : ℕ) :
     0 ≤ maximum D s m p u :=
   (D.size_nonneg _ 0).trans (le_maximum (Or.inl rfl))
 
-theorem sum_maximum (D : Scene) (s m : ℕ) (p : ℝ) (A : Finset ℕ) {M : ℝ}
-    (h : ∀ f : ℕ → Word, (∀ u ∈ A, admissible s m D.h p u (f u)) →
+/-- The maximal score for any family of tests, adjoining the zero word. -/
+def peak (D : Scene) (F : ℕ → Word → Prop) (u : ℕ) :=
+  sSup {x | ∃ f, (f = 0 ∨ F u f) ∧ D.sizeAt u f = x}
+
+theorem sum_peak (D : Scene) (F : ℕ → Word → Prop) (A : Finset ℕ) {M : ℝ}
+    (h : ∀ f : ℕ → Word, (∀ u ∈ A, f u = 0 ∨ F u (f u)) →
       ∑ u ∈ A, D.sizeAt u (f u) ≤ M) :
-    ∑ u ∈ A, maximum D s m p u ≤ M := by
+    ∑ u ∈ A, peak D F u ≤ M := by
   induction A using Finset.induction_on generalizing M with
   | empty => simpa using h 0 (by simp)
   | @insert i A hi ih =>
@@ -88,6 +92,12 @@ theorem sum_maximum (D : Scene) (s m : ℕ) (p : ℝ) (A : Finset ℕ) {M : ℝ}
     rw [le_sub_iff_add_le,add_comm]
     exact le_trans (le_of_eq (congrArg (_ + ·) (sum_congr rfl fun v hv => by
       rw [Function.update_of_ne (show v ≠ i from by rintro rfl; exact hi hv)]))) hz
+
+theorem sum_maximum (D : Scene) (s m : ℕ) (p : ℝ) (A : Finset ℕ) {M : ℝ}
+    (h : ∀ f : ℕ → Word, (∀ u ∈ A, admissible s m D.h p u (f u)) →
+      ∑ u ∈ A, D.sizeAt u (f u) ≤ M) :
+    ∑ u ∈ A, maximum D s m p u ≤ M :=
+  sum_peak D (Varies s m D.h p) A h
 
 theorem maximal_sum (hGRH : DirichletLNonvanishingRightOfHalf) (ha : 0 < a)
     (hb : 1000000 ≤ b) (hB : b ≤ B) (hC : 0 < C) (j s m : ℕ) (hk : 1 ≤ k) :

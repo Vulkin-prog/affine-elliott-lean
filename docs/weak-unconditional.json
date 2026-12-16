@@ -5,7 +5,7 @@
   "revision": "ed8973cdab5372e520a9be0f301d96791eddc615",
   "modules": 802,
   "manifest_sha256": "7b6126175e964cc9cd966ff9009baecddb49ec28442af18ada70512543851c00",
-  "source_sha256": "7bfdb0c1ad3b255faa54a06fb957cc05f0bfdff67169f9eb634b3fe894819b01",
+  "source_sha256": "53ffd053c30638d4f90cf4373c9142ca32ca9a17b8aab2f73869e33d766da301",
   "axioms": {
     "AffineElliott.nonvanishing": [
       "Classical.choice",
@@ -353,6 +353,11 @@
       "propext"
     ],
     "AffineElliott.twisted_power_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineElliott.terminal_polynomial_unconditional": [
       "Classical.choice",
       "Quot.sound",
       "propext"

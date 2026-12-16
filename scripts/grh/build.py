@@ -235,8 +235,12 @@ def main():
         env['LEAN_PATH'] = str(lean_data_path(work))+os.pathsep+env['LEAN_PATH']
     proof = work/('Unconditional'+stem+'.lean')
     proof.write_bytes((HERE/(stem+'.lean.in')).read_bytes())
-    output = subprocess.check_output(['lean','-j1','--trust=0','--tstack=400000',str(proof)],
-                                     env=env,cwd=ROOT,text=True)
+    try:
+        output = subprocess.check_output(['lean','-j1','--trust=0','--tstack=400000',str(proof)],
+                                         env=env,cwd=ROOT,text=True)
+    except subprocess.CalledProcessError as exc:
+        print(exc.output, flush=True)
+        raise
     declarations = ['AffineElliott.nonvanishing','AffineElliott.prime_sums_unconditional']
     if args.arrays:
         declarations.append('AffineElliott.one_array_unconditional')
@@ -308,6 +312,7 @@ def main():
         declarations.append('AffineElliott.archimedean_power_unconditional')
         declarations.append('AffineElliott.terminal_zero_unconditional')
         declarations.append('AffineElliott.twisted_power_unconditional')
+        declarations.append('AffineElliott.terminal_polynomial_unconditional')
     used = {}
     for decl in declarations:
         match = re.search("'"+re.escape(decl)+"' depends on axioms: "+r"\[([^\]]+)\]",output)

@@ -51,6 +51,7 @@ import AffineElliott.MarkedLaw
 import AffineElliott.TerminalDyad
 import AffineElliott.PowerRanges
 import AffineElliott.ZeroStep
+import AffineElliott.PowerPeak
 import New.Main
 
 /-! Compose the two checked proofs outside the default dependency graph. -/
@@ -1300,3 +1301,20 @@ theorem twisted_power_unconditional
 end AffineElliott
 end
 #print axioms AffineElliott.twisted_power_unconditional
+
+section
+-- terminal_polynomial_unconditional
+namespace AffineElliott
+open Real LastBlock Chowla.Terminal
+open Chowla (Signal)
+variable {X Z : ℕ → ℝ} {σ : ℕ → Signal} {E a b B C : ℝ}
+
+theorem terminal_polynomial_unconditional
+    (hs : ArrayControl X σ) (hn : Near X Z E)
+    (ha : 0 < a) (hb : 1000000 ≤ b) (hB : b ≤ B) (hC : 0 < C) (j s : ℕ) :
+    ∃ η : ℝ, 0 < η ∧ ∀ᶠ i in atTop, ∀ P Q h S, Parameters (X i) (Z i) P Q h S a b B C →
+      LastBlock.average ⟨σ i,Z i,P,Q,h,S,j⟩ (PolynomialClass s h ((P:ℝ)^η)) ≤ 1/(P:ℝ)^η :=
+  terminal_polynomial nonvanishing hs hn ha hb hB hC j s
+end AffineElliott
+end
+#print axioms AffineElliott.terminal_polynomial_unconditional
