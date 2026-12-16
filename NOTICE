@@ -177,3 +177,17 @@ BCH constants, Dynamics/ReconstructionBudget, the adapted model metric,
 and Nilpotent/IdealInvariantNiltestBudget in OAI/Combinatorics/Progressions.
 The new estimates keep dimension, step and logarithmic complexity
 separate and use exponents depending on dimension and step.
+
+Polynomial horizontal descent and graph pruning
+The subgroup, alignment, rational alternatives and graph arguments in
+AffineElliott/{FixedSubalgebra,KernelObservable,KernelComponent,
+HorizontalStep,CommonObstruction,FixedAlternatives,PowerAligned,
+LinearLinks,PowerPrune,GraphDescent} adapt the Apache-2.0 sources of
+Vlado Vojdanovski cited above, in particular Chowla/Freeze/{Comap,Model},
+Chowla/Horizontal/{Pull,Component,Budget,One,Descent,Kernel},
+Chowla/Terminal/{Pair,Incidence,Clean,Linked,Vertical},
+Chowla/Forbidden/{Aligned,Scene} and Chowla/Subdirect/Budget.
+PreimageBasis, PreimageGrid, ProductCoordinates and TranslationLip use
+the OpenAI grid and BCH coordinate arguments cited above (Apache-2.0).
+These changes isolate fixed-dimensional bounds and track the degree,
+logarithmic cost and density separately.

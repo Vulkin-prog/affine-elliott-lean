@@ -8856,6 +8856,24 @@
     "file": "AffineElliott/PowerMellin.lean",
     "kind": "structure"
   },
+  "AffineElliott.LastBlock.CentralData": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/GraphDescent.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.CentralData.mono": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/GraphScales.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.CentralGraph": {
     "axioms": [
       "Classical.choice",
@@ -8928,6 +8946,15 @@
     "file": "AffineElliott/PowerGraph.lean",
     "kind": "def"
   },
+  "AffineElliott.LastBlock.EdgeComparison": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LinearLinks.lean",
+    "kind": "def"
+  },
   "AffineElliott.LastBlock.Enough": {
     "axioms": [
       "Classical.choice",
@@ -8962,6 +8989,15 @@
       "propext"
     ],
     "file": "AffineElliott/PowerFit.lean",
+    "kind": "structure"
+  },
+  "AffineElliott.LastBlock.GraphInputs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/GraphInduction.lean",
     "kind": "structure"
   },
   "AffineElliott.LastBlock.Height": {
@@ -9126,6 +9162,51 @@
     "file": "AffineElliott/HeightRules.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LastBlock.KernelModel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/KernelComponent.lean",
+    "kind": "structure"
+  },
+  "AffineElliott.LastBlock.KernelModel.comap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/KernelComponent.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.LinearLink": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LinearLinks.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.LinearLinks": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LinearLinks.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.LinearLinks.mono": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PruneScale.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.Near": {
     "axioms": [
       "Classical.choice",
@@ -9178,6 +9259,42 @@
       "propext"
     ],
     "file": "AffineElliott/TerminalScale.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Obstruction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CommonObstruction.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.Obstruction.degree": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PruneScale.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Obstruction.drop": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CommonObstruction.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.Obstruction.mono": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/CommonObstruction.lean",
     "kind": "theorem"
   },
   "AffineElliott.LastBlock.OnBlocks": {
@@ -9234,6 +9351,24 @@
     "file": "AffineElliott/PowerWindows.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LastBlock.PairRate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PruneScale.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.PairRate.compare": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PruneScale.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.Parameters": {
     "axioms": [
       "Classical.choice",
@@ -9259,6 +9394,24 @@
       "propext"
     ],
     "file": "AffineElliott/PowerBudget.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.ProjectAt": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/GraphDescent.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.ProjectionRate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/GraphDescent.lean",
     "kind": "def"
   },
   "AffineElliott.LastBlock.ResponseOn": {
@@ -9493,6 +9646,33 @@
     "file": "AffineElliott/TerminalMaximum.lean",
     "kind": "def"
   },
+  "AffineElliott.LastBlock.alignLoss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PowerAligned.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.align_budget": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PowerAligned.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.align_min": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PowerAligned.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.apart": {
     "axioms": [
       "Classical.choice",
@@ -9546,6 +9726,24 @@
     ],
     "file": "AffineElliott/MetricHeights.lean",
     "kind": "def"
+  },
+  "AffineElliott.LastBlock.bchProductDegree": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ProductCoordinates.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.bch_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/ProductCoordinates.lean",
+    "kind": "theorem"
   },
   "AffineElliott.LastBlock.boost_mass": {
     "axioms": [
@@ -9806,6 +10004,15 @@
     "axioms": [],
     "file": "AffineElliott/LieHeights.lean",
     "kind": "def"
+  },
+  "AffineElliott.LastBlock.coordinate_lip": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TranslationLip.lean",
+    "kind": "theorem"
   },
   "AffineElliott.LastBlock.cost_inv": {
     "axioms": [
@@ -10130,6 +10337,15 @@
     "file": "AffineElliott/PhaseCut.lean",
     "kind": "def"
   },
+  "AffineElliott.LastBlock.finite_prune": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PowerPrune.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.finite_terminal": {
     "axioms": [
       "Classical.choice",
@@ -10154,6 +10370,24 @@
     ],
     "file": "AffineElliott/PowerCosts.lean",
     "kind": "def"
+  },
+  "AffineElliott.LastBlock.fixed_aligned": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PowerAligned.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.fixed_alternatives": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FixedAlternatives.lean",
+    "kind": "theorem"
   },
   "AffineElliott.LastBlock.fixed_basis": {
     "axioms": [
@@ -10209,6 +10443,33 @@
     "file": "AffineElliott/FixedCenter.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LastBlock.fixed_observable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/KernelObservable.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.fixed_pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FixedAlternatives.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.fixed_pull": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/KernelObservable.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.fixed_quotient": {
     "axioms": [
       "Classical.choice",
@@ -10225,6 +10486,15 @@
       "propext"
     ],
     "file": "AffineElliott/PowerCenter.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.fixed_subalgebra": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FixedSubalgebra.lean",
     "kind": "theorem"
   },
   "AffineElliott.LastBlock.fixed_transport": {
@@ -10254,6 +10524,13 @@
     "file": "AffineElliott/FlexibleMaximum.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LastBlock.formDegree": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "AffineElliott/FixedAlternatives.lean",
+    "kind": "def"
+  },
   "AffineElliott.LastBlock.full": {
     "axioms": [
       "Classical.choice",
@@ -10263,6 +10540,42 @@
     "file": "AffineElliott/PowerWindows.lean",
     "kind": "def"
   },
+  "AffineElliott.LastBlock.graphLoss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/GraphDescent.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.graph_descent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/GraphDescent.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.graph_descent_rate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/GraphScales.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.graph_induction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/GraphInduction.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.graph_room": {
     "axioms": [
       "Classical.choice",
@@ -10270,6 +10583,15 @@
       "propext"
     ],
     "file": "AffineElliott/PowerGraph.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.graph_window": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/GraphScales.lean",
     "kind": "theorem"
   },
   "AffineElliott.LastBlock.gridDegree": {
@@ -10286,6 +10608,42 @@
     "file": "AffineElliott/CircleCost.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LastBlock.horizontalLoss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/KernelComponent.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.horizontal_budget": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/KernelComponent.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.horizontal_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/HorizontalStep.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.identify_edges": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LinearLinks.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.image_grid": {
     "axioms": [
       "Classical.choice",
@@ -10299,6 +10657,33 @@
     "axioms": [],
     "file": "AffineElliott/HeightRules.lean",
     "kind": "def"
+  },
+  "AffineElliott.LastBlock.kernelLoss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/KernelObservable.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.kernel_component": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/KernelComponent.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.kernel_price": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/KernelComponent.lean",
+    "kind": "theorem"
   },
   "AffineElliott.LastBlock.le_maximum": {
     "axioms": [
@@ -10316,6 +10701,24 @@
       "propext"
     ],
     "file": "AffineElliott/PowerPeak.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.leftDegree": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TranslationLip.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.left_lip": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/TranslationLip.lean",
     "kind": "theorem"
   },
   "AffineElliott.LastBlock.length_budget": {
@@ -10360,6 +10763,29 @@
     ],
     "file": "AffineElliott/LieHeights.lean",
     "kind": "def"
+  },
+  "AffineElliott.LastBlock.linearDegree": {
+    "axioms": [],
+    "file": "AffineElliott/TranslationLip.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.linkLoss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LinearLinks.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.link_min": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/LinearLinks.lean",
+    "kind": "theorem"
   },
   "AffineElliott.LastBlock.lipDegree": {
     "axioms": [],
@@ -10410,6 +10836,11 @@
     ],
     "file": "AffineElliott/GraphThreshold.lean",
     "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.mapDegree": {
+    "axioms": [],
+    "file": "AffineElliott/FixedAlternatives.lean",
+    "kind": "def"
   },
   "AffineElliott.LastBlock.margin": {
     "axioms": [
@@ -10605,6 +11036,15 @@
     "file": "AffineElliott/TerminalMass.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LastBlock.no_central": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/GraphInduction.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.no_marks": {
     "axioms": [
       "Classical.choice",
@@ -10630,6 +11070,33 @@
       "propext"
     ],
     "file": "AffineElliott/TerminalDyad.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.observableLoss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/KernelObservable.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.observable_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/KernelObservable.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.one_kernel_test": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/HorizontalStep.lean",
     "kind": "theorem"
   },
   "AffineElliott.LastBlock.one_test": {
@@ -10675,6 +11142,33 @@
       "propext"
     ],
     "file": "AffineElliott/PhasePair.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.parameterScenes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PowerCriterion.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.parameter_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PowerCriterion.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.parameter_scenes_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PowerCriterion.lean",
     "kind": "theorem"
   },
   "AffineElliott.LastBlock.patched": {
@@ -10965,6 +11459,24 @@
     "file": "AffineElliott/PowerRanges.lean",
     "kind": "theorem"
   },
+  "AffineElliott.LastBlock.preimage_basis": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PreimageBasis.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.preimage_grid": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PreimageGrid.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.properties": {
     "axioms": [
       "Classical.choice",
@@ -10972,6 +11484,24 @@
       "propext"
     ],
     "file": "AffineElliott/TerminalMaximum.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.pruneLoss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PowerPrune.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.prune_min": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PowerPrune.lean",
     "kind": "theorem"
   },
   "AffineElliott.LastBlock.quotientDegree": {
@@ -11209,6 +11739,22 @@
     "file": "AffineElliott/LieHeights.lean",
     "kind": "def"
   },
+  "AffineElliott.LastBlock.subDegree": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "AffineElliott/FixedSubalgebra.lean",
+    "kind": "def"
+  },
+  "AffineElliott.LastBlock.subDegree_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/FixedSubalgebra.lean",
+    "kind": "theorem"
+  },
   "AffineElliott.LastBlock.sum_maximum": {
     "axioms": [
       "Classical.choice",
@@ -11306,6 +11852,15 @@
       "propext"
     ],
     "file": "AffineElliott/PowerPeak.lean",
+    "kind": "theorem"
+  },
+  "AffineElliott.LastBlock.terminal_power_of_inputs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "AffineElliott/PowerCriterion.lean",
     "kind": "theorem"
   },
   "AffineElliott.LastBlock.terminal_small": {
